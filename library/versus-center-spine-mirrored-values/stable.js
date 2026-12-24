@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredIcon,
   requiredText,
 } from "svgdiagram-ai/kit";
@@ -73,8 +74,8 @@ export function validate(value) {
   return { ...presentationText(value), sides: value.sides.map(validSide), attributes: value.attributes.map(validAttribute) };
 }
 
-export function render({ title, subtext, sides, attributes }, { measureText, options }) {
-  const layout = layoutMirroredSpine({ sides, attributes }, measureText, options);
+export function render({ title, subtext, sides, attributes }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutMirroredSpine({ sides, attributes }, measureText, options, localize("VS"));
   return {
     body: React.createElement(MirroredSpineBody, { sides, layout, options }),
     width: layout.width,

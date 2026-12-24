@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Surface, TYPE_SCALE, TextFitError, TextLines, accentShade, arcPath, evenCeil, mixHex,
   roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -346,7 +347,7 @@ function resolveBlossom(blocks, hubRadius) {
   throw new TextFitError("Segment copy is too large to fit cleanly inside the five radial petals");
 }
 
-export function layoutFivePetalRadial({ center, segments }, measureText, options = {}) {
+export function layoutFivePetalRadial({ center, segments }, measureText, options = {}, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const style = styleText(options);
   const badgeSize = BADGE_SIZES[CONTENT.badge].badgeSize;
@@ -372,7 +373,7 @@ export function layoutFivePetalRadial({ center, segments }, measureText, options
   const top = Math.min(...petals.map((p) => p.bounds.top));
   const petalsBottom = Math.max(...petals.map((p) => p.bounds.bottom));
 
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: Math.max(right - left, 260), measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: Math.max(right - left, 260), measureText });
   const noteY = roundCoordinate(petalsBottom + NOTE.gap);
   const bottom = noteY + note.height;
 

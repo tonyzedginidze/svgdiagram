@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -73,8 +74,8 @@ export function validate(value) {
   return { ...presentationText(value), ...units, valueLabel, remainingLabel, hourglasses };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutHourglassRow(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutHourglassRow(parameters, measureText, options, localize);
   return { body: React.createElement(HourglassRowBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

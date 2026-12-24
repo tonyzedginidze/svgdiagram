@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredText, validHierarchy,
 } from "svgdiagram-ai/kit";
 import { SettingInheritanceTracesBody, layoutSettingInheritanceTraces } from "./framework-setting-inheritance-traces.jsx";
@@ -140,8 +141,8 @@ export function validate(input) {
   return { ...presentationText(input), nodes, settings, overrides };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutSettingInheritanceTraces(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSettingInheritanceTraces(parameters, measureText, options, localize);
   return { body: React.createElement(SettingInheritanceTracesBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

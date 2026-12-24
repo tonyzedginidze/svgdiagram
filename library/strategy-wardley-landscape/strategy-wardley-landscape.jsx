@@ -1,14 +1,15 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextFitError, TextLines, TYPE_SCALE, measureLines, mixHex, placePointLabels, readableInk,
   segmentBoxRange, styleText, useTheme, valuePosition,
 } from "svgdiagram-ai/kit";
 
 
-export function measure(parameters, measureText, options) {
+export function measure(parameters, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
   const left=47,top=67;
-  const stages=["Genesis","Custom-built","Product","Commodity"].map(s=>line(s));
+  const stages=[localize("Genesis"),localize("Custom-built"),localize("Product"),localize("Commodity")].map(s=>line(s));
   const labels=parameters.nodes.map(node=>{
     const anchor=node.label===parameters.need;
     return {...node,anchor,title:line(node.label,anchor?styleText(options).title:TYPE_SCALE.smallStrong)};
@@ -66,7 +67,7 @@ export function measure(parameters, measureText, options) {
   const keyHeight=keyRows.length?Math.max(...keyRows.map(({height})=>height))+7:0;
   const width=keyRows.length?keyX+Math.max(...keyRows.map(({width})=>width))+12:plotRight;
   return {nodes,edges,stages,left,top,pw,ph,width,plotRight,keyX,keyRows,keyHeight,height:Math.max(top+ph+41,top+keyRows.length*keyHeight+8),
-    visibility:line("Visibility to user"),evolution:line("Evolution"),high:line("High",TYPE_SCALE.small),low:line("Low",TYPE_SCALE.small)};
+    visibility:line(localize("Visibility to user")),evolution:line(localize("Evolution")),high:line(localize("High"),TYPE_SCALE.small),low:line(localize("Low"),TYPE_SCALE.small)};
 }
 
 export function Body({ layout }) {

@@ -1,20 +1,21 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, countShareText, evenCeil, floorCirclePoint, isometricProjection,
   readableInk, ringSectorFaces, ringSectorPaintOrder, seriesColors, styleGeometry, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const pad=18, radius=136, depth=26, centers=[169,520];
 
-export function layoutShareIssuanceDilution({holders,newHolder,issuedShares},measureText,options) {
+export function layoutShareIssuanceDilution({holders,newHolder,issuedShares},measureText,options, localize = englishLabels) {
   const owners=[...holders,{name:newHolder,shares:issuedShares}];
   const before=sumAmounts(holders.map(({shares})=>shares));
   const after=sumAmounts(owners.map(({shares})=>shares));
-  const fmt=amountFormatter([before,after,issuedShares]);
+  const fmt=amountFormatter([before,after,issuedShares], undefined, localize.language);
   const fit=(text,style=TYPE_SCALE.small,maxWidth=195)=>wrapLines(text,{measureText,style,maxWidth,wordCap:maxWidth+28});
   const summary=wrapTitleBlock({
-    eyebrow:"Share issuance",title:fmt(before)+" to "+fmt(after)+" shares",
-    description:fmt(issuedShares)+(issuedShares === 1 ? " new share" : " new shares")+" · each original holder keeps the same count",
+    eyebrow:localize("Share issuance"),title:localize("{0} to {1} shares", [fmt(before), fmt(after)]),
+    description:localize("{0} · each original holder keeps the same count", [fmt(issuedShares)+(issuedShares === 1 ? localize(" new share") : localize(" new shares"))]),
   },{measureText,style:styleText(options),maxWidth:650,wordCap:679});
   const top=summary.height+72;
   const mainY=top+128;
@@ -37,19 +38,19 @@ export function layoutShareIssuanceDilution({holders,newHolder,issuedShares},mea
         key:fit(String.fromCharCode(65+index),TYPE_SCALE.bodyStrong),at:project([u,v,depth]),
         room:r*0.55*Math.min(1,(endAngle-startAngle)*Math.PI/180)>20};
     });
-    return {x,r,total,segments,title:fit(i?"After issuance":"Before issuance",TYPE_SCALE.bodyStrong),label:fit(fmt(total)+" shares",TYPE_SCALE.small)};
+    return {x,r,total,segments,title:fit(i?localize("After issuance"):localize("Before issuance"),TYPE_SCALE.bodyStrong),label:fit(localize("{0} shares", [fmt(total)]),TYPE_SCALE.small)};
   });
   let rowY=mainY+138;
   const rows=owners.map(({name,shares},i)=>{
     const owner=fit(name,TYPE_SCALE.bodyStrong),newly=i===owners.length-1;
     const row={owner,shares,y:rowY,newly,key:fit(String.fromCharCode(65+i),TYPE_SCALE.smallStrong),
-      units:fit(fmt(shares)),before:fit(newly?"0%":countShareText(shares,before),TYPE_SCALE.bodyStrong),after:fit(countShareText(shares,after),TYPE_SCALE.bodyStrong)};
+      units:fit(fmt(shares)),before:fit(newly?localize.decimal("0%"):countShareText(shares,before, localize.language),TYPE_SCALE.bodyStrong),after:fit(countShareText(shares,after, localize.language),TYPE_SCALE.bodyStrong)};
     rowY+=Math.max(owner.height,row.units.height,row.before.height,row.after.height)+13;
     return row;
   });
-  const note=fit("Top-face area follows share count · sector angle shows ownership percentage · thickness is schematic",TYPE_SCALE.small,648);
+  const note=fit(localize("Top-face area follows share count · sector angle shows ownership percentage · thickness is schematic"),TYPE_SCALE.small,648);
   return {width:evenCeil(Math.max(692,Math.max(summary.width,note.width)+2*pad)),height:evenCeil(rowY+note.height+37),summary,mainY,top,disks,rows,rowY,note,
-    headers:["HOLDER","SHARES","BEFORE","AFTER"].map((label)=>fit(label,TYPE_SCALE.smallStrong))};
+    headers:[localize("HOLDER"),localize("SHARES"),localize("BEFORE"),localize("AFTER")].map((label)=>fit(label,TYPE_SCALE.smallStrong))};
 }
 
 export function ShareIssuanceDilutionBody({layout}) {

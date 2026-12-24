@@ -1,18 +1,18 @@
 import React from "react";
-import { Connector, Marker, StyleCard, Surface, TextLines, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, layoutColumns, markerExtent, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, Marker, StyleCard, Surface, TextLines, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, layoutColumns, markerExtent, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 // Each phase column holds its own work cards; supplied prerequisites route between cards in adjacent columns.
 const PHASE = Object.freeze({ inner: 142, keyGap: 5, ownerGap: 8, headingGap: 18, layerGap: 48, edgeNode: 14, link: 16, minimumHeight: 90, marker: "sm", wordCap: 340 });
 
-export async function layoutPhaseWork({ groups, nodes, edges }, measureText, options) {
+export async function layoutPhaseWork({ groups, nodes, edges }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), shadow = cardShadowReach(options);
   const { padding, textScale } = treatment;
   const inner = PHASE.inner * textScale, wordCap = PHASE.wordCap * textScale;
   const phases = groups.map(group => {
     const count = nodes.filter(node => node.group === group.id).length;
-    return { ...group, heading: wrapLines(group.name, { maxWidth: inner, wordCap, style: style.title, measureText }), count: measureLines([`${count} work record${count === 1 ? "" : "s"}`], { style: TYPE_SCALE.small, measureText }) };
+    return { ...group, heading: wrapLines(group.name, { maxWidth: inner, wordCap, style: style.title, measureText }), count: measureLines([localize(count === 1 ? "{0} work record" : "{0} work records", [count])], { style: TYPE_SCALE.small, measureText }) };
   });
-  const entries = nodes.map(node => ({ ...node, key: measureLines([node.id], { style: TYPE_SCALE.smallStrong, measureText }), titleBlock: wrapLines(node.title, { maxWidth: inner, wordCap, style: TYPE_SCALE.bodyStrong, measureText }), ownerBlock: wrapLines(`Owner: ${node.owner}`, { maxWidth: inner, wordCap, style: TYPE_SCALE.small, measureText }) }));
+  const entries = nodes.map(node => ({ ...node, key: measureLines([node.id], { style: TYPE_SCALE.smallStrong, measureText }), titleBlock: wrapLines(node.title, { maxWidth: inner, wordCap, style: TYPE_SCALE.bodyStrong, measureText }), ownerBlock: wrapLines(localize("Owner: {0}", [node.owner]), { maxWidth: inner, wordCap, style: TYPE_SCALE.small, measureText }) }));
   entries.forEach(entry => { entry.contentHeight = entry.key.height + PHASE.keyGap + entry.titleBlock.height + PHASE.ownerGap + entry.ownerBlock.height; });
   const cardWidth = evenCeil(Math.max(inner, ...phases.flatMap(phase => [phase.heading.width, phase.count.width]), ...entries.flatMap(entry => [entry.key.width, entry.titleBlock.width, entry.ownerBlock.width])) + padding * 2);
   const cardHeight = evenCeil(Math.max(PHASE.minimumHeight, ...entries.map(entry => entry.contentHeight + padding * 2)));

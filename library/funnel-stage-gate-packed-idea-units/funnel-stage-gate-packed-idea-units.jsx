@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem, StyleSolid, TYPE_SCALE, TextLines, accentTint, boxFaces, countShareText, evenCeil, extrusionFaces, measureLegendItem, mixHex, monotoneTangents,
   roundCoordinate, seededRandom, seriesColors, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -76,7 +77,7 @@ const shuffled = (list, seed) => {
   return result;
 };
 
-export function layoutStageGateUnits({ unit, stages, gates, series }, measureText, options) {
+export function layoutStageGateUnits({ unit, stages, gates, series }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const totals = stages.map((stage, index) => stage.value ?? series.reduce((sum, entry) => sum + entry.values[index], 0));
   const perUnit = Math.min(CHANNEL.perUnit, CHANNEL.maxHeight / totals[0]);
@@ -88,7 +89,7 @@ export function layoutStageGateUnits({ unit, stages, gates, series }, measureTex
   });
   const gateLabels = gates.map((gate, index) => {
     const title = wrapLines(gate.title, { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.gate, wordCap: Infinity, measureText });
-    const rate = wrapLines(`${countShareText(totals[index + 1], totals[index])} passed`, { style: TYPE_SCALE.small, maxWidth: LABEL.gate, wordCap: Infinity, measureText });
+    const rate = wrapLines(localize("{0} passed", [countShareText(totals[index + 1], totals[index], localize.language)]), { style: TYPE_SCALE.small, maxWidth: LABEL.gate, wordCap: Infinity, measureText });
     return { title, rate, width: Math.ceil(Math.max(title.width, rate.width)), height: title.height + LABEL.lineGap + rate.height };
   });
   const gateHalf = (index) => (index >= 0 && index < gateLabels.length ? gateLabels[index].width / 2 : 0);

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, STATUS_TONES, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil,
   isometricPaintOrder, roundCoordinate, scopedId, shadowFootprint, styleGeometry, styleText, unionParts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -138,14 +139,14 @@ function placeLabels(texts, anchors, top, alignBottom) {
   }));
 }
 
-export function layoutHandoffSeams(parameters, measureText, options) {
+export function layoutHandoffSeams(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const { unit, markValue, total, stages, handoffs } = parameters;
   const kept = handoffs.reduce((counts, handoff) => [...counts, counts.at(-1) - handoff.value], [total]);
-  const format = amountFormatter([markValue, ...kept, ...handoffs.map((handoff) => handoff.value)]);
+  const format = amountFormatter([markValue, ...kept, ...handoffs.map((handoff) => handoff.value)], undefined, localize.language);
   const scene = buildScene(parameters);
   const stageTexts = stages.map((stage, index) => measureLabel({ title: stage.title, number: format(kept[index]), unit }, style.title, measureText));
-  const handoffTexts = handoffs.map((handoff) => measureLabel({ title: handoff.label, number: format(handoff.value), unit: `${unit} lost` }, TYPE_SCALE.smallStrong, measureText));
+  const handoffTexts = handoffs.map((handoff) => measureLabel({ title: handoff.label, number: format(handoff.value), unit: localize("{0} lost", [unit]) }, TYPE_SCALE.smallStrong, measureText));
   const stageHeight = Math.max(...stageTexts.map((text) => text.height));
 
   const draft = projectScene(scene, viewProjection(0, 0));
@@ -169,7 +170,7 @@ export function layoutHandoffSeams(parameters, measureText, options) {
   let keyX = solids.extent.minX;
   const keyEntries = [
     { group: "kept", text: `= ${format(markValue)} ${unit}` },
-    { group: "lost", text: `= ${format(markValue)} ${unit} lost at a handoff` },
+    { group: "lost", text: localize("= {0} {1} lost at a handoff", [format(markValue), unit]) },
   ].map(({ group, text }) => {
     const offset = [roundCoordinate(keyX - swatch.minX), roundCoordinate(keyTop + (rowHeight - swatchHeight) / 2 - swatch.minY)];
     const faces = cubeFaces(viewProjection(...offset), swatchBox);

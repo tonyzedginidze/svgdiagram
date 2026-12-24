@@ -1,21 +1,21 @@
 import React from "react";
-import { Connector, Surface, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, readableInk, styleText, sumAmounts, useTheme, valuePosition, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, Surface, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, readableInk, styleText, sumAmounts, useTheme, valuePosition, wrapLines } from "svgdiagram-ai/kit";
 
 export function recurringRevenueBalances(start, rows) {
   const deltas = rows.map(({delta})=>delta);
   return [start, ...deltas.map((_, i)=>sumAmounts([start,...deltas.slice(0,i+1)]))];
 }
 
-export function layoutRecurringRevenueBridge({ start, beforeLabel, afterLabel, rows, unit }, measureText, options) {
+export function layoutRecurringRevenueBridge({ start, beforeLabel, afterLabel, rows, unit }, measureText, options, localize = englishLabels) {
   const balances = recurringRevenueBalances(start, rows);
   const values = [{ label: beforeLabel, lo:0, hi:start, value:start, total:true }];
   rows.forEach(({label,delta},i)=>values.push({label,lo:balances[i],hi:balances[i+1],value:delta,total:false}));
   const closing = balances.at(-1);
   values.push({ label:afterLabel, lo:0, hi:closing, value:closing, total:true });
-  const fmt = amountFormatter(values.map(({value})=>value));
+  const fmt = amountFormatter(values.map(({value})=>value), undefined, localize.language);
   const entries = values.map(r => ({ ...r, name:wrapLines(r.label,{measureText,style:styleText(options).title,maxWidth:146,wordCap:460}),
     amount:measureLines([(r.value > 0 && !r.total ? "+" : "") + fmt(r.value)],{measureText,style:TYPE_SCALE.bodyStrong}) }));
-  const delta=sumAmounts(rows.map(({delta})=>delta)), net=measureLines([`Net movement   ${delta>0?"+":""}${fmt(delta)} ${unit}`],{measureText,style:TYPE_SCALE.bodyStrong});
+  const delta=sumAmounts(rows.map(({delta})=>delta)), net=measureLines([localize("Net movement   {0}{1} {2}", [delta>0?"+":"", fmt(delta), unit])],{measureText,style:TYPE_SCALE.bodyStrong});
   const amountHeading=measureLines([unit],{measureText,style:TYPE_SCALE.smallStrong});
   const left=Math.max(...entries.map(e=>e.name.width))+34, right=Math.max(amountHeading.width,...entries.map(e=>e.amount.width))+29;
   const row=Math.max(41,...entries.map(e=>e.name.height+16)),plot=Math.max(286,net.width+amountHeading.width+42-left-right);

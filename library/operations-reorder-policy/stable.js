@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requiredNumber,
   requiredText, sumAmountProducts,
 } from "svgdiagram-ai/kit";
@@ -34,8 +35,8 @@ export function validate(input) {
   }
   return { ...presentationText(input), unit, demandRate, quantity, leadTime, safetyStock };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutReorderPolicy(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutReorderPolicy(parameters, measureText, options, localize);
   return { body: React.createElement(ReorderPolicyBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem, Surface, TextLines, TYPE_SCALE, evenCeil, measureLegendItem, mixHex, roundCoordinate, scopedId, textOn, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -71,7 +72,7 @@ function piecePath(column, row, columns, rows, cell) {
   return `M${points.map(([x, y]) => `${roundCoordinate(x)} ${roundCoordinate(y)}`).join("L")}Z`;
 }
 
-export function layoutJigsaw({ placedLabel, missingLabel, components }, measureText) {
+export function layoutJigsaw({ placedLabel, missingLabel, components }, measureText, localize = englishLabels) {
   const columns = COLUMNS[components.length], rows = components.length / columns;
   const labels = components.map((component) => wrapLines(component.label, { style: TYPE_SCALE.title, maxWidth: TEXT.maxWidth, wordCap: TEXT.wordCap, maxLines: TEXT.maxLines, measureText }));
   const cell = labelCellSize(labels);
@@ -89,7 +90,7 @@ export function layoutJigsaw({ placedLabel, missingLabel, components }, measureT
 
   const placedCount = components.filter((component) => component.placed).length;
   const legend = [
-    { state: "placed", item: measureLegendItem({ label: `${placedLabel} · ${placedCount} of ${components.length}` }, { size: "sm", maxWidth: KEY.maxWidth, measureText }) },
+    { state: "placed", item: measureLegendItem({ label: localize("{0} · {1} of {2}", [placedLabel, placedCount, components.length]) }, { size: "sm", maxWidth: KEY.maxWidth, measureText }) },
     { state: "missing", item: measureLegendItem({ label: `${missingLabel} · ${components.length - placedCount}` }, { size: "sm", maxWidth: KEY.maxWidth, measureText }) },
   ];
   const keyTop = tray.y + tray.height + KEY.top;

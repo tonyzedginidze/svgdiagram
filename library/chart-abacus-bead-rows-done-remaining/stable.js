@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { AbacusBody, layoutAbacus } from "./chart-abacus-bead-rows-done-remaining.jsx";
@@ -62,8 +63,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(unit !== undefined && { unit }), valueLabel, remainingLabel, rows };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutAbacus(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutAbacus(parameters, measureText, localize);
   return {
     body: React.createElement(AbacusBody, { layout, options }),
     width: layout.width,

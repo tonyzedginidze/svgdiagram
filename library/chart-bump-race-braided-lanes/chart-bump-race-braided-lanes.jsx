@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, markerExtent, measureLines, measureMarkerLabel, mixHex, offsetBand, roundCoordinate,
   roundedPolygonPath, seriesColors, styleGeometry, styleText, textOn, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -63,10 +64,10 @@ function moveArrow(x, y, places) {
   return roundedPolygonPath([[x + w / 2, y + tip], [x + w, y - tip], [x, y - tip]], MOVE.radius);
 }
 
-export function layoutBumpRace({ valueLabel, better, prefix, suffix, periods, series }, measureText, options) {
+export function layoutBumpRace({ valueLabel, better, prefix, suffix, periods, series }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const ranks = rankTable(series, better, periods.length);
-  const format = amountFormatter(series.flatMap((entry) => entry.values), { prefix, suffix });
+  const format = amountFormatter(series.flatMap((entry) => entry.values), { prefix, suffix }, localize.language);
   const values = series.map((entry) => entry.values.map((value) => measureLines([format(value)], { style: TYPE_SCALE.smallStrong, measureText })));
   const reach = markerExtent(MARKER_SIZE);
   const valueWidth = Math.max(...values.flat().map((value) => value.width));

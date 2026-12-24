@@ -1,20 +1,21 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TYPE_SCALE, amountFormatter, arcPath, decimalIntegerGrid, evenCeil, measureLines, pointOnCircle,
   sectorPath, styleText, sumAmounts, textOn, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 
 const CLOCK = Object.freeze({ radius: 94, start: -145, span: 290, trackGap: 15 });
 
-export function layoutCashConversionClock({ inventoryDays, receivableDays, payableDays }, measureText, options) {
+export function layoutCashConversionClock({ inventoryDays, receivableDays, payableDays }, measureText, options, localize = englishLabels) {
   const collected = sumAmounts([inventoryDays, receivableDays]);
   const { values: [inventoryTick, receivableTicks, payableTick, roundedCollection], exponent } = decimalIntegerGrid([inventoryDays, receivableDays, payableDays, collected]);
   const collectedTick = inventoryTick + receivableTicks;
   const cashTicks = collectedTick - payableTick;
   const cash = sumAmounts([inventoryDays, receivableDays, -payableDays]);
   const maxDay = Math.max(collected, payableDays);
-  const format = amountFormatter([inventoryDays, receivableDays, payableDays, collected, cash]);
-  const collectionText = (collectedTick === roundedCollection ? "" : "about ") + format(collected);
+  const format = amountFormatter([inventoryDays, receivableDays, payableDays, collected, cash], undefined, localize.language);
+  const collectionText = localize(collectedTick === roundedCollection ? "{0}" : "about {0}", [format(collected)]);
   const cashText = cash === 0 && cashTicks !== 0n ? `${cashTicks}e${exponent}` : format(cash);
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([text], { measureText, style });
   const metric = line(cashText + " d", styleText(options).title);
@@ -25,12 +26,12 @@ export function layoutCashConversionClock({ inventoryDays, receivableDays, payab
   const cx = radius + 41;
   const cy = radius + 39;
   const column = cx + radius + 42;
-  const key = [["Inventory", inventoryDays], ["Receivables", receivableDays], ["Payables", payableDays]].map(([name, value]) => ({
+  const key = [[localize("Inventory"), inventoryDays], [localize("Receivables"), receivableDays], [localize("Payables"), payableDays]].map(([name, value]) => ({
     name: line(name), days: line(format(value) + " d"),
   }));
   const events = [
-    ["Buy inventory", 0n, "0"], ["Sell inventory", inventoryTick, format(inventoryDays)],
-    ["Pay suppliers", payableTick, format(payableDays)], ["Collect cash", collectedTick, collectionText],
+    [localize("Buy inventory"), 0n, "0"], [localize("Sell inventory"), inventoryTick, format(inventoryDays)],
+    [localize("Pay suppliers"), payableTick, format(payableDays)], [localize("Collect cash"), collectedTick, collectionText],
   ];
   const byDay = new Map();
   for (const [event, tick, day] of events.sort(([, a], [, b]) => a < b ? -1 : a > b ? 1 : 0)) {
@@ -39,20 +40,20 @@ export function layoutCashConversionClock({ inventoryDays, receivableDays, payab
   }
   const schedule = Array.from(byDay.values(), ({ day, labels }) => ({
     name: wrapLines(labels.join(" · "), { measureText, style: TYPE_SCALE.smallStrong, maxWidth: 174, wordCap: 203 }),
-    day: line("Day " + day),
+    day: line(localize("Day {0}", [day])),
   }));
   let afterSchedule = 130;
   for (const entry of schedule) {
     entry.y = afterSchedule;
     afterSchedule += Math.max(23, entry.name.height + 7, entry.day.height + 7);
   }
-  const dayUnit = Math.abs(cash) === 1 ? " day" : " days";
+  const dayUnit = Math.abs(cash) === 1 ? localize(" day") : localize(" days");
   const equality = line(format(inventoryDays) + " + " + format(receivableDays) + " − " + format(payableDays) + " = " + cashText + dayUnit);
   const columnWidth = Math.max(189, equality.width, ...key.map(({ name, days }) => 23 + name.width + days.width + 12),
     ...schedule.map(({ name, day }) => 16 + name.width + day.width + 12));
   return {
     inventoryDays, payableDays, collected, cash, cashBeforePayment: cashTicks < 0n, maxDay, cx, cy, radius, column, key, schedule, afterSchedule, metric,
-    label: line("Cash cycle"), timeline: line("Cash events"), start, end, equality,
+    label: line(localize("Cash cycle")), timeline: line(localize("Cash events")), start, end, equality,
     width: evenCeil(column + columnWidth + 10),
     height: evenCeil(Math.max(cy + radius + 38, afterSchedule + equality.height + 21)),
   };

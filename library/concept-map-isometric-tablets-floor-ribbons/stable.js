@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, conceptLevels, conceptMapInstruction, conceptMapSchema, presentationInstruction, presentationText,
   requireKnownFields, validConceptMap,
 } from "svgdiagram-ai/kit";
@@ -36,8 +37,8 @@ export function validate(value) {
   return { ...presentationText(value), ...map };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutIsometricConceptMap(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutIsometricConceptMap(parameters, measureText, options, localize);
   return {
     body: React.createElement(IsometricConceptMapBody, { layout, options }),
     width: layout.width,

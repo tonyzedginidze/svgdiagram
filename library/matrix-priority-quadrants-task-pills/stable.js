@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireList, requireObject, requiredIcon, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireList, requireObject, requiredIcon, requiredText } from "svgdiagram-ai/kit";
 import { PriorityMatrixBody, QUADRANT_POSITIONS, layoutPriorityMatrix } from "./matrix-priority-quadrants-task-pills.jsx";
 
 export const id = "matrix-priority-quadrants-task-pills";
@@ -50,8 +50,8 @@ export function validate(value) {
   for (const position of QUADRANT_POSITIONS) if (tasks.filter(task => task.quadrant === position).length > 8) throw new TypeError(`tasks must give ${position} at most eight tasks`);
   return { ...presentationText(value), columns, rows, quadrants: QUADRANT_POSITIONS.map(position => quadrants.find(quadrant => quadrant.position === position)), tasks };
 }
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutPriorityMatrix(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPriorityMatrix(parameters, measureText, options, localize);
   return { body: React.createElement(PriorityMatrixBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalPercentage, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireList,
   requireObject, requiredText,
 } from "svgdiagram-ai/kit";
@@ -61,8 +62,8 @@ export function validate(value) {
   return { ...presentationText(value), stages };
 }
 
-export function render({ title, subtext, stages }, { measureText, options, label }) {
-  const layout = layoutTrapezoidFunnel(stages, measureText, options, label);
+export function render({ title, subtext, stages }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTrapezoidFunnel(stages, measureText, options, localize);
   return {
     body: React.createElement(TrapezoidFunnelBody, { layout, options }),
     width: layout.width,

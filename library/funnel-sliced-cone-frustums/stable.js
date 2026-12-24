@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -66,8 +67,8 @@ export function validate(value) {
   return { ...presentationText(value), stages };
 }
 
-export function render(parameters, { measureText, options, label }) {
-  const layout = layoutSlicedCone(parameters, measureText, options, label);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSlicedCone(parameters, measureText, options, localize);
   return {
     body: React.createElement(SlicedConeBody, { layout, options }),
     width: layout.width,

@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredIcon, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredIcon, requiredText } from "svgdiagram-ai/kit";
 import { JourneyMapBody, layoutJourneyMap } from "./journey-map-grid-stage-columns-lanes.jsx";
 
 export const id = "journey-map-grid-stage-columns-lanes";
@@ -39,8 +39,8 @@ export function validate(value) {
   requireList(value.stages, "stages", { min: 3, max: 5, noun: "stages" });
   return { ...presentationText(value), stages: value.stages.map(validStage) };
 }
-export function render({ title, subtext, stages }, { measureText, options }) {
-  const layout = layoutJourneyMap(stages, measureText, options);
+export function render({ title, subtext, stages }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutJourneyMap(stages, measureText, options, localize);
   return { body: React.createElement(JourneyMapBody, { stages, layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalText,
@@ -88,8 +89,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), milestones };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutWrappedArrow(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutWrappedArrow(chart, measureText, options, localize);
   return {
     body: React.createElement(WrappedArrowBody, { layout, options }),
     width: layout.width,

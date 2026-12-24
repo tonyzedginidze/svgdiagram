@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, LINE_WIDTHS, TYPE_SCALE, TextLines, badgeDimensions, evenCeil, itemColors, mixHex,
   rampColors, roundCoordinate, scopedId, seriesColors, styleText, textOn, useTheme,
   wrapEyebrow, wrapLines,
@@ -40,15 +41,15 @@ function projectPoint(xStart, p, cx, yStart, yFinish) {
   };
 }
 
-function formatPercent(value) {
-  return Number.isInteger(value) ? `${value}%` : `${Number(value.toFixed(1))}%`;
+function formatPercent(value, localize) {
+  return Number.isInteger(value) ? localize.decimal(`${value}%`) : localize.decimal(`${Number(value.toFixed(1))}%`);
 }
 
-export function layoutPerspectiveLanes({ goal, tracks }, measureText, options = {}) {
+export function layoutPerspectiveLanes({ goal, tracks }, measureText, options = {}, localize = englishLabels) {
   const textStyle = styleText(options);
   const badgeBox = badgeDimensions(TRACK.badgeSize).badgeSize;
 
-  const goalEyebrow = wrapEyebrow("100% target", { maxWidth: 140, measureText });
+  const goalEyebrow = wrapEyebrow(localize("100% target"), { maxWidth: 140, measureText });
   const goalTitle = wrapLines(goal, { style: styleText({ typography: "poster" }).title, maxWidth: 420, wordCap: 460, measureText });
 
   const measured = tracks.map((track, index) => {
@@ -59,7 +60,7 @@ export function layoutPerspectiveLanes({ goal, tracks }, measureText, options = 
       wordCap: Infinity,
       measureText,
     });
-    const pctText = wrapLines(formatPercent(track.progress), { style: TYPE_SCALE.smallStrong, maxWidth: 52, measureText });
+    const pctText = wrapLines(formatPercent(track.progress, localize), { style: TYPE_SCALE.smallStrong, maxWidth: 52, measureText });
     return { ...track, index, name, description, pctText };
   });
 
@@ -92,7 +93,7 @@ export function layoutPerspectiveLanes({ goal, tracks }, measureText, options = 
     const p = pct / 100;
     const leftPt = projectPoint(trackLeft, p, cx, yStart, yFinish);
     const rightPt = projectPoint(trackRight, p, cx, yStart, yFinish);
-    const label = wrapLines(`${pct}%`, { style: TYPE_SCALE.eyebrow, maxWidth: TRACK.scaleLabelWidth, measureText });
+    const label = wrapLines(localize.decimal(`${pct}%`), { style: TYPE_SCALE.eyebrow, maxWidth: TRACK.scaleLabelWidth, measureText });
     return { pct, x1: leftPt.x, x2: rightPt.x, y: leftPt.y, label };
   });
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   Marker,
@@ -26,15 +27,15 @@ const PLOT = Object.freeze({
 export function layoutSlope(
   { axis, beforeLabel, afterLabel, changes },
   measureText,
-  options,
+  options, localize = englishLabels,
 ) {
   const treatment = styleGeometry(options),
     style = styleText(options),
     { padding, gap, textScale } = treatment;
   const values = changes.flatMap((r) => [r.before, r.after]),
     scale = valueScale(values, { ticks: 5 }),
-    format = amountFormatter(values),
-    tickFormat = amountFormatter(scale.ticks);
+    format = amountFormatter(values, undefined, localize.language),
+    tickFormat = amountFormatter(scale.ticks, undefined, localize.language);
   const ticks = scale.ticks.map((v) =>
     measureLines([tickFormat(v)], { style: style.description, measureText }),
   );
@@ -126,7 +127,7 @@ export function layoutSlope(
     tops: placements.map((a) => a[i]),
   }));
   const note = wrapLines(
-    "Lines join the two supplied periods; they do not show intervening measurements.",
+    localize("Lines join the two supplied periods; they do not show intervening measurements."),
     {
       style: style.description,
       maxWidth: right + PLOT.leader + labelWidth - padding,

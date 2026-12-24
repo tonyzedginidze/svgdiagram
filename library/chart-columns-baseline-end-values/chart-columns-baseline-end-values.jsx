@@ -1,13 +1,13 @@
 import React from "react";
-import { Connector, Surface, TextLines, amountFormatter, evenCeil, roundCoordinate, styleGeometry, styleText, useTheme, valuePosition, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, Surface, TextLines, amountFormatter, evenCeil, roundCoordinate, styleGeometry, styleText, useTheme, valuePosition, wrapLines } from "svgdiagram-ai/kit";
 
 // Columns share one width and pitch; the plot height is the span from the lowest to the highest value, and labels wrap
 // under their column, widening it for one whole long word.
 const COLUMN = Object.freeze({ width: 44, plotHeight: 200, labelWidth: 96, wordCap: 220, valueGap: 6 });
 
-export function layoutColumnChart({ bars, prefix, suffix }, measureText, options) {
+export function layoutColumnChart({ bars, prefix, suffix }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter(bars.map((bar) => bar.value), { prefix, suffix });
+  const format = amountFormatter(bars.map((bar) => bar.value), { prefix, suffix }, localize.language);
   const values = bars.map((bar) => wrapLines(format(bar.value), { style: style.title, maxWidth: COLUMN.labelWidth * treatment.textScale, wordCap: COLUMN.wordCap * treatment.textScale, measureText }));
   const labels = bars.map((bar) => wrapLines(bar.label, { style: style.description, maxWidth: COLUMN.labelWidth * treatment.textScale, wordCap: COLUMN.wordCap * treatment.textScale, measureText }));
   const columnWidth = evenCeil(Math.max(COLUMN.width, ...values.map((value) => value.width)));

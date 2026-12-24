@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -83,8 +84,8 @@ export function validate(value) {
   return { ...presentationText(value), routes };
 }
 
-export function render({ title, subtext, routes }, { measureText, options }) {
-  const layout = layoutWindowSlotLanes({ routes }, measureText, options);
+export function render({ title, subtext, routes }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutWindowSlotLanes({ routes }, measureText, options, localize);
   return { body: React.createElement(WindowSlotLanesBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   NUMERIC_AXIS_SCHEMA,
   PLOT_STYLE_OPTIONS,
@@ -93,8 +94,8 @@ export function validate(v) {
   };
 }
 
-export function render({ title, subtext, ...v }, { measureText, options }) {
-  const layout = layoutWaveBands(v, measureText, options);
+export function render({ title, subtext, ...v }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutWaveBands(v, measureText, options, localize);
   return {
     body: React.createElement(WaveBandsBody, { layout, options }),
     width: layout.width,

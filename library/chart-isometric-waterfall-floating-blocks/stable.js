@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalUnit,
@@ -77,8 +78,8 @@ export function validate(value) {
   return { ...presentationText(value), ...content, ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }) };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutFloatingWaterfall(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutFloatingWaterfall(chart, measureText, options, localize);
   return { body: React.createElement(FloatingWaterfallBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

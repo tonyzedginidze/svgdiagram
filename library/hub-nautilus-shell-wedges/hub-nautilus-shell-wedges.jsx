@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   FONT_WEIGHTS,
   LINE_WIDTHS,
@@ -114,7 +115,7 @@ function innerCollarPath(cx, cy, innerR, collarOuterR, startDeg, endDeg, halfGut
   };
 }
 
-export function layoutNautilusShellWedges(parameters, measureText, options = {}) {
+export function layoutNautilusShellWedges(parameters, measureText, options = {}, localize = englishLabels) {
   const { hub, stages } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -209,7 +210,7 @@ export function layoutNautilusShellWedges(parameters, measureText, options = {})
     }),
   );
 
-  const noteBlock = wrapLines("SCHEMATIC SHAPE", { style: noteStyle, maxWidth: 200, measureText });
+  const noteBlock = wrapLines(localize("SCHEMATIC SHAPE"), { style: noteStyle, maxWidth: 200, measureText });
 
   // Vertical center balances the upper shell arch and the right-hand callout stack.
   const upperNeeded = Math.max(shellTopReach + 6, rightStackH * 0.56, leftStackH * 0.62);

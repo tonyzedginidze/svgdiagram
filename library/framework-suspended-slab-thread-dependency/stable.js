@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -71,8 +72,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutSuspendedSlab(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSuspendedSlab(parameters, measureText, options, localize);
   return { body: React.createElement(SuspendedSlabBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

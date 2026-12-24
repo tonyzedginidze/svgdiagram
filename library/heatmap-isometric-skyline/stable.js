@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -75,8 +76,8 @@ export function validate(value) {
   return { ...presentationText(value), rows, columns, cells };
 }
 
-export function render({ title, subtext, ...grid }, { measureText, options }) {
-  const layout = layoutSkyline(grid, measureText, options);
+export function render({ title, subtext, ...grid }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSkyline(grid, measureText, options, localize);
   return { body: React.createElement(SkylineBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

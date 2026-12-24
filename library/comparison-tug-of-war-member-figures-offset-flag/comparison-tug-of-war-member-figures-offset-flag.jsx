@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, DASHES, Pill, Surface, TYPE_SCALE, TextLines, TitleBlock, evenCeil, measureLines, measurePill, mixHex, roundCoordinate, seriesColors, styleGeometry,
   useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -26,7 +27,7 @@ const FLAG = Object.freeze({ drop: 30, halfWidth: 12, knot: 6.5 });
 // A side's heading over its team: its widest text, the room above the figures' heads, and between heading and count.
 const HEADING = Object.freeze({ maxWidth: 210, gap: 18, countGap: 8 });
 
-export function layoutTugOfWar({ sides, members }, measureText, options) {
+export function layoutTugOfWar({ sides, members }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), pad = geometry.padding;
   const teams = sides.map((side) => members.filter((member) => member.group === side.name));
   const names = teams.map((team) => team.map((member) => wrapLines(member.label, { style: TYPE_SCALE.small, maxWidth: FIELD.nameWidth, wordCap: FIELD.nameCap, measureText })));
@@ -41,7 +42,7 @@ export function layoutTugOfWar({ sides, members }, measureText, options) {
   });
 
   const nameBottom = FIELD.nameGap + Math.max(...names.flat().map((name) => name.height));
-  const note = measureLines(["The flag stands one mark from the centre line for every member a side has more"], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize("The flag stands one mark from the centre line for every member a side has more")], { style: TYPE_SCALE.small, measureText });
   const headingHeight = Math.max(...headings.map(({ block, count }) => Math.max(block.height, count.height)));
   const top = -FIGURE.height - HEADING.gap - headingHeight;
   const reach = (side) => FIELD.gap + (teams[side].length - 1) * pitch + FIGURE.lean + ROPE.tail;

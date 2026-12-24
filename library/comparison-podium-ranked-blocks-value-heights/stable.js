@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { BLOCK, PodiumBody, blockHeights, layoutPodium } from "./comparison-podium-ranked-blocks-value-heights.jsx";
@@ -57,8 +58,8 @@ export function validate(value) {
   return { ...presentationText(value), ...fields, entries };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutPodium(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPodium(parameters, measureText, localize);
   return {
     body: React.createElement(PodiumBody, { layout, options }),
     width: layout.width,

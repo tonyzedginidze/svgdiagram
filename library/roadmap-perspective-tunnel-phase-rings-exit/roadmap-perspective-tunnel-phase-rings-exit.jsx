@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, Marker, Pill, SOLID_FACE_RADIUS, StyleShape, TYPE_SCALE, TextFitError, TextLines, countShareText, evenCeil, markerExtent, measureBadgeLabel,
   measurePill, mixHex, prismFaceFills, roundCoordinate, scopedId, spreadLabels, styleGeometry, styleText, sumAmounts, textOn, useTheme, wordFitWidth, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -60,7 +61,7 @@ function boundsOf(points) {
   };
 }
 
-export function layoutPerspectiveTunnel({ phases, elapsed, goal, durationUnit }, measureText, options) {
+export function layoutPerspectiveTunnel({ phases, elapsed, goal, durationUnit }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const total = sumAmounts(phases.map((phase) => phase.duration));
   const depthOf = (time) => 1 + (DEPTH * time) / total;
@@ -86,7 +87,7 @@ export function layoutPerspectiveTunnel({ phases, elapsed, goal, durationUnit },
   const exitWidth = widthOf(phases.length - 1);
   const exitTextWidth = 2 * exitWidth * (1 - EXIT.inset) * exitScale;
   const exitTextHeight = (TUNNEL.spring + EXIT.archRise * exitWidth - TUNNEL.floor - EXIT.floorInset) * exitScale;
-  const share = wrapLines(countShareText(elapsed, total), { style: style.title, maxWidth: exitTextWidth, measureText });
+  const share = wrapLines(countShareText(elapsed, total, localize.language), { style: style.title, maxWidth: exitTextWidth, measureText });
   const goalText = wrapLines(goal, { style: TYPE_SCALE.small, maxWidth: exitTextWidth, measureText });
   if (Math.max(share.width, goalText.width) > exitTextWidth) throw new TextFitError(`The goal needs ${Math.ceil(goalText.width)}px across the exit; it has ${Math.floor(exitTextWidth)}px`);
   if (share.height + EXIT.gap + goalText.height > exitTextHeight) throw new TextFitError(`The goal needs ${Math.ceil(share.height + EXIT.gap + goalText.height)}px of height in the exit; it has ${Math.floor(exitTextHeight)}px`);

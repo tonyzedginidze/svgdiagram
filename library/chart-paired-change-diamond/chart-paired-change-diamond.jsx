@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, TextLines, TYPE_SCALE, amountFormatter, evenCeil, layoutBeeswarm, markerExtent,
   mixHex, placePointLabels, readableInk, roundCoordinate, seriesColors, styleText, sumAmountProducts, sumAmounts, useTheme, valueScale, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -8,20 +9,20 @@ const SPACE = Object.freeze({ pad: 14, x: 51, span: 410, rise: 105, spread: 66, 
 
 const formatSigned = (format, value) => (value > 0 ? "+" : "") + format(value);
 
-export function layoutPairedChange({ beforeLabel, afterLabel, unit, pairs }, measureText, options) {
+export function layoutPairedChange({ beforeLabel, afterLabel, unit, pairs }, measureText, options, localize = englishLabels) {
   const all = pairs.flatMap(({ before, after }) => [before, after]);
   const scale = valueScale(all, { ticks: 5 });
   const extent = sumAmounts([scale.max, -scale.min]);
   const deltas = pairs.map(({ before, after }) => sumAmounts([after, -before]));
-  const display = amountFormatter([...all, ...deltas, ...scale.ticks]);
+  const display = amountFormatter([...all, ...deltas, ...scale.ticks], undefined, localize.language);
   const line = (text, style = TYPE_SCALE.small, maxWidth = 174) =>
     wrapLines(text, { measureText, style, maxWidth, wordCap: Math.max(maxWidth, 360) });
   const scaleLabels = [-1, -0.5, 0, 0.5, 1].map((factor) => {
     const value = sumAmountProducts([[extent, factor]]);
     return { value, text: line(formatSigned(display, value)) };
   });
-  const labels = [line("Change (" + unit + ")", styleText(options).title), line("Pair average (" + unit + ")", TYPE_SCALE.smallStrong),
-    line("Change distribution", styleText(options).title, 145), line("0 = no change", TYPE_SCALE.small)];
+  const labels = [line(localize("Change ({0})", [unit]), styleText(options).title), line(localize("Pair average ({0})", [unit]), TYPE_SCALE.smallStrong),
+    line(localize("Change distribution"), styleText(options).title, 145), line(localize("0 = no change"), TYPE_SCALE.small)];
   const ticks = scale.ticks.map((value) => line(display(value)));
   const left = Math.max(SPACE.x, ticks[0].width / 2 + SPACE.pad, ...scaleLabels.map(({ text }) => text.width + 11));
   const plotSpan = evenCeil(Math.max(SPACE.span, scale.minimumLength(ticks.map(({ width }) => width), 13)));
@@ -60,7 +61,7 @@ export function layoutPairedChange({ beforeLabel, afterLabel, unit, pairs }, mea
     return [[[a, low], [b, high]], [[a, axisY * 2 - low], [b, axisY * 2 - high]]];
   }).flat();
   const keyStart = swarmBoundary + spreadWidth + SPACE.gutter;
-  const headers = ["Record", beforeLabel, afterLabel, "Change"].map((text) => line(text, TYPE_SCALE.smallStrong, 105));
+  const headers = [localize("Record"), beforeLabel, afterLabel, localize("Change")].map((text) => line(text, TYPE_SCALE.smallStrong, 105));
   const rows = points.map(({ key, label, before, after }, i) => [
     line(key + "  " + label, TYPE_SCALE.smallStrong, 126), line(display(before)), line(display(after)), line(formatSigned(display, deltas[i]), TYPE_SCALE.smallStrong),
   ]);

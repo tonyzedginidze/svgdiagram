@@ -1,20 +1,21 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, accentShade, amountFormatter, boxFaces, evenCeil, mixHex,
   scopedId, seriesColors, styleGeometry, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const drawing = {width: 137, depth: 40, edge: 8, pane: 333, left: 18};
 
-export function layoutAdjustableShelfFit({unit, height, thickness, before, after, products}, measureText, options) {
+export function layoutAdjustableShelfFit({unit, height, thickness, before, after, products}, measureText, options, localize = englishLabels) {
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 147) =>
     wrapLines(text, {measureText, style, maxWidth, wordCap: maxWidth + 20});
   const largest = Math.max(height, ...[before, after].map((shelf) => sumAmounts([shelf, thickness, products[1].height])), products[0].height);
   const scale = 239 / largest;
-  const amount = amountFormatter([height, thickness, before, after, ...products.map((item) => item.height)]);
+  const amount = amountFormatter([height, thickness, before, after, ...products.map((item) => item.height)], undefined, localize.language);
   const show = (value) => amount(value) + " " + unit;
   const title = wrapTitleBlock({
-    eyebrow: "Cabinet fit", title: show(before) + " to " + show(after) + " shelf elevation",
+    eyebrow: localize("Cabinet fit"), title: localize("{0} to {1} shelf elevation", [show(before), show(after)]),
   }, {measureText, style: styleText(options), maxWidth: 620, wordCap: 660});
   const top = title.height + 48;
   const base = top + 268;
@@ -40,14 +41,14 @@ export function layoutAdjustableShelfFit({unit, height, thickness, before, after
       return {
         faces, overrun, gap, limit: project([width, depth, limit])[1], end: project([width, depth, end])[1],
         name: fit(name, TYPE_SCALE.bodyStrong), height: fit(show(itemHeight)),
-        reading: fit(gap < 0 ? show(-gap) + " interference" : show(gap) + " clearance", TYPE_SCALE.smallStrong),
+        reading: fit(gap < 0 ? localize("{0} interference", [show(-gap)]) : localize("{0} clearance", [show(gap)]), TYPE_SCALE.smallStrong),
       };
     });
     return {
-      shell, board, items, header: fit(index ? "Proposed position" : "Original position", TYPE_SCALE.bodyStrong),
-      elevation: fit(show(shelf) + " to underside"), legend: [
-        fit("Upper opening  " + show(sumAmounts([height, -shelf, -thickness])), TYPE_SCALE.smallStrong),
-        fit("Lower opening  " + show(shelf), TYPE_SCALE.smallStrong),
+      shell, board, items, header: fit(index ? localize("Proposed position") : localize("Original position"), TYPE_SCALE.bodyStrong),
+      elevation: fit(localize("{0} to underside", [show(shelf)])), legend: [
+        fit(localize("Upper opening  {0}", [show(sumAmounts([height, -shelf, -thickness]))]), TYPE_SCALE.smallStrong),
+        fit(localize("Lower opening  {0}", [show(shelf)]), TYPE_SCALE.smallStrong),
       ],
     };
   });
@@ -55,7 +56,7 @@ export function layoutAdjustableShelfFit({unit, height, thickness, before, after
     167 + elevation.width + left + 12,
     ...items.map(({name, height, reading}) => width + 14 + 27 + Math.max(name.width, height.width, reading.width) + left + 12),
   ])));
-  const note = fit("Vertical heights share one scale · cabinet width and depth are schematic", TYPE_SCALE.small, 625);
+  const note = fit(localize("Vertical heights share one scale · cabinet width and depth are schematic"), TYPE_SCALE.small, 625);
   const legendY = base + 19;
   const legendPitch = Math.max(18, ...views.map(({ legend }) => legend[0].height + 4));
   const noteY = Math.max(base + 62, legendY + legendPitch + Math.max(...views.map(({ legend }) => legend[1].height)) + 7);

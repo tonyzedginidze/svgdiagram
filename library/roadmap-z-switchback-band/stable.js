@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalTimeLabel, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredText,
 } from "svgdiagram-ai/kit";
@@ -61,8 +62,8 @@ export function validate(value) {
   return { ...presentationText(value), milestones };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutZSwitchbackBand(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutZSwitchbackBand(parameters, measureText, options, localize);
   return {
     body: React.createElement(ZSwitchbackBandBody, { layout, options }),
     width: layout.width,

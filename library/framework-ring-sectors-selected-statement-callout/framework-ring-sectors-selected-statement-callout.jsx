@@ -1,9 +1,9 @@
 import React from "react";
-import { Callout, Surface, TextLines, TYPE_SCALE, accentTint, evenAngles, evenCeil, measureCallout, pointOnCircle, roundCoordinate, sectorPath, styleGeometry, styleText, textOn, useTheme, withTheme, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, Callout, Surface, TextLines, TYPE_SCALE, accentTint, evenAngles, evenCeil, measureCallout, pointOnCircle, roundCoordinate, sectorPath, styleGeometry, styleText, textOn, useTheme, withTheme, wrapLines } from "svgdiagram-ai/kit";
 
 const RING = Object.freeze({ labelInner: 80, coreInner: 88, calloutInner: 222, wordCap: 280, gapAngle: 3, labelGap: 10, calloutGap: 34, calloutInset: 12 });
 
-export function layoutRingChoice({ subject, options, selectedId, selectedLabel }, measureText, styleOptions) {
+export function layoutRingChoice({ subject, options, selectedId, selectedLabel }, measureText, styleOptions, localize = englishLabels) {
   const treatment = styleGeometry(styleOptions), textStyle = styleText(styleOptions);
   const { padding, gap, textScale } = treatment;
   const nameStyle = { ...TYPE_SCALE.bodyStrong, size: textStyle.title.size, lineSpacing: textStyle.title.lineSpacing };
@@ -23,7 +23,7 @@ export function layoutRingChoice({ subject, options, selectedId, selectedLabel }
     option.path = sectorPath({ cx, cy, inner, outer, start: option.angle - (span - RING.gapAngle) / 2, end: option.angle + (span - RING.gapAngle) / 2 });
   });
   const callout = measureCallout({ title: selectedLabel, description: subject.description }, { maxWidth: RING.calloutInner, wordCap: RING.wordCap, measureText, style: { title: TYPE_SCALE.smallStrong, description: TYPE_SCALE.body, gap: 8 } });
-  const note = wrapLines("Equal sectors are schematic", { maxWidth: RING.calloutInner, style: TYPE_SCALE.small, measureText });
+  const note = wrapLines(localize("Equal sectors are schematic"), { maxWidth: RING.calloutInner, style: TYPE_SCALE.small, measureText });
   const anchorX = cx + outer;
   const calloutX = anchorX + RING.calloutGap;
   const calloutLeft = calloutX - padding + RING.calloutInset;

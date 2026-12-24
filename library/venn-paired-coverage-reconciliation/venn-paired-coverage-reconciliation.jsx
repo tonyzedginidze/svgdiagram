@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, countShareText, evenCeil,
   layoutVenn, mixHex, prismFaceFills, roundCoordinate, seriesColors, styleText, textOn, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -56,16 +57,16 @@ function outerWalls(raw, x, y) {
   });
 }
 
-export function layoutCoverageReconciliation({ sets, periods }, measureText, options) {
+export function layoutCoverageReconciliation({ sets, periods }, measureText, options, localize = englishLabels) {
   const total = MEMBERSHIPS.reduce((sum, key) => sum + periods[0][key], 0);
-  const format = amountFormatter([total]);
+  const format = amountFormatter([total], undefined, localize.language);
   const fit = (value, style = TYPE_SCALE.small, maxWidth = 162) => wrapLines(value, { style, measureText, maxWidth, wordCap: Math.max(maxWidth, 370) });
   const delta = periods[1].both - periods[0].both;
   const title = wrapTitleBlock({
-    eyebrow: "Change in shared coverage", title: (delta > 0 ? "+" : "") + format(delta) + " records",
-    description: "Covered by both sets · " + format(total) + " total records",
+    eyebrow: localize("Change in shared coverage"), title: localize("{0} records", [(delta > 0 ? "+" : "") + format(delta)]),
+    description: localize("Covered by both sets · {0} total records", [format(total)]),
   }, { measureText, style: styleText(options), maxWidth: 249, wordCap: 319 });
-  const category = [sets[0].label + " only", "Both sets", sets[1].label + " only", "Neither set"].map((name) => fit(name, TYPE_SCALE.smallStrong));
+  const category = [localize("{0} only", [sets[0].label]), localize("Both sets"), localize("{0} only", [sets[1].label]), localize("Neither set")].map((name) => fit(name, TYPE_SCALE.smallStrong));
   const plotTitles = periods.map(({ label }) => fit(label, TYPE_SCALE.title));
   const counts = periods.map((period) => MEMBERSHIPS.map((name) => fit(format(period[name]), TYPE_SCALE.bodyStrong)));
   const legends = sets.map(({ label }) => fit(label, TYPE_SCALE.smallStrong, 155));
@@ -112,7 +113,7 @@ export function layoutCoverageReconciliation({ sets, periods }, measureText, opt
     return { text, values, change: fit((difference > 0 ? "+" : "") + format(difference), TYPE_SCALE.smallStrong) };
   });
   const span = FRAME.inset * 2 + widthPanel * 2 + FRAME.gap;
-  const rowLabel = [fit("Coverage", TYPE_SCALE.smallStrong), ...plotTitles, fit("Change", TYPE_SCALE.smallStrong)];
+  const rowLabel = [fit(localize("Coverage"), TYPE_SCALE.smallStrong), ...plotTitles, fit(localize("Change"), TYPE_SCALE.smallStrong)];
   const groupWidths = rowLabel.map(({ width }, i) => Math.max(width, ...ledger.map(({ text, values, change }) =>
     [text, ...values, change][i].width)));
   const colWidths = groupWidths.reduce((sum, width) => sum + width, 0);
@@ -125,8 +126,7 @@ export function layoutCoverageReconciliation({ sets, periods }, measureText, opt
   const firstRowY = headerY + Math.max(...rowLabel.map(({ height }) => height)) + 10;
   const rowPitch = Math.max(FRAME.row, ...ledger.flatMap(({ text, values, change }) => [text, ...values, change]).map(({ height }) => height + 10));
   const noteY = firstRowY + rowPitch * ledger.length + 4;
-  const note = fit("Circle areas use one approximate scale · coverage " + countShareText(total - periods[0].neither, total)
-    + " to " + countShareText(total - periods[1].neither, total), TYPE_SCALE.small, 440);
+  const note = fit(localize("Circle areas use one approximate scale · coverage {0} to {1}", [countShareText(total - periods[0].neither, total, localize.language), countShareText(total - periods[1].neither, total, localize.language)]), TYPE_SCALE.small, 440);
   return {
     title, legends, columns, panelTop, ledger, rowLabel, tabX, headerY, firstRowY, rowPitch, keyY, noteY, note,
     width: evenCeil(room + FRAME.inset), height: evenCeil(noteY + note.height + 6),

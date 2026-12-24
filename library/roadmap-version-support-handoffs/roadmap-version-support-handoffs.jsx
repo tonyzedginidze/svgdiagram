@@ -1,12 +1,13 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, boxFaces, calendarDate, calendarDay, evenCeil,
   mixHex, roundCoordinate, seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const TRACK = Object.freeze({ span: 512, lane: 93, height: 11, depth: 17, slope: 0.65, inset: 13, nudge: 0.54 });
 
-export function layoutVersionSupport({ versions }, measureText, options) {
+export function layoutVersionSupport({ versions }, measureText, options, localize = englishLabels) {
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 158) => wrapLines(text, { measureText, style, maxWidth, wordCap: maxWidth + 30 });
   const times = versions.map((version) => [version.releaseDate, version.fullSupportEnd, version.supportEnd].map((date) => calendarDay(date, "version date")));
   const min = times[0][0];
@@ -15,9 +16,9 @@ export function layoutVersionSupport({ versions }, measureText, options) {
   const latest = overlaps.at(-1);
   const shared = latest.stop - latest.start;
   const summary = wrapTitleBlock({
-    eyebrow: "Latest migration window",
-    title: shared ? shared + (shared === 1 ? " day" : " days") + " of overlap" : "No shared support",
-    description: versions.at(-2).label + " and " + versions.at(-1).label,
+    eyebrow: localize("Latest migration window"),
+    title: shared ? localize("{0} of overlap", [shared + (shared === 1 ? localize(" day") : localize(" days"))]) : localize("No shared support"),
+    description: localize("{0} and {1}", [versions.at(-2).label, versions.at(-1).label]),
   }, { measureText, style: styleText(options), maxWidth: 238, wordCap: 297 });
   const names = versions.map(({ label }) => fit(label, TYPE_SCALE.bodyStrong));
   const ticks = [...new Set(Array.from({ length: 5 }, (_, i) => Math.round(min + (max - min) * i / 4)))];
@@ -36,7 +37,7 @@ export function layoutVersionSupport({ versions }, measureText, options) {
   });
   const passages = overlaps.map(({ start, stop }, i) => {
     const duration = stop - start;
-    const note = fit(duration ? duration + (duration === 1 ? " day shared" : " days shared") : "No overlap", TYPE_SCALE.smallStrong, 158);
+    const note = fit(duration ? localize(duration === 1 ? "{0} day shared" : "{0} days shared", [duration]) : localize("No overlap"), TYPE_SCALE.smallStrong, 158);
     const x1 = x(start), x2 = x(stop);
     const width = x2 - x1;
     const visible = duration > 0 && width > 0;
@@ -50,9 +51,9 @@ export function layoutVersionSupport({ versions }, measureText, options) {
       note, visible, overflow: east ? labelX + note.width : right,
     };
   });
-  const key = ["Full support", "Maintenance", "Shared support"].map((label) => fit(label, TYPE_SCALE.small, 143));
+  const key = [localize("Full support"), localize("Maintenance"), localize("Shared support")].map((label) => fit(label, TYPE_SCALE.small, 143));
   const lastY = rows.at(-1).y + 12;
-  const footer = fit("Elapsed days · each period ends at its displayed boundary", TYPE_SCALE.small, 379);
+  const footer = fit(localize("Elapsed days · each period ends at its displayed boundary"), TYPE_SCALE.small, 379);
   const width = evenCeil(Math.max(right + tickText.at(-1).width / 2 + 8, ...rows.map(({ end }) => right + end.width + 27), ...passages.map(({ overflow }) => overflow + 8)));
   return { summary, rows, passages, key, left, right, firstY, lastY, footer, width,
     ticks: ticks.map((day, i) => ({ x: x(day), text: tickText[i] })),

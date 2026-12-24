@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requirePeriodSpan,
   requiredText, validPeriods,
 } from "svgdiagram-ai/kit";
@@ -70,8 +71,8 @@ export function validate(value) {
   return { ...presentationText(value), periods, phases };
 }
 
-export function render({ title, subtext, periods, phases }, { measureText, options }) {
-  const layout = layoutPhaseBars({ periods, phases }, measureText, options);
+export function render({ title, subtext, periods, phases }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPhaseBars({ periods, phases }, measureText, options, localize);
   return {
     body: React.createElement(PhaseBarsBody, { phases, layout, options }),
     width: layout.width,

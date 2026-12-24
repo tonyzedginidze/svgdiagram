@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredNumber, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -63,8 +64,8 @@ export function validate(value) {
   return { ...presentationText(value), majorityLabel, categories, series };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutBusFactorCutColumns(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBusFactorCutColumns(chart, measureText, options, localize);
   return { body: React.createElement(BusFactorCutColumnsBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

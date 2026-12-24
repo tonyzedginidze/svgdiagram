@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Pill, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, arcPath, boxFaces, boxesOverlap, evenCeil, measurePill, mixHex, roundCoordinate, scopedId, styleGeometry,
   styleText, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -95,7 +96,7 @@ function placeLabels(bobs, texts, obstacles) {
   return placed;
 }
 
-export function layoutPendulum({ axis, entries }, measureText, options) {
+export function layoutPendulum({ axis, entries }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const plate = wrapEyebrow(axis.label, { maxWidth: 2 * BRACKET.beam.minHalf, wordCap: Infinity, measureText });
   const bracket = bracketSolids(plate);
@@ -145,7 +146,7 @@ export function layoutPendulum({ axis, entries }, measureText, options) {
     bracket.box, ...bobBoxes, ...poles.map((pole) => pole.box), ...labels.map((label) => label.box),
     extent([...ticks.map((tick) => tick.to), onSwing(arcReach, -SWING.maxAngle), onSwing(arcReach, SWING.maxAngle), [0, arcReach]]),
   ]);
-  const note = wrapLines(`Swing angle proportional to position, -${SWING.scale} at ${axis.low} to +${SWING.scale} at ${axis.high} · faded bobs are earlier periods`, {
+  const note = wrapLines(localize("Swing angle proportional to position, -{0} at {1} to +{2} at {3} · faded bobs are earlier periods", [SWING.scale, axis.low, SWING.scale, axis.high]), {
     style: TYPE_SCALE.small, maxWidth: content.right - content.left, measureText,
   });
   const shiftX = padding - content.left, shiftY = padding - content.top;

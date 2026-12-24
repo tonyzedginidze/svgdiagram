@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent,
   measureBadgeLabel, mixHex, pointOnCircle, rampColors, roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry,
   styleText, useTheme, wrapLines,
@@ -274,7 +275,7 @@ function litCrestPaths(polygon) {
   return runs;
 }
 
-export function layoutPuzzleCycle({ center, stages }, measureText, options = {}) {
+export function layoutPuzzleCycle({ center, stages }, measureText, options = {}, localize = englishLabels) {
   const { padding, spacing, textScale } = styleGeometry(options);
   const style = styleText(options);
   const count = stages.length;
@@ -383,7 +384,7 @@ export function layoutPuzzleCycle({ center, stages }, measureText, options = {})
   const ringBottom = Math.max(...pieces.map((p) => p.bounds.bottom));
   const shadowCy = roundCoordinate(ringBottom + SHADOW.gap);
   const shadowBottom = shadowCy + SHADOW.outerRy;
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: Math.max(outerRadius * 2, 260), measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: Math.max(outerRadius * 2, 260), measureText });
   const noteY = roundCoordinate(shadowBottom + NOTE.gap);
 
   const columnWidth = (side) => Math.max(0, ...labels.filter((label) => label.side === side).map((label) => label.block.width));

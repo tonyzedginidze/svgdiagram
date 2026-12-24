@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LINE_WIDTHS, Connector, Pill, SOLID_FACE_RADIUS, STATUS_TONES, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, cylinderFaces, evenCeil,
   extrusionFaces, measurePill, mixHex, prismFaceFills, roundCoordinate, shareTexts, styleGeometry, styleText, sumAmounts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -75,10 +76,10 @@ function beamProfile(centre, bottom) {
   ];
 }
 
-function measureColumn(support, index, { figures, shares, heaviest, style, measureText }) {
+function measureColumn(support, index, { figures, shares, heaviest, style, measureText }, localize) {
   const wrap = (text, textStyle) => wrapLines(text, { style: textStyle, maxWidth: LABEL.text, wordCap: Infinity, measureText });
   const title = wrap(support.label, style.title), figure = wrap(`${figures[index]} · ${shares[index]}`, TYPE_SCALE.smallStrong);
-  const pills = [measurePill(STATUS[support.status].label, { size: LABEL.pill, measureText }), ...(index === heaviest ? [measurePill(CONCENTRATION, { size: LABEL.pill, measureText })] : [])];
+  const pills = [measurePill(localize(STATUS[support.status].label), { size: LABEL.pill, measureText }), ...(index === heaviest ? [measurePill(localize(CONCENTRATION), { size: LABEL.pill, measureText })] : [])];
   const width = Math.ceil(Math.max(title.width, figure.width, ...pills.map((pill) => pill.width)));
   const height = title.height + LABEL.lineGap + figure.height + pills.reduce((sum, pill) => sum + LABEL.pillGap + pill.height, 0);
   return { title, figure, pills, width, height };
@@ -135,26 +136,26 @@ function sceneAt(project, { supports, shares, columns, slabText, thickness, note
   };
 }
 
-export function layoutSuspendedSlab({ subject, supports, valueLabel, prefix, suffix }, measureText, options) {
+export function layoutSuspendedSlab({ subject, supports, valueLabel, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const values = supports.map((support) => support.value), total = sumAmounts(values);
-  const format = amountFormatter([...values, total], { prefix, suffix });
-  const shares = values.map((value) => value / total), shareLabels = shareTexts(values);
+  const format = amountFormatter([...values, total], { prefix, suffix }, localize.language);
+  const shares = values.map((value) => value / total), shareLabels = shareTexts(values, localize.language);
   const remaining = supports.map((support, index) => index).filter((index) => supports[index].status !== "lost");
   const lost = supports.map((support, index) => index).filter((index) => supports[index].status === "lost");
   const peak = Math.max(...remaining.map((index) => values[index])), peaks = remaining.filter((index) => values[index] === peak);
   const heaviest = peaks.length === 1 ? peaks[0] : undefined;
-  const columns = supports.map((support, index) => measureColumn(support, index, { figures: values.map(format), shares: shareLabels, heaviest, style, measureText }));
+  const columns = supports.map((support, index) => measureColumn(support, index, { figures: values.map(format), shares: shareLabels, heaviest, style, measureText }, localize));
   const pitch = evenCeil(Math.max(...columns.map((column) => column.width), ...shares.map((share) => share * THREAD.full)) + LABEL.gap);
   const length = supports.length * pitch;
 
   const held = sumAmounts(remaining.map((index) => values[index])), gone = lost.length ? sumAmounts(lost.map((index) => values[index])) : 0;
   const slabTitle = wrapLines(subject.title, { style: style.title, maxWidth: length - 2 * SLAB.inset, wordCap: Infinity, measureText });
-  const slabShare = wrapLines(`Still held: ${shareTexts([held, gone])[0]}`, { style: TYPE_SCALE.small, maxWidth: length - 2 * SLAB.inset, wordCap: Infinity, measureText });
+  const slabShare = wrapLines(localize("Still held: {0}", [shareTexts([held, gone], localize.language)[0]]), { style: TYPE_SCALE.small, maxWidth: length - 2 * SLAB.inset, wordCap: Infinity, measureText });
   const slabText = { title: slabTitle, share: slabShare, height: slabTitle.height + SLAB.lineGap + slabShare.height };
   const thickness = evenCeil(Math.max(SLAB.thickness, slabText.height + 2 * SLAB.inset));
 
-  const noteText = `${valueLabel}: ${format(total)} in all. Thread width is each support's share, to scale.${heaviest === undefined ? "" : ` ${CONCENTRATION} marks the largest remaining share.`} The tilt is schematic: the slab dips toward the side its lost threads leave weaker.`;
+  const noteText = localize("{0}: {1} in all. Thread width is each support's share, to scale.{2} The tilt is schematic: the slab dips toward the side its lost threads leave weaker.", [valueLabel, format(total), heaviest === undefined ? "" : localize(" {0} marks the largest remaining share.", [localize(CONCENTRATION)])]);
   const note = wrapLines(noteText, { style: TYPE_SCALE.small, maxWidth: Math.min(NOTE.width, length), measureText });
   const positions = supports.map((_, index) => -length / 2 + pitch * (index + 0.5));
   const tilt = tiltOf(supports, positions, length / 2);

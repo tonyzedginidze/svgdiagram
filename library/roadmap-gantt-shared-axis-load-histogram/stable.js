@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList,
   requireObject, requirePeriodSpan, requiredExactText, requiredNumber, requiredText, sumAmounts, validPeriods,
 } from "svgdiagram-ai/kit";
@@ -86,8 +87,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutGanttLoad(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutGanttLoad(parameters, measureText, localize);
   return {
     body: React.createElement(GanttLoadBody, { layout, options }),
     width: layout.width,

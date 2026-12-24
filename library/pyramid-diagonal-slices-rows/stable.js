@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredIcon, requiredNumber, requiredText, sharesOf,
 } from "svgdiagram-ai/kit";
@@ -101,8 +102,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutFoldedSliceRows(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutFoldedSliceRows(parameters, measureText, options, localize);
   return {
     body: React.createElement(FoldedSliceRowsBody, { layout, options }),
     width: layout.width,

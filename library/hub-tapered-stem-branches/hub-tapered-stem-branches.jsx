@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, SOLID_FACE_RADIUS, SolidShadow, StyleShape, Surface, TYPE_SCALE, TextFitError, TextLines, amountFormatter, anyBoxesOverlap, badgeDimensions, evenCeil,
   insidePolygon, itemColors, measureLines, offsetBand, rampColors, roundCoordinate, scopedId, segmentBoxRange, shareTexts, sharesOf, styleGeometry, styleText,
   sumAmounts, useTheme, wrapLines,
@@ -181,14 +182,14 @@ function textBlock(branch, amount, share, measureText, titleStyle) {
   };
 }
 
-function layoutFan({ hub, branches, prefix, unit: valueUnit }, measureText, options, spacing) {
+function layoutFan({ hub, branches, prefix, unit: valueUnit }, measureText, options, spacing, localize) {
   const { padding } = styleGeometry(options), titleStyle = styleText(options).title;
   const count = branches.length, scaled = branches[0].value !== undefined;
   const values = scaled ? branches.map((branch) => branch.value) : undefined;
   const total = scaled ? sumAmounts(values) : undefined;
-  const format = scaled ? amountFormatter([...values, total], { prefix, suffix: valueUnit }) : undefined;
+  const format = scaled ? amountFormatter([...values, total], { prefix, suffix: valueUnit }, localize.language) : undefined;
   const shares = scaled ? sharesOf(values) : branches.map(() => 1 / count);
-  const shareLabels = scaled ? shareTexts(values) : undefined;
+  const shareLabels = scaled ? shareTexts(values, localize.language) : undefined;
 
   const content = sourceContent(hub, scaled ? format(total) : undefined, measureText, titleStyle);
   const radius = Math.max(SOURCE.minRadius, content.reach + SOURCE.pad + SOURCE.ring);
@@ -250,7 +251,7 @@ function layoutFan({ hub, branches, prefix, unit: valueUnit }, measureText, opti
   });
   if (labels.some((label) => !label)) return null;
 
-  const note = wrapLines(scaled ? NOTE.scaled : NOTE.schematic, { style: TYPE_SCALE.small, maxWidth: NOTE.width, wordCap: Infinity, measureText });
+  const note = wrapLines(scaled ? localize(NOTE.scaled) : localize(NOTE.schematic), { style: TYPE_SCALE.small, maxWidth: NOTE.width, wordCap: Infinity, measureText });
   const lowest = Math.max(...stems.map((stem) => stem.bounds.bottom), ...labels.map((label) => label.box.bottom));
   const noteBox = { left: -note.width / 2, right: note.width / 2, top: lowest + NOTE.gap, bottom: lowest + NOTE.gap + note.height };
 
@@ -295,9 +296,9 @@ function BranchText({ label }) {
   </g>;
 }
 
-export function layoutTaperedStemBranches(parameters, measureText, options) {
+export function layoutTaperedStemBranches(parameters, measureText, options, localize = englishLabels) {
   for (const spacing of [1, 1.1, 1.25, 1.5, 1.75, 2]) {
-    const layout = layoutFan(parameters, measureText, options, spacing);
+    const layout = layoutFan(parameters, measureText, options, spacing, localize);
     if (layout) return layout;
   }
   throw new TextFitError("The fan cannot keep its branch labels and discs apart; shorten the branch text");

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   Marker,
   Pill,
@@ -48,14 +49,14 @@ const SHARE_UNITS = 1000n;
 // A level's share of the outermost amount in tenths of a percent, rounded exactly at any magnitude. A rounded share
 // leads with "~"; a positive share that rounds to nothing reads "<0.1%" and an incomplete one that rounds to the whole
 // reads ">99.9%", so rounding never shows a level as empty or complete when it is not.
-function shareOfOuter(value, outer) {
+function shareOfOuter(value, outer, localize) {
   const { values: [part, whole] } = decimalIntegerGrid([value, outer]);
   const tenths = (2n * SHARE_UNITS * part + whole) / (2n * whole);
-  if (part > 0n && tenths === 0n) return "<0.1%";
-  if (part < whole && tenths === SHARE_UNITS) return ">99.9%";
+  if (part > 0n && tenths === 0n) return localize.decimal("<0.1%");
+  if (part < whole && tenths === SHARE_UNITS) return localize.decimal(">99.9%");
   const exact = (SHARE_UNITS * part) % whole === 0n;
   const percent = Number(tenths) / 10;
-  return `${exact ? "" : "~"}${exact ? percent : percent.toFixed(1)}%`;
+  return localize.decimal(`${exact ? "" : "~"}${exact ? percent : percent.toFixed(1)}%`);
 }
 
 // Consecutive levels with equal amounts draw one circle, one marker and one label, so coincident levels keep every name.
@@ -101,11 +102,11 @@ function placeAnchors(groups, circles, labels, { cx, base }) {
   });
 }
 
-export function layoutMarketSizing({ layers, valueLabel, prefix, suffix }, measureText, options) {
+export function layoutMarketSizing({ layers, valueLabel, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options);
   const style = styleText(options);
   const amountStyle = { ...TYPE_SCALE.display, size: style.title.size * AMOUNT.scale, lineSpacing: style.title.lineSpacing * AMOUNT.scale };
-  const format = amountFormatter(layers.map((layer) => layer.value), { prefix, suffix });
+  const format = amountFormatter(layers.map((layer) => layer.value), { prefix, suffix }, localize.language);
   const outer = layers[0].value;
   const radius = CIRCLE.radius * textScale;
   const groups = groupLevels(layers);
@@ -117,7 +118,7 @@ export function layoutMarketSizing({ layers, valueLabel, prefix, suffix }, measu
   const shadow = cardShadowReach(options);
   const cards = layers.map((layer, index) => {
     const pill = measurePill(layer.label, { measureText });
-    const share = measureLines([shareOfOuter(layer.value, outer)], { style: TYPE_SCALE.small, measureText });
+    const share = measureLines([shareOfOuter(layer.value, outer, localize)], { style: TYPE_SCALE.small, measureText });
     const amount = measureLines([format(layer.value)], { style: amountStyle, measureText });
     return { pill, share, amount, description: layer.description };
   });

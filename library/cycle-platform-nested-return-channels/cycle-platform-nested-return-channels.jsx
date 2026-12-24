@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, TYPE_SCALE, TextLines, accentShade, amountFormatter, contactShadow, evenCeil, extrusionFaces, insidePolygon, isometricProjection,
   itemColors, mixHex, prismFaceFills, roundCoordinate, spreadLabels, styleGeometry, styleText, unionParts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -132,10 +133,10 @@ function loopAnchor(pieces, groove, end) {
   throw new Error("A loop shows no floor for its leader");
 }
 
-export function layoutNestedReturnChannels(parameters, measureText, options) {
+export function layoutNestedReturnChannels(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const { inlet, loops, outlet, prefix, suffix } = parameters;
-  const format = amountFormatter([inlet, ...loops, outlet].map((flow) => flow.value), { prefix, suffix });
+  const format = amountFormatter([inlet, ...loops, outlet].map((flow) => flow.value), { prefix, suffix }, localize.language);
   const block = (flow) => {
     const title = wrapLines(flow.label, { style: style.title, maxWidth: LABEL.text, wordCap: Infinity, measureText });
     const value = wrapLines(format(flow.value), { style: TYPE_SCALE.bodyStrong, maxWidth: LABEL.text, wordCap: Infinity, measureText });
@@ -149,7 +150,7 @@ export function layoutNestedReturnChannels(parameters, measureText, options) {
     { key: "outlet", end: 1, text: block(outlet) },
   ];
   const columnWidth = (end) => Math.max(...flows.filter((flow) => flow.end === end).map((flow) => flow.text.width));
-  const note = wrapLines("Channel widths drawn to scale with each amount", { style: TYPE_SCALE.small, maxWidth: LABEL.noteWidth, measureText });
+  const note = wrapLines(localize("Channel widths drawn to scale with each amount"), { style: TYPE_SCALE.small, maxWidth: LABEL.noteWidth, measureText });
 
   const draftPieces = floorPieces(isometricProjection({ x: 0, y: 0, ...VIEW }), plan);
   const drawn = extentOf([...facePolygons(draftPieces.base), ...draftPieces.lands.flatMap(facePolygons)].flat());

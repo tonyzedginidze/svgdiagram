@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredIcon, requiredText,
 } from "svgdiagram-ai/kit";
 import { ThisOrThatBody, layoutThisOrThat } from "./this-or-that-angled-halves-icon-tags.jsx";
@@ -46,9 +47,9 @@ export function validate(value) {
   return { ...presentationText(value), left: validSide(value.left, "left"), right: validSide(value.right, "right") };
 }
 
-export function render({ title, subtext, left, right }, { measureText, options }) {
+export function render({ title, subtext, left, right }, { measureText, options, label: localize = englishLabels }) {
   const sides = [left, right];
-  const layout = layoutThisOrThat(sides, measureText, options);
+  const layout = layoutThisOrThat(sides, measureText, options, localize);
   return {
     body: React.createElement(ThisOrThatBody, { sides, layout, options }),
     width: layout.width,

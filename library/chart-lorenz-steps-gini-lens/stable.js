@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
   DESIGN_STYLE_OPTIONS, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -64,8 +65,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutLorenzSteps(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutLorenzSteps(parameters, measureText, options, localize);
   return { body: React.createElement(LorenzStepsBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

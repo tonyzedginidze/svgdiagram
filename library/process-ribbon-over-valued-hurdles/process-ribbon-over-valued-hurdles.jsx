@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil,
   extrusionFaces, mixHex, offsetBand, prismFaceFills, roundCoordinate, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -129,18 +130,18 @@ function topLeftOf(polygons, right) {
   })));
 }
 
-export function layoutRibbonOverHurdles({ hurdles, valueLabel, scoreMax, goal }, measureText, options) {
+export function layoutRibbonOverHurdles({ hurdles, valueLabel, scoreMax, goal }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter([...hurdles.map((hurdle) => hurdle.value), scoreMax]);
+  const format = amountFormatter([...hurdles.map((hurdle) => hurdle.value), scoreMax], undefined, localize.language);
   const texts = hurdles.map((hurdle) => {
     const title = wrapLines(hurdle.title, { style: style.title, maxWidth: LABEL.width, wordCap: Infinity, measureText });
-    const value = wrapLines(`${valueLabel}: ${format(hurdle.value)} of ${format(scoreMax)}`, { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.width, wordCap: Infinity, measureText });
+    const value = wrapLines(localize("{0}: {1} of {2}", [valueLabel, format(hurdle.value), format(scoreMax)]), { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.width, wordCap: Infinity, measureText });
     const description = wrapLines(hurdle.description, { style: TYPE_SCALE.small, maxWidth: LABEL.width, wordCap: Infinity, measureText });
     return { title, value, description, height: title.height + LABEL.lineGap + value.height + LABEL.lineGap + description.height };
   });
   const goalText = wrapLines(goal, { style: style.title, maxWidth: GOAL.width, wordCap: Infinity, measureText });
   const noteHeading = wrapLines(valueLabel, { style: TYPE_SCALE.smallStrong, maxWidth: NOTE.width, wordCap: Infinity, measureText });
-  const noteText = wrapLines(`Hurdle height to scale from 0 to ${format(scoreMax)}. Even spacing shows order only.`, { style: TYPE_SCALE.small, maxWidth: NOTE.width, wordCap: Infinity, measureText });
+  const noteText = wrapLines(localize("Hurdle height to scale from 0 to {0}. Even spacing shows order only.", [format(scoreMax)]), { style: TYPE_SCALE.small, maxWidth: NOTE.width, wordCap: Infinity, measureText });
   const noteHeight = noteHeading.height + NOTE.lineGap + noteText.height;
   const badgeSize = BADGE_SIZES[GOAL.badge].badgeSize;
 

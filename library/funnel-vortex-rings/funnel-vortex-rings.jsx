@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   AmountLabel, Connector, LINE_WIDTHS, Marker, Pill, Surface, TYPE_SCALE, TextFitError, TextLines,
   accentShade, accentTint, amountFormatter, evenCeil, itemColors, markerExtent, measureAmountLabel, measurePill,
   mixHex, rampColors, roundCoordinate, scopedId, styleText, textOn, useTheme, wordFitWidth, wrapLines,
@@ -107,13 +108,13 @@ function stackSideCards(cards, minTop) {
   return placed;
 }
 
-export function layoutFunnelVortex({ inputs, stages, unit, outcome }, measureText, options = {}) {
+export function layoutFunnelVortex({ inputs, stages, unit, outcome }, measureText, options = {}, localize = englishLabels) {
   const textStyle = styleText(options);
   const titleStyle = textStyle.title;
   const descStyle = TYPE_SCALE.small;
   const numStyle = TYPE_SCALE.bodyStrong;
   const hasValues = stages[0].value !== undefined;
-  const formatAmount = hasValues ? amountFormatter(stages.map((s) => s.value), { suffix: unit }) : null;
+  const formatAmount = hasValues ? amountFormatter(stages.map((s) => s.value), { suffix: unit }, localize.language) : null;
 
   // 1. Compute data-driven outer rim radii (exact cross-sectional area proportion when values are supplied).
   const count = stages.length;
@@ -142,7 +143,7 @@ export function layoutFunnelVortex({ inputs, stages, unit, outcome }, measureTex
     : null;
   const schematicNote = hasValues
     ? null
-    : wrapLines("Schematic proportions", { style: TYPE_SCALE.small, maxWidth: 220, measureText });
+    : wrapLines(localize("Schematic proportions"), { style: TYPE_SCALE.small, maxWidth: 220, measureText });
 
   // 3. Measure stage cards (header with step index + title + optional value pill, and body description).
   const valuePills = stages.map(stage => hasValues

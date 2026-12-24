@@ -1,10 +1,10 @@
 import React from 'react';
-import { layoutCategoryPlot, CategoryPlotAxes, amountFormatter, TitleBlock, useTheme } from 'svgdiagram-ai/kit';
+import { englishLabels, layoutCategoryPlot, CategoryPlotAxes, amountFormatter, TitleBlock, useTheme } from 'svgdiagram-ai/kit';
 
-export function layoutTrend(parameters, measureText, options) {
+export function layoutTrend(parameters, measureText, options, localize = englishLabels) {
   const values = parameters.entries.map(entry => entry.value);
-  const format = amountFormatter(values, parameters);
-  const plot = layoutCategoryPlot({ labels: parameters.entries.map(entry => entry.label), values, valueLabels: values.map(format), measureText, options });
+  const format = amountFormatter(values, parameters, localize.language);
+  const plot = layoutCategoryPlot({ language: localize.language, labels: parameters.entries.map(entry => entry.label), values, valueLabels: values.map(format), measureText, options });
   return { ...plot, options, points: values.map((value, i) => ({ x: plot.x + (i + 0.5) * plot.pitch, y: plot.top + (1 - plot.scale.position(value)) * plot.plotHeight })) };
 }
 function TrendBody({ layout: l }) {
@@ -16,7 +16,7 @@ function TrendBody({ layout: l }) {
     </g>)}
   </g>;
 }
-export function renderBody(parameters, { measureText, options }) {
-  const layout = layoutTrend(parameters, measureText, options);
+export function renderBody(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTrend(parameters, measureText, options, localize);
   return { body: <TrendBody layout={layout} />, width: layout.width, height: layout.height };
 }

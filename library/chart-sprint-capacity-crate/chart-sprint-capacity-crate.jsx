@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SolidShadow, StyleSolid, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, evenCeil, isometricPaintOrder, itemColors, mixHex,
   paletteColor, roundCoordinate, styleGeometry, sumAmounts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -113,7 +114,7 @@ function faceText(label, value, measureText) {
   return lines;
 }
 
-export function layoutCapacityCrate(parameters, measureText, options) {
+export function layoutCapacityCrate(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const { unit, capacity, members, commitments, starts, capacityLabel, unavailableLabel, remainingLabel, missedLabel } = parameters;
   const scene = buildScene(parameters);
@@ -121,11 +122,11 @@ export function layoutCapacityCrate(parameters, measureText, options) {
   const net = members.length * capacity - unavailable;
   const committed = sumAmounts([0, ...commitments.filter((_, index) => starts[index] !== null).map((item) => item.value)]);
   const left = sumAmounts([0, ...commitments.filter((_, index) => starts[index] === null).map((item) => item.value)]);
-  const format = amountFormatter([capacity, net, unavailable, committed, ...commitments.map((item) => item.value)]);
+  const format = amountFormatter([capacity, net, unavailable, committed, ...commitments.map((item) => item.value)], undefined, localize.language);
 
   const names = members.map((member) => ({
     name: wrapLines(member.name, { style: TYPE_SCALE.bodyStrong, maxWidth: LABEL.width, wordCap: LABEL.width, measureText }),
-    detail: singleLine(`${format(capacity - member.unavailable)} of ${format(capacity)} ${unit}`, TYPE_SCALE.small, measureText),
+    detail: singleLine(localize("{0} of {1} {2}", [format(capacity - member.unavailable), format(capacity), unit]), TYPE_SCALE.small, measureText),
   }));
   const nameWidth = Math.ceil(Math.max(...names.flatMap(({ name, detail }) => [name.width, detail.width])));
   const header = measureRun([
@@ -198,7 +199,7 @@ export function layoutCapacityCrate(parameters, measureText, options) {
   const slotSwatch = { x: roundCoordinate(keyX), y: roundCoordinate(keyTop + (rowHeight - slotSize[1]) / 2), width: roundCoordinate(slotSize[0]), height: roundCoordinate(slotSize[1]) };
   keyX += slotSize[0] + KEY.swatchGap;
   const slotText = entry(`${remainingLabel} ${format(net - committed)} ${unit}`);
-  const note = entry("Packed in priority order, not a schedule");
+  const note = entry(localize("Packed in priority order, not a schedule"));
 
   const right = Math.max(crateExtent.maxX, crateLeft + header.width, keyX - KEY.itemGap, ...ownerLabels.map((label) => label.x + label.run.width), missedHead ? missedHead.x + missedHead.run.width : 0);
   const topY = Math.min(headerTop, crateExtent.minY, missedHead ? missedHead.y : Infinity);

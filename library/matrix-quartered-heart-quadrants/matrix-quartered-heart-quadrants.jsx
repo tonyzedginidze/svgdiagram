@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, interiorLabelPoint, markerExtent, mixHex,
   roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -330,7 +331,7 @@ function buildHeartGeometry() {
   return { pieces, maxHalfWidth, heartTop, heartBottom };
 }
 
-export function layoutQuarteredHeart({ quadrants }, measureText, options = {}) {
+export function layoutQuarteredHeart({ quadrants }, measureText, options = {}, localize = englishLabels) {
   const { padding, spacing, textScale } = styleGeometry(options);
   const style = styleText(options);
   const heart = buildHeartGeometry();
@@ -383,7 +384,7 @@ export function layoutQuarteredHeart({ quadrants }, measureText, options = {}) {
 
   const shadowCy = roundCoordinate(heart.heartBottom + SHADOW.gap);
   const shadowBottom = shadowCy + SHADOW.outerRy;
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: Math.max(heart.maxHalfWidth * 2, 260), measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: Math.max(heart.maxHalfWidth * 2, 260), measureText });
   const noteY = roundCoordinate(shadowBottom + NOTE.gap);
 
   const columnWidth = (side) => Math.max(0, ...labels.filter((label) => label.side === side).map((label) => label.block.width));

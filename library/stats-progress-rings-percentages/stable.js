@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { RingsBody, layoutRings } from "./stats-progress-rings-percentages.jsx";
 
 export const id = "stats-progress-rings-percentages";
@@ -22,8 +22,8 @@ export function validate(value) {
   });
   return { ...presentationText(value), metrics };
 }
-export function render({ title, subtext, metrics }, { measureText, options }) {
-  const layout = layoutRings(metrics, measureText, options);
+export function render({ title, subtext, metrics }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRings(metrics, measureText, options, localize);
   return { body: React.createElement(RingsBody, { metrics, layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, SOLID_FACE_RADIUS, StyleShape, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, markerExtent,
   mixHex, monotoneTangents, prismFaceFills, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -32,24 +33,24 @@ const withoutRepeats = (points) => points.filter((point, index) => {
   return point[0] !== next[0] || point[1] !== next[1];
 });
 
-export function layoutConeOfUncertainty({ valueLabel, milestones, phases }, measureText, options) {
+export function layoutConeOfUncertainty({ valueLabel, milestones, phases }, measureText, options, localize = englishLabels) {
   const { padding, gap } = styleGeometry(options), style = styleText(options);
   const values = milestones.flatMap((milestone) => [milestone.upperMultiple, milestone.lowerMultiple, ...(milestone.estimateMultiple === undefined ? [] : [milestone.estimateMultiple])]);
-  const format = amountFormatter(values, { suffix: "x" });
+  const format = amountFormatter(values, { suffix: "x" }, localize.language);
   const top = Math.ceil(log2(Math.max(...values))), bottom = Math.floor(log2(Math.min(...values)));
   const exponents = Array.from({ length: top - bottom + 1 }, (_, index) => top - index);
-  const tickFormat = amountFormatter(exponents.map((exponent) => 2 ** exponent), { suffix: "x" });
+  const tickFormat = amountFormatter(exponents.map((exponent) => 2 ** exponent), { suffix: "x" }, localize.language);
   const ticks = exponents.map((exponent) => ({ value: 2 ** exponent, text: wrapLines(tickFormat(2 ** exponent), { style: exponent === 0 ? TYPE_SCALE.smallStrong : TYPE_SCALE.small, maxWidth: 200, measureText }) }));
   const tickWidth = Math.max(...ticks.map((tick) => tick.text.width));
 
   const headers = milestones.map((milestone) => ({
     label: wrapLines(milestone.label, { style: TYPE_SCALE.smallStrong, maxWidth: PHASE.text, wordCap: Infinity, measureText }),
-    range: wrapLines(`${format(milestone.lowerMultiple)} to ${format(milestone.upperMultiple)}`, { style: TYPE_SCALE.small, maxWidth: PHASE.text, wordCap: Infinity, measureText }),
+    range: wrapLines(localize("{0} to {1}", [format(milestone.lowerMultiple), format(milestone.upperMultiple)]), { style: TYPE_SCALE.small, maxWidth: PHASE.text, wordCap: Infinity, measureText }),
   }));
   const names = phases.map((phase) => wrapLines(phase, { style: style.title, maxWidth: PHASE.text, wordCap: Infinity, measureText }));
   const column = evenCeil(Math.max(PHASE.min, ...[...headers.flatMap((header) => [header.label.width, header.range.width]), ...names.map((name) => name.width)].map((width) => width + PHASE.inset)));
   const headerHeight = Math.max(...headers.map((header) => header.label.height + AXIS.headerGap + header.range.height));
-  const finalLabel = wrapLines("Final actual", { style: TYPE_SCALE.smallStrong, maxWidth: 200, measureText });
+  const finalLabel = wrapLines(localize("Final actual"), { style: TYPE_SCALE.smallStrong, maxWidth: 200, measureText });
   const eyebrow = wrapEyebrow(valueLabel, { maxWidth: Math.max(240, column * phases.length), wordCap: Infinity, measureText });
 
   const x0 = roundCoordinate(padding + Math.max(tickWidth + AXIS.gap, column / 2));
@@ -86,8 +87,8 @@ export function layoutConeOfUncertainty({ valueLabel, milestones, phases }, meas
   const stripTop = plotBottom + AXIS.rowGap;
   const nameTop = stripTop + PHASE.strip + PHASE.nameGap;
   const namesHeight = Math.max(...names.map((name) => name.height));
-  const note = wrapLines("Phases shown in order, not to time scale", { style: TYPE_SCALE.small, maxWidth: 400, measureText });
-  const key = estimates.length ? wrapLines("Estimate made at milestone", { style: TYPE_SCALE.small, maxWidth: 300, measureText }) : null;
+  const note = wrapLines(localize("Phases shown in order, not to time scale"), { style: TYPE_SCALE.small, maxWidth: 400, measureText });
+  const key = estimates.length ? wrapLines(localize("Estimate made at milestone"), { style: TYPE_SCALE.small, maxWidth: 300, measureText }) : null;
   const noteTop = nameTop + namesHeight + AXIS.rowGap;
   const markerReach = markerExtent(ESTIMATE.size, ESTIMATE.kind);
 

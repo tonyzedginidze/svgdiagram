@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, Marker, Pill, STATUS_TONES, StyleShape, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, measureBadgeLabel, measurePill,
   mixHex, prismFaceFills, rampColors, roundCoordinate, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -57,7 +58,7 @@ function coneSide(apex, center, r) {
 
 const mouth = (center, r) => distinct(arcPoints(center, r, 0, TURN).slice(0, -1));
 
-export function layoutFuturesCone({ scenarios, preferred, start, end }, measureText, options) {
+export function layoutFuturesCone({ scenarios, preferred, start, end }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const badgeSize = BADGE_SIZES[LABEL.badge].badgeSize;
   const labelText = (item) => {
@@ -65,7 +66,7 @@ export function layoutFuturesCone({ scenarios, preferred, start, end }, measureT
     const description = wrapLines(item.description, { style: TYPE_SCALE.small, maxWidth: LABEL.text, wordCap: Infinity, measureText });
     return { title, description, height: Math.max(badgeSize, title.height + LABEL.titleGap + description.height), width: Math.ceil(Math.max(title.width, description.width)) };
   };
-  const pills = { start: measurePill(start, { measureText }), end: measurePill(end, { measureText }), note: measurePill(SCHEMATIC_NOTE, { size: "sm", measureText }) };
+  const pills = { start: measurePill(start, { measureText }), end: measurePill(end, { measureText }), note: measurePill(localize(SCHEMATIC_NOTE), { size: "sm", measureText }) };
   const apexX = padding + Math.max(pills.start.width / 2, markerExtent(AXIS.marker));
   const axisY = padding + CONE.radius;
   const apex = [apexX, axisY], center = [apexX + CONE.length, axisY];

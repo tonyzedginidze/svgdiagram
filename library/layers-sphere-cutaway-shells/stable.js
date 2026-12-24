@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredText,
 } from "svgdiagram-ai/kit";
 import { CutawaySphereBody, layoutCutawaySphere } from "./layers-sphere-cutaway-shells.jsx";
@@ -52,8 +53,8 @@ export function validate(value) {
   return { ...presentationText(value), layers };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutCutawaySphere(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCutawaySphere(parameters, measureText, localize);
   return {
     body: React.createElement(CutawaySphereBody, { layout, options }),
     width: layout.width,

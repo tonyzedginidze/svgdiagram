@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, DASHES, LegendItem, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, evenCeil, extrusionFaces, interiorLabelPoint,
   intersectParts, measureLegendItem, mixHex, prismFaceFills, roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, styleText, unionParts, useTheme, visibleParts,
   wrapLines,
@@ -212,7 +213,7 @@ function sceneAt(project, { pieces, remaining, lifted }) {
 
 const viewAt = (x, y) => ([u, v, z]) => [roundCoordinate(x + u - v * VIEW.shear), roundCoordinate(y + v * VIEW.squash - z)];
 
-export function layoutCloudJigsaw({ components, placedLabel, missingLabel }, measureText, options) {
+export function layoutCloudJigsaw({ components, placedLabel, missingLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const badgeSize = BADGE_SIZES[LABEL.badge].badgeSize;
   const cloud = cloudRing();
@@ -281,7 +282,7 @@ export function layoutCloudJigsaw({ components, placedLabel, missingLabel }, mea
 
   const placedCount = components.filter((component) => component.placed).length;
   const keyItems = [
-    measureLegendItem({ label: `${placedLabel} · ${placedCount} of ${components.length}` }, { size: "sm", shape: "square", maxWidth: LABEL.keyText, wordCap: Infinity, measureText }),
+    measureLegendItem({ label: localize("{0} · {1} of {2}", [placedLabel, placedCount, components.length]) }, { size: "sm", shape: "square", maxWidth: LABEL.keyText, wordCap: Infinity, measureText }),
     measureLegendItem({ label: `${missingLabel} · ${components.length - placedCount}` }, { size: "sm", shape: "line", maxWidth: LABEL.keyText, wordCap: Infinity, measureText }),
   ];
   const keyWidth = keyItems[0].width + LABEL.keyItemGap + keyItems[1].width;

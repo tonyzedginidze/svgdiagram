@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, equalAmountSums, presentationInstruction, presentationText, requireList, requireObject, requiredText, sumAmounts, optionalUnit } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, equalAmountSums, presentationInstruction, presentationText, requireList, requireObject, requiredText, sumAmounts, optionalUnit } from "svgdiagram-ai/kit";
 import { HistogramBody, layoutHistogram } from "./histogram-equal-intervals-touching-bars-counts.jsx";
 
 export const id = "histogram-equal-intervals-touching-bars-counts";
@@ -47,8 +47,8 @@ export function validate(value) {
   return { ...presentationText(value), label, ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), bins };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutHistogram(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutHistogram(chart, measureText, options, localize);
   return { body: React.createElement(HistogramBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, evenCeil, extrusionFaces, mixHex, paletteColor, prismFaceFills,
   roundCoordinate, spreadLabels, styleGeometry, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -36,7 +37,7 @@ const octagon = (u) => Array.from({ length: POLE.sides }, (_, index) => {
   return [u + POLE.radius * Math.cos(angle), POLE.radius * Math.sin(angle)];
 });
 
-export function layoutTentPoles({ tasks, unit, slackLabel }, measureText, options) {
+export function layoutTentPoles({ tasks, unit, slackLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const wrap = (text, textStyle) => wrapLines(text, { style: textStyle, maxWidth: LABEL.width, wordCap: LABEL.wordCap, measureText });
   const { height: ridge, halfWidth: half, pitch } = TENT;
@@ -54,7 +55,7 @@ export function layoutTentPoles({ tasks, unit, slackLabel }, measureText, option
     stakes: [-TENT.guy, length + TENT.guy].map((u) => boxFaces(project, [u - TENT.stake[0] / 2, -TENT.stake[0] / 2, 0], [TENT.stake[0], TENT.stake[0], TENT.stake[1]])),
     contact: contactShadow(project, sheet, 0, SHADOW.contact),
   };
-  const format = amountFormatter([0, ...tasks.map((task) => task.duration), ...tasks.map((task) => longest - task.duration)]);
+  const format = amountFormatter([0, ...tasks.map((task) => task.duration), ...tasks.map((task) => longest - task.duration)], undefined, localize.language);
   const poles = tasks.map((task, index) => {
     const u = pitch * (index + 1), rise = (task.duration / longest) * ridge;
     return {

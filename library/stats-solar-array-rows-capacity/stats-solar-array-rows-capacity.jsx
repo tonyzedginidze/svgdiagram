@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, boxFaces, castShadow, contactShadow, countShareText, decimalIntegerGrid, evenCeil, mixHex,
   paletteColor, roundCoordinate, scopedId, styleGeometry, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -86,9 +87,9 @@ const extentOf = (points) => ({
 });
 
 // A row's tag text: its name, the derived share online and the supplied amounts.
-function rowTag(resource, count, formats, measureText) {
+function rowTag(resource, count, formats, measureText, localize) {
   const name = wrapLines(resource.label, { style: TYPE_SCALE.bodyStrong, maxWidth: TAG.nameWidth, measureText });
-  const share = wrapLines(countShareText(count.online, count.installed), { style: TYPE_SCALE.bodyStrong, maxWidth: TAG.nameWidth, measureText });
+  const share = wrapLines(countShareText(count.online, count.installed, localize.language), { style: TYPE_SCALE.bodyStrong, maxWidth: TAG.nameWidth, measureText });
   const amounts = wrapLines(`${formats.plain(resource.value)} / ${formats.unit(resource.capacity)}`, { style: TYPE_SCALE.small, maxWidth: TAG.nameWidth, measureText });
   const width = Math.ceil(2 * TAG.padding + Math.max(name.width, share.width + TAG.columnGap + amounts.width));
   return { name, share, amounts, width, contentHeight: name.height + TAG.lineGap + Math.max(share.height, amounts.height) };
@@ -114,14 +115,14 @@ function keyEntries({ valueLabel, remainingLabel, utilizationLabel, unitValue },
   return { entries: placed, width: Math.ceil(x - KEY.entryGap + KEY.padding), height };
 }
 
-export function layoutSolarArray(parameters, measureText, options) {
+export function layoutSolarArray(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const { resources, unitValue, unit } = parameters;
   const counts = panelCounts(unitValue, resources);
   const amounts = [unitValue, ...resources.flatMap((resource) => [resource.capacity, resource.value])];
-  const formats = { plain: amountFormatter(amounts), unit: amountFormatter(amounts, { suffix: unit }) };
+  const formats = { plain: amountFormatter(amounts, undefined, localize.language), unit: amountFormatter(amounts, { suffix: unit }, localize.language) };
   const panel = panelPrototype();
-  const tags = resources.map((resource, index) => rowTag(resource, counts[index], formats, measureText));
+  const tags = resources.map((resource, index) => rowTag(resource, counts[index], formats, measureText, localize));
   const tagHeight = Math.ceil(2 * TAG.padding + Math.max(...tags.map((tag) => tag.contentHeight)));
 
   // A row at the origin: its points' extent about the middle of its last panel's right glass edge, where its tag centers.

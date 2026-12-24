@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { ViolinTurnedSolidsBody, layoutViolinTurnedSolids } from "./chart-violin-turned-solids.jsx";
@@ -60,8 +61,8 @@ export function validate(input) {
   return { ...presentationText(input), valueLabel, unit, groups };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutViolinTurnedSolids(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutViolinTurnedSolids(parameters, measureText, options, localize);
   return {
     body: React.createElement(ViolinTurnedSolidsBody, { layout, options }),
     width: layout.width,

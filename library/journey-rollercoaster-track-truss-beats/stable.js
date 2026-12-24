@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, PILL, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -78,8 +79,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutRollercoaster(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRollercoaster(parameters, measureText, options, localize);
   return { body: React.createElement(RollercoasterBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -70,8 +71,8 @@ export function validate(value) {
   return { ...presentationText(value), stages };
 }
 
-export function render({ title, subtext, stages }, { measureText, options }) {
-  const layout = layoutSlabFunnel(stages, measureText, options);
+export function render({ title, subtext, stages }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSlabFunnel(stages, measureText, options, localize);
   return {
     body: React.createElement(SlabFunnelBody, { layout, options }),
     width: layout.width,

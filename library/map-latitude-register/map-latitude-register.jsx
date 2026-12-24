@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, Connector, Marker, Surface, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, badgeDimensions,
   evenCeil, geographicMap, markerExtent, measureBadgeLabel, measureLines, mixHex, readableInk, roundCoordinate, seriesColors,
   styleText, useTheme, wrapTitleBlock,
@@ -15,8 +16,8 @@ function coordinate(value, negative, positive) {
   return value === 0 ? "0°" : `${Math.abs(value)}°${value < 0 ? negative : positive}`;
 }
 
-export function layoutLatitudeRegister({ nodes, valueLabel, unit }, measureText, options) {
-  const format = amountFormatter(nodes.map(({ value }) => value), { suffix: unit });
+export function layoutLatitudeRegister({ nodes, valueLabel, unit }, measureText, options, localize = englishLabels) {
+  const format = amountFormatter(nodes.map(({ value }) => value), { suffix: unit }, localize.language);
   const style = styleText(options);
   const fit = (title, description, maxWidth = 178) =>
     wrapTitleBlock({ title, description }, {
@@ -46,7 +47,7 @@ export function layoutLatitudeRegister({ nodes, valueLabel, unit }, measureText,
   }
   const keyed = entries.some(({ closeLatitude }) => closeLatitude);
   const dense = entries.some(({ closePoint }) => closePoint);
-  const note = keyed ? measureLines([dense ? "Nearby sites are keyed by number or exact coordinates" : "Sites at close latitudes are keyed by number"], {
+  const note = keyed ? measureLines([dense ? localize("Nearby sites are keyed by number or exact coordinates") : localize("Sites at close latitudes are keyed by number")], {
     style: TYPE_SCALE.small, measureText,
   }) : null;
   const keyX = map.width + KEY_GAP;

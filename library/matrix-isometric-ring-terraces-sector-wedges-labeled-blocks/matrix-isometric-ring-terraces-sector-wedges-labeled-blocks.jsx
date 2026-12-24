@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Pill,
   PlotAnnotation,
   SolidShadow,
@@ -133,7 +134,7 @@ function boxSegments({ x, y, width, height }) {
   return [...corners.map((first, index) => ({ first, last: corners[(index + 1) % 4] })), { first: [x, y + height / 2], last: [x + width, y + height / 2] }];
 }
 
-export function layoutRingTerraces({ rings, groups, entries }, measureText, options) {
+export function layoutRingTerraces({ rings, groups, entries }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), scale = geometry.textScale;
   const labels = entries.map((entry) => wrapLines(entry.label, { style: TYPE_SCALE.small, maxWidth: LABEL.maxWidth * scale, wordCap: Infinity, measureText }));
   const labelFrames = labels.map((label) => {
@@ -142,7 +143,7 @@ export function layoutRingTerraces({ rings, groups, entries }, measureText, opti
   });
   const pills = rings.map((ring) => measurePill(ring, { size: NAME.pillSize, measureText }));
   const names = groups.map((group) => wrapLines(group, { style: TYPE_SCALE.bodyStrong, maxWidth: LABEL.groupWidth * scale, wordCap: Infinity, measureText }));
-  const caption = wrapEyebrow("Schematic areas and heights", { maxWidth: LABEL.captionWidth * scale, measureText });
+  const caption = wrapEyebrow(localize("Schematic areas and heights"), { maxWidth: LABEL.captionWidth * scale, measureText });
   const sweeps = sectorSweeps(groups.length);
   const glyph = { width: 2 * NAME.glyph, height: 2 * trueCubeHeight(1, NAME.glyph) };
   const cubeHeight = trueCubeHeight(BLOCK.side, UNIT.unitX);

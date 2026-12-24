@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, STATUS_TONES, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, boxFaces, countShareText, evenCeil, isometricPaintOrder, mixHex, paletteColor,
   roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -111,12 +112,12 @@ function extentOf({ slab, frames }) {
   };
 }
 
-export function layoutPalletRack({ resources, unit, valueLabel, remainingLabel }, measureText, options) {
+export function layoutPalletRack({ resources, unit, valueLabel, remainingLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const wrap = (text, textStyle, maxWidth = LABEL.text) => wrapLines(text, { style: textStyle, maxWidth, wordCap: Infinity, measureText });
   const cards = resources.map((resource) => {
-    const name = wrap(resource.label, style.title), share = wrap(countShareText(resource.value, resource.capacity), TYPE_SCALE.bodyStrong);
-    const count = wrap(`${resource.value} of ${resource.capacity}`, TYPE_SCALE.small);
+    const name = wrap(resource.label, style.title), share = wrap(countShareText(resource.value, resource.capacity, localize.language), TYPE_SCALE.bodyStrong);
+    const count = wrap(localize("{0} of {1}", [resource.value, resource.capacity]), TYPE_SCALE.small);
     return { name, share, count, width: Math.max(name.width, share.width + LABEL.shareGap + count.width), height: name.height + LABEL.line + Math.max(share.height, count.height) };
   });
   const cardWidth = evenCeil(Math.max(...cards.map((card) => card.width)) + LABEL.pad * 2);
@@ -136,7 +137,7 @@ export function layoutPalletRack({ resources, unit, valueLabel, remainingLabel }
   const keyEntries = [
     { kind: "loaded", label: wrap(valueLabel, TYPE_SCALE.bodyStrong), value: wrap(String(loaded), TYPE_SCALE.body) },
     { kind: "free", label: wrap(remainingLabel, TYPE_SCALE.bodyStrong), value: wrap(String(total - loaded), TYPE_SCALE.body) },
-    { kind: "share", label: wrap(countShareText(loaded, total), TYPE_SCALE.bodyStrong), value: wrap(`of all ${total} ${unit}`, TYPE_SCALE.body, KEY.valueWidth) },
+    { kind: "share", label: wrap(countShareText(loaded, total, localize.language), TYPE_SCALE.bodyStrong), value: wrap(localize("of all {0} {1}", [total, unit]), TYPE_SCALE.body, KEY.valueWidth) },
   ];
   let keyX = padding + KEY.pad;
   const keyItems = keyEntries.map((entry) => {
@@ -147,7 +148,7 @@ export function layoutPalletRack({ resources, unit, valueLabel, remainingLabel }
   });
   const bodyRight = Math.max(maxX, keyX - KEY.itemGap + KEY.pad);
   const keyWidth = bodyRight - padding;
-  const note = wrap(`One pallet per position, ${LEVEL.positions} positions per level, filled from the bottom left. Placement within a bay is schematic.`, TYPE_SCALE.small, keyWidth - KEY.pad * 2);
+  const note = wrap(localize("One pallet per position, {0} positions per level, filled from the bottom left. Placement within a bay is schematic.", [LEVEL.positions]), TYPE_SCALE.small, keyWidth - KEY.pad * 2);
   const keyTop = evenCeil(labels[0].y + cardHeight + KEY.gap);
   const rowHeight = Math.max(KEY.swatchHeight, ...keyItems.flatMap((item) => [item.value.height, item.label.height]));
   const key = { x: padding, y: keyTop, width: roundCoordinate(keyWidth), height: evenCeil(KEY.pad * 2 + rowHeight + KEY.noteGap + note.height), rowY: keyTop + KEY.pad, rowHeight, items: keyItems, note, noteY: keyTop + KEY.pad + rowHeight + KEY.noteGap };

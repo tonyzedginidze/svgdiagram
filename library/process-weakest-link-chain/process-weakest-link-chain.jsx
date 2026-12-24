@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, readableInk, roundCoordinate, roundedRectPath,
   scopedId, styleText, useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -19,9 +20,9 @@ const wirePath = (left, top, length, thickness) => roundedRectPath({
   width: roundCoordinate(length - thickness), height: roundCoordinate(LINK.height - thickness), radius: roundCoordinate((LINK.height - thickness) / 2),
 });
 
-export function layoutWeakestLink({ stages, valueLabel, unit = "" }, measureText, options = {}) {
+export function layoutWeakestLink({ stages, valueLabel, unit = "" }, measureText, options = {}, localize = englishLabels) {
   const values = stages.map(({ value }) => value), peak = Math.max(...values), least = Math.min(...values);
-  const format = amountFormatter(values, { suffix: unit });
+  const format = amountFormatter(values, { suffix: unit }, localize.language);
   // Each link overlaps the next by two full wires and the clear ground between them, so every pair interlocks alike.
   const overlap = LINK.wire * 2 + LINK.clear, minPitch = LINK.length - overlap;
   const style = styleText(options);
@@ -31,11 +32,11 @@ export function layoutWeakestLink({ stages, valueLabel, unit = "" }, measureText
   const pitch = Math.max(minPitch, Math.ceil(sameSideReach / 2)), length = pitch + overlap;
   const weakest = stages.filter(({ value }) => value === least);
   const summary = wrapTitleBlock({
-    eyebrow: weakest.length > 1 ? "Weakest links" : "Weakest link",
+    eyebrow: weakest.length > 1 ? localize("Weakest links") : localize("Weakest link"),
     title: weakest.map(({ label }) => label).join(", "),
-    description: `${valueLabel} of ${format(least)} is the least along the chain`,
+    description: localize("{0} of {1} is the least along the chain", [valueLabel, format(least)]),
   }, { measureText, style, maxWidth: SUMMARY.width, wordCap: Infinity });
-  const key = measureLines([`Link thickness shows ${valueLabel.charAt(0).toLowerCase()}${valueLabel.slice(1)}`], { measureText, style: TYPE_SCALE.small });
+  const key = measureLines([localize("Link thickness shows {0}{1}", [valueLabel.charAt(0).toLowerCase(), valueLabel.slice(1)])], { measureText, style: TYPE_SCALE.small });
 
   const above = Math.max(0, ...captions.filter((_, index) => index % 2 === 0).map(({ height }) => height));
   const below = Math.max(0, ...captions.filter((_, index) => index % 2 === 1).map(({ height }) => height));

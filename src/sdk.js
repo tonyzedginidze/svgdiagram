@@ -1,7 +1,8 @@
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { designTitles, withLocalizedTitles } from "./library/localized-titles.js";
+import { catalogText, designSummary, designWithOptions } from "./library/localized-catalog.js";
+import { withLocalizedTitles } from "./library/localized-titles.js";
 import { diagramLanguage } from "./library/diagram-languages.js";
 import { localizedExample } from "./library/localized-examples.js";
 import { assertDrawableText } from "./stable/parameter-validation.js";
@@ -16,7 +17,7 @@ import { FONT_IDS } from "./fonts/font-families.js";
 import { describeIconSet } from "./icons/icon-sets.js";
 import { searchIcons as findIcons } from "./icons/icon-search.js";
 import { APPEARANCE_IDS } from "./themes/themes.js";
-import { FALLBACK_ICON, repairParameters, textRepairNotice } from "./stable/parameter-repair.js";
+import { FALLBACK_ICON, repairRenderParameters, textRepairNotice } from "./stable/parameter-repair.js";
 import { renderSourceDiagram } from "./export/source-diagram.js";
 
 export const DEFAULT_LIBRARY_DIRECTORY = fileURLToPath(new URL("./library", import.meta.url));
@@ -26,8 +27,6 @@ export { APPEARANCE_IDS, DESIGN_CATEGORY_IDS, FALLBACK_ICON, FEATURED_DESIGN_IDS
 const LIST_LIMIT = 25;
 const PALETTE_OPTION_TYPES = ["color", "colors"];
 const MAX_REQUEST_LENGTH = 32768;
-
-const summaryOf = ({ id, title, localizedTitle, description, usageNote, categories }) => ({ id, title: localizedTitle ?? title, description, usageNote, categories });
 
 function featuredFirst(designs) {
   const featured = new Set(FEATURED_DESIGN_IDS);
@@ -51,21 +50,19 @@ function formatIconSet(id) {
 
 export async function listDesigns({ query = "", category, offset = 0, limit = LIST_LIMIT, language, libraryDirectory = DEFAULT_LIBRARY_DIRECTORY } = {}) {
   const all = (await listCatalogDesigns({ libraryDirectory })).filter((design) => design.stableCapable);
-  const ordered = withLocalizedTitles(featuredFirst(all), await designTitles(language));
+  const copy = await catalogText(language);
+  const ordered = withLocalizedTitles(featuredFirst(all), copy?.titles, copy?.examples);
   const inCategory = category
     ? [
         ...ordered.filter((design) => design.categories[0] === category),
         ...ordered.filter((design) => design.categories[0] !== category && design.categories.includes(category)),
       ]
     : ordered;
-  const trimmed = String(query ?? "").trim();
-  const matches = !trimmed && !category
-    ? ordered.slice(0, FEATURED_DESIGN_IDS.length)
-    : rankDesigns(inCategory, trimmed);
+  const matches = rankDesigns(inCategory, String(query ?? "").trim());
   const start = Math.max(0, Number.isInteger(offset) ? offset : 0);
   const count = Math.max(1, Math.min(200, Number.isInteger(limit) ? limit : LIST_LIMIT));
   return {
-    designs: matches.slice(start, start + count).map(summaryOf),
+    designs: matches.slice(start, start + count).map(design => designSummary(design, copy)),
     total: matches.length,
   };
 }
@@ -78,14 +75,10 @@ export async function getDesign(id, { language, libraryDirectory = DEFAULT_LIBRA
   }
   const definition = await loadStableDefinition(id, { libraryDirectory });
   const canonicalPath = resolve(record.directory, "fixtures", "canonical.json");
-  const rawExample = JSON.parse(await readFile(canonicalPath, "utf8"));
-  const example = localizedExample(id, diagramLanguage(language)) ?? rawExample.parameters ?? rawExample;
+  const rawExample = localizedExample(id, diagramLanguage(language)) ?? JSON.parse(await readFile(canonicalPath, "utf8"));
+  const example = rawExample.parameters ?? rawExample;
   return {
-    design: {
-      ...summaryOf(record),
-      title: (await designTitles(language))?.[id] ?? record.title,
-      options: publicOptions(definition.options),
-    },
+    design: designWithOptions(record, await catalogText(language), publicOptions(definition.options)),
     parameterSchema: definition.responseSchema,
     guidance: definition.systemInstruction,
     example,
@@ -106,21 +99,18 @@ export async function renderDiagram(input, { libraryDirectory = DEFAULT_LIBRARY_
   if (serialized.length > MAX_REQUEST_LENGTH) {
     throw Object.assign(new RangeError("Diagram content exceeds the request size limit."), { code: "invalid_parameters" });
   }
-  const { design } = await getDesign(input.design, { libraryDirectory });
+  const design = await loadStableDefinition(input.design, { libraryDirectory });
+  const allowed = publicOptions(design.options);
   const options = input.options ?? {};
   for (const name of Object.keys(options)) {
-    if (!Object.hasOwn(design.options, name)) {
+    if (!Object.hasOwn(allowed, name)) {
       throw Object.assign(
         new RangeError(`Unknown option ${name}. Use only the options the design lists, and set colors with palette.`),
         { code: "invalid_parameters" },
       );
     }
   }
-  const { parameters: repaired, repairs } = repairParameters({
-    ...(input.parameters ?? {}),
-    ...(input.title !== undefined && { __title: input.title }),
-    ...(typeof input.caption === "string" && { __caption: input.caption }),
-  });
+  const { parameters: repaired, repairs } = repairRenderParameters(input);
   const { __title, __caption, ...parameters } = repaired;
   const title = __title ?? parameters.title ?? "";
   const subtext = typeof parameters.subtext === "string" ? parameters.subtext : "";

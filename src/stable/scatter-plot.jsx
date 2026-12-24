@@ -23,17 +23,17 @@ export function layoutScatter(
   { xAxis, yAxis, nodes },
   measureText,
   options,
-  { xValues = [], yValues = [], details = [] } = {},
+  { language, xValues = [], yValues = [], details = [] } = {},
 ) {
   const treatment = styleGeometry(options),
     style = styleText(options),
     { padding, gap, textScale } = treatment;
   const xs = valueScale([...nodes.map((n) => n.x), ...xValues], { ticks: 5 }),
     ys = valueScale([...nodes.map((n) => n.y), ...yValues], { ticks: 5 });
-  const xf = amountFormatter(xs.ticks),
-    yf = amountFormatter(ys.ticks),
-    px = amountFormatter(nodes.map((n) => n.x)),
-    py = amountFormatter(nodes.map((n) => n.y));
+  const xf = amountFormatter(xs.ticks, undefined, language),
+    yf = amountFormatter(ys.ticks, undefined, language),
+    px = amountFormatter(nodes.map((n) => n.x), undefined, language),
+    py = amountFormatter(nodes.map((n) => n.y), undefined, language);
   const xt = xs.ticks.map((v) =>
       measureLines([xf(v)], { style: style.description, measureText }),
     ),

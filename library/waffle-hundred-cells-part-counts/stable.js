@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   PLOT_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   requiredText,
@@ -72,8 +73,8 @@ export function validate(v) {
     segments,
   };
 }
-export function render({ title, subtext, ...v }, { measureText, options }) {
-  const layout = layoutWaffle(v, measureText, options);
+export function render({ title, subtext, ...v }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutWaffle(v, measureText, options, localize);
   return {
     body: React.createElement(WaffleBody, { layout, options }),
     width: layout.width,

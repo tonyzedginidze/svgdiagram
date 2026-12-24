@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, PERSON_INSTRUCTION, PERSON_SCHEMA, PERSON_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredText, settlePeople, validPerson,
 } from "svgdiagram-ai/kit";
@@ -82,8 +83,8 @@ export function validate(value) {
   return { ...presentationText(value), leader, departments, members: people };
 }
 
-export function render({ title, subtext, leader, departments, members }, { measureText, options }) {
-  const layout = layoutRadialOrg({ leader, departments, members }, measureText, options);
+export function render({ title, subtext, leader, departments, members }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRadialOrg({ leader, departments, members }, measureText, options, localize);
   return {
     body: React.createElement(RadialOrgBody, { layout, options }),
     width: layout.width,

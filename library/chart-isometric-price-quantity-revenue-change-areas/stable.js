@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   NUMERIC_AXIS_SCHEMA,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
@@ -78,8 +79,8 @@ export function validate(value) {
   return { ...presentationText(value), ...observations, ...axes, ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), callouts };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutRevenueAreas(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRevenueAreas(parameters, measureText, options, localize);
   return { body: React.createElement(RevenueAreasBody, { layout, options }), width: layout.width, height: layout.height, text: { title: parameters.title, subtext: parameters.subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

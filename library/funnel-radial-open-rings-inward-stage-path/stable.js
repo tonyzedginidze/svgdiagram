@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredText } from "svgdiagram-ai/kit";
 import { FunnelBody, layoutFunnel } from "./funnel-radial-open-rings-inward-stage-path.jsx";
 export const id = "funnel-radial-open-rings-inward-stage-path";
 const stageFields = { title: { type: "string", minLength: 1, maxLength: 24 }, description: { type: "string", minLength: 1, maxLength: 48 } };
@@ -14,8 +14,8 @@ export function validate(value) {
   return { ...presentationText(value), stages };
 }
 export const options = { typography: DESIGN_STYLE_OPTIONS.typography, finish: DESIGN_STYLE_OPTIONS.finish };
-export function render(parameters, { measureText, options }) {
-  const layout = layoutFunnel(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutFunnel(parameters, measureText, options, localize);
   return { body: React.createElement(FunnelBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, responseSchema, systemInstruction, options, validate, render };

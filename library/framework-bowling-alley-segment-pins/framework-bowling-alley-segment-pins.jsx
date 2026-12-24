@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, castShadow, contactShadow, evenCeil, isometricProjection, measureLegendItem,
   mixHex, prismFaces, roundCoordinate, spreadLabels, styleGeometry, styleText, unionParts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -203,7 +204,7 @@ function measureLabel(segment, kindName, measureText, style) {
   return { name, kind, width: Math.ceil(Math.max(name.width, kind.width)), height: name.height + LABEL.kindGap + kind.height };
 }
 
-export function layoutBowlingAlley({ segments, kinds, edges }, measureText, options) {
+export function layoutBowlingAlley({ segments, kinds, edges }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const kindNames = Object.fromEntries(kinds.map((record) => [record.kind, record.name]));
   const frame = laneFrame(), slots = slotsOf(segments.length), turns = poses(segments, slots);
@@ -322,7 +323,7 @@ export function layoutBowlingAlley({ segments, kinds, edges }, measureText, opti
   });
 
   const keyItems = PIN_KINDS.map((kind) => ({ kind, item: measureLegendItem({ label: kindNames[kind] }, { maxWidth: KEY.maxWidth, wordCap: Infinity, measureText }) }));
-  const note = wrapLines(KEY.note, { style: TYPE_SCALE.small, maxWidth: 240, measureText });
+  const note = wrapLines(localize(KEY.note), { style: TYPE_SCALE.small, maxWidth: 240, measureText });
   const keyWidth = keyItems.reduce((sum, entry) => sum + entry.item.width + KEY.itemGap, 0) + note.width;
   const contentRight = drawn.bounds.maxX + rightWidth;
   const keyTop = Math.max(drawn.bounds.maxY, ...labels.map((label) => label.bottom)) + KEY.gap;

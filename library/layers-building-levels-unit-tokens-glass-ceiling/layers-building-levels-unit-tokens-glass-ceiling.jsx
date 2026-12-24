@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, countShareText, cylinderFaces, evenCeil,
   isometricPaintOrder, isometricProjection, roundCoordinate, scopedId, spreadLabels, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -95,21 +96,21 @@ function tokenFaces() {
   };
 }
 
-export function layoutGlassCeilingBuilding(parameters, measureText, options) {
+export function layoutGlassCeilingBuilding(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const { levels, markValue, unit, trackedLabel, otherLabel } = parameters;
-  const format = amountFormatter([markValue, ...levels.flatMap((level) => [level.trackedCount, level.otherCount])]);
+  const format = amountFormatter([markValue, ...levels.flatMap((level) => [level.trackedCount, level.otherCount])], undefined, localize.language);
   const hall = buildHall(levels, markValue);
   const wrap = (text, textStyle, maxWidth = LEDGER.labelWidth) => wrapLines(text, { style: textStyle, maxWidth, wordCap: Infinity, measureText });
-  const shares = levels.map((level) => countShareText(level.trackedCount, level.trackedCount + level.otherCount));
+  const shares = levels.map((level) => countShareText(level.trackedCount, level.trackedCount + level.otherCount, localize.language));
 
   const rows = levels.map((level, index) => ({
     label: wrap(level.label, style.title), tracked: wrap(format(level.trackedCount), style.title), other: wrap(format(level.otherCount), style.title), share: wrap(shares[index], style.title),
   }));
   const headers = {
-    label: wrapEyebrow("Level", { maxWidth: LEDGER.labelWidth, wordCap: LEDGER.wordCap, measureText }),
+    label: wrapEyebrow(localize("Level"), { maxWidth: LEDGER.labelWidth, wordCap: LEDGER.wordCap, measureText }),
     tracked: wrap(trackedLabel, TYPE_SCALE.smallStrong, LEDGER.wordCap), other: wrap(otherLabel, TYPE_SCALE.smallStrong, LEDGER.wordCap),
-    share: wrap(`${trackedLabel} share`, TYPE_SCALE.smallStrong, LEDGER.wordCap),
+    share: wrap(localize("{0} share", [trackedLabel]), TYPE_SCALE.smallStrong, LEDGER.wordCap),
   };
   const columnWidth = (part) => Math.ceil(Math.max(headers[part].width, ...rows.map((row) => row[part].width)));
   const widths = { label: columnWidth("label"), tracked: columnWidth("tracked"), other: columnWidth("other"), share: columnWidth("share") };
@@ -117,8 +118,8 @@ export function layoutGlassCeilingBuilding(parameters, measureText, options) {
 
   const falls = glassBoundaries(levels).map((fall) => ({
     level: fall.level,
-    eyebrow: wrapEyebrow("Glass ceiling", { maxWidth: LEDGER.calloutWidth, wordCap: LEDGER.wordCap, measureText }),
-    text: wrap(`${trackedLabel} share falls from ${shares[fall.level - 1]} to ${shares[fall.level]}, down ${fallText(fall)} points`, TYPE_SCALE.small, LEDGER.calloutWidth),
+    eyebrow: wrapEyebrow(localize("Glass ceiling"), { maxWidth: LEDGER.calloutWidth, wordCap: LEDGER.wordCap, measureText }),
+    text: wrap(localize("{0} share falls from {1} to {2}, down {3} points", [trackedLabel, shares[fall.level - 1], shares[fall.level], localize.decimal(fallText(fall))]), TYPE_SCALE.small, LEDGER.calloutWidth),
   }));
 
   const draft = projectHall(hall, projectionAt(0, 0));
@@ -149,7 +150,7 @@ export function layoutGlassCeilingBuilding(parameters, measureText, options) {
   const keyTop = solids.extent.maxY + KEY.gap, keyStyle = TYPE_SCALE.small;
   const keyRow = Math.max(keyStyle.lineSpacing, ...Object.values(swatchExtents).map((extent) => extent.maxY - extent.minY));
   let keyX = solids.extent.minX;
-  const keyEntries = [["tracked", trackedLabel], ["other", otherLabel], [null, `Each token = ${format(markValue)} ${unit}; shares and fall rounded to 0.1`]].map(([kind, text]) => {
+  const keyEntries = [["tracked", trackedLabel], ["other", otherLabel], [null, localize("Each token = {0} {1}; shares and fall rounded to 0.1", [format(markValue), unit])]].map(([kind, text]) => {
     const lines = wrapLines(text, { style: keyStyle, maxWidth: LEDGER.wordCap * 2, wordCap: Infinity, measureText });
     let swatch = null;
     if (kind) {

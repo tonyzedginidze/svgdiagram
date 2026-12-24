@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireKnownFields, requireList, requiredIcon, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -69,8 +70,8 @@ export function validate(value) {
   return { ...presentationText(value), goal, tracks: list.map(validTrack) };
 }
 
-export function render({ title, subtext, goal, tracks }, { measureText, options: renderOptions }) {
-  const layout = layoutPerspectiveLanes({ goal, tracks }, measureText, renderOptions);
+export function render({ title, subtext, goal, tracks }, { measureText, options: renderOptions, label: localize = englishLabels }) {
+  const layout = layoutPerspectiveLanes({ goal, tracks }, measureText, renderOptions, localize);
   return {
     body: React.createElement(PerspectiveLanesBody, { layout, options: renderOptions }),
     width: layout.width,

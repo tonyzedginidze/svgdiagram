@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextFitError, TextLines, amountFormatter, calendarDay, contactShadow, evenCeil, measureLines, mixHex, roundCoordinate,
   scopedId, seriesColors, styleGeometry, sumAmounts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -120,7 +121,7 @@ function placeLabels(spheres, blocks, ceiling) {
   throw new TextFitError("Event labels and leaders have no clear layout above the track; use fewer or shorter event labels, or spread the events over more months");
 }
 
-export function layoutEventSpheres({ groups, months, events, prefix, suffix, valueLabel, totalLabel }, measureText) {
+export function layoutEventSpheres({ groups, months, events, prefix, suffix, valueLabel, totalLabel }, measureText, localize = englishLabels) {
   const groupIndex = new Map(groups.map((group, index) => [group.name, index]));
   const monthDays = months.map((month) => calendarDay(month.start, "month start"));
   const end = (() => {
@@ -140,7 +141,7 @@ export function layoutEventSpheres({ groups, months, events, prefix, suffix, val
     });
     return { monthIndex, byGroup, total: inMonth.length ? sumAmounts(inMonth.map((event) => event.value)) : 0 };
   });
-  const format = amountFormatter([...values, ...monthTotals.map((month) => month.total)], { prefix, suffix });
+  const format = amountFormatter([...values, ...monthTotals.map((month) => month.total)], { prefix, suffix }, localize.language);
 
   // Reserve room on one shared time axis for both the month name and its formatted total.
   const totalTexts = monthTotals.map((month) => wrapLines(format(month.total), {
@@ -221,7 +222,7 @@ export function layoutEventSpheres({ groups, months, events, prefix, suffix, val
   });
   const keyHeight = Math.max(...entries.map((text) => text.height));
   const legendWidth = Math.max(length, cursor - KEY.entryGap);
-  const sizeNote = wrapLines(`Sphere area: ${valueLabel}. Column height: ${totalLabel}.`, { style: TYPE_SCALE.small, maxWidth: legendWidth, measureText });
+  const sizeNote = wrapLines(localize("Sphere area: {0}. Column height: {1}.", [valueLabel, totalLabel]), { style: TYPE_SCALE.small, maxWidth: legendWidth, measureText });
   const noteY = keyY + keyHeight + SPACE.keyRowGap;
 
   const extents = [

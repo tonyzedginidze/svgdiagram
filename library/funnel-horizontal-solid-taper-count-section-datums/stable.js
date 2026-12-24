@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredText, requiredNumber, requireDistinctText } from "svgdiagram-ai/kit";
+import { englishLabels, STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredText, requiredNumber, requireDistinctText } from "svgdiagram-ai/kit";
 import { TaperSectionsBody, layoutTaperSections } from "./funnel-horizontal-solid-taper-count-section-datums.jsx";
 export const id = "funnel-horizontal-solid-taper-count-section-datums";
 const fields = { title: { type: "string", minLength: 1, maxLength: 22 }, value: { type: "integer", minimum: 0, maximum: 1000000 } };
@@ -12,5 +12,5 @@ export function validate(value) {
  return { ...presentationText(value), unit: requiredText(value.unit, "unit", { max: 16 }), stages };
 }
 export const options = { typography: DESIGN_STYLE_OPTIONS.typography };
-export function render(parameters, { measureText, options }) { const layout = layoutTaperSections(parameters, measureText, options); return { body: React.createElement(TaperSectionsBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) }; }
+export function render(parameters, { measureText, options, label: localize = englishLabels }) { const layout = layoutTaperSections(parameters, measureText, options, localize); return { body: React.createElement(TaperSectionsBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) }; }
 export default { id, systemInstruction, responseSchema, options, validate, render };

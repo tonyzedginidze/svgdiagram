@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   TIMELINE_STYLE_OPTIONS,
@@ -148,8 +149,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, periods, lanes, milestones, laneLabel }, { measureText, options }) {
-  const layout = layoutTimelineParallelRails({ title, subtext, periods, lanes, milestones, laneLabel }, measureText, options);
+export function render({ title, subtext, periods, lanes, milestones, laneLabel }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTimelineParallelRails({ title, subtext, periods, lanes, milestones, laneLabel }, measureText, options, localize);
   return {
     body: React.createElement(ParallelRailsBody, { lanes, layout, options }),
     width: layout.width,

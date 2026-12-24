@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalText,
@@ -90,8 +91,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(goal !== undefined && { goal }), ...(timing && { timing }), stages };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutArchPath(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutArchPath(parameters, measureText, options, localize);
   return {
     body: React.createElement(ArchPathBody, { layout, options }),
     width: layout.width,

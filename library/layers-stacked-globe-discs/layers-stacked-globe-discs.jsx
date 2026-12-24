@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, BADGE_SIZES, SolidShadow, measureBadgeLabel, StyleSolid, Surface, TYPE_SCALE, TextLines, contactShadow, cylinderFaces, evenCeil, isometricProjection, mixHex, roundCoordinate, seriesColors,
   styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -15,7 +16,7 @@ const RAIL = Object.freeze({ gap: 46, line: 2, badge: "sm", textGap: 12, text: 3
 const ICON = Object.freeze({ size: "xs" });
 const NOTE = Object.freeze({ gap: 10, text: "Disc widths are schematic" });
 
-export function layoutGlobeDiscs({ layers }, measureText, options) {
+export function layoutGlobeDiscs({ layers }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const entries = layers.map((layer) => {
     const title = wrapLines(layer.title, { style: style.title, maxWidth: RAIL.text, wordCap: RAIL.wordCap, measureText });
@@ -62,7 +63,7 @@ export function layoutGlobeDiscs({ layers }, measureText, options) {
     };
   });
   const shadowBottom = Math.max(...shadow.map(([, y]) => y));
-  const note = wrapLines(NOTE.text, { measureText, style: TYPE_SCALE.small, maxWidth: halfWidth * 2 });
+  const note = wrapLines(localize(NOTE.text), { measureText, style: TYPE_SCALE.small, maxWidth: halfWidth * 2 });
   const noteY = roundCoordinate(Math.max(shadowBottom, arcBottom[1] + RAIL.line / 2) + NOTE.gap);
   const right = Math.max(...placed.map((row) => row.textX + Math.max(row.title.width, row.description.width)));
   const bottom = Math.max(noteY + note.height, placed.at(-1).textY + placed.at(-1).height);

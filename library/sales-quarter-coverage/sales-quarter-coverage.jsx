@@ -1,23 +1,23 @@
 import React from "react";
-import { Connector, Surface, TitleBlock, TextLines, TYPE_SCALE, amountFormatter, evenCeil, mixHex, readableInk, scopedId, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, Surface, TitleBlock, TextLines, TYPE_SCALE, amountFormatter, evenCeil, mixHex, readableInk, scopedId, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
-export function measure({ rows, unit }, measureText, options) {
-  const amount = amountFormatter(rows.flatMap(({ booked, committed, target }) => [booked, committed, target]));
+export function measure({ rows, unit }, measureText, options, localize = englishLabels) {
+  const amount = amountFormatter(rows.flatMap(({ booked, committed, target }) => [booked, committed, target]), undefined, localize.language);
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 220) => wrapLines(text, {
     measureText, style, maxWidth, wordCap: 420,
   });
   const entries = rows.map((r) => {
     const sum = sumAmounts([r.booked, r.committed]);
     const gap = sumAmounts([r.target, -r.booked, -r.committed]);
-    const result = gap === 0 ? "At quota" : gap > 0 ? `${amount(gap)} ${unit} gap` : `${amount(-gap)} ${unit} above`;
+    const result = gap === 0 ? localize("At quota") : gap > 0 ? localize("{0} {1} gap", [amount(gap), unit]) : localize("{0} {1} above", [amount(-gap), unit]);
     return {
-      ...r, sum, name: wrapTitleBlock({ title: r.label, description: `Quota ${amount(r.target)} ${unit}` },
+      ...r, sum, name: wrapTitleBlock({ title: r.label, description: localize("Quota {0} {1}", [amount(r.target), unit]) },
         { measureText, style: styleText(options), maxWidth: 130, wordCap: 480 }),
       gapBlock: fit(result, TYPE_SCALE.bodyStrong),
-      detail: fit(`${amount(r.booked)} booked + ${amount(r.committed)} committed`, TYPE_SCALE.small, 375),
+      detail: fit(localize("{0} booked + {1} committed", [amount(r.booked), amount(r.committed)]), TYPE_SCALE.small, 375),
     };
   });
-  const legend = ["Booked", "Additional commitment", "Quota"].map((label) => fit(label, TYPE_SCALE.smallStrong));
+  const legend = [localize("Booked"), localize("Additional commitment"), localize("Quota")].map((label) => fit(label, TYPE_SCALE.smallStrong));
   const legendWidth = legend.reduce((sum, { width }) => sum + width + 48, 0);
   const legendHeight = Math.max(...legend.map(({ height }) => height));
   const top = legendHeight + 28;

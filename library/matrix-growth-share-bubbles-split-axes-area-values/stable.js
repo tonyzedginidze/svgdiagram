@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   NUMERIC_AXIS_SCHEMA,
   PLOT_STYLE_OPTIONS,
@@ -107,8 +108,8 @@ export function validate(v) {
   };
 }
 
-export function render({ title, subtext, ...v }, { measureText, options }) {
-  const layout = layoutGrowthShareBubbles(v, measureText, options);
+export function render({ title, subtext, ...v }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutGrowthShareBubbles(v, measureText, options, localize);
   return {
     body: React.createElement(GrowthShareBubblesBody, { layout, options }),
     width: layout.width,

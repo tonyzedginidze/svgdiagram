@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SOLID_FACE_RADIUS, StyleShape, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrudedWalls, measureLines, mixHex, offsetBand,
   prismFaceFills, roundCoordinate, scopedId, styleGeometry, styleText, unionParts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -79,11 +80,11 @@ const textBlock = (blocks) => ({
   height: blocks.reduce((sum, block) => sum + block.height, 0) + LABEL.lineGap * (blocks.length - 1),
 });
 
-export function layoutPorousConeFunnel({ unit, stages, inflows, outflows }, measureText, options) {
+export function layoutPorousConeFunnel({ unit, stages, inflows, outflows }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const largest = Math.max(...stages.map((stage) => stage.count)), scale = CONE.diameter / largest;
-  const formatCount = amountFormatter(stages.map((stage) => stage.count), { suffix: unit });
-  const formatFlow = amountFormatter([...inflows, ...outflows].map((flow) => flow.count));
+  const formatCount = amountFormatter(stages.map((stage) => stage.count), { suffix: unit }, localize.language);
+  const formatFlow = amountFormatter([...inflows, ...outflows].map((flow) => flow.count), undefined, localize.language);
   const indexOf = (flow) => stages.findIndex((stage) => stage.title === flow.stage);
   const radii = stages.map((stage) => (stage.count * scale) / 2), collars = radii.map((radius) => radius + CONE.collar);
   const widthOf = (flow) => flow.count * scale;
@@ -198,7 +199,7 @@ export function layoutPorousConeFunnel({ unit, stages, inflows, outflows }, meas
   const keyY = roundCoordinate(maxY + dy + KEY.gap), keyBar = keyCount * scale;
   const right = Math.max(...points.map(([x]) => x)) + dx;
   const keyRemainder = right - padding - keyBar - KEY.textGap;
-  const keyText = wrapLines(`${amountFormatter([keyCount], { suffix: unit })(keyCount)} · collar diameters and arrow widths to one scale · even stage spacing shows order only`, {
+  const keyText = wrapLines(localize("{0} · collar diameters and arrow widths to one scale · even stage spacing shows order only", [amountFormatter([keyCount], { suffix: unit }, localize.language)(keyCount)]), {
     style: TYPE_SCALE.small, maxWidth: keyRemainder - LABEL.gap, wordCap: Infinity, measureText,
   });
 

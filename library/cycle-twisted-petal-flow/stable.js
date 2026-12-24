@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireKnownFields, requireList, requiredIcon, requiredText,
 } from "svgdiagram-ai/kit";
@@ -62,8 +63,8 @@ export function validate(value) {
   return { ...presentationText(value), center, stages: list.map(validStage) };
 }
 
-export function render({ title, subtext, center, stages }, { measureText, options: renderOptions }) {
-  const layout = layoutTwistedPetal({ center, stages }, measureText, renderOptions);
+export function render({ title, subtext, center, stages }, { measureText, options: renderOptions, label: localize = englishLabels }) {
+  const layout = layoutTwistedPetal({ center, stages }, measureText, renderOptions, localize);
   return {
     body: React.createElement(TwistedPetalBody, { layout, options: renderOptions }),
     width: layout.width,

@@ -1,17 +1,17 @@
 import React from "react";
-import { Connector, Pill, StyleShape, TextLines, evenCeil, itemColors, measurePill, roundCoordinate, trapezoidPoints, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, Pill, StyleShape, TextLines, evenCeil, itemColors, measurePill, roundCoordinate, trapezoidPoints, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram-ai/kit";
 
 // All names fit the narrowest band; taper expresses order, never a quantitative scale.
 const FUNNEL = Object.freeze({ textWidth: 224, minTextWidth: 180, wordCap: 340, taper: 24 });
 
-export function layoutTrapezoidFunnel(stages, measureText, options, label) {
+export function layoutTrapezoidFunnel(stages, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options);
   const names = stages.map((stage) => wrapLines(stage.title, { style: styleText(options).title, maxWidth: FUNNEL.textWidth, wordCap: FUNNEL.wordCap * treatment.textScale, measureText }));
   const values = stages.map((stage) => stage.value !== undefined ? measurePill(stage.value, { measureText }) : null);
   const rates = stages.map((stage) => stage.rate !== undefined ? measurePill(stage.rate, { measureText }) : null);
-  const note = measurePill(label("Schematic shape"), { measureText });
-  const valueHeader = values.some(Boolean) ? measurePill("Stage value", { measureText }) : null;
-  const rateHeader = rates.some(Boolean) ? measurePill("From previous", { measureText }) : null;
+  const note = measurePill(localize("Schematic shape"), { measureText });
+  const valueHeader = values.some(Boolean) ? measurePill(localize("Stage value"), { measureText }) : null;
+  const rateHeader = rates.some(Boolean) ? measurePill(localize("From previous"), { measureText }) : null;
   const textWidth = evenCeil(Math.max(FUNNEL.minTextWidth, ...names.map((name) => name.width)));
   const bottomRadius = textWidth / 2 + treatment.padding;
   const topRadius = bottomRadius + FUNNEL.taper * stages.length;

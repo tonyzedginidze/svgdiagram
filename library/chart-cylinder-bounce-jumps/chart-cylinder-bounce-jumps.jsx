@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   CONNECTOR_HEAD,
   Connector,
   LINE_WIDTHS,
@@ -57,17 +58,17 @@ const WIDEN = Object.freeze({ step: 4, attempts: 60 });
 
 // The signed change from one period to the next, with its share of the earlier value in whole percent, never shown as
 // no change when there is one.
-export function changeText(previous, next, format) {
+export function changeText(previous, next, format, percentSign = "%") {
   const delta = sumAmounts([next, -previous]);
   const percent = Math.round(Math.abs((delta / previous) * 100));
   const sign = delta > 0 ? "+" : delta < 0 ? "-" : "";
-  return `${delta > 0 ? "+" : ""}${format(delta)} (${sign}${delta !== 0 && percent === 0 ? "<1" : percent}%)`;
+  return `${delta > 0 ? "+" : ""}${format(delta)} (${sign}${delta !== 0 && percent === 0 ? "<1" : percent}${percentSign})`;
 }
 
-export function changeFormatter(bars, { prefix, suffix }) {
+export function changeFormatter(bars, { prefix, suffix }, language) {
   const values = bars.map((bar) => bar.value);
   const deltas = values.slice(1).map((value, index) => sumAmounts([value, -values[index]]));
-  return amountFormatter([...values, ...deltas], { prefix, suffix });
+  return amountFormatter([...values, ...deltas], { prefix, suffix }, language);
 }
 
 function circleFootprint([u, v], radius) {
@@ -120,16 +121,16 @@ function chipsClear(jumps) {
   }));
 }
 
-export function layoutCylinderJumps({ bars, prefix, suffix }, measureText, options) {
+export function layoutCylinderJumps({ bars, prefix, suffix }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
-  const format = changeFormatter(bars, { prefix, suffix });
+  const format = changeFormatter(bars, { prefix, suffix }, localize.language);
   const highest = Math.max(...bars.map((bar) => bar.value));
   const items = bars.map((bar) => ({
     value: measureLines([format(bar.value)], { style: style.title, measureText }),
     label: wrapLines(bar.label, { style: TYPE_SCALE.bodyStrong, maxWidth: LABEL.maxWidth * geometry.textScale, wordCap: Infinity, measureText }),
     height: roundCoordinate(valuePosition(bar.value, 0, highest) * CYLINDER.plotHeight),
   }));
-  const chips = bars.slice(1).map((bar, index) => measurePill(changeText(bars[index].value, bar.value, format), { measureText }));
+  const chips = bars.slice(1).map((bar, index) => measurePill(changeText(bars[index].value, bar.value, format, localize.percent), { measureText }));
   const faceWidth = (unitX) => 2 * CYLINDER.radius * Math.SQRT2 * unitX;
   const onFaces = items.every((item) => item.height >= item.value.height + FACE.padding * 2);
   const faceUnit = Math.max(...items.map((item) => (item.value.width + FACE.padding * 2) / (FACE.faceShare * faceWidth(1))));

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LINE_WIDTHS, STATUS_TONES, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, mixHex, paletteColor, roundCoordinate, scopedId, seededRandom, useTheme,
   valueScale, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -126,11 +127,11 @@ function stickGeometry(x0, y, length, seed) {
   return { path, grain, knot, twig, highlight, face: { x: roundCoordinate(bodyEnd), y } };
 }
 
-export function layoutCarrotStick({ leftLabel, rightLabel, valueLabel, unit, bars }, measureText) {
+export function layoutCarrotStick({ leftLabel, rightLabel, valueLabel, unit, bars }, measureText, localize = englishLabels) {
   const scale = valueScale([0, ...bars.map((bar) => bar.value)], { ticks: SCALE.ticks });
   const lengthOf = (value) => roundCoordinate(scale.position(value) * SCALE.length);
-  const format = amountFormatter(bars.map((bar) => bar.value), { suffix: unit ?? "" });
-  const tickFormat = amountFormatter(scale.ticks);
+  const format = amountFormatter(bars.map((bar) => bar.value), { suffix: unit ?? "" }, localize.language);
+  const tickFormat = amountFormatter(scale.ticks, undefined, localize.language);
   const rows = bars.map((bar) => ({
     ...bar,
     length: lengthOf(bar.value),
@@ -175,7 +176,7 @@ export function layoutCarrotStick({ leftLabel, rightLabel, valueLabel, unit, bar
   const axisY = rowsBottom + AXIS.gap;
   const tickLabelY = axisY + AXIS.tick + AXIS.labelGap;
   const caption = wrapLines(unit ? `${valueLabel}, ${unit}` : valueLabel, { style: TYPE_SCALE.smallStrong, maxWidth: AXIS.captionWidth, measureText });
-  const note = wrapLines("Length from the zero line to the tip is the measured effect", { style: TYPE_SCALE.small, maxWidth: AXIS.captionWidth, measureText });
+  const note = wrapLines(localize("Length from the zero line to the tip is the measured effect"), { style: TYPE_SCALE.small, maxWidth: AXIS.captionWidth, measureText });
   const captionY = tickLabelY + TYPE_SCALE.small.lineSpacing + AXIS.captionGap;
   const noteY = captionY + caption.height;
   const width = evenCeil(rightZero + reach("carrot") + PADDING);

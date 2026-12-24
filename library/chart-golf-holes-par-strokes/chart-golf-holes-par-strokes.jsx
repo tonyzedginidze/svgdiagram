@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, Connector, Pill, Surface, TYPE_SCALE, TextLines, accentShade, badgeDimensions, evenCeil, measureBadgeLabel, measureLines, measurePill, mixHex, roundCoordinate, roundedRectPath,
   scopedId, smoothPath, styleGeometry, styleText, sumAmounts, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -36,10 +37,10 @@ export function holeScale(holes) {
   return { unit, fits: longest * unit <= HOLE.maxLength };
 }
 
-function golfTerm(planned, actual) {
-  if (actual === 1) return "Hole in one";
+function golfTerm(planned, actual, localize) {
+  if (actual === 1) return localize("Hole in one");
   const toPar = actual - planned;
-  return GOLF_TERMS[toPar] ?? (toPar < 0 ? `${-toPar} under par` : `${toPar} over par`);
+  return GOLF_TERMS[toPar] ? localize(GOLF_TERMS[toPar]) : (toPar < 0 ? localize("{0} under par", [-toPar]) : localize("{0} over par", [toPar]));
 }
 
 const toParText = (toPar) => (toPar === 0 ? "E" : toPar > 0 ? `+${toPar}` : `-${-toPar}`);
@@ -164,14 +165,14 @@ function holeGeometry(hole, unit, x, direction) {
   };
 }
 
-export function layoutGolfCourse({ holes, unit: unitName }, measureText, options) {
+export function layoutGolfCourse({ holes, unit: unitName }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const style = styleText(options);
   const { unit } = holeScale(holes);
   const badge = badgeDimensions("xs");
 
   const names = holes.map((hole) => wrapLines(hole.name, { style: TYPE_SCALE.smallStrong, maxWidth: CARD.nameWidth, wordCap: Infinity, measureText }));
-  const terms = holes.map((hole) => measurePill(golfTerm(hole.plannedCount, hole.actualCount), { size: TERM.size, measureText }));
+  const terms = holes.map((hole) => measurePill(golfTerm(hole.plannedCount, hole.actualCount, localize), { size: TERM.size, measureText }));
   const toPars = holes.map((hole) => hole.actualCount - hole.plannedCount);
   const totals = { par: sumAmounts(holes.map((hole) => hole.plannedCount)), strokes: sumAmounts(holes.map((hole) => hole.actualCount)) };
   const number = (text, textStyle = style.title) => measureLines([text], { style: textStyle, measureText });
@@ -179,10 +180,10 @@ export function layoutGolfCourse({ holes, unit: unitName }, measureText, options
     par: number(String(hole.plannedCount)), strokes: number(String(hole.actualCount)), toPar: number(toParText(toPars[index]), TYPE_SCALE.smallStrong),
   }));
   const total = {
-    heading: number("Total", TYPE_SCALE.smallStrong), par: number(String(totals.par)), strokes: number(String(totals.strokes)),
+    heading: number(localize("Total"), TYPE_SCALE.smallStrong), par: number(String(totals.par)), strokes: number(String(totals.strokes)),
     toPar: number(toParText(totals.strokes - totals.par), TYPE_SCALE.smallStrong),
   };
-  const rowLabels = ["Hole", "Par", "Strokes", "To par"].map((text) => wrapEyebrow(text, { maxWidth: CARD.labelWidth, wordCap: Infinity, measureText }));
+  const rowLabels = [localize("Hole"), localize("Par"), localize("Strokes"), localize("To par")].map((text) => wrapEyebrow(text, { maxWidth: CARD.labelWidth, wordCap: Infinity, measureText }));
   const labelWidth = Math.ceil(Math.max(...rowLabels.map((label) => label.width))) + CARD.padX * 2;
 
   const ringReach = (index) => {
@@ -200,8 +201,8 @@ export function layoutGolfCourse({ holes, unit: unitName }, measureText, options
     Math.max(...cells.map((cell) => cell.toPar.height), rowLabels[3].height),
   ].map((height) => Math.ceil(height + CARD.padY * 2));
 
-  const keyItems = [["circle", "Under par"], ["square", "Over par"]].map(([shape, text]) => ({ shape, text: measureLines([text], { style: TYPE_SCALE.small, measureText }) }));
-  const note = wrapLines(`One fairway stripe per planned unit and one shot per actual unit, in ${unitName}. Shots are spaced evenly.`, {
+  const keyItems = [["circle", localize("Under par")], ["square", localize("Over par")]].map(([shape, text]) => ({ shape, text: measureLines([text], { style: TYPE_SCALE.small, measureText }) }));
+  const note = wrapLines(localize("One fairway stripe per planned unit and one shot per actual unit, in {0}. Shots are spaced evenly.", [unitName]), {
     style: TYPE_SCALE.small, maxWidth: labelWidth + column * holes.length + totalWidth - CARD.padX * 2 - keyItems.reduce((sum, item) => sum + CARD.key + CARD.keyGap + item.text.width + CARD.itemGap, 0), wordCap: Infinity, measureText,
   });
   const keyHeight = Math.ceil(Math.max(CARD.key, note.height, ...keyItems.map((item) => item.text.height)) + CARD.padY * 2);

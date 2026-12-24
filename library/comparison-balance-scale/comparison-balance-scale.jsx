@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, BADGE_SIZES, Connector, Pill, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, measureLines, measurePill, mixHex, offsetBand, roundCoordinate,
   roundedPolygonPath, seriesColors, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -19,9 +20,9 @@ const NOTE = Object.freeze({ gap: 14 });
 
 const polygonPath = (points) => `M${points.map((point) => point.map(roundCoordinate).join(" ")).join("L")}Z`;
 
-export function layoutBalanceScale({ options: sides, unit }, measureText, styleOptions) {
+export function layoutBalanceScale({ options: sides, unit }, measureText, styleOptions, localize = englishLabels) {
   const { padding } = styleGeometry(styleOptions), style = styleText(styleOptions);
-  const format = amountFormatter(sides.map((side) => side.value), { suffix: unit });
+  const format = amountFormatter(sides.map((side) => side.value), { suffix: unit }, localize.language);
   const heavier = Math.max(...sides.map((side) => side.value));
   const tilt = BEAM.maxTilt * (sides[0].value - sides[1].value) / heavier;
   const radians = tilt * Math.PI / 180;
@@ -70,7 +71,7 @@ export function layoutBalanceScale({ options: sides, unit }, measureText, styleO
   });
   const groundY = stepTop;
   const column = polygonPath([[cx - COLUMN.neckHalf, pivotY], [cx + COLUMN.neckHalf, pivotY], [cx + COLUMN.footHalf, footY], [cx - COLUMN.footHalf, footY]]);
-  const note = measureLines([`Tilt = difference as a share of the heavier side`], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize("Tilt = difference as a share of the heavier side")], { style: TYPE_SCALE.small, measureText });
   const right = Math.max(pans[1].textX + textWidth, cx + PLINTH.ground);
   return {
     width: evenCeil(right + padding), height: evenCeil(Math.max(groundY + NOTE.gap + note.height, ...pans.map((pan) => pan.bottom)) + padding),

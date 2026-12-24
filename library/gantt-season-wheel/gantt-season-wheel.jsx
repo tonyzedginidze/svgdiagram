@@ -1,14 +1,14 @@
 import React from "react";
-import { Surface, TextLines, TitleBlock, TYPE_SCALE, accentShade, measureLines, mixHex, pointOnCircle, readableInk, sectorPath, seriesColors, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, Surface, TextLines, TitleBlock, TYPE_SCALE, accentShade, measureLines, mixHex, pointOnCircle, readableInk, sectorPath, seriesColors, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-export function measure({ tasks }, measureText, options) {
-  const months = MONTHS.map(m => measureLines([m], { measureText, style: TYPE_SCALE.smallStrong }));
-  const entries = tasks.map(t => ({ ...t, block: wrapTitleBlock({ title: t.label, description: t.start === t.end ? MONTHS[t.start - 1] : `${MONTHS[t.start - 1]}–${MONTHS[t.end - 1]}` },
+export function measure({ tasks }, measureText, options, localize = englishLabels) {
+  const months = MONTHS.map(m => measureLines([localize(m)], { measureText, style: TYPE_SCALE.smallStrong }));
+  const entries = tasks.map(t => ({ ...t, block: wrapTitleBlock({ title: t.label, description: t.start === t.end ? localize(MONTHS[t.start - 1]) : `${localize(MONTHS[t.start - 1])}–${localize(MONTHS[t.end - 1])}` },
     { measureText, style: styleText(options), maxWidth: 148, wordCap: 450 }) }));
   const radius = 36 + entries.length * 13, center = radius + 30;
   const row = Math.max(...entries.map(e => e.block.height)) + 15;
-  const order = measureLines(["Rings · outer to inner"], { measureText, style: TYPE_SCALE.smallStrong });
+  const order = measureLines([localize("Rings · outer to inner")], { measureText, style: TYPE_SCALE.smallStrong });
   const keyHeight = order.height + 10 + row * entries.length;
   return { months, entries, order, keyHeight, row, radius, center,
     width: center * 2 + Math.max(order.width, ...entries.map(e => e.block.width)) + 53,

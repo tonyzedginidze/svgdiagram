@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge,
   Connector,
   FONT_WEIGHTS,
@@ -96,9 +97,9 @@ function frontArcPath(cx, y, rx, ry) {
   return `M${l} ${cy}A${rx} ${ry} 0 0 0 ${r} ${cy}`;
 }
 
-export function layoutOffsetCylinderStack({ layers, unit }, measureText) {
+export function layoutOffsetCylinderStack({ layers, unit }, measureText, localize = englishLabels) {
   const hasValues = layers[0].value !== undefined;
-  const formatValue = hasValues ? amountFormatter(layers.map((layer) => layer.value), { suffix: unit ?? "" }) : null;
+  const formatValue = hasValues ? amountFormatter(layers.map((layer) => layer.value), { suffix: unit ?? "" }, localize.language) : null;
   const maxVal = hasValues ? Math.max(...layers.map((layer) => layer.value)) : 1;
 
   const badgeSizePx = badgeDimensions(CAN.badgeSize).badgeSize;

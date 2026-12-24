@@ -1,16 +1,16 @@
 import React from "react";
-import { Connector, Surface, TitleBlock, amountFormatter, mixHex, pointOnCircle, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, Surface, TitleBlock, amountFormatter, mixHex, pointOnCircle, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
-export function layoutFastenerCircle({ radius, pitchRadius, holeRadius, count, rotation, unit }, measureText, options) {
-  const amount = amountFormatter([radius, pitchRadius, holeRadius]);
+export function layoutFastenerCircle({ radius, pitchRadius, holeRadius, count, rotation, unit }, measureText, options, localize = englishLabels) {
+  const amount = amountFormatter([radius, pitchRadius, holeRadius], undefined, localize.language);
   const exactSpacing = 360 / count;
   const shownSpacing = Number(exactSpacing.toFixed(2));
-  const spacing = (shownSpacing === exactSpacing ? "" : "about ") + amount(shownSpacing) + "°";
+  const spacing = (shownSpacing === exactSpacing ? "" : localize("about ")) + amount(shownSpacing) + "°";
   const labels = [
-    { title: "Plate diameter", description: `${amount(2 * radius)} ${unit}` },
-    { title: "Pitch circle", description: `${amount(2 * pitchRadius)} ${unit} diameter` },
-    { title: `${count} mounting holes`, description: `${amount(2 * holeRadius)} ${unit} diameter · ${spacing} apart` },
-    { title: "Starting angle", description: `${amount(rotation)}° clockwise from top` },
+    { title: localize("Plate diameter"), description: `${amount(2 * radius)} ${unit}` },
+    { title: localize("Pitch circle"), description: localize("{0} {1} diameter", [amount(2 * pitchRadius), unit]) },
+    { title: localize("{0} mounting holes", [count]), description: localize("{0} {1} diameter · {2} apart", [amount(2 * holeRadius), unit, spacing]) },
+    { title: localize("Starting angle"), description: localize("{0}° clockwise from top", [amount(rotation)]) },
   ];
   const blocks = labels.map(label => wrapTitleBlock(label, { measureText, style: styleText(options), maxWidth: 170, wordCap: 500 }));
   const row = Math.max(...blocks.map(b => b.height)) + 14;

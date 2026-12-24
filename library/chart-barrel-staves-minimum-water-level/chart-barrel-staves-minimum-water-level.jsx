@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, Pill, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, castShadow, contactShadow, cylinderFaces, evenCeil,
   floorCirclePoint, isometricProjection, measureLines, measurePill, mixHex, prismFaceFills, ringSectorFaces, ringSectorPaintOrder, roundCoordinate, spreadLabels, styleGeometry,
   styleText, unionParts, useTheme, wrapLines,
@@ -166,15 +167,15 @@ function columnLabels(members, anchors, { x, side, top }) {
   return scored.reduce((best, option) => (option.conflicts < best.conflicts || (option.conflicts === best.conflicts && option.drift < best.drift) ? option : best)).placed;
 }
 
-export function layoutBarrelStaves({ staves, scoreMax, valueLabel }, measureText, options) {
+export function layoutBarrelStaves({ staves, scoreMax, valueLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter([scoreMax, ...staves.map((stave) => stave.value)]);
+  const format = amountFormatter([scoreMax, ...staves.map((stave) => stave.value)], undefined, localize.language);
   const minimumValue = Math.min(...staves.map((stave) => stave.value));
   const ring = ringStaves(staves, scoreMax);
 
   const blocks = staves.map((stave, index) => {
     const limiting = stave.value === minimumValue;
-    const pill = limiting ? measurePill("Limiting factor", { size: "sm", measureText }) : null;
+    const pill = limiting ? measurePill(localize("Limiting factor"), { size: "sm", measureText }) : null;
     const title = wrapLines(stave.label, { style: style.title, maxWidth: LABEL.width, wordCap: Infinity, measureText });
     const value = measureLines([`${format(stave.value)} / ${format(scoreMax)}`], { style: TYPE_SCALE.bodyStrong, measureText });
     const description = wrapLines(stave.description, { style: TYPE_SCALE.small, maxWidth: LABEL.width, wordCap: Infinity, measureText });
@@ -191,7 +192,7 @@ export function layoutBarrelStaves({ staves, scoreMax, valueLabel }, measureText
 
   const heading = {
     title: wrapLines(valueLabel, { style: TYPE_SCALE.smallStrong, maxWidth: HEADING.width, wordCap: Infinity, measureText }),
-    note: measureLines([`Full scale ${format(scoreMax)} · water at ${format(minimumValue)}`], { style: TYPE_SCALE.small, measureText }),
+    note: measureLines([localize("Full scale {0} · water at {1}", [format(scoreMax), format(minimumValue)])], { style: TYPE_SCALE.small, measureText }),
   };
   heading.height = heading.title.height + heading.note.height;
   heading.width = Math.max(heading.title.width, heading.note.width);

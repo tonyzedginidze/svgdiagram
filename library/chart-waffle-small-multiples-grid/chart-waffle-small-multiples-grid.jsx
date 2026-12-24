@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   FONT_WEIGHTS,
   LINE_WIDTHS,
   Pill,
@@ -48,7 +49,7 @@ const CARD = Object.freeze({
 
 const READING_NOTE = "100 cells per panel (1 cell = 1%); filled bottom-to-top, left-to-right";
 
-export function layoutWaffleSmallMultiples(parameters, measureText, options = {}) {
+export function layoutWaffleSmallMultiples(parameters, measureText, options = {}, localize = englishLabels) {
   const { metrics } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -71,7 +72,7 @@ export function layoutWaffleSmallMultiples(parameters, measureText, options = {}
   const measuredPanels = metrics.map((metric, index) => {
     const x = index * (cardWidth + cardGap);
     const cx = roundCoordinate(x + cardWidth / 2);
-    const headlineBlock = measureLines([`${metric.count}%`], { style: headlineStyle, measureText });
+    const headlineBlock = measureLines([localize.decimal(`${metric.count}%`)], { style: headlineStyle, measureText });
     const countPill = measurePill(`${metric.count} / 100`, { size: "sm", measureText });
     const labelBlock = wrapLines(metric.label, { style: labelStyle, maxWidth: textWidth, measureText });
     const descBlock = wrapLines(metric.description, { style: descStyle, maxWidth: textWidth, measureText });
@@ -99,9 +100,9 @@ export function layoutWaffleSmallMultiples(parameters, measureText, options = {}
   const cardHeight = evenCeil(descTop + maxDescH + CARD.padBottom);
 
   // 4. Footer legend & explicit reading-order note.
-  const filledKeyBlock = measureLines(["Filled = share"], { style: TYPE_SCALE.small, measureText });
-  const emptyKeyBlock = measureLines(["Unfilled = remainder"], { style: TYPE_SCALE.small, measureText });
-  const noteBlock = measureLines([READING_NOTE], { style: TYPE_SCALE.small, measureText });
+  const filledKeyBlock = measureLines([localize("Filled = share")], { style: TYPE_SCALE.small, measureText });
+  const emptyKeyBlock = measureLines([localize("Unfilled = remainder")], { style: TYPE_SCALE.small, measureText });
+  const noteBlock = measureLines([localize(READING_NOTE)], { style: TYPE_SCALE.small, measureText });
   const footerTop = evenCeil(cardHeight + CARD.footerGap);
   const footerRowH = Math.max(filledKeyBlock.height, emptyKeyBlock.height, noteBlock.height);
 

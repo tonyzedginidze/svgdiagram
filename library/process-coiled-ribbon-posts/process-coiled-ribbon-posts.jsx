@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Pill, SOLID_FACE_RADIUS, StyleShape, Surface, TITLE_BLOCK_STYLE, TYPE_SCALE, TextFitError, TextLines, TitleBlock, amountFormatter, evenCeil, intersectParts,
   measurePill, mixHex, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, useTheme, visibleParts, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -34,7 +35,7 @@ const SHADOW = Object.freeze({ offset: [7, 5], opacity: 0.22 });
 // The lit rim round the rod's end cap.
 const RIM = Object.freeze({ width: 1, opacity: 0.7 });
 // The spacing note under the rod's right end.
-const NOTE = Object.freeze({ gap: 12, maxWidth: 360, scaled: (unit) => `Turn spacing is to scale in ${unit}`, schematic: "Schematic: equal turns show order only" });
+const NOTE = Object.freeze({ gap: 12, maxWidth: 360, scaled: "Turn spacing is to scale in {0}", schematic: "Schematic: equal turns show order only" });
 
 const TURN = 2 * Math.PI;
 const dot3 = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
@@ -148,10 +149,10 @@ function bandExtent(polygon, top, bottom) {
 const shifted = (points, [dx, dy]) => points.map(([x, y]) => [roundCoordinate(x + dx), roundCoordinate(y + dy)]);
 const boxCorners = ({ left, top, right, bottom }) => [[left, top], [right, top], [right, bottom], [left, bottom]];
 
-export function layoutCoiledRibbon({ steps, durationUnit }, measureText, options) {
+export function layoutCoiledRibbon({ steps, durationUnit }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), titleStyle = styleText(options).title;
   const frame = viewFrame(), count = steps.length;
-  const formatDuration = durationUnit !== undefined && amountFormatter(steps.map((step) => step.duration));
+  const formatDuration = durationUnit !== undefined && amountFormatter(steps.map((step) => step.duration), undefined, localize.language);
   const blocks = steps.map((step) => {
     const titleBlock = wrapTitleBlock(step, { maxWidth: PANEL.maxWidth * geometry.textScale, wordCap: Infinity, measureText, style: { ...TITLE_BLOCK_STYLE, title: titleStyle } });
     // The unit leads the amount, so a supplied plural unit never follows a count of one.
@@ -211,7 +212,7 @@ export function layoutCoiledRibbon({ steps, durationUnit }, measureText, options
     if (Math.abs(y - drafted.axisY) > radius - ROD.margin) throw new Error("The ribbon's start must stay hidden behind the rod");
   });
 
-  const noteLines = wrapLines(timed ? NOTE.scaled(durationUnit) : NOTE.schematic, { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, wordCap: Infinity, measureText });
+  const noteLines = wrapLines(timed ? localize(NOTE.scaled, [durationUnit]) : localize(NOTE.schematic), { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, wordCap: Infinity, measureText });
   const place = (project) => {
     const built = build(gaps, project);
     const right = project([built.coil.passes.at(-1), 0, 0])[0];

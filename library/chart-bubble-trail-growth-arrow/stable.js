@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -89,8 +90,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutBubbleTrail(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBubbleTrail(parameters, measureText, localize);
   return {
     body: React.createElement(BubbleTrailBody, { layout, options }),
     width: layout.width,

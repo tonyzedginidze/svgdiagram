@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BULLET, BULLET_GEOMETRY, Bullet, Connector, Marker, Pill, StyleCard, Surface, TYPE_SCALE, TextLines,
   cardShadowReach, evenCeil, itemColors, markerExtent, measureLines, measurePill, placePointLabels, rampColors,
   roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
@@ -33,13 +34,13 @@ function curveSegments(points) {
   return points.slice(1).map((point, index) => ({ first: [points[index].x, points[index].y], last: [point.x, point.y] }));
 }
 
-export function layoutThreeHorizons({ horizons }, measureText, options) {
+export function layoutThreeHorizons({ horizons }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options);
   const style = styleText(options);
   const shadow = cardShadowReach(options);
   const pad = treatment.padding;
   const wordCap = CARD.wordCap * treatment.textScale;
-  const names = HORIZONS.map((horizon, index) => horizons[index].name ?? horizon.name);
+  const names = HORIZONS.map((horizon, index) => horizons[index].name ?? localize(horizon.name));
 
   const cards = horizons.map((horizon, index) => {
     const eyebrow = wrapEyebrow(names[index], { maxWidth: CARD.maxContent - CARD.swatch - CARD.swatchGap, measureText });
@@ -55,8 +56,8 @@ export function layoutThreeHorizons({ horizons }, measureText, options) {
   const plotRight = plotLeft + plotWidth;
   const width = plotRight + pad;
 
-  const valueLabel = wrapEyebrow("Value", { maxWidth: 200, measureText });
-  const timeLabel = wrapEyebrow("Time", { maxWidth: 200, measureText });
+  const valueLabel = wrapEyebrow(localize("Value"), { maxWidth: 200, measureText });
+  const timeLabel = wrapEyebrow(localize("Time"), { maxWidth: 200, measureText });
   const plotTop = pad + valueLabel.height + PLOT.captionGap + PLOT.overshoot;
   const plotBottom = plotTop + PLOT.height;
   const xAt = (u) => roundCoordinate(plotLeft + u * plotWidth);
@@ -85,7 +86,7 @@ export function layoutThreeHorizons({ horizons }, measureText, options) {
     });
     const offsets = Array.from({ length: Math.floor((cardWidth * MARKER.drift) / MARKER.step) + 1 }, (_, step) => step * MARKER.step).flatMap((offset) => (offset ? [-offset, offset] : [0]));
     const offset = offsets.find((candidate) => clear(center + candidate));
-    if (offset === undefined) throw new Error(`${horizon.name} has no marker position clear of the other curves within its column`);
+    if (offset === undefined) throw new Error(`${localize(horizon.name)} has no marker position clear of the other curves within its column`);
     const x = roundCoordinate(center + offset);
     const pill = measurePill(names[index], { measureText });
     return { key: names[index], index, x, y: valueAt(horizon, x), pill, text: pill };
@@ -114,7 +115,7 @@ export function layoutThreeHorizons({ horizons }, measureText, options) {
     return { ...card, x: columnX(index), points, bottom };
   });
   const cardHeight = evenCeil(Math.max(...placedCards.map((card) => card.bottom)) + pad + shadow);
-  const note = measureLines(["Schematic curves"], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize("Schematic curves")], { style: TYPE_SCALE.small, measureText });
   return {
     width, height: cardTop + cardHeight + pad, treatment, contentWidth, cardWidth, cardTop, cardHeight, descriptionTop,
     plotLeft, plotRight, plotTop, plotBottom, valueLabel, timeLabel, timeBox, note, curves, markers: placed, cards: placedCards, reach,

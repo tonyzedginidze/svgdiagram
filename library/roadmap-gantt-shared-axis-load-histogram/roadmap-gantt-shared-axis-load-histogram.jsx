@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, STATUS_TONES, Surface, TextLines, TYPE_SCALE, accentShade, accentTint, amountFormatter, evenCeil, measureLines,
   rampColors, roundCoordinate, seriesColors, sumAmounts, textOn, useTheme, valuePosition, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -36,9 +37,9 @@ function oneLine(measure, value, style) {
   return measureLines([value], { style, measureText: measure });
 }
 
-export function layoutGanttLoad(p, measure) {
+export function layoutGanttLoad(p, measure, localize = englishLabels) {
   const { padding } = FRAME;
-  const format = amountFormatter([p.capacity, ...p.tasks.flatMap((task) => task.values)]);
+  const format = amountFormatter([p.capacity, ...p.tasks.flatMap((task) => task.values)], undefined, localize.language);
   const shares = periodShares(p.periods, p.tasks);
   const periods = shares.map((list) => {
     const values = list.map((share) => share.value);
@@ -108,7 +109,7 @@ export function layoutGanttLoad(p, measure) {
   const tagHeight = capacityTag.label.height + capacityTag.value.height;
   const tagTop = capacityY - tagHeight / 2;
   const noteTop = Math.max(anyOver ? bandBottom : baseline, tagTop + tagHeight) + NOTE.gap;
-  const note = wrapLines(READING, { style: TYPE_SCALE.small, maxWidth: width - padding * 2, measureText: measure });
+  const note = wrapLines(localize(READING), { style: TYPE_SCALE.small, maxWidth: width - padding * 2, measureText: measure });
 
   const columns = periods.map((period, index) => {
     const left = gridLeft + index * columnWidth;

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, evenCeil,
   isometricPaintOrder, isometricProjection, measureLegendItem, mixHex, scopedId, styleGeometry,
   styleText, useTheme, wrapLines, wrapTitleBlock,
@@ -29,8 +30,8 @@ function crate(project, columns, rows, needed) {
   return { shell, cut, units: isometricPaintOrder(positions).map(({ at, kind }) => ({ xy: project(at), kind })) };
 }
 
-export function layoutCasePackOverhang({ products }, measureText, options) {
-  const format = amountFormatter(products.map(({ quantity }) => quantity));
+export function layoutCasePackOverhang({ products }, measureText, options, localize = englishLabels) {
+  const format = amountFormatter(products.map(({ quantity }) => quantity), undefined, localize.language);
   const text = (value, style = TYPE_SCALE.small, maxWidth = 176) => wrapLines(value, { measureText, style, maxWidth, wordCap: maxWidth + 40 });
   const lots = products.map(({ label, quantity, packRows, packColumns }) => {
     const size = packRows * packColumns;
@@ -40,19 +41,19 @@ export function layoutCasePackOverhang({ products }, measureText, options) {
     const title = text(label, TYPE_SCALE.title);
     return {
       packRows, packColumns, title, needed: size - surplus, surplus,
-      order: text(format(quantity) + " needed · " + format(ordered) + " ordered", TYPE_SCALE.smallStrong),
-      packed: text(format(paid) + (paid === 1 ? " case" : " cases") + " × " + size + " units"),
-      last: text(format(surplus) + " surplus in final case", TYPE_SCALE.smallStrong),
+      order: text(localize("{0} needed · {1} ordered", [format(quantity), format(ordered)]), TYPE_SCALE.smallStrong),
+      packed: text(localize("{0} × {1} units", [format(paid) + (paid === 1 ? localize(" case") : localize(" cases")), size])),
+      last: text(localize("{0} surplus in final case", [format(surplus)]), TYPE_SCALE.smallStrong),
       planWidth: ((packRows + packColumns) * SLOT.pitch + 4 * CASE.pad) * CASE.u,
       planHeight: ((packRows + packColumns) * SLOT.pitch + 4 * CASE.pad) * CASE.v + CASE.floor * CASE.z,
     };
   });
   const total = lots.reduce((count, { surplus }) => count + surplus, 0);
   const summary = wrapTitleBlock({
-    eyebrow: "Order overhang", title: format(total) + " surplus units",
-    description: "Required quantities rounded up to whole cases",
+    eyebrow: localize("Order overhang"), title: localize("{0} surplus units", [format(total)]),
+    description: localize("Required quantities rounded up to whole cases"),
   }, { measureText, style: styleText(options), maxWidth: 214, wordCap: 275 });
-  const key = ["Needed in final case", "Surplus bought"].map((label) =>
+  const key = [localize("Needed in final case"), localize("Surplus bought")].map((label) =>
     measureLegendItem({ label }, { measureText, size: "sm", maxWidth: 165 }));
   const keyWidth = key.reduce((sum, item) => sum + item.width, 0) + 23;
   const station = evenCeil(Math.max(...lots.flatMap((lot) => [lot.planWidth, lot.title.width, lot.order.width, lot.packed.width, lot.last.width])));

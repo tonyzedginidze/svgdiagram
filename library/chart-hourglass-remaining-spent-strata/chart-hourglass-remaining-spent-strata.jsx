@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   CALLOUT, Callout, Surface, TextLines, TYPE_SCALE, amountFormatter, evenCeil, itemColors, measureCallout, mixHex, rampColors, roundCoordinate, scopedId, shareTexts,
   sumAmounts, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -79,13 +80,13 @@ export function hourglassSandGeometry(capacity, values) {
   return { remaining, level, peaks, anchorOffset, surfaces };
 }
 
-export function layoutHourglass({ prefix, suffix, capacityLabel, capacity, valueLabel, remainingLabel, segments }, measureText) {
+export function layoutHourglass({ prefix, suffix, capacityLabel, capacity, valueLabel, remainingLabel, segments }, measureText, localize = englishLabels) {
   const values = segments.map((segment) => segment.value);
   const spent = sumAmounts(values);
   const { remaining, level, peaks, anchorOffset, surfaces } = hourglassSandGeometry(capacity, values);
-  const format = amountFormatter([capacity, spent, remaining, ...values], { prefix, suffix });
-  const shares = shareTexts([...values, remaining]);
-  const [spentShare] = shareTexts([spent, remaining]);
+  const format = amountFormatter([capacity, spent, remaining, ...values], { prefix, suffix }, localize.language);
+  const shares = shareTexts([...values, remaining], localize.language);
+  const [spentShare] = shareTexts([spent, remaining], localize.language);
 
   const text = (content, style) => wrapLines(content, { style, maxWidth: LABEL.maxWidth, wordCap: LABEL.wordCap, measureText });
   const callout = (title, description) => measureCallout({ title, description }, { maxWidth: LABEL.maxWidth, wordCap: LABEL.wordCap, measureText });
@@ -93,10 +94,10 @@ export function layoutHourglass({ prefix, suffix, capacityLabel, capacity, value
     const lines = [wrapEyebrow(label, { maxWidth: LABEL.maxWidth, wordCap: LABEL.wordCap, measureText }), text(amount, TYPE_SCALE.display), ...(detail ? [text(detail, TYPE_SCALE.small)] : [])];
     return { lines, width: Math.max(...lines.map((line) => line.width)), height: lines.reduce((sum, line) => sum + line.height, 0) + LABEL.headingGap * (lines.length - 1) };
   };
-  const remainingCallout = callout(remainingLabel, `${format(remaining)} · ${shares[segments.length]} of ${format(capacity)}`);
+  const remainingCallout = callout(remainingLabel, localize("{0} · {1} of {2}", [format(remaining), shares[segments.length], format(capacity)]));
   const strataCallouts = segments.map((segment, index) => callout(segment.label, `${format(segment.value)} · ${shares[index]}`));
   const capacityHeading = heading(capacityLabel, format(capacity));
-  const spentHeading = heading(valueLabel, format(spent), `${spentShare} of ${format(capacity)}`);
+  const spentHeading = heading(valueLabel, format(spent), localize("{0} of {1}", [spentShare, format(capacity)]));
 
   const plateHalf = GLASS.halfWidth + PLATE.overhang;
   const centerX = roundCoordinate(PADDING + remainingCallout.width + LABEL.reach + plateHalf);
@@ -129,7 +130,7 @@ export function layoutHourglass({ prefix, suffix, capacityLabel, capacity, value
     return { index, callout: block, y, anchorX: anchors[index].x, anchorY: anchors[index].y };
   });
 
-  const note = wrapLines("Sand areas are drawn to scale", { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, measureText });
+  const note = wrapLines(localize("Sand areas are drawn to scale"), { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, measureText });
   const noteY = glassBottom + PLATE.thickness + NOTE.top;
   const rightWidth = Math.max(capacityHeading.width, spentHeading.width, ...strataCallouts.map((block) => block.width - CALLOUT.gap));
 

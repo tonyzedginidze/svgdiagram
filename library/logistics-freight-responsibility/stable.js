@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requiredExactText,
 } from "svgdiagram-ai/kit";
 import { FreightResponsibilityBody, layoutFreightResponsibility } from "./logistics-freight-responsibility.jsx";
@@ -46,8 +47,8 @@ export function validate(input) {
   }
   return { ...presentationText(input), legs };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutFreightResponsibility(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutFreightResponsibility(parameters, measureText, options, localize);
   return { body: React.createElement(FreightResponsibilityBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

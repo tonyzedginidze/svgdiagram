@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireIndex, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredText,
 } from "svgdiagram-ai/kit";
@@ -74,8 +75,8 @@ export function validate(value) {
   return { ...presentationText(value), rings, groups, entries };
 }
 
-export function render({ title, subtext, ...matrix }, { measureText, options }) {
-  const layout = layoutRingTerraces(matrix, measureText, options);
+export function render({ title, subtext, ...matrix }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRingTerraces(matrix, measureText, options, localize);
   return { body: React.createElement(RingTerracesBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requiredNumber, requiredText, seriesSchema, sumAmounts, validSeries } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requiredNumber, requiredText, seriesSchema, sumAmounts, validSeries } from "svgdiagram-ai/kit";
 import { DivergingScaleBody, layoutDivergingScale } from "./chart-diverging-scale-neutral-centered-rows.jsx";
 
 export const id = "chart-diverging-scale-neutral-centered-rows";
@@ -43,8 +43,8 @@ export function validate(value) {
   return { ...presentationText(value), ...content, series: content.series.map((entry, index) => ({ ...entry, kind: kinds[index] })), unit: value.unit };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutDivergingScale(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutDivergingScale(parameters, measureText, options, localize);
   return { body: React.createElement(DivergingScaleBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, responseSchema, systemInstruction, options, validate, render };

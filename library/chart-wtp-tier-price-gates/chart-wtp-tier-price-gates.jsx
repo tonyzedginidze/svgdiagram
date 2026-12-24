@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Bracket,
   Connector,
   DESIGN_STYLE_OPTIONS,
@@ -49,7 +50,7 @@ const footprint = (x0, x1, d0, d1) => [[x0 / 2, -x0 / 2 - d0], [x1 / 2, -x1 / 2 
 const allPoints = faces => [...faces.top, ...faces.sides.flatMap(side => side.points)];
 const box = (x, y, block) => [[x, y], [x + block.width, y + block.height]];
 
-export function layoutTierGates({ bins, tiers, label, prefix, suffix, countLabel, uncapturedLabel }, measureText, options) {
+export function layoutTierGates({ bins, tiers, label, prefix, suffix, countLabel, uncapturedLabel }, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
   const edges = [bins[0].start, ...bins.map(bin => bin.end)];
   const gateIndex = tiers.map(tier => bins.findIndex(bin => bin.start === tier.price));
@@ -65,8 +66,8 @@ export function layoutTierGates({ bins, tiers, label, prefix, suffix, countLabel
   });
 
   const money = amountFormatter([...edges, ...tiers.map(tier => tier.price),
-    ...spans.filter(span => span.kind === "tier").map(span => span.revenue)], { prefix, suffix });
-  const formatCount = amountFormatter([...bins.map(bin => bin.count), ...spans.map(span => span.count)]);
+    ...spans.filter(span => span.kind === "tier").map(span => span.revenue)], { prefix, suffix }, localize.language);
+  const formatCount = amountFormatter([...bins.map(bin => bin.count), ...spans.map(span => span.count)], undefined, localize.language);
   const line = (value, style) => measureLines([value], { style, measureText });
   const boundaries = edges.map(value => ({ value, text: line(money(value), TYPE_SCALE.small) }));
   const counts = bins.map(bin => line(formatCount(bin.count), textStyle.title));
@@ -86,7 +87,7 @@ export function layoutTierGates({ bins, tiers, label, prefix, suffix, countLabel
     style: TYPE_SCALE.bodyStrong, maxWidth: LABEL.maximumWidth, wordCap: 440, measureText,
   });
 
-  const numeric = measureNumericAxis(bins.every(bin => bin.count === 0) ? [0, 1] : [0, ...bins.map(bin => bin.count)], {
+  const numeric = measureNumericAxis(bins.every(bin => bin.count === 0) ? [0, 1] : [0, ...bins.map(bin => bin.count)], { language: localize.language,
     measureText, options: FIXED, length: PLOT.height,
   });
   const plotHeight = evenCeil(Math.max(PLOT.height,

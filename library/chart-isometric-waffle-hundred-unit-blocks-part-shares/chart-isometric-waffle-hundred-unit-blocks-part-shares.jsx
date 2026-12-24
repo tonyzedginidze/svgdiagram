@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   LegendItem,
   SolidShadow,
@@ -35,17 +36,17 @@ const FIXED = Object.freeze(Object.fromEntries(Object.entries(DESIGN_STYLE_OPTIO
   .map(([name, specification]) => [name, specification.default])));
 const facesPoints = faces => [faces.top, faces.left, faces.right].flat();
 
-export function layoutWaffleBlocks({ segments }, measureText, options) {
+export function layoutWaffleBlocks({ segments }, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
   const unit = { unitX: FIELD.unitX, unitY: FIELD.unitX / Math.sqrt(3), unitZ: 1 };
-  const format = amountFormatter(segments.map(segment => segment.count), { suffix: "%" });
+  const format = amountFormatter(segments.map(segment => segment.count), { suffix: "%" }, localize.language);
   const entries = segments.map(segment => measureLegendItem(
     { label: segment.label, value: format(segment.count) },
     { size: "sm", shape: "square", maxWidth: KEY.maxWidth, wordCap: 280, measureText,
       style: { title: textStyle.title, description: TYPE_SCALE.small, gap: 0 } },
   ));
   const columns = legendColumns(entries);
-  const unitText = wrapLines("= 1%", { style: textStyle.title, maxWidth: 100, measureText });
+  const unitText = wrapLines(localize.decimal("= 1%"), { style: textStyle.title, maxWidth: 100, measureText });
   const cells = [];
   segments.forEach((segment, segmentIndex) => {
     for (let index = 0; index < segment.count; index++) {

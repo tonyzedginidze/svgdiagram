@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, Marker, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, calendarDay, contrastRatio, decimalIntegerGrid, evenCeil,
   measureLegendItem, mixHex, rationalNumber, readableInk, roundCoordinate, seriesColors, styleText,
   useTheme, valuePosition, valueScale, wrapLines, wrapTitleBlock,
@@ -27,7 +28,7 @@ function gapShapes(observations) {
   });
 }
 
-export function layoutInterventionGap({ targetLabel, comparisonLabel, eventLabel, eventDate, unit, observations }, measureText, options) {
+export function layoutInterventionGap({ targetLabel, comparisonLabel, eventLabel, eventDate, unit, observations }, measureText, options, localize = englishLabels) {
   const event = calendarDay(eventDate, "eventDate");
   const records = observations.map((entry) => ({ ...entry, day: calendarDay(entry.date, "observation date") }));
   const earlyCount = records.filter(({ day }) => day < event).length;
@@ -42,16 +43,16 @@ export function layoutInterventionGap({ targetLabel, comparisonLabel, eventLabel
     return { day, value, comparisonValue, adjusted, active, gap };
   });
   const latest = values.at(-1);
-  const gapFormat = amountFormatter(values.map(({ gap }) => gapCaption(gap)));
+  const gapFormat = amountFormatter(values.map(({ gap }) => gapCaption(gap)), undefined, localize.language);
   const signed = (gap) => (gap > 0 ? "+" : "") + gapFormat(gapCaption(gap));
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 177) => wrapLines(text, { style, measureText, maxWidth, wordCap: Math.max(320, maxWidth) });
-  const deltaUnit = unit === "%" ? "pp" : unit;
+  const deltaUnit = unit === "%" ? localize("pp") : unit;
   const summary = wrapTitleBlock({
-    eyebrow: "Latest adjusted gap", title: signed(latest.gap) + " " + deltaUnit,
-    description: "Against the comparator with its mean pre-change gap held fixed",
+    eyebrow: localize("Latest adjusted gap"), title: signed(latest.gap) + " " + deltaUnit,
+    description: localize("Against the comparator with its mean pre-change gap held fixed"),
   }, { measureText, style: styleText(options), maxWidth: 273, wordCap: 450 });
   const history = valueScale(values.flatMap(({ value, comparisonValue, active, adjusted }) => active ? [value, comparisonValue, adjusted] : [value, comparisonValue]), { ticks: 5 });
-  const tickFormat = amountFormatter(history.ticks);
+  const tickFormat = amountFormatter(history.ticks, undefined, localize.language);
   const tickText = history.ticks.map((value) => fit(tickFormat(value)));
   const days = records.map(({ day }) => day);
   const minDay = days[0], maxDay = days.at(-1);
@@ -65,14 +66,14 @@ export function layoutInterventionGap({ targetLabel, comparisonLabel, eventLabel
   const left = evenCeil(Math.max(widths[0] / 2 + 16, ...tickText.map(({ width }) => width + 19)));
   const right = left + xSpan;
   const roll = fit(eventLabel + " · " + eventDate, TYPE_SCALE.smallStrong, 208);
-  const plot = fit("Observed measure (" + unit + ")", TYPE_SCALE.smallStrong, 195);
-  const key = [targetLabel, comparisonLabel, "Adjusted comparator"].map((label) => measureLegendItem({ label },
+  const plot = fit(localize("Observed measure ({0})", [unit]), TYPE_SCALE.smallStrong, 195);
+  const key = [targetLabel, comparisonLabel, localize("Adjusted comparator")].map((label) => measureLegendItem({ label },
     { measureText, shape: "line", size: "sm", maxWidth: 165, wordCap: 320, style: { title: TYPE_SCALE.small } }));
   const keyWidth = key.reduce((sum, { width }) => sum + width, 0) + (key.length - 1) * PLOT.legendGap;
   const headingY = summary.height + 19 + Math.max(...key.map(({ height }) => height)) + 19;
   const top = headingY + Math.max(roll.height, plot.height) + 10;
   const bottom = top + PLOT.height;
-  const stripTitle = fit("Gap vs adjusted comparator (" + deltaUnit + ")", TYPE_SCALE.smallStrong, 250);
+  const stripTitle = fit(localize("Gap vs adjusted comparator ({0})", [deltaUnit]), TYPE_SCALE.smallStrong, 250);
   const stripTitleY = bottom + 16;
   const captionHeight = Math.max(...captions.filter(Boolean).map(({ height }) => height));
   const deltaY = stripTitleY + stripTitle.height + 11 + captionHeight + PLOT.strip;
@@ -87,9 +88,9 @@ export function layoutInterventionGap({ targetLabel, comparisonLabel, eventLabel
   const maxDelta = Math.max(...after.map(({ gap }) => Math.abs(gap)));
   const stripPitch = Math.min(38, ...after.slice(1).map(({ x }, i) => (x - after[i].x) * 0.56));
   const eventX = x(event);
-  const rounding = values.some(({ active, gap }) => active && gap !== gapCaption(gap)) ? " · gaps rounded to eight significant digits" : "";
-  const overlap = values.every(({ value, comparisonValue }) => value === comparisonValue) ? " · all three lines coincide where shown" : "";
-  const foot = fit("Scenario holds the pre-change mean difference constant" + rounding + overlap, TYPE_SCALE.small, 480);
+  const rounding = values.some(({ active, gap }) => active && gap !== gapCaption(gap)) ? localize(" · gaps rounded to eight significant digits") : "";
+  const overlap = values.every(({ value, comparisonValue }) => value === comparisonValue) ? localize(" · all three lines coincide where shown") : "";
+  const foot = fit(localize("Scenario holds the pre-change mean difference constant{0}{1}", [rounding, overlap]), TYPE_SCALE.small, 480);
   return {
     summary, left, right, top, bottom, headingY, deltaY, points, after, roll, eventX, plot, stripTitle, key, foot, stripPitch, stripTitleY, datesY, footY,
     tickText: tickText.map((text, i) => ({ text, y: y(history.ticks[i]) })),

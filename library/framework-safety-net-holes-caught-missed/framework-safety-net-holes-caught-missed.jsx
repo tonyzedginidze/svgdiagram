@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, STATUS_TONES, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, centeredBaseline, countShareText, evenCeil, extrusionFaces,
   measureLines, mixHex, roundCoordinate, scopedId, seededRandom, styleGeometry, sumAmounts, useTheme, wordFitWidth, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -103,21 +104,21 @@ function gapText(gap, column, format, measureText) {
   return { label, value, count, height: label.height + PLINTH.lineGap + value.height + PLINTH.lineGap + count.height };
 }
 
-function keyText({ caught, missed, valueLabel, countLabel, markValue }, measureText) {
+function keyText({ caught, missed, valueLabel, countLabel, markValue }, measureText, localize) {
   const line = (text, style) => measureLines([text], { style, measureText });
   return {
     entries: [
-      { tone: "caught", text: line(`Caught by the net: ${caught}`, TYPE_SCALE.smallStrong) },
-      { tone: "missed", text: line(`Got through the gaps: ${missed}`, TYPE_SCALE.smallStrong) },
-      { tone: null, text: line(`Catch rate: ${countShareText(caught, caught + missed)}`, TYPE_SCALE.smallStrong) },
+      { tone: "caught", text: line(localize("Caught by the net: {0}", [caught]), TYPE_SCALE.smallStrong) },
+      { tone: "missed", text: line(localize("Got through the gaps: {0}", [missed]), TYPE_SCALE.smallStrong) },
+      { tone: null, text: line(localize("Catch rate: {0}", [countShareText(caught, caught + missed, localize.language)]), TYPE_SCALE.smallStrong) },
     ],
-    note: `Hole area to scale of ${valueLabel} · ${countLabel} per ball: ${markValue}`,
+    note: localize("Hole area to scale of {0} · {1} per ball: {2}", [valueLabel, countLabel, markValue]),
   };
 }
 
-export function layoutSafetyNet({ valueLabel, prefix, suffix, countLabel, markValue, caught, gaps }, measureText, options) {
+export function layoutSafetyNet({ valueLabel, prefix, suffix, countLabel, markValue, caught, gaps }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
-  const format = amountFormatter(gaps.map((gap) => gap.value), { prefix, suffix });
+  const format = amountFormatter(gaps.map((gap) => gap.value), { prefix, suffix }, localize.language);
   const minimumColumns = gaps.map((gap) => Math.max(
     wordFitWidth(gap.label, TYPE_SCALE.smallStrong, { maxWidth: COLUMN.width - 4, wordCap: Infinity, measureText }),
     wordFitWidth(format(gap.value), TYPE_SCALE.small, { maxWidth: COLUMN.width - 4, wordCap: Infinity, measureText }),
@@ -130,7 +131,7 @@ export function layoutSafetyNet({ valueLabel, prefix, suffix, countLabel, markVa
   const texts = gaps.map((gap, index) => gapText(gap, columns[index], format, measureText));
   const thickness = evenCeil(2 * PLINTH.pad + Math.max(...texts.map((text) => text.height)));
   const missed = sumAmounts(gaps.map((gap) => gap.count));
-  const key = keyText({ caught, missed, valueLabel, countLabel, markValue }, measureText);
+  const key = keyText({ caught, missed, valueLabel, countLabel, markValue }, measureText, localize);
 
   // Caught balls gather behind the holes: the free cells nearest the middle of the strip behind them, clear of every hole.
   const gather = [width / 2, Math.max(BALL.radius + BALL.margin, (holeRow - Math.max(...holes.map((hole) => hole.reach))) / 2)];

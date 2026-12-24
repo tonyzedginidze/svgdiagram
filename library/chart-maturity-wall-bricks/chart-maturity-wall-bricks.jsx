@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, decimalIntegerGrid, evenCeil, flowRows,
   isometricPaintOrder, measureLines, mixHex, paletteColor, roundCoordinate, roundedPolygonPath, scopedId, seriesColors, styleGeometry, sumAmounts, textOn,
   useTheme, visibleParts, wrapLines,
@@ -75,12 +76,12 @@ function measureKey(sample, series, unitText, formatAmount, totals, measureText,
   return { swatch, items, rowHeight, rows: flowRows(items, { maxWidth, gap: KEY.itemGap, rowGap: KEY.rowGap, rowHeight }) };
 }
 
-export function layoutMaturityWall({ prefix, suffix, unitValue, categories, series, referenceLine }, measureText, options) {
+export function layoutMaturityWall({ prefix, suffix, unitValue, categories, series, referenceLine }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const { counts, totals: brickTotals, level } = brickCounts(unitValue, series, referenceLine.value);
   const periodTotals = categories.map((_, period) => sumAmounts(series.map((entry) => entry.values[period])));
   const seriesTotals = series.map((entry) => sumAmounts(entry.values));
-  const formatAmount = amountFormatter([unitValue, referenceLine.value, ...periodTotals, ...seriesTotals], { prefix, suffix });
+  const formatAmount = amountFormatter([unitValue, referenceLine.value, ...periodTotals, ...seriesTotals], { prefix, suffix }, localize.language);
 
   const totalText = periodTotals.map((total) => measureLines([formatAmount(total)], { style: TYPE_SCALE.smallStrong, measureText }));
   const firstPitch = Math.max(BRICK.minPitch, ...totalText.map((text) => Math.ceil(text.width) + PLINTH.inset * 2));
@@ -190,7 +191,7 @@ export function layoutMaturityWall({ prefix, suffix, unitValue, categories, seri
   const [plinthLeft] = obliqueProjection([plinthAt[0], plinthAt[1] + plinthSize[1], 0]);
   const [plinthRight] = obliqueProjection([plinthAt[0] + plinthSize[0], plinthAt[1], 0]);
   const plinthBottom = Math.max(...plinth.shadow.map(([, y]) => y), faceTop + plinthHeight);
-  const key = measureKey(prototypes.brick, series, `One brick = ${formatAmount(unitValue)}`, formatAmount, seriesTotals, measureText, plinthRight - plinthLeft);
+  const key = measureKey(prototypes.brick, series, localize("One brick = {0}", [formatAmount(unitValue)]), formatAmount, seriesTotals, measureText, plinthRight - plinthLeft);
   const keyTop = roundCoordinate(plinthBottom + KEY.gap);
 
   const points = [

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { PolicyRuleOverlapRegionsBody, layoutPolicyRuleOverlapRegions } from "./matrix-policy-rule-overlap-regions.jsx";
@@ -138,8 +139,8 @@ export function validate(input) {
   return { ...presentationText(input), xAxis, yAxis, ruleRegions };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutPolicyRuleOverlapRegions(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPolicyRuleOverlapRegions(parameters, measureText, options, localize);
   return { body: React.createElement(PolicyRuleOverlapRegionsBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

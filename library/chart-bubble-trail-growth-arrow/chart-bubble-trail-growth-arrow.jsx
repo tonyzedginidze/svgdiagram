@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, Connector, LINE_WIDTHS, Surface, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, arcPath, badgeDimensions, boxesOverlap,
   evenCeil, measureBadgeLabel, measureLines, mixHex, rampColors, roundCoordinate, roundedPolygonPath, scopedId, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -202,14 +203,14 @@ function ringArcs(disc, discs, headAxis) {
   return open.filter((arc) => arc.end - arc.start > 2).map((arc) => ({ start: roundCoordinate(arc.start), end: roundCoordinate(arc.end) }));
 }
 
-export function layoutBubbleTrail({ categories, values, valueLabel, milestones, prefix, suffix }, measureText) {
+export function layoutBubbleTrail({ categories, values, valueLabel, milestones, prefix, suffix }, measureText, localize = englishLabels) {
   const radii = trailRadii(values);
   const discs = fitTrail(radii);
   requireClearTrail(discs);
   const last = discs[discs.length - 1];
   const axis = headAxis(discs);
   const head = headPoints(last, axis);
-  const format = amountFormatter(values, { prefix, suffix });
+  const format = amountFormatter(values, { prefix, suffix }, localize.language);
   const obstacles = [...discs.map((disc) => ({ center: disc.center, radius: disc.radius })), { box: boxOf(head) }];
   const clear = (box, ignore) => obstacles.every((obstacle) => obstacle === ignore || (obstacle.box
     ? !boxesOverlap(grow(box, CALLOUT.clearance), obstacle.box)
@@ -271,7 +272,7 @@ export function layoutBubbleTrail({ categories, values, valueLabel, milestones, 
   ]);
   const keyBlock = measureBlock([
     [wrapped(valueLabel, TYPE_SCALE.bodyStrong, "strong", KEY.width, KEY.width)],
-    [wrapped(NOTE, TYPE_SCALE.small, "muted", KEY.width, KEY.width)],
+    [wrapped(localize(NOTE), TYPE_SCALE.small, "muted", KEY.width, KEY.width)],
   ], KEY.lineGap);
   let keyTop = extent.bottom - keyBlock.height;
   const keyBox = () => ({ left: extent.right - keyBlock.width, top: keyTop, right: extent.right, bottom: keyTop + keyBlock.height });

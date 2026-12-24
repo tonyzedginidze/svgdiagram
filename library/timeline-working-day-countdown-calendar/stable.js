@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, calendarDay, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { WorkingDayCountdownCalendarBody, countWorkdays, layoutWorkingDayCountdownCalendar, workingWeekday } from "./timeline-working-day-countdown-calendar.jsx";
@@ -116,8 +117,8 @@ export function validate(input) {
   return { ...presentationText(input), receivedDate: input.receivedDate, workingDaysDue, calendars, closures };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutWorkingDayCountdownCalendar(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutWorkingDayCountdownCalendar(parameters, measureText, options, localize);
   return { body: React.createElement(WorkingDayCountdownCalendarBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

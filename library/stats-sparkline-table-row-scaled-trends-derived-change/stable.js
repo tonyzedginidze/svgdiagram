@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -81,8 +82,8 @@ export function validate(value) {
   else if (value.targetLabel !== undefined) throw new TypeError("targetLabel is given only when a metric has a target");
   return { ...presentationText(value), ...headings, categories, metrics };
 }
-export function render({ title, subtext, itemLabel, valueLabel, changeLabel, targetLabel, categories, metrics }, { measureText, options }) {
-  const layout = layoutSparklineTable({ itemLabel, valueLabel, changeLabel, targetLabel, categories, metrics }, measureText, options);
+export function render({ title, subtext, itemLabel, valueLabel, changeLabel, targetLabel, categories, metrics }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSparklineTable({ itemLabel, valueLabel, changeLabel, targetLabel, categories, metrics }, measureText, options, localize);
   return { body: React.createElement(SparklineTableBody, { metrics, layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

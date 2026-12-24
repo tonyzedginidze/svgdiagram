@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   StyleShape, StyleSolid, TYPE_SCALE, TextLines, boxFaces, cylinderFaces, evenCeil, extrusionFaces, flowRows, isometricPaintOrder, mixHex, paletteColor, prismFaceFills,
   roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, sumAmounts, useTheme, wrapLines, SOLID_FACE_RADIUS,
 } from "svgdiagram-ai/kit";
@@ -143,7 +144,7 @@ function windowRow(face, from, to, z, [low, high]) {
   });
 }
 
-function measureKey({ segments, capacity, unit, totalLabel, remainingLabel }, measureText, options) {
+function measureKey({ segments, capacity, unit, totalLabel, remainingLabel }, measureText, options, localize) {
   const style = styleText(options);
   const wrap = (text, textStyle, maxWidth = KEY.width) => wrapLines(text, { style: textStyle, maxWidth, wordCap: KEY.wordCap, measureText });
   const mini = projector(VIEW.scale * KEY.scale);
@@ -155,14 +156,14 @@ function measureKey({ segments, capacity, unit, totalLabel, remainingLabel }, me
     const height = Math.max(swatchSize[1], count.height + KEY.lineGap + label.height);
     return { ...entry, count, label, width: swatchSize[0] + KEY.swatchGap + Math.ceil(Math.max(count.width, label.width)), height };
   });
-  const total = [wrap(totalLabel, TYPE_SCALE.small), wrap(`${loaded} of ${capacity}`, style.title), wrap(unit, TYPE_SCALE.small)];
+  const total = [wrap(totalLabel, TYPE_SCALE.small), wrap(localize("{0} of {1}", [loaded, capacity]), style.title), wrap(unit, TYPE_SCALE.small)];
   return {
     entries, total, swatchSize, swatchOrigin: [-swatch.minX, -swatch.minY],
     totalWidth: Math.ceil(Math.max(...total.map((lines) => lines.width))), totalHeight: Math.ceil(total.reduce((sum, lines) => sum + lines.height, 0) + KEY.lineGap * 2),
   };
 }
 
-export function layoutContainerShip(parameters, measureText, options) {
+export function layoutContainerShip(parameters, measureText, options, localize = englishLabels) {
   const { segments, capacity } = parameters, { padding } = styleGeometry(options);
   const bays = Math.ceil(capacity / BAY_SLOTS), deck = HULL.freeboard;
   const beam = HULL.margin * 2 + BOX.rows * BOX.row - (BOX.row - BOX.size[1]), center = beam / 2;
@@ -225,7 +226,7 @@ export function layoutContainerShip(parameters, measureText, options) {
   });
 
   const scene = extentOf([...water, ...facesOf(hull), ...onDeck.flatMap((item) => facesOf(item.faces))]);
-  const key = measureKey(parameters, measureText, options);
+  const key = measureKey(parameters, measureText, options, localize);
   const sceneWidth = scene.maxX - scene.minX;
   const rowHeight = Math.max(...key.entries.map((entry) => entry.height));
   const rows = flowRows(key.entries, { maxWidth: Math.max(sceneWidth - key.totalWidth - KEY.totalGap, Math.max(...key.entries.map((entry) => entry.width))), gap: KEY.entryGap, rowGap: KEY.rowGap, rowHeight });

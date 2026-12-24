@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, evenCeil, mixHex, readableInk, scopedId,
   seriesColors, styleText, sumAmounts, useTheme, valueScale, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -10,21 +11,26 @@ const depth=38;
 const skew=0.55;
 const formatPoints=(points)=>points.map(([x,y])=>x+","+y).join(" ");
 
-export function layoutParetoAddressableTerraces({causes},measureText,options) {
+export function layoutParetoAddressableTerraces({causes},measureText,options, localize = englishLabels) {
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 103) => wrapLines(text, { measureText, style, maxWidth, wordCap: Math.max(maxWidth, 320) });
   const sorted = causes.toSorted((a, b) => b.count - a.count);
   const total=sumAmounts(sorted.map(({count})=>count));
   const addressable=sumAmounts(sorted.map(({addressableCount})=>addressableCount));
-  const fmt=amountFormatter([total,addressable]);
+  const fmt=amountFormatter([total,addressable], undefined, localize.language);
   const summary=wrapTitleBlock({
-    eyebrow:"Ranked causes",title:total===1?"1 case · "+fmt(addressable)+" addressable":fmt(addressable)+" of "+fmt(total)+" cases are addressable",
-    description:"Each cause advances both cumulative counts",
+    eyebrow:localize("Ranked causes"),title:total===1?localize("1 case · {0} addressable", [fmt(addressable)]):localize("{0} of {1} cases are addressable", [fmt(addressable), fmt(total)]),
+    description:localize("Each cause advances both cumulative counts"),
   },{measureText,style:styleText(options),maxWidth:613,wordCap:641});
   const scale=valueScale([0,total],{ticks:6});
   const ticks=scale.ticks.map((value)=>({value,label:fit(fmt(value))}));
   const labels=sorted.map(({label})=>fit(label,TYPE_SCALE.smallStrong));
-  const ledger=sorted.map(({count,addressableCount})=>fit(fmt(addressableCount)+" of "+fmt(count)));
-  const step=evenCeil(Math.max(105,...labels.map(({width},i)=>Math.max(width,ledger[i].width)+15)));
+  const ledger=sorted.map(({count,addressableCount})=>fit(localize("{0} of {1}", [fmt(addressableCount), fmt(count)])));
+  const totalTitle=fit(localize("All cases"),TYPE_SCALE.smallStrong,220);
+  const subsetTitle=fit(localize("Addressable"),TYPE_SCALE.smallStrong,220);
+  const countTitle=fit(localize("Cumulative cases"),TYPE_SCALE.smallStrong,251);
+  const subsetOffset=Math.max(101,subsetTitle.width);
+  const totalOffset=subsetOffset+Math.max(72,totalTitle.width+14);
+  const step=evenCeil(Math.max(105,(countTitle.width+totalOffset+14)/sorted.length,...labels.map(({width},i)=>Math.max(width,ledger[i].width)+15)));
   const left=pad+25+Math.max(...ticks.map(({label})=>label.width)),top=summary.height+84,base=top+plotHeight;
   const y=(count)=>base-plotHeight*scale.position(count);
   const project=([u,v,z])=>[left+u+v*skew,y(z)-v*0.43];
@@ -42,14 +48,13 @@ export function layoutParetoAddressableTerraces({causes},measureText,options) {
     };
   });
   const right=left+stages.length*step;
-  const note=fit("Causes are ranked by total count · figures below each cause show its own addressable count out of all its cases",TYPE_SCALE.small,654);
+  const note=fit(localize("Causes are ranked by total count · figures below each cause show its own addressable count out of all its cases"),TYPE_SCALE.small,654);
   const shift=Math.max(...stages.map(({label,details})=>label.height+details.height));
   const foot=base+41+shift;
   return {
     summary,stages,ticks:ticks.map((tick)=>({...tick,y:y(tick.value)})),base,left,right,note,foot,
     width:evenCeil(Math.max(right+depth*skew+pad,summary.width+pad*2,note.width+pad*2)),height:evenCeil(foot+note.height+28),
-    totalTitle:fit("All cases",TYPE_SCALE.smallStrong),subsetTitle:fit("Addressable",TYPE_SCALE.smallStrong),
-    countTitle:fit("Cumulative cases",TYPE_SCALE.smallStrong,251),top,
+    totalTitle,subsetTitle,countTitle,totalOffset,subsetOffset,top,
   };
 }
 
@@ -81,8 +86,8 @@ export function ParetoAddressableTerracesBody({layout}) {
     </pattern></defs>
     <TitleBlock x={pad} y={0} titleBlock={summary}/>
     <TextLines x={left} y={top-54} textLines={countTitle} textColor={colors.strong}/>
-    <TextLines x={right-173} y={top-54} textLines={totalTitle} textColor={totalText}/>
-    <TextLines x={right-101} y={top-54} textLines={subsetTitle} textColor={subsetText}/>
+    <TextLines x={right-layout.totalOffset} y={top-54} textLines={totalTitle} textColor={totalText}/>
+    <TextLines x={right-layout.subsetOffset} y={top-54} textLines={subsetTitle} textColor={subsetText}/>
     {ticks.map(({value,y,label})=><g key={value}>
       <Connector x1={left-7} x2={right} y1={y} y2={y} lineWidth={0.85} lineOpacity={0.54}/>
       <TextLines x={left-12} y={y-label.height/2} textLines={label} anchor="end" textColor={colors.muted}/>

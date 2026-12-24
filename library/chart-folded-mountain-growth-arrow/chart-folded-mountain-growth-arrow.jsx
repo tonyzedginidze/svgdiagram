@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   AmountLabel,
   LINE_WIDTHS,
   StableIcon,
@@ -51,17 +52,17 @@ const NOTE = Object.freeze({
   clearance: 16,
 });
 
-function formatValue(val, fmt, unit) {
+function formatValue(val, fmt, unit, localize) {
   const s = fmt(val);
   if (!unit) return s;
   return unit.startsWith("$") || unit.startsWith("€") || unit.startsWith("£")
     ? `${unit.slice(0, 1)}${s}${unit.slice(1)}`
     : unit === "%"
-      ? `${s}%`
+      ? `${s}${localize.percent}`
       : `${s} ${unit}`;
 }
 
-export function layoutFoldedMountainGrowthArrow(parameters, measureText, options = {}) {
+export function layoutFoldedMountainGrowthArrow(parameters, measureText, options = {}, localize = englishLabels) {
   const { bars, unit, target, targetLabel, note } = parameters;
   const count = bars.length;
   const hasTarget = target !== undefined;
@@ -80,11 +81,11 @@ export function layoutFoldedMountainGrowthArrow(parameters, measureText, options
   // 1. Shared zero-based value scale covering all bars and optional target.
   const allValues = [0, ...bars.map((b) => b.value), ...(hasTarget ? [target] : [])];
   const scale = valueScale(allValues, { ticks: 5 });
-  const fmt = amountFormatter(allValues);
+  const fmt = amountFormatter(allValues, undefined, localize.language);
 
   // Measure left Y-axis tick labels.
   const tickItems = scale.ticks.map((tick) => {
-    const text = formatValue(tick, fmt, unit);
+    const text = formatValue(tick, fmt, unit, localize);
     const block = wrapLines(text, { style: tickStyle, maxWidth: 120, wordCap: 120, measureText });
     return { value: tick, position: scale.position(tick), block };
   });
@@ -92,7 +93,7 @@ export function layoutFoldedMountainGrowthArrow(parameters, measureText, options
 
   // 2. Measure peak value pills and baseline category labels.
   const measuredBars = bars.map((bar, index) => {
-    const valueText = formatValue(bar.value, fmt, unit);
+    const valueText = formatValue(bar.value, fmt, unit, localize);
     const valuePill = measureAmountLabel(valueText, measureText);
     const minLabelW = Math.max(
       MOUNTAIN.minPitch - 12,
@@ -121,7 +122,7 @@ export function layoutFoldedMountainGrowthArrow(parameters, measureText, options
   // Measure optional target labels.
   let targetMeta = null;
   if (hasTarget) {
-    const tValText = formatValue(target, fmt, unit);
+    const tValText = formatValue(target, fmt, unit, localize);
     const tPill = measureAmountLabel(tValText, measureText);
     const tLabelBlock = wrapLines(targetLabel, {
       style: labelStyle,

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge,
   Connector,
   LINE_WIDTHS,
@@ -71,7 +72,7 @@ function polylinePath(points) {
   return `M${points.map(([x, y]) => `${roundCoordinate(x)} ${roundCoordinate(y)}`).join("L")}`;
 }
 
-export function layoutWaveTimeline({ milestones }, measureText) {
+export function layoutWaveTimeline({ milestones }, measureText, localize = englishLabels) {
   const count = milestones.length;
   const badgeDim = badgeDimensions(MILESTONE.badgeSize).badgeSize;
   const markerReach = markerExtent(MILESTONE.markerSize);
@@ -173,7 +174,7 @@ export function layoutWaveTimeline({ milestones }, measureText) {
     };
   });
 
-  const note = measureLines([NOTE_TEXT], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize(NOTE_TEXT)], { style: TYPE_SCALE.small, measureText });
   const maxX = Math.max(
     lastX + maxBlockWidth / 2 + MILESTONE.inkClearance,
     ...arrowPoints.map(([x]) => x + 2),

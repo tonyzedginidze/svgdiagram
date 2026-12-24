@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, BADGE_SIZES, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, measureMarkerLabel, mixHex, paletteColor, roundCoordinate, scopedId,
   seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -48,7 +49,7 @@ function hullProfile(count) {
   return { radius, noseHeight, capY, cabinBottom, bandsBottom, baseY, halfWidth };
 }
 
-export function layoutRocketBodyBands({ stages }, measureText, options) {
+export function layoutRocketBodyBands({ stages }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const count = stages.length, hull = hullProfile(count), { radius, halfWidth, baseY } = hull;
   const badgeSize = BADGE_SIZES[BADGE].badgeSize;
@@ -153,7 +154,7 @@ export function layoutRocketBodyBands({ stages }, measureText, options) {
     return { x: roundCoordinate(-badgeSize / 2), y: roundCoordinate(centerY - badgeSize / 2) };
   });
 
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: 2 * smokeReach, measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: 2 * smokeReach, measureText });
   const noteY = smokeBottom + NOTE.gap;
   const columnWidth = (side) => Math.max(...labels.filter((label) => label.side === side).map((label) => label.block.width));
   const reach = (side) => Math.max(radius + CALLOUT.gap + columnWidth(side), smokeReach, ...fins.map((part) => part.reach), note.width / 2);

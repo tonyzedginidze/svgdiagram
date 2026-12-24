@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields,
   requireList, requiredExactText, requiredText,
 } from "svgdiagram-ai/kit";
@@ -61,8 +62,8 @@ export function validate(value) {
   return { ...presentationText(value), sides, members };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutTugOfWar(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTugOfWar(parameters, measureText, options, localize);
   return {
     body: React.createElement(TugOfWarBody, { layout, options }),
     width: layout.width,

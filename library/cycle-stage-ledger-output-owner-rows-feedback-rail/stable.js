@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram-ai/kit";
 import { StageLedgerLoopBody, layoutStageLedgerLoop } from "./cycle-stage-ledger-output-owner-rows-feedback-rail.jsx";
 
 export const id = "cycle-stage-ledger-output-owner-rows-feedback-rail";
@@ -56,8 +56,8 @@ export function validate(value) {
   });
   return { ...presentationText(value), center: requiredText(value.center, "center", { max: 50 }), centerLabel: requiredText(value.centerLabel, "centerLabel", { max: 28 }), stages, outputs, edges };
 }
-export function render({ title, subtext, center, centerLabel, stages, outputs, edges }, { measureText, options }) {
-  const layout = layoutStageLedgerLoop(center, centerLabel, stages, outputs, edges, measureText, options);
+export function render({ title, subtext, center, centerLabel, stages, outputs, edges }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutStageLedgerLoop(center, centerLabel, stages, outputs, edges, measureText, options, localize);
   return { body: React.createElement(StageLedgerLoopBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

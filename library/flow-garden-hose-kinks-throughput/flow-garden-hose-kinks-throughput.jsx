@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   StyleSolid, Surface, TYPE_SCALE, TextLines, TitleBlock, evenCeil, mixHex, offsetBand, paletteColor, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
   wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -38,12 +39,12 @@ export function remainingShares(kinks) {
 }
 
 // A remaining share as a percentage, exact when one decimal holds it, otherwise rounded to one decimal and said so.
-function percentText({ numerator, decimals }) {
-  if (!decimals) return `${numerator}%`;
+function percentText({ numerator, decimals }, localize) {
+  if (!decimals) return localize.decimal(`${numerator}%`);
   const digits = String(numerator).padStart(decimals + 1, "0");
   const whole = digits.slice(0, -decimals), fraction = digits.slice(-decimals).replace(/0+$/, "");
-  if (fraction.length <= 1) return `${whole}${fraction ? `.${fraction}` : ""}%`;
-  return `about ${(Math.round(numerator / 10 ** (decimals - 1)) / 10).toFixed(1)}%`;
+  if (fraction.length <= 1) return localize.decimal(`${whole}${fraction ? `.${fraction}` : ""}%`);
+  return localize("about {0}%", [localize.decimal((Math.round(numerator / 10 ** (decimals - 1)) / 10).toFixed(1))]);
 }
 
 const add = ([x, y], [dx, dy], scale = 1) => [x + dx * scale, y + dy * scale];
@@ -135,13 +136,13 @@ function sprayDrops(apex, radius, angle) {
 
 const rounded = (points) => points.map(([x, y]) => [roundCoordinate(x), roundCoordinate(y)]);
 
-export function layoutGardenHoseKinks({ sourceLabel, remainingLabel, kinks }, measureText, options) {
+export function layoutGardenHoseKinks({ sourceLabel, remainingLabel, kinks }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const shares = remainingShares(kinks), finalShare = shares.at(-1);
   const block = (title, description) => wrapTitleBlock({ title, description }, { maxWidth: LABEL.maxWidth, wordCap: Infinity, measureText, style: { title: style.title } });
-  const kinkLabels = kinks.map((kink, index) => block(kink.label, `Loses ${kink.lossPercent}% · ${percentText(shares[index])} flows on`));
-  const source = block(sourceLabel, "100% of the flow");
-  const remaining = block(remainingLabel, `${percentText(finalShare)} of the full flow, dashed`);
+  const kinkLabels = kinks.map((kink, index) => block(kink.label, localize("Loses {0}% · {1} flows on", [kink.lossPercent, percentText(shares[index], localize)])));
+  const source = block(sourceLabel, localize("100% of the flow"));
+  const remaining = block(remainingLabel, localize("{0} of the full flow, dashed", [percentText(finalShare, localize)]));
 
   // Kinks alternate trough and crest on a ground line at y 0; troughs carry their labels below, crests above.
   const pitch = Math.max(WAVE.pitch, (Math.max(...kinkLabels.map((label) => label.width)) + LABEL.between) / 2);
@@ -213,7 +214,7 @@ export function layoutGardenHoseKinks({ sourceLabel, remainingLabel, kinks }, me
   const remainingBox = { label: remaining, x: remainingLeft, top: apex[1] + HOSE.half + LABEL.gap, right: remainingLeft + remaining.width };
   remainingBox.bottom = remainingBox.top + remaining.height;
 
-  const note = wrapLines("Hose openings and water share one width scale; spray area is to scale. Kink spacing shows order only.", { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, measureText });
+  const note = wrapLines(localize("Hose openings and water share one width scale; spray area is to scale. Kink spacing shows order only."), { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, measureText });
   const allPoints = [...Object.values(wall).flat(), [tap.handle.x, tap.handle.y], [tap.body[1][0], tap.body[1][1]], ...hose.outer.points, ...spray.full, ...nozzle.collar, ...nozzle.body];
   const minX = Math.min(...allPoints.map(([x]) => x), ...labelBoxes.map((box) => box.left));
   const maxX = Math.max(...allPoints.map(([x]) => x), ...labelBoxes.map((box) => box.right), remainingBox.right);

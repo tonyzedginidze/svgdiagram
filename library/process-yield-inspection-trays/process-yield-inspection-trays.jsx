@@ -1,12 +1,13 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, boxFaces, evenCeil,
   isometricPaintOrder, isometricProjection, measureLegendItem, mixHex, scopedId, seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const TRAY = Object.freeze({ unitX: 16, unitY: 9, unitZ: 16, padding: 0.38, cell: 0.76, height: 0.52, footing: 0.54, gap: 30 });
 
-export function layoutInspectionTrays({ startCount, stages }, measureText, options) {
+export function layoutInspectionTrays({ startCount, stages }, measureText, options, localize = englishLabels) {
   const columns = Math.ceil(Math.sqrt(startCount));
   const rows = Math.ceil(startCount / columns);
   const uSize = columns + TRAY.padding * 2;
@@ -20,17 +21,17 @@ export function layoutInspectionTrays({ startCount, stages }, measureText, optio
     const gate = {
       arriving, kept,
       title: stageLabel(label, TYPE_SCALE.title),
-      counts: stageLabel(`${kept} pass · ${rejectedCount} removed`, TYPE_SCALE.smallStrong),
+      counts: stageLabel(localize("{0} pass · {1} removed", [kept, rejectedCount]), TYPE_SCALE.smallStrong),
     };
     arriving = kept;
     return gate;
   });
   const summary = wrapTitleBlock({
-    eyebrow: "Final yield",
-    title: `${arriving} of ${startCount} pass`,
-    description: "One block represents one unit",
+    eyebrow: localize("Final yield"),
+    title: localize("{0} of {1} pass", [arriving, startCount]),
+    description: localize("One block represents one unit"),
   }, { measureText, style: styleText(options), maxWidth: 185, wordCap: 240 });
-  const legend = ["Passes this gate", "Removed here", "Removed earlier"].map((label) =>
+  const legend = [localize("Passes this gate"), localize("Removed here"), localize("Removed earlier")].map((label) =>
     measureLegendItem({ label }, { measureText, size: "md", maxWidth: 154 }));
   const legendWidth = legend.reduce((sum, item) => sum + item.width, 0) + 18 * (legend.length - 1);
   const stageWidth = evenCeil(Math.max(trayWidth, ...gates.flatMap(({ title, counts }) => [title.width, counts.width])));

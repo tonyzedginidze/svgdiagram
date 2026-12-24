@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredNumber,
 } from "svgdiagram-ai/kit";
 import { SushiBeltBody, layoutSushiBelt } from "./chart-sushi-belt-wip-plates.jsx";
@@ -43,8 +44,8 @@ export function validate(value) {
   return { ...presentationText(value), capacity, threshold, ages, completed };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutSushiBelt(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSushiBelt(parameters, measureText, options, localize);
   return { body: React.createElement(SushiBeltBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

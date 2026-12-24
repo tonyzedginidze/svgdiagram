@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface, TextLines, TYPE_SCALE, amountFormatter, evenCeil, mixHex, rampColors, roundCoordinate, scopedId, textOn, useTheme, valuePosition, wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -20,9 +21,9 @@ export function blockHeights(values) {
   return values.map((value) => valuePosition(value, 0, highest) * BLOCK.plot);
 }
 
-export function layoutPodium({ entries, prefix, suffix }, measureText) {
+export function layoutPodium({ entries, prefix, suffix }, measureText, localize = englishLabels) {
   const values = entries.map((entry) => entry.value);
-  const format = amountFormatter(values, { prefix, suffix });
+  const format = amountFormatter(values, { prefix, suffix }, localize.language);
   const heights = blockHeights(values);
   const names = entries.map((entry) => wrapLines(entry.name, { style: TYPE_SCALE.title, maxWidth: 150, wordCap: 190, measureText }));
   const amounts = entries.map((entry) => wrapLines(format(entry.value), { style: TYPE_SCALE.small, maxWidth: 150, wordCap: 190, measureText }));
@@ -45,7 +46,7 @@ export function layoutPodium({ entries, prefix, suffix }, measureText) {
     };
   });
   const right = left + entries.length * blockWidth;
-  const note = wrapLines("Block heights share one scale from the floor.", { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, measureText });
+  const note = wrapLines(localize("Block heights share one scale from the floor."), { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, measureText });
   const noteY = floorY + FLOOR.thickness + NOTE.top;
 
   return {

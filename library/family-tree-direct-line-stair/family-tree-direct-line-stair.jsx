@@ -1,14 +1,15 @@
 import React from "react";
 import {
+  englishLabels,
   TitleBlock, descendantTree, flattenTree, foundingUnion, lifespanText, mixHex, prismFaceFills, readableInk, styleText, textOn, useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const EDGE_STROKE_WIDTH = 3;
 
-export function measure(family, measureText, options, limits) {
+export function measure(family, measureText, options, limits, localize = englishLabels) {
   const entries = flattenTree(descendantTree(family, foundingUnion(family)));
   const blocks = entries.map(({ people: [person], depth }) => wrapTitleBlock({
-    eyebrow: `Generation ${depth + 1}`, title: person.name, description: lifespanText(person, limits),
+    eyebrow: localize("Generation {0}", [depth + 1]), title: person.name, description: lifespanText(person, limits, localize),
   }, { measureText, style: styleText(options), maxWidth: 200, wordCap: 600 }));
   const face = Math.max(...blocks.map(block => block.height)) + 20;
   const span = Math.max(172, ...blocks.map(block => block.width + 58));

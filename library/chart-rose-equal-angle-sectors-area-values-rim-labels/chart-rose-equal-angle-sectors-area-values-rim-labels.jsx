@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   LINE_WIDTHS,
   PlotAnnotation,
@@ -50,12 +51,12 @@ function placeLabels(blocks, angles, radius, gap) {
   });
 }
 
-export function layoutRose({ segments, valueLabel, prefix, suffix }, measureText, options) {
+export function layoutRose({ segments, valueLabel, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options), style = styleText(options);
   const values = segments.map((segment) => segment.value);
   const scale = valueScale([0, ...values], { ticks: ROSE.ticks });
-  const formatValue = amountFormatter(values, { prefix, suffix });
-  const formatTick = amountFormatter(scale.ticks, { prefix, suffix });
+  const formatValue = amountFormatter(values, { prefix, suffix }, localize.language);
+  const formatTick = amountFormatter(scale.ticks, { prefix, suffix }, localize.language);
   const step = 360 / segments.length;
   const angles = segments.map((_, index) => (index + 0.5) * step);
   const blocks = segments.map((segment) => wrapTitleBlock({ title: segment.label, description: formatValue(segment.value) }, {
@@ -83,7 +84,7 @@ export function layoutRose({ segments, valueLabel, prefix, suffix }, measureText
     boxes = placeLabels(blocks, angles, outer, gap);
   }
 
-  const caption = wrapTitleBlock({ title: valueLabel, description: AREA_NOTE }, { maxWidth: ROSE.captionWidth * textScale, wordCap: ROSE.captionWidth * textScale, measureText, style });
+  const caption = wrapTitleBlock({ title: valueLabel, description: localize(AREA_NOTE) }, { maxWidth: ROSE.captionWidth * textScale, wordCap: ROSE.captionWidth * textScale, measureText, style });
   const plot = radialBounds(boxes, [{ x: 0, y: 0, radius: outer }]);
   const plotWidth = plot.right - plot.left;
   const width = evenCeil(Math.max(plotWidth, caption.width) + padding * 2);

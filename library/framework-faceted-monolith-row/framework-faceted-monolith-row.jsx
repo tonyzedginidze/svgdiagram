@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   AmountLabel,
   Connector,
   FONT_WEIGHTS,
@@ -64,7 +65,7 @@ function polyPath(points) {
   return `M${points.map(([x, y]) => `${roundCoordinate(x)} ${roundCoordinate(y)}`).join("L")}Z`;
 }
 
-export function layoutFacetedMonolithRow(parameters, measureText, options = {}) {
+export function layoutFacetedMonolithRow(parameters, measureText, options = {}, localize = englishLabels) {
   const { pillars, unit } = parameters;
   const count = pillars.length;
   const mid = Math.floor(count / 2);
@@ -81,7 +82,7 @@ export function layoutFacetedMonolithRow(parameters, measureText, options = {}) 
 
   const hasValues = pillars[0].value !== undefined;
   const maxVal = hasValues ? Math.max(...pillars.map((p) => p.value)) : 1;
-  const fmt = hasValues ? amountFormatter(pillars.map((p) => p.value)) : null;
+  const fmt = hasValues ? amountFormatter(pillars.map((p) => p.value), undefined, localize.language) : null;
 
   const schematicHalfHeights = count === 5 ? [62, 96, 126, 96, 62] : [78, 122, 78];
 
@@ -147,7 +148,7 @@ export function layoutFacetedMonolithRow(parameters, measureText, options = {}) 
   const cy = evenCeil(MONOLITH.padY + maxHalfH);
   const monolithBottom = roundCoordinate(cy + maxHalfH);
   const bottomCardY = evenCeil(monolithBottom + CARD.bottomStemGap);
-  const noteBlock = hasValues ? null : measureLines([SCHEMATIC_NOTE], { style: TYPE_SCALE.small, measureText });
+  const noteBlock = hasValues ? null : measureLines([localize(SCHEMATIC_NOTE)], { style: TYPE_SCALE.small, measureText });
   const noteTop = noteBlock ? evenCeil(bottomCardY + bottomCardH + MONOLITH.noteGap) : null;
   const height = evenCeil((noteBlock ? noteTop + noteBlock.height : bottomCardY + bottomCardH) + 8);
 

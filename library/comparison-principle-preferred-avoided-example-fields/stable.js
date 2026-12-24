@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram-ai/kit";
 import { PairedExampleBody, layoutPairedExamples } from "./comparison-principle-preferred-avoided-example-fields.jsx";
 
 export const id = "comparison-principle-preferred-avoided-example-fields";
@@ -60,8 +60,8 @@ export function validate(value) {
   requireDistinctText(rows.map(row => row.label), "principles");
   return { ...presentationText(value), subject, doLabel, dontLabel, rows };
 }
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutPairedExamples(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPairedExamples(parameters, measureText, options, localize);
   return { body: React.createElement(PairedExampleBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, responseSchema, systemInstruction, options, validate, render };

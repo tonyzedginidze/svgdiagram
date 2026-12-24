@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Pill, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, evenCeil, flatFaceTransform, isometricProjection, measureLines,
   measurePill, mixHex, prismFaceFills, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -44,9 +45,9 @@ function bundleShape(project, thickness) {
 
 const bundleCorners = ({ origin: [u, v, z], thickness }) => [0, BUNDLE.length].flatMap((du) => [0, BUNDLE.depth].flatMap((dv) => [0, thickness].map((dz) => [u + du, v + dv, z + dz])));
 
-export function layoutBanknoteStacks({ bars, prefix, suffix }, measureText, options) {
+export function layoutBanknoteStacks({ bars, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter(bars.map((bar) => bar.value), { prefix, suffix });
+  const format = amountFormatter(bars.map((bar) => bar.value), { prefix, suffix }, localize.language);
   const draft = isometricProjection({ x: 0, y: 0, ...VIEW });
   const columnText = bars.map((bar) => ({
     pill: measurePill(format(bar.value), { measureText }),

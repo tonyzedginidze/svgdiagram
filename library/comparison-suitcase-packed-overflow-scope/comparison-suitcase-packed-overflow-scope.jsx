@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Callout, Connector, SolidShadow, StyleShape, StyleSolid, TITLE_BLOCK_STYLE, TYPE_SCALE, TextFitError, TextLines, amountFormatter, boxFaces, contactShadow, evenCeil, extrusionFaces,
   itemColors, measureCallout, mixHex, paletteColor, roundCoordinate, spreadLabels, styleGeometry, styleText, sumAmounts, uprightFaceTransform, useTheme, wordFitWidth, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -63,12 +64,12 @@ function liningArea({ length, depth }) {
   };
 }
 
-export function layoutSuitcase({ commitments, packed, capacity, unit, capacityLabel, remainingLabel, missedLabel, excessLabel }, measureText, options) {
+export function layoutSuitcase({ commitments, packed, capacity, unit, capacityLabel, remainingLabel, missedLabel, excessLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const values = commitments.map((item) => item.value);
   const packedTotal = sumAmounts(values.slice(0, packed)), leftTotal = sumAmounts(values.slice(packed));
   const room = sumAmounts([capacity, -packedTotal]), excess = sumAmounts([...values, -capacity]);
-  const format = amountFormatter([...values, capacity, room, leftTotal, excess], { suffix: unit });
+  const format = amountFormatter([...values, capacity, room, leftTotal, excess], { suffix: unit }, localize.language);
   const caseSize = { length: CASE.length, depth: CASE.depth };
   let area = liningArea(caseSize);
   const columnWidth = Math.min(LABEL.width, Math.floor((area.right - area.left - LABEL.gap * (packed - 1)) / packed));

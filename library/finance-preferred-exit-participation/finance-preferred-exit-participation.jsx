@@ -1,30 +1,31 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, readableInk,
   styleText, sumAmountProducts, sumAmounts, useTheme, valuePosition, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
-export function layoutPreferredExitParticipation({ unit, preference, ownershipPercent, maximum, value }, measureText, options) {
+export function layoutPreferredExitParticipation({ unit, preference, ownershipPercent, maximum, value }, measureText, options, localize = englishLabels) {
   const title = (label, description, eyebrow) => wrapTitleBlock({ title: label, description, eyebrow }, {
     measureText, style: styleText(options), maxWidth: 176, wordCap: 277,
   });
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([text], { measureText, style });
   const cross = preference * 100 / ownershipPercent;
   const take = (proceeds) => Math.max(Math.min(proceeds, preference), sumAmountProducts([[ownershipPercent, proceeds, 0.01]]));
-  const format = amountFormatter([preference, ownershipPercent, maximum, value]);
-  const withDollar = unit.startsWith("$") && amountFormatter([preference, maximum, value], { prefix: "$", suffix: unit.slice(1) });
+  const format = amountFormatter([preference, ownershipPercent, maximum, value], undefined, localize.language);
+  const withDollar = unit.startsWith("$") && amountFormatter([preference, maximum, value], { prefix: "$", suffix: unit.slice(1) }, localize.language);
   const money = (value) => withDollar ? withDollar(value) : format(value) + " " + unit;
   const preferred = take(value), common = sumAmounts([value, -preferred]);
   const split = [
-    title(money(preferred), format(ownershipPercent) + "% ownership if converted", "Preferred"),
-    title(money(common), "Remaining proceeds", "Common"),
+    title(money(preferred), localize("{0}% ownership if converted", [format(ownershipPercent)]), localize("Preferred")),
+    title(money(common), localize("Remaining proceeds"), localize("Common")),
   ];
   const shownCross = Number(cross.toPrecision(7));
   const approximate = sumAmountProducts([[ownershipPercent, shownCross], [-preference, 100]]) !== 0;
-  const threshold = line((approximate ? "Conversion at about " : "Conversion at ") + money(shownCross));
+  const threshold = line(localize(approximate ? "Conversion at about {0}" : "Conversion at {0}", [money(shownCross)]));
   const ticks = [0, maximum / 2, maximum].map((amount) => line(format(amount), TYPE_SCALE.small));
-  const exit = line("Exit at " + money(value));
-  const caption = line("Payout · " + unit), axis = line("Net exit proceeds · " + unit);
+  const exit = line(localize("Exit at {0}", [money(value)]));
+  const caption = line(localize("Payout · {0}", [unit])), axis = line(localize("Net exit proceeds · {0}", [unit]));
   const left = Math.max(37, ...ticks.map(({ width }) => width + 13));
   const right = left + Math.max(303, axis.width + 12);
   const panel = right + Math.max(28, ticks.at(-1).width / 2 + 12);

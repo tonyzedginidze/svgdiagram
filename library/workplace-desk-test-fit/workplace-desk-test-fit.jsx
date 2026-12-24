@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, Connector, TextLines, TYPE_SCALE, amountFormatter, badgeDimensions, boxesOverlap, evenCeil,
   measureBadgeLabel, measureLines, roundCoordinate, scopedId, seriesColors, styleText, useTheme,
 } from "svgdiagram-ai/kit";
@@ -36,11 +37,11 @@ function findBankLabel(bank, room, occupied) {
   return null;
 }
 
-export function layoutWorkplaceDeskFit({ width, height, groups }, measureText, options) {
+export function layoutWorkplaceDeskFit({ width, height, groups }, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([text], { measureText, style });
-  const format = amountFormatter([width, height, ...groups.flatMap(({ x, y }) => [x, y])]);
+  const format = amountFormatter([width, height, ...groups.flatMap(({ x, y }) => [x, y])], undefined, localize.language);
   const wide = line(`${format(width)} m`, TYPE_SCALE.small);
-  const deep = line(`${format(height)} m deep`, TYPE_SCALE.small);
+  const deep = line(localize("{0} m deep", [format(height)]), TYPE_SCALE.small);
   const scale = Math.min(310 / width, 220 / height);
   const roomWidth = width * scale, roomHeight = height * scale;
   const planX = evenCeil(Math.max(PAD, PAD + (wide.width + 8 - roomWidth) / 2));
@@ -56,18 +57,18 @@ export function layoutWorkplaceDeskFit({ width, height, groups }, measureText, o
       vertical, bays, assignedSeats,
       badge: measureBadgeLabel(String.fromCharCode(65 + index), { size: "xs", measureText }),
       name: line(label),
-      count: line(`${assignedSeats} / ${bays * 2} assigned`, TYPE_SCALE.small),
-      coordinate: line(`${format(x)} m right · ${format(y)} m down · ${orientation}`, TYPE_SCALE.small),
+      count: line(localize("{0} / {1} assigned", [assignedSeats, bays * 2]), TYPE_SCALE.small),
+      coordinate: line(localize("{0} m right · {1} m down · {2}", [format(x), format(y), localize(orientation)]), TYPE_SCALE.small),
     };
   });
   const occupied = [...banks];
   const rows = banks.map((bank) => ({ ...bank, pinned: findBankLabel(bank, room, occupied) }));
   const used = groups.reduce((sum, { assignedSeats }) => sum + assignedSeats, 0);
   const capacity = groups.reduce((sum, { bays }) => sum + 2 * bays, 0);
-  const spare = line(`${capacity - used} spare ${capacity - used === 1 ? "desk" : "desks"}`, styleText(options).title);
-  const assigned = line(`${used} assigned / ${capacity} desks`, TYPE_SCALE.small);
-  const foot = line("Filled chairs show assigned capacity", TYPE_SCALE.small);
-  const empty = rows.length ? null : line("No desk banks", TYPE_SCALE.small);
+  const spare = line(localize(capacity - used === 1 ? "{0} spare desk" : "{0} spare desks", [capacity - used]), styleText(options).title);
+  const assigned = line(localize("{0} assigned / {1} desks", [used, capacity]), TYPE_SCALE.small);
+  const foot = line(localize("Filled chairs show assigned capacity"), TYPE_SCALE.small);
+  const empty = rows.length ? null : line(localize("No desk banks"), TYPE_SCALE.small);
   const ledgerX = Math.ceil(Math.max(planRight + 25, planX + deep.width + 24, planX + foot.width + 24));
   const nameX = ledgerX + BADGE_SIZE + 8;
   const countX = nameX + Math.max(0, ...rows.map(({ name }) => name.width)) + 13;

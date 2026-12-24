@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -75,8 +76,8 @@ export function validate(value) {
   return { ...presentationText(value), stages, suffix: requiredText(value.suffix, "suffix", { max: LIMITS.suffix }) };
 }
 
-export function render({ title, subtext, ...stream }, { measureText, options }) {
-  const layout = layoutValueStreamLadder(stream, measureText, options);
+export function render({ title, subtext, ...stream }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutValueStreamLadder(stream, measureText, options, localize);
   return { body: React.createElement(ValueStreamLadderBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

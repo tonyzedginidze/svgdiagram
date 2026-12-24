@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, readableInk, seriesColors, styleText,
   useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -7,26 +8,26 @@ import {
 const VIEW = Object.freeze({ left: 39, size: 267, gap: 83, distribution: 327, lane: 78, pad: 18, dotRadius: 3, dotGap: 2 });
 const points = (list) => list.map((point) => point.join(",")).join(" ");
 
-export function layoutClassificationThresholdTradeoff({ threshold, positiveLabel, negativeLabel, observations }, measureText, options) {
+export function layoutClassificationThresholdTradeoff({ threshold, positiveLabel, negativeLabel, observations }, measureText, options, localize = englishLabels) {
   const read = (key, list) => list.reduce((sum, item) => sum + item[key], 0);
   const selectedRows = observations.filter(({ value }) => value >= threshold);
   const totalPositive = read("positiveCount", observations), totalNegative = read("negativeCount", observations);
   const tp = read("positiveCount", selectedRows), fp = read("negativeCount", selectedRows);
   const result = [tp, totalPositive - tp, fp, totalNegative - fp];
-  const format = amountFormatter(result);
+  const format = amountFormatter(result, undefined, localize.language);
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 224) => wrapLines(text, { measureText, style, maxWidth, wordCap: Math.max(maxWidth, 345) });
   const summary = wrapTitleBlock({
-    eyebrow: "Outcome at the selected cutoff", title: format(tp) + " flagged positives · " + format(fp) + " flagged negatives",
-    description: "Score at least " + threshold + " · " + format(totalPositive + totalNegative) + " observed cases",
+    eyebrow: localize("Outcome at the selected cutoff"), title: localize("{0} flagged positives · {1} flagged negatives", [format(tp), format(fp)]),
+    description: localize("Score at least {0} · {1} observed cases", [threshold, format(totalPositive + totalNegative)]),
   }, { measureText, style: styleText(options), maxWidth: 425, wordCap: 460 });
   const label = (text) => fit(text, TYPE_SCALE.smallStrong);
-  const titles = ["Observed threshold tradeoff", "Scores by known outcome", "False flag rate", "True flag rate", "Score",
-    "Positive · " + positiveLabel, "Negative · " + negativeLabel].map(label);
+  const titles = [localize("Observed threshold tradeoff"), localize("Scores by known outcome"), localize("False flag rate"), localize("True flag rate"), localize("Score"),
+    localize("Positive · {0}", [positiveLabel]), localize("Negative · {0}", [negativeLabel])].map(label);
   const headingY = summary.height + 25;
   const rateTitleY = headingY + Math.max(titles[0].height, titles[1].height) + 5;
   const top = rateTitleY + titles[3].height + 7;
   const base = top + VIEW.size;
-  const limits = [fit("0%"), fit("50%"), fit("100%")];
+  const limits = [fit(localize.decimal("0%")), fit(localize.decimal("50%")), fit(localize.decimal("100%"))];
   const left = Math.max(VIEW.left, ...limits.map(({ width }) => width + VIEW.pad));
   const right = left + VIEW.size + VIEW.gap;
   const rocPoint = (neg, pos) => [left + VIEW.size * neg / totalNegative, base - VIEW.size * pos / totalPositive];
@@ -45,11 +46,11 @@ export function layoutClassificationThresholdTradeoff({ threshold, positiveLabel
   const height = (count) => count / maxCount * VIEW.lane;
   const distribution = observations.map(({ value, positiveCount, negativeCount }) => ({ x: dx(value), pos: height(positiveCount), neg: height(negativeCount) }));
   const axis = [0,25,50,75,100].map((value) => ({ x: dx(value), label: fit(String(value)) }));
-  const countCap = fit(format(maxCount) + (maxCount === 1 ? " case" : " cases"));
-  const cut = fit("Cutoff " + threshold, TYPE_SCALE.smallStrong);
-  const detail = [["Positive flagged", tp], ["Positive unflagged", result[1]], ["Negative flagged", fp], ["Negative unflagged", result[3]]]
+  const countCap = fit(localize(maxCount === 1 ? "{0} case" : "{0} cases", [format(maxCount)]));
+  const cut = fit(localize("Cutoff {0}", [threshold]), TYPE_SCALE.smallStrong);
+  const detail = [[localize("Positive flagged"), tp], [localize("Positive unflagged"), result[1]], [localize("Negative flagged"), fp], [localize("Negative unflagged"), result[3]]]
     .map(([name, amount]) => ({ title: label(name), value: fit(format(amount), TYPE_SCALE.bodyStrong) }));
-  const foot = fit("Curve dots are attainable cutoffs after including all cases at each score · diagonal shows equal true and false flag rates", TYPE_SCALE.small, 644);
+  const foot = fit(localize("Curve dots are attainable cutoffs after including all cases at each score · diagonal shows equal true and false flag rates"), TYPE_SCALE.small, 644);
   const cutoffTextY = top + 7;
   const positiveTextY = cutoffTextY + cut.height + 12;
   const mid = positiveTextY + Math.max(titles[5].height, countCap.height) + 6 + VIEW.lane;

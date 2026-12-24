@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   DESIGN_STYLE_OPTIONS,
   LegendItem,
@@ -57,9 +58,9 @@ function annotation(text, x, y) {
   return { text, x, y, width: text.width, height: text.height };
 }
 
-export function layoutHundredPercentBars({ categories, series }, measureText, options) {
+export function layoutHundredPercentBars({ categories, series }, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
-  const format = amountFormatter(series.flatMap(entry => entry.values), { suffix: "%" });
+  const format = amountFormatter(series.flatMap(entry => entry.values), { suffix: "%" }, localize.language);
   const wrap = (value, style, maxWidth) => wrapLines(value, { style, maxWidth, wordCap: Infinity, measureText });
   const names = categories.map(name => wrap(name, textStyle.title, LABEL.width));
   const values = categories.map((_, category) => series.map(entry => wrap(format(entry.values[category]), TYPE_SCALE.smallStrong, 180)));
@@ -67,7 +68,7 @@ export function layoutHundredPercentBars({ categories, series }, measureText, op
     { label: `${String.fromCharCode(65 + index)} · ${entry.name}` },
     { size: "sm", shape: "bar", maxWidth: 170, wordCap: Infinity, measureText, style: { title: TYPE_SCALE.body, description: TYPE_SCALE.small, gap: 0 } },
   ));
-  const ticks = TICKS.map(value => wrap(`${value}%`, TYPE_SCALE.small, 80));
+  const ticks = TICKS.map(value => wrap(localize.decimal(`${value}%`), TYPE_SCALE.small, 80));
   const bars = categories.map((_, category) => {
     const amounts = series.map(entry => entry.values[category]);
     const segments = amounts.map((amount, index) => {

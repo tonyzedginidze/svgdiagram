@@ -1,10 +1,10 @@
 import React from 'react';
-import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, amountFormatter, sectorPath, pointOnCircle, valuePosition, Connector, useTheme } from 'svgdiagram-ai/kit';
+import { englishLabels, wrapTitleBlock, TitleBlock, styleText, styleGeometry, amountFormatter, sectorPath, pointOnCircle, valuePosition, Connector, useTheme } from 'svgdiagram-ai/kit';
 
-export function layoutGauge(parameters, measureText, options) {
+export function layoutGauge(parameters, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options), style = styleText(options);
   const values = [parameters.start, parameters.end, parameters.value, ...(parameters.target === undefined ? [] : [parameters.target])];
-  const format = amountFormatter(values, parameters);
+  const format = amountFormatter(values, parameters, localize.language);
   const block = title => wrapTitleBlock({ title }, { maxWidth: 220 * textScale, wordCap: 600, measureText, style });
   const value = wrapTitleBlock({ title: format(parameters.value), description: parameters.label }, { maxWidth: 240 * textScale, wordCap: 600, measureText, style });
   const start = block(format(parameters.start)), end = block(format(parameters.end));
@@ -33,7 +33,7 @@ function GaugeBody({ layout: l }) {
     {l.target && <TitleBlock titleBlock={l.target} x={l.cx} y={l.targetY} anchor="middle" />}
   </g>;
 }
-export function renderBody(parameters, { measureText, options }) {
-  const layout = layoutGauge(parameters, measureText, options);
+export function renderBody(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutGauge(parameters, measureText, options, localize);
   return { body: <GaugeBody layout={layout} />, width: layout.width, height: layout.height };
 }

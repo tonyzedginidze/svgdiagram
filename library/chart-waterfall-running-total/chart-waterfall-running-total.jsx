@@ -1,13 +1,13 @@
 import React from 'react';
-import { layoutCategoryPlot, CategoryPlotAxes, amountFormatter, sumAmounts, Connector, TitleBlock, useTheme } from 'svgdiagram-ai/kit';
+import { englishLabels, layoutCategoryPlot, CategoryPlotAxes, amountFormatter, sumAmounts, Connector, TitleBlock, useTheme } from 'svgdiagram-ai/kit';
 
-export function layoutWaterfall(parameters, measureText, options) {
+export function layoutWaterfall(parameters, measureText, options, localize = englishLabels) {
   const running = parameters.changes.map((_, i) => sumAmounts([parameters.value, ...parameters.changes.slice(0, i + 1).map(entry => entry.value)]));
   const bars = [{ label: parameters.beforeLabel, value: parameters.value, start: 0, end: parameters.value, total: true },
     ...parameters.changes.map((entry, i) => ({ ...entry, start: i ? running[i - 1] : parameters.value, end: running[i] })),
     { label: parameters.afterLabel, value: running.at(-1), start: 0, end: running.at(-1), total: true }];
-  const format = amountFormatter(bars.map(bar => bar.value), parameters);
-  const plot = layoutCategoryPlot({ labels: bars.map(bar => bar.label), values: bars.flatMap(bar => [bar.start, bar.end]),
+  const format = amountFormatter(bars.map(bar => bar.value), parameters, localize.language);
+  const plot = layoutCategoryPlot({ language: localize.language, labels: bars.map(bar => bar.label), values: bars.flatMap(bar => [bar.start, bar.end]),
     valueLabels: bars.map(bar => `${!bar.total && bar.value > 0 ? '+' : ''}${format(bar.value)}`), measureText, options });
   return { ...plot, options, bars };
 }
@@ -24,7 +24,7 @@ function WaterfallBody({ layout: l }) {
     </g>;
   })}</g>;
 }
-export function renderBody(parameters, { measureText, options }) {
-  const layout = layoutWaterfall(parameters, measureText, options);
+export function renderBody(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutWaterfall(parameters, measureText, options, localize);
   return { body: <WaterfallBody layout={layout} />, width: layout.width, height: layout.height };
 }

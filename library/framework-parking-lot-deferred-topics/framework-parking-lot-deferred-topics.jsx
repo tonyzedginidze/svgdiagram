@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, BADGE_SIZES, Connector, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, boxFaces, castShadow, contactShadow, evenCeil,
   isometricPaintOrder, measureBadgeLabel, mixHex, prismFaceFills, rampColors, roundCoordinate, shadowFootprint, spreadLabels, styleGeometry, styleText, textOn,
   unionParts, useTheme, wrapEyebrow, wrapLines,
@@ -170,7 +171,7 @@ function measureRow(row, style, measureText) {
   return { heading, lines, textWidth, height };
 }
 
-export function layoutParkingLot(parameters, measureText, options) {
+export function layoutParkingLot(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const bands = durationBands(parameters.entries.map((entry) => entry.duration));
   const bandOf = (duration) => bands.findIndex((band) => duration >= band.from && duration <= band.to);
@@ -209,7 +210,7 @@ export function layoutParkingLot(parameters, measureText, options) {
   const mini = buildCar(projection([0, 0]), [0, 0], KEY.scale), miniExtent = extentOf(carPoints(mini));
   const miniWidth = miniExtent.maxX - miniExtent.minX, miniHeight = miniExtent.maxY - miniExtent.minY;
   let keyX = padding;
-  const keyEntries = [...bands.map((band) => band.label), KEY.open].map((label, index) => {
+  const keyEntries = [...bands.map((band) => band.label), localize(KEY.open)].map((label, index) => {
     const text = wrapLines(label, { style: TYPE_SCALE.small, maxWidth: 200, measureText });
     const open = index === bands.length;
     const swatch = open

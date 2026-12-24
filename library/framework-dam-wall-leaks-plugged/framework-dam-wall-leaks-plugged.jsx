@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, StyleSolid, Surface, TYPE_SCALE, TextLines, TitleBlock, amountFormatter, boxFaces, evenCeil, legendColumns, measureLegendItem, mixHex,
   roundCoordinate, shareTexts, styleGeometry, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -89,19 +90,19 @@ const boundsOf = (points) => ({
 });
 const facePoints = (solids) => Object.values(solids).flatMap((faces) => Object.values(faces).flat());
 
-export function layoutDamLeaks({ prefix, suffix, segments }, measureText, options) {
+export function layoutDamLeaks({ prefix, suffix, segments }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const values = segments.map((segment) => segment.value);
   const leaking = sumAmounts(segments.filter((segment) => !segment.plugged).map((segment) => segment.value));
   const plugged = sumAmounts(segments.filter((segment) => segment.plugged).map((segment) => segment.value));
-  const format = amountFormatter([...values, leaking, plugged], { prefix, suffix });
-  const shares = shareTexts(values), totalShares = shareTexts([leaking, plugged]);
+  const format = amountFormatter([...values, leaking, plugged], { prefix, suffix }, localize.language);
+  const shares = shareTexts(values, localize.language), totalShares = shareTexts([leaking, plugged], localize.language);
 
   const labels = segments.map((segment, index) => wrapTitleBlock(
-    { ...(segment.plugged && { eyebrow: "Plugged" }), title: segment.label, description: `${format(segment.value)} · ${shares[index]}` },
+    { ...(segment.plugged && { eyebrow: localize("Plugged") }), title: segment.label, description: `${format(segment.value)} · ${shares[index]}` },
     { maxWidth: LABEL.maxWidth, wordCap: Infinity, measureText, style: { title: style.title } },
   ));
-  const ledger = [["Still leaking", leaking, totalShares[0]], ["Plugged", plugged, totalShares[1]]].map(([label, amount, share]) => measureLegendItem(
+  const ledger = [[localize("Still leaking"), leaking, totalShares[0]], [localize("Plugged"), plugged, totalShares[1]]].map(([label, amount, share]) => measureLegendItem(
     { label, value: format(amount), secondary: share },
     { size: "sm", maxWidth: LEDGER.maxWidth, measureText },
   ));
@@ -126,7 +127,7 @@ export function layoutDamLeaks({ prefix, suffix, segments }, measureText, option
   const leaks = segments.map((segment, index) => ({ index, plugged: segment.plugged, width: widths[index], label: labels[index], ...leakMarks(project, along(index), widths[index], segment.plugged) }));
   const labelsBottom = labelsTop + Math.max(...labels.map((label) => label.height));
   const contentRight = Math.max(sceneBounds.maxX, labelRight + shiftX, padding + columns.width);
-  const note = wrapLines("Jet and patch widths share one scale. Crack positions show order only; the dam is schematic.", {
+  const note = wrapLines(localize("Jet and patch widths share one scale. Crack positions show order only; the dam is schematic."), {
     style: TYPE_SCALE.small, maxWidth: Math.min(NOTE.maxWidth, contentRight - padding), measureText,
   });
   const noteY = labelsBottom + NOTE.top;

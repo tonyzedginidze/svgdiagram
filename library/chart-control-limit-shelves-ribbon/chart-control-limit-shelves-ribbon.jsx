@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Bracket, Connector, Marker, Pill, STATUS_TONES, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, intersectParts, markerExtent,
   measureBracket, measureLines, measurePill, mixHex, roundCoordinate, styleGeometry, sumAmounts, useTheme, valueScale, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -76,12 +77,12 @@ export function controlSignals(values, { mean, sigma }) {
   })).sort((x, y) => x.start - y.start || x.rule - y.rule);
 }
 
-function signalLabel({ rule, side, start, end, points }) {
-  const where = side > 0 ? "upper" : "lower";
-  if (rule === 1) return points.length > 1 ? `${points.length} beyond ${where} limit` : `Beyond ${where} limit`;
-  if (rule === 2) return "2 of 3 beyond zone B";
-  if (rule === 3) return "4 of 5 beyond zone C";
-  return `${end - start + 1} in a row ${side > 0 ? "above" : "below"} center line`;
+function signalLabel({ rule, side, start, end, points }, localize) {
+  const where = side > 0 ? localize("upper") : localize("lower");
+  if (rule === 1) return points.length > 1 ? localize("{0} beyond {1} limit", [points.length, where]) : localize("Beyond {0} limit", [where]);
+  if (rule === 2) return localize("2 of 3 beyond zone B");
+  if (rule === 3) return localize("4 of 5 beyond zone C");
+  return localize(side > 0 ? "{0} in a row above center line" : "{0} in a row below center line", [end - start + 1]);
 }
 
 const decimalsOf = (value) => (String(value).split(".")[1] ?? "").length;
@@ -134,7 +135,7 @@ function assignLaneTracks(marks) {
   });
 }
 
-export function layoutControlChart({ observations, periodLabel, valueLabel, unit }, measureText, options) {
+export function layoutControlChart({ observations, periodLabel, valueLabel, unit }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const values = observations.map((observation) => observation.value);
   const stats = controlStatistics(values);
@@ -161,7 +162,7 @@ export function layoutControlChart({ observations, periodLabel, valueLabel, unit
   })).filter((zone) => zone.to > zone.from);
   const geometry = { points, wall, shelfEnd, lines, zones };
 
-  const tickFormat = amountFormatter(scale.ticks);
+  const tickFormat = amountFormatter(scale.ticks, undefined, localize.language);
   const ticks = scale.ticks.map((value) => ({ value, b: heightOf(value), text: measureLines([tickFormat(value)], { style: TYPE_SCALE.small, measureText }) }));
   const headings = {
     value: wrapLines(unit ? `${valueLabel} (${unit})` : valueLabel, { style: TYPE_SCALE.smallStrong, maxWidth: AXIS.heading, wordCap: Infinity, measureText }),
@@ -180,7 +181,7 @@ export function layoutControlChart({ observations, periodLabel, valueLabel, unit
 
   const bracketDepth = measureBracket({}, { length: pitch, shape: LANE.bracket, side: "top" }).reach;
   const marks = signals.map((signal) => {
-    const pill = measurePill(signalLabel(signal), { size: LANE.pill, measureText });
+    const pill = measurePill(signalLabel(signal, localize), { size: LANE.pill, measureText });
     const from = originX + points[signal.start][0], to = originX + points[signal.end][0];
     const middle = (from + to) / 2;
     const span = signal.start === signal.end ? null : [roundCoordinate(from - pitch * LANE.reach), roundCoordinate(to + pitch * LANE.reach)];
@@ -223,7 +224,7 @@ export function layoutControlChart({ observations, periodLabel, valueLabel, unit
   const sampleRow = Math.max(...sampleTexts.map((text) => text.height), headings.period.height);
 
   const wallRight = Math.max(...facesPoints(scene.wall).map(([x]) => x));
-  const limitFormat = amountFormatter(lineValues.map((line) => rounded(line.value)));
+  const limitFormat = amountFormatter(lineValues.map((line) => rounded(line.value)), undefined, localize.language);
   const limits = scene.shelves.map((shelf) => {
     const name = measureLines([shelf.key], { style: TYPE_SCALE.smallStrong, measureText });
     const value = measureLines([limitFormat(rounded(shelf.value))], { style: TYPE_SCALE.small, measureText });
@@ -238,7 +239,7 @@ export function layoutControlChart({ observations, periodLabel, valueLabel, unit
   const limitRight = Math.max(...limitBlocks.map((block) => limitX + block.name.width + LIMIT.nameGap + block.value.width));
 
   const right = Math.max(originX + drawn.maxX, limitRight, ...signalMarks.map((mark) => mark.right));
-  const noteText = `Center line: mean of the ${values.length} samples. Control limits: 3 sigma either side, sigma from the average moving range. Zones C, B, A: 1, 2, 3 sigma. Beads mark samples where a Western Electric rule fires. Limits rounded.`;
+  const noteText = localize("Center line: mean of the {0} samples. Control limits: 3 sigma either side, sigma from the average moving range. Zones C, B, A: 1, 2, 3 sigma. Beads mark samples where a Western Electric rule fires. Limits rounded.", [values.length]);
   const note = wrapLines(noteText, { style: TYPE_SCALE.small, maxWidth: Math.min(720, Math.max(240, right - axisX - AXIS.gap)), measureText });
   const noteY = sampleY + sampleRow + NOTE.gap;
 

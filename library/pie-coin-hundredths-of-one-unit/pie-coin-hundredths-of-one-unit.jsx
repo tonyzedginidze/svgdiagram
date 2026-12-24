@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   TextLines, TitleBlock, TYPE_SCALE, amountFormatter, arcPath, evenCeil, measureLines, mixHex, pieCallouts, pieSlices,
   pointOnCircle, rampColors, readableInk, roundCoordinate, sectorPath, styleText, textOn, useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -9,12 +10,12 @@ import {
 const COIN = Object.freeze({ radius: 124, edge: 6, ridges: 120, rim: 8, hub: 31, drop: [3, 5], seam: 1.6, numeral: 0.63, numeralPad: 5 });
 const CALLOUT = Object.freeze({ reach: 22, gap: 12, between: 10, maxWidth: 150, cap: 350, dot: 2.5, inkGutter: 8 });
 
-export function layoutCoinPie({ segments, center, unit }, measureText, options = {}) {
-  const values = segments.map(({ value }) => value), format = amountFormatter(values, { suffix: unit });
+export function layoutCoinPie({ segments, center, unit }, measureText, options = {}, localize = englishLabels) {
+  const values = segments.map(({ value }) => value), format = amountFormatter(values, { suffix: unit }, localize.language);
   const slices = pieSlices(values);
   const blocks = segments.map(({ label, value }) => wrapTitleBlock({ title: label, description: format(value) },
     { measureText, style: styleText(options), maxWidth: CALLOUT.maxWidth, wordCap: CALLOUT.cap }));
-  const numbers = amountFormatter(values);
+  const numbers = amountFormatter(values, undefined, localize.language);
   const field = COIN.radius - COIN.edge - COIN.rim;
   const face = measureLines([center], { measureText, style: styleText(options).title });
   const hubRadius = Math.max(COIN.hub, Math.ceil(face.width / 2 + COIN.numeralPad / 2));

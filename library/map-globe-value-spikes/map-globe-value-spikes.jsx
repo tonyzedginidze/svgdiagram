@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   PlotAnnotation, Surface, TYPE_SCALE, TextFitError, TextLines, TitleBlock, amountFormatter, evenCeil, geographicMap, measureLines, mixHex, placePointLabels,
   plotAnnotationCorners, roundCoordinate, scopedId, styleGeometry, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -30,10 +31,10 @@ function facing(nodes) {
 
 const spikePoints = (x, y, height) => [[roundCoordinate(x - SPIKE.halfWidth), y], [x, roundCoordinate(y - height)], [roundCoordinate(x + SPIKE.halfWidth), y]];
 
-export function layoutSpikeGlobe({ valueLabel, unit, nodes }, measureText, options) {
+export function layoutSpikeGlobe({ valueLabel, unit, nodes }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), pad = geometry.padding, size = GLOBE.radius * 2;
   const map = geographicMap({ width: size, height: size, projection: "orthographic", center: facing(nodes) });
-  const format = amountFormatter(nodes.map((node) => node.value), { suffix: unit });
+  const format = amountFormatter(nodes.map((node) => node.value), { suffix: unit }, localize.language);
   const largest = Math.max(...nodes.map((node) => node.value));
   const heightOf = (value) => (largest > 0 ? roundCoordinate((SPIKE.maxHeight * value) / largest) : 0);
 
@@ -63,7 +64,7 @@ export function layoutSpikeGlobe({ valueLabel, unit, nodes }, measureText, optio
   const samples = drawn.length > 1 ? [drawn[0], drawn.at(-1)] : drawn;
   // The key stands beside the globe with its spikes' feet on the globe's lowest line, so it adds no height.
   const heading = wrapEyebrow(valueLabel, { maxWidth: KEY.width, wordCap: Infinity, measureText });
-  const note = wrapLines("Spike height is proportional to the value", { style: TYPE_SCALE.small, maxWidth: KEY.width, wordCap: Infinity, measureText });
+  const note = wrapLines(localize("Spike height is proportional to the value"), { style: TYPE_SCALE.small, maxWidth: KEY.width, wordCap: Infinity, measureText });
   const keyLeft = roundCoordinate(right + dx + KEY.gap), footY = roundCoordinate(size + dy), noteY = footY - note.height;
   const spikesFoot = noteY - KEY.headingGap;
   let keyX = keyLeft;

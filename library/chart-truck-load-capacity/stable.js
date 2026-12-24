@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { HOLD, TruckLoadBody, layoutTruckLoads } from "./chart-truck-load-capacity.jsx";
@@ -64,8 +65,8 @@ export function validate(value) {
   return { ...presentationText(value), unit, metrics };
 }
 
-export function render(parameters, { measureText, options, theme }) {
-  const layout = layoutTruckLoads(parameters, measureText, options);
+export function render(parameters, { measureText, options, theme, label: localize = englishLabels }) {
+  const layout = layoutTruckLoads(parameters, measureText, options, localize);
   return { body: React.createElement(TruckLoadBody, { layout, options: { ...options, accent: options.accent ?? theme.colors.accent } }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

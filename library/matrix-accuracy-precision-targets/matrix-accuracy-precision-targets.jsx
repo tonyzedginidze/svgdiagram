@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Surface, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, roundCoordinate, seededRandom, styleText,
   sumAmounts, useTheme, valueScale, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -19,12 +20,12 @@ const PANEL = Object.freeze({ padding: 18, keyGap: 18, keyColumn: 26, keyRow: 22
 const COMPASS = Object.freeze({ arm: 24, label: 5, gap: 14 });
 
 const COLUMNS = Object.freeze([
-  { accurate: true, eyebrow: "Accurate", relation: "within" },
-  { accurate: false, eyebrow: "Inaccurate", relation: "over" },
+  { accurate: true, eyebrow: "Accurate", relation: "{0} within {1}" },
+  { accurate: false, eyebrow: "Inaccurate", relation: "{0} over {1}" },
 ]);
 const ROWS = Object.freeze([
-  { precise: true, eyebrow: "Precise", relation: "within" },
-  { precise: false, eyebrow: "Imprecise", relation: "over" },
+  { precise: true, eyebrow: "Precise", relation: "{0} within {1}" },
+  { precise: false, eyebrow: "Imprecise", relation: "{0} over {1}" },
 ]);
 
 const roundedTenth = (value) => Number(value.toFixed(1));
@@ -52,7 +53,7 @@ function burrPoints(seed) {
   });
 }
 
-export function layoutAccuracyTargets({ unit, xAxis, yAxis, accurateWithin, preciseWithin, groups, observations }, measureText, options = {}) {
+export function layoutAccuracyTargets({ unit, xAxis, yAxis, accurateWithin, preciseWithin, groups, observations }, measureText, options = {}, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.small) => measureLines([String(text)], { measureText, style });
   const wrap = (text, maxWidth, style = TYPE_SCALE.small) => wrapLines(text, { style, maxWidth, wordCap: maxWidth, measureText });
   const titleStyle = styleText(options).title ?? TYPE_SCALE.bodyStrong;
@@ -67,7 +68,7 @@ export function layoutAccuracyTargets({ unit, xAxis, yAxis, accurateWithin, prec
   const rings = scale.ticks.filter((tick) => tick > 0);
   const outer = scale.max;
   const onTarget = (distance) => (distance / outer) * TARGET.radius;
-  const format = amountFormatter([...rings, accurateWithin, preciseWithin], { suffix: unit });
+  const format = amountFormatter([...rings, accurateWithin, preciseWithin], { suffix: unit }, localize.language);
 
   const cardWidth = evenCeil(Math.max(TARGET.radius * 2, ...groups.map(({ name }) => wrapLines(name, { style: titleStyle, maxWidth: TARGET.radius * 2, wordCap: Infinity, measureText }).width)) + TARGET.inset * 2);
   const textWidth = cardWidth - TARGET.inset * 2;
@@ -77,12 +78,12 @@ export function layoutAccuracyTargets({ unit, xAxis, yAxis, accurateWithin, prec
       const quadrant = quadrantOf(candidate, { accurateWithin, preciseWithin });
       return quadrant.row === row && quadrant.column === column;
     });
-    if (!cluster) return { row, column, empty: wrap("No group falls in this quadrant", textWidth) };
-    const metrics = amountFormatter([roundedTenth(cluster.bias), roundedTenth(cluster.spread)], { suffix: unit });
+    if (!cluster) return { row, column, empty: wrap(localize("No group falls in this quadrant"), textWidth) };
+    const metrics = amountFormatter([roundedTenth(cluster.bias), roundedTenth(cluster.spread)], { suffix: unit }, localize.language);
     return {
       row, column, cluster,
       name: wrap(cluster.name, textWidth, titleStyle),
-      metrics: wrap(`Average miss ${metrics(roundedTenth(cluster.bias))} · spread ${metrics(roundedTenth(cluster.spread))}`, textWidth),
+      metrics: wrap(localize("Average miss {0} · spread {1}", [metrics(roundedTenth(cluster.bias)), metrics(roundedTenth(cluster.spread))]), textWidth),
     };
   });
   const textHeight = Math.max(...placed.map(({ name, metrics, empty }) => (empty ? empty.height : name.height + HEADER.lineGap + metrics.height)));
@@ -90,8 +91,8 @@ export function layoutAccuracyTargets({ unit, xAxis, yAxis, accurateWithin, prec
 
   // A gauge draws a supplied limit at the targets' own scale, so the headers show how wide each limit is on the board.
   const header = (part, limit, noun) => {
-    const eyebrow = wrapEyebrow(part.eyebrow, { maxWidth: HEADER.text, wordCap: HEADER.text, measureText });
-    const description = wrap(`${noun} ${part.relation} ${format(limit)}`, HEADER.text);
+    const eyebrow = wrapEyebrow(localize(part.eyebrow), { maxWidth: HEADER.text, wordCap: HEADER.text, measureText });
+    const description = wrap(localize(part.relation, [noun, format(limit)]), HEADER.text);
     const gauge = roundCoordinate(onTarget(limit));
     const textWidthUsed = Math.max(eyebrow.width, description.width);
     return {
@@ -100,8 +101,8 @@ export function layoutAccuracyTargets({ unit, xAxis, yAxis, accurateWithin, prec
       height: Math.ceil(Math.max(gauge * 2, eyebrow.height + HEADER.lineGap + description.height)),
     };
   };
-  const columnHeaders = COLUMNS.map((part) => ({ ...part, ...header(part, accurateWithin, "Average miss") }));
-  const rowHeaders = ROWS.map((part) => ({ ...part, ...header(part, preciseWithin, "Spread") }));
+  const columnHeaders = COLUMNS.map((part) => ({ ...part, ...header(part, accurateWithin, localize("Average miss")) }));
+  const rowHeaders = ROWS.map((part) => ({ ...part, ...header(part, preciseWithin, localize("Spread")) }));
   const rowHeaderWidth = Math.max(...rowHeaders.map(({ width }) => width));
   const columnHeaderHeight = Math.max(...columnHeaders.map(({ height }) => height));
 
@@ -133,13 +134,13 @@ export function layoutAccuracyTargets({ unit, xAxis, yAxis, accurateWithin, prec
   };
   const compassWidth = Math.ceil(compassLabels.low.width + compassLabels.high.width + (COMPASS.arm + COMPASS.label) * 2);
   const compassHeight = Math.ceil(compassLabels.up.height + compassLabels.down.height + (COMPASS.arm + COMPASS.label) * 2);
-  const axisNames = [wrap(`Horizontal: ${xAxis.label}`, PANEL.keyText), wrap(`Vertical: ${yAxis.label}`, PANEL.keyText)];
+  const axisNames = [wrap(localize("Horizontal: {0}", [xAxis.label]), PANEL.keyText), wrap(localize("Vertical: {0}", [yAxis.label]), PANEL.keyText)];
   const step = rings.length > 1 ? rings[1] - rings[0] : rings[0];
   const keyItems = [
-    wrap("One observation", PANEL.keyText),
-    wrap("Average miss, with its offset from the centre", PANEL.keyText),
-    wrap("Spread: root-mean-square distance from the average", PANEL.keyText),
-    wrap(`Rings every ${format(step)}; figures rounded to 0.1`, PANEL.keyText),
+    wrap(localize("One observation"), PANEL.keyText),
+    wrap(localize("Average miss, with its offset from the centre"), PANEL.keyText),
+    wrap(localize("Spread: root-mean-square distance from the average"), PANEL.keyText),
+    wrap(localize("Rings every {0}; figures rounded to 0.1", [format(step)]), PANEL.keyText),
   ];
   const keyTextWidth = Math.max(...keyItems.map(({ width }) => width));
   const keyRowHeights = keyItems.map(({ height }) => Math.max(PANEL.keyRow, height + 6));

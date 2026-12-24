@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, mixHex, readableInk, roundCoordinate, scopedId, seriesColors,
   styleGeometry, styleText, textOn, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -181,7 +182,7 @@ function buildIceShard(cx, y, flip) {
   return { top: pointsPath(top), side: pointsPath(front), ripple };
 }
 
-export function layoutFloatingIceFloes({ steps }, measureText, options = {}) {
+export function layoutFloatingIceFloes({ steps }, measureText, options = {}, localize = englishLabels) {
   const { padding, spacing, textScale } = styleGeometry(options);
   const style = styleText(options);
   const count = steps.length;
@@ -220,7 +221,7 @@ export function layoutFloatingIceFloes({ steps }, measureText, options = {}) {
   const textTopY = roundCoordinate(waterY + maxKeelY + FLOE.textGap);
   const maxBlockHeight = Math.max(...blocks.map((block) => block.height));
 
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: Math.min(340, width - padding * 2), measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: Math.min(340, width - padding * 2), measureText });
   const noteY = roundCoordinate(textTopY + maxBlockHeight + NOTE.gap);
   const height = evenCeil(noteY + note.height + padding);
 

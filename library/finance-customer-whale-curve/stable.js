@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
 import { measure, Body } from "./finance-customer-whale-curve.jsx";
@@ -39,8 +40,8 @@ export function validate(input) {
   if (!Number.isFinite(peak / total * 100)) throw new TypeError("Peak profit relative to net is too large for a finite percentage");
   return { ...presentationText(input), unit, rows };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = measure(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = measure(parameters, measureText, options, localize);
   return { body: React.createElement(Body, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

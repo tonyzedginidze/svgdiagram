@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   PlotAnnotation,
   plotAnnotationCorners,
   amountFormatter,
@@ -57,11 +58,11 @@ const floorPoint = (depth, v) => [depth - v, v];
 // The floor point under a page point of the projection at the origin (x = u - v, y = (u + v) / sqrt(3)).
 const pagePoint = ([x, y]) => [(x + y * SQRT3) / 2, (y * SQRT3 - x) / 2];
 
-export function layoutPrismGrid({ rows, columns, cells, prefix, suffix }, measureText, options) {
+export function layoutPrismGrid({ rows, columns, cells, prefix, suffix }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
   const rowCount = rows.length;
   const observed = new Map(cells.map((cell) => [`${cell.row}:${cell.column}`, cell.value]));
-  const format = amountFormatter(cells.map((cell) => cell.value));
+  const format = amountFormatter(cells.map((cell) => cell.value), undefined, localize.language);
   const valueText = (value) => wrapLines(value === undefined ? MISSING : format(value), { style: style.title, maxWidth: LABEL.valueMaxWidth * geometry.textScale, wordCap: Infinity, measureText });
   const columnNames = columns.map((name) => wrapLines(name, { style: style.description, maxWidth: LABEL.columnMaxWidth, wordCap: Infinity, measureText }));
   const rowNames = rows.map((name) => measureLegendItem({ label: name }, { size: "sm", shape: "square", maxWidth: LABEL.rowMaxWidth, wordCap: Infinity, measureText, style: { title: style.description } }));
@@ -96,9 +97,9 @@ export function layoutPrismGrid({ rows, columns, cells, prefix, suffix }, measur
   });
   const outline = diagonalFloor([...standing, ...rowLabels.flatMap((label) => label.corners)], shaded, FLOOR.margin);
   const bandHeight = evenCeil(Math.max(...columnNames.map((name) => name.height)) + FLOOR.labelPadding * 2);
-  const missingKey = crossings.some((crossing) => crossing.value === undefined) ? measureLines([`${MISSING} No data`], { style: TYPE_SCALE.small, measureText }) : null;
+  const missingKey = crossings.some((crossing) => crossing.value === undefined) ? measureLines([localize("{0} No data", [MISSING])], { style: TYPE_SCALE.small, measureText }) : null;
   const unit = unitText(prefix, suffix);
-  const unitKey = unit ? measureLines([`Values in ${unit}`], { style: TYPE_SCALE.small, measureText }) : null;
+  const unitKey = unit ? measureLines([localize("Values in {0}", [unit])], { style: TYPE_SCALE.small, measureText }) : null;
 
   const place = (project) => {
     const floor = prismFaces(project, outline, -bandHeight, bandHeight);

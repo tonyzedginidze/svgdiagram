@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalText,
@@ -103,8 +104,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, effect, categories, causes }, { measureText, options: renderOptions }) {
-  const layout = layoutFinWedgeFishbone({ effect, categories, causes }, measureText, renderOptions);
+export function render({ title, subtext, effect, categories, causes }, { measureText, options: renderOptions, label: localize = englishLabels }) {
+  const layout = layoutFinWedgeFishbone({ effect, categories, causes }, measureText, renderOptions, localize);
   return {
     body: React.createElement(FinWedgeFishboneBody, { layout, options: renderOptions }),
     width: layout.width,

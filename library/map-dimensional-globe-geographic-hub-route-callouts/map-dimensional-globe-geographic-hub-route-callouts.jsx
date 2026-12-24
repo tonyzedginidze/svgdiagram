@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   Marker,
   Surface,
@@ -26,11 +27,11 @@ const cubicPoint = (points, t) => {
     + 3 * u * t ** 2 * points[2][axis] + t ** 3 * points[3][axis]);
 };
 
-export function layoutGlobe({ nodes, edges }, measureText, options) {
+export function layoutGlobe({ nodes, edges }, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
   const measured = nodes.map(node => {
     const place = PLACES.find(place => place.id === node.id), projected = projectPlace(place.coordinates);
-    const text = wrapTitleBlock({ title: place.name, description: node.description }, {
+    const text = wrapTitleBlock({ title: localize(place.name), description: node.description }, {
       style: { title: textStyle.title, description: TYPE_SCALE.small, gap: 3 },
       maxWidth: 124, wordCap: 220, measureText,
     });

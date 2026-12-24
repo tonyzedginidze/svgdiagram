@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, DASHES, LegendItem, Marker, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, markerExtent,
   measureLegendItem, mixHex, readableInk, roundCoordinate, sampleQuantile, seriesColors, styleText, sumAmounts, useTheme, valueScale, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -13,27 +14,27 @@ function profilePath(points) {
   return points.map((point, index) => `${index ? "L" : "M"}${point.join(" ")}`).join("");
 }
 
-export function layoutPercentileShift({ beforeLabel, afterLabel, unit, samples }, measureText, options) {
+export function layoutPercentileShift({ beforeLabel, afterLabel, unit, samples }, measureText, options, localize = englishLabels) {
   const before = samples.filter(({ group }) => group === beforeLabel).map(({ value }) => value).sort((a, b) => a - b);
   const after = samples.filter(({ group }) => group === afterLabel).map(({ value }) => value).sort((a, b) => a - b);
   const paired = RANKS.map((rank) => ({ rank, b: sampleQuantile(before, rank / 100), a: sampleQuantile(after, rank / 100) }));
   const deltas = paired.map(({ a, b }) => sumAmounts([a, -b]));
-  const fmt = amountFormatter(deltas);
+  const fmt = amountFormatter(deltas, undefined, localize.language);
   const rounded = (value) => Number(value.toPrecision(DELTA_DIGITS));
   const signed = (value) => (value > 0 ? "+" : "") + fmt(rounded(value));
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 172) => wrapLines(text, { measureText, style, maxWidth, wordCap: Math.max(maxWidth, 365) });
   const summary = wrapTitleBlock({
-    eyebrow: "90th-percentile change", title: signed(deltas.at(-1)) + " " + unit,
-    description: afterLabel + " minus " + beforeLabel,
+    eyebrow: localize("90th-percentile change"), title: signed(deltas.at(-1)) + " " + unit,
+    description: localize("{0} minus {1}", [afterLabel, beforeLabel]),
   }, { measureText, style: styleText(options), maxWidth: 226, wordCap: 430 });
   const scale = valueScale([...before, ...after], { ticks: 6 });
-  const axisFormat = amountFormatter(scale.ticks);
+  const axisFormat = amountFormatter(scale.ticks, undefined, localize.language);
   const xLabels = scale.ticks.map((value) => fit(axisFormat(value)));
   const rankLabels = RANKS.map((rank) => fit("P" + rank, TYPE_SCALE.smallStrong));
   const left = Math.max(...rankLabels.map(({ width }) => width + VIEW.pad + 14), xLabels[0].width / 2 + VIEW.pad);
   const span = evenCeil(Math.max(VIEW.width, scale.minimumLength(xLabels.map(({ width }) => width), 11)));
   const right = left + span;
-  const stripLabel = fit("Change at matched rank", TYPE_SCALE.smallStrong, 193);
+  const stripLabel = fit(localize("Change at matched rank"), TYPE_SCALE.smallStrong, 193);
   const key = [beforeLabel, afterLabel].map((label) => measureLegendItem({ label },
     { measureText, shape: "line", size: "sm", maxWidth: 172, wordCap: 365, style: { title: TYPE_SCALE.small } }));
   const keyY = Math.max(0, summary.height - Math.max(...key.map(({ height }) => height)));
@@ -49,9 +50,9 @@ export function layoutPercentileShift({ beforeLabel, afterLabel, unit, samples }
   const size = Math.max(...deltas.map(Math.abs));
   const labelReach = Math.max(...rows.map(({ text }) => text.width));
   const stripX = right + Math.max(VIEW.gap, labelReach + 21);
-  const axisTitle = fit("Observed value (" + unit + ")", TYPE_SCALE.smallStrong);
-  const rounding = deltas.some((value) => rounded(value) !== value) ? " · changes rounded to nine significant digits" : "";
-  const footer = fit("Ranks use linear interpolation" + rounding, TYPE_SCALE.small, 385);
+  const axisTitle = fit(localize("Observed value ({0})", [unit]), TYPE_SCALE.smallStrong);
+  const rounding = deltas.some((value) => rounded(value) !== value) ? localize(" · changes rounded to nine significant digits") : "";
+  const footer = fit(localize("Ranks use linear interpolation{0}", [rounding]), TYPE_SCALE.small, 385);
   const zero = stripX + VIEW.strip / 2;
   const keyX = Math.max(left + summary.width + 30, left + 220);
   const keyWidth = key.reduce((sum, { width }) => sum + width, 0) + VIEW.legendGap;

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Surface, TextFitError, TextLines, TitleBlock, TYPE_SCALE, evenCeil, featureBounds, geographicMap,
   measureLines, mixHex, readableInk, roundCoordinate, seriesColors, styleText, useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -20,15 +21,15 @@ function locateCountry(id) {
     : standard;
 }
 
-export function layoutCountryFolios({ nodes }, measureText, options) {
+export function layoutCountryFolios({ nodes }, measureText, options, localize = englishLabels) {
   const style = styleText(options);
   const labels = nodes.map(({ id, description }) => {
     const { country, bounds } = locateCountry(id);
     const maxWidth = FOLIO.width - FOLIO.padding * 2;
     const wordCap = Math.ceil(Math.max(
-      maxWidth, measureText(country.name, style.title), description ? measureText(description, style.description) : 0,
+      maxWidth, measureText(localize(country.name), style.title), description ? measureText(description, style.description) : 0,
     ));
-    const label = wrapTitleBlock({ eyebrow: id, title: country.name, description },
+    const label = wrapTitleBlock({ eyebrow: id, title: localize(country.name), description },
       { measureText, style, maxWidth, wordCap });
     return { country, bounds, label };
   });
@@ -38,7 +39,7 @@ export function layoutCountryFolios({ nodes }, measureText, options) {
     const x = roundCoordinate(-bounds.x - bounds.width / 2), y = roundCoordinate(-bounds.y - bounds.height / 2);
     return { country, label, transform: `translate(${page / 2} ${FOLIO.atlasHeight / 2}) scale(${scale}) translate(${x} ${y})` };
   });
-  const note = measureLines(["Folios use independent map scales"], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize("Folios use independent map scales")], { style: TYPE_SCALE.small, measureText });
   const cardsHeight = FOLIO.atlasHeight + Math.max(...frames.map(({ label }) => label.height)) + FOLIO.padding * 2;
   return {
     frames, page, cardsHeight, note,

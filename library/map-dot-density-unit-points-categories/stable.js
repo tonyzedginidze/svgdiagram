@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, GEOGRAPHIC_FEATURES, LOCATED_NODE_TEXT, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredNumber, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -89,8 +90,8 @@ export function validate(value) {
   return { ...presentationText(value), unit, unitValue, series, nodes };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutDotDensity(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutDotDensity(parameters, measureText, options, localize);
   return {
     body: React.createElement(DotDensityBody, { layout, options }),
     width: layout.width,

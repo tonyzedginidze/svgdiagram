@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, evenCeil,
   extrusionFaces, intersectParts, isometricProjection, legendColumns, measureLegendItem, measureLines, mixHex, roundCoordinate, styleGeometry, styleText,
   sumAmounts, useTheme, valuePosition, wrapLines,
@@ -75,11 +76,11 @@ const boundsOf = (points) => ({
 const overlaps = (a, b) => a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom;
 const grow = (box, by) => ({ left: box.left - by, top: box.top - by, right: box.right + by, bottom: box.bottom + by });
 
-function measureCards(stages, totals, format, text, measureText) {
+function measureCards(stages, totals, format, text, measureText, localize) {
   return stages.map((stage, index) => {
     const name = wrapLines(stage.name, { style: text.title, maxWidth: CARD.maxWidth, wordCap: CARD.wordCap, measureText });
     const added = measureLines([`+${format(stage.value)}`], { style: TYPE_SCALE.smallStrong, measureText });
-    const total = measureLines([`of ${format(totals[index])}`], { style: TYPE_SCALE.small, measureText });
+    const total = measureLines([localize("of {0}", [format(totals[index])])], { style: TYPE_SCALE.small, measureText });
     const rowWidth = added.width + CARD.valueGap + total.width;
     return {
       name, added, total,
@@ -164,19 +165,19 @@ function cardsCollide(crates) {
   });
 }
 
-export function layoutInclineConveyor({ stages, prefix, suffix }, measureText, options) {
+export function layoutInclineConveyor({ stages, prefix, suffix }, measureText, options, localize = englishLabels) {
   const text = styleText(options);
   const totals = runningTotals(stages);
   const highest = totals.at(-1);
   const levels = totals.map((total) => roundCoordinate(valuePosition(total, 0, highest) * CRATE.height));
-  const format = amountFormatter([...stages.map((stage) => stage.value), ...totals], { prefix, suffix });
-  const cards = measureCards(stages, totals, format, text, measureText);
+  const format = amountFormatter([...stages.map((stage) => stage.value), ...totals], { prefix, suffix }, localize.language);
+  const cards = measureCards(stages, totals, format, text, measureText, localize);
   const origin = isometricProjection({ x: 0, y: 0, ...VIEW });
 
   let pitch = CRATE.length + CRATE.minGap;
   while (cardsCollide(place(origin, { stages, totals, levels, cards, pitch }).crates)) pitch += CRATE.pitchStep;
 
-  const key = ["Added at the stage", "Carried from earlier stages"].map((label) => measureLegendItem({ label }, { size: "sm", maxWidth: KEY.maxWidth, measureText }));
+  const key = [localize("Added at the stage"), localize("Carried from earlier stages")].map((label) => measureLegendItem({ label }, { size: "sm", maxWidth: KEY.maxWidth, measureText }));
   const keyColumns = legendColumns(key);
   const keySize = { width: evenCeil(keyColumns.width + 2 * KEY.padding), height: evenCeil(key.reduce((sum, item) => sum + item.height, 0) + KEY.gap + 2 * KEY.padding) };
 

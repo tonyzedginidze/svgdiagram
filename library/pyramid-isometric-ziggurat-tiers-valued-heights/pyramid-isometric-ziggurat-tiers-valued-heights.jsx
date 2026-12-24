@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, evenCeil, isometricProjection, itemColors,
   markerExtent, rampColors, readableInk, roundCoordinate, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -40,10 +41,10 @@ function measureLabel(level, valueText, measureText, style) {
   };
 }
 
-export function layoutZiggurat({ levels, valueLabel, prefix, suffix }, measureText, options) {
+export function layoutZiggurat({ levels, valueLabel, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const values = levels.map(({ value }) => value);
-  const format = amountFormatter(values, { prefix, suffix });
+  const format = amountFormatter(values, { prefix, suffix }, localize.language);
   const scale = Math.min(HEIGHT.tallest / Math.max(...values), HEIGHT.stack / values.reduce((sum, value) => sum + value, 0));
   const ledge = (FOOTPRINT.base - FOOTPRINT.top) / (2 * (levels.length - 1));
   const project = isometricProjection({ x: 0, y: 0, ...VIEW });
@@ -83,7 +84,7 @@ export function layoutZiggurat({ levels, valueLabel, prefix, suffix }, measureTe
     });
   });
 
-  const noteText = wrapLines(`Tier heights to scale: ${valueLabel}. Footprints step evenly and show order only.`, {
+  const noteText = wrapLines(localize("Tier heights to scale: {0}. Footprints step evenly and show order only.", [valueLabel]), {
     style: TYPE_SCALE.small, maxWidth: pyramid.maxX - pyramid.minX + 2 * LABEL.gap, measureText,
   });
   const noteY = pyramid.maxY + NOTE.gap;

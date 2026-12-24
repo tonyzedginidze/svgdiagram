@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   Marker,
@@ -27,7 +28,7 @@ const PLOT = Object.freeze({
 export function layoutRadar(
   { categories, scoreMax, unit, series },
   measureText,
-  options,
+  options, localize = englishLabels,
 ) {
   const treatment = styleGeometry(options),
     style = styleText(options),
@@ -73,7 +74,7 @@ export function layoutRadar(
       0,
       scoreMax,
       ...series.flatMap((s) => s.values),
-    ]),
+    ], undefined, localize.language),
     keyLeft = padding + plotWidth + gap;
   const rows = series.map((s, i) => ({
     name: wrapLines(s.name, {
@@ -96,7 +97,7 @@ export function layoutRadar(
     y += r.name.height + 6 + r.value.height + gap;
   }
   const scaleNote = wrapLines(
-    `Shared scale: 0 to ${fmt(scoreMax)}${unit ? ` ${unit}` : ""}. Values follow the clockwise dimension order, starting at the top.`,
+    localize("Shared scale: 0 to {0}{1}. Values follow the clockwise dimension order, starting at the top.", [fmt(scoreMax), unit ? ` ${unit}` : ""]),
     {
       style: style.description,
       maxWidth: plotWidth,

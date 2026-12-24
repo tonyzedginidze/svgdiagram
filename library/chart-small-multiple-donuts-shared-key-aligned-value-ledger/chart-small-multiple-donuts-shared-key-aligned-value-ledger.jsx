@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Divider, LegendItem, Surface, TITLE_BLOCK_STYLE, TYPE_SCALE, TextFitError, TextLines, accentTint, amountFormatter, evenCeil, itemColors, legendColumns,
   measureLegendItem, measureLines, mixHex, rampColors, roundCoordinate, sectorPath, sharesOf, shareTexts, styleGeometry, styleText, sumAmounts,
   useTheme, wrapLines,
@@ -19,22 +20,22 @@ const TEXT = Object.freeze({ nameWidth: 120, nameWordCap: 180, centerWidth: 84, 
 const LEDGER = Object.freeze({ rowGap: 6, columnGap: 28, keyGap: 32, bandInset: 4 });
 const KEY_STYLE = Object.freeze({ ...TITLE_BLOCK_STYLE, title: TYPE_SCALE.bodyStrong });
 
-function centerCaption({ focus, percentages }) {
-  const rounded = percentages ? "" : ", rounded";
-  return focus === undefined ? `Centre: each group's largest share${rounded}` : `Centre: share of ${focus} in each group${rounded}`;
+function centerCaption({ focus, percentages }, localize) {
+  const rounded = percentages ? "" : localize(", rounded");
+  return focus === undefined ? localize("Centre: each group's largest share{0}", [rounded]) : localize("Centre: share of {0} in each group{1}", [focus, rounded]);
 }
 
-export function layoutSmallMultipleDonuts({ segments, groups, focus, prefix, suffix, totalLabel }, measureText, options) {
+export function layoutSmallMultipleDonuts({ segments, groups, focus, prefix, suffix, totalLabel }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), scale = treatment.textScale;
   const { padding, gap } = treatment;
   const percentages = suffix === "%";
   const totals = groups.map((group) => sumAmounts(group.values));
-  const format = amountFormatter([...groups.flatMap((group) => group.values), ...(totalLabel === undefined ? [] : totals)], { prefix, suffix });
+  const format = amountFormatter([...groups.flatMap((group) => group.values), ...(totalLabel === undefined ? [] : totals)], { prefix, suffix }, localize.language);
   const focusIndex = focus === undefined ? null : segments.findIndex((segment) => segment.label === focus);
 
   const donuts = groups.map((group) => {
     const shares = sharesOf(group.values);
-    const texts = percentages ? group.values.map(format) : shareTexts(group.values);
+    const texts = percentages ? group.values.map(format) : shareTexts(group.values, localize.language);
     const shown = focusIndex ?? group.values.indexOf(Math.max(...group.values));
     const share = measureLines([texts[shown]], { style: style.title, measureText });
     const label = focusIndex === null ? wrapLines(segments[shown].label, { style: TYPE_SCALE.small, maxWidth: TEXT.centerWidth * scale, wordCap: Infinity, measureText }) : null;
@@ -59,7 +60,7 @@ export function layoutSmallMultipleDonuts({ segments, groups, focus, prefix, suf
   const totalKey = totalLabel === undefined ? null : wrapLines(totalLabel, { style: TYPE_SCALE.bodyStrong, maxWidth: TEXT.keyWidth * scale, wordCap: TEXT.keyWordCap * scale, measureText });
   const keyIndent = entries[0].swatch.width + entries[0].swatch.gap;
   const captionWidth = Math.max(columns.width, TEXT.captionWidth * scale);
-  const caption = wrapLines(centerCaption({ focus, percentages }), { style: TYPE_SCALE.small, maxWidth: captionWidth, measureText });
+  const caption = wrapLines(centerCaption({ focus, percentages }, localize), { style: TYPE_SCALE.small, maxWidth: captionWidth, measureText });
   const keyWidth = Math.ceil(Math.max(columns.width, caption.width, totalKey ? keyIndent + totalKey.width : 0));
 
   const columnWidth = evenCeil(Math.max(2 * outer, ...donuts.flatMap(({ name, values, total }) => [name.width, ...values.map((value) => value.width), total?.width ?? 0])));

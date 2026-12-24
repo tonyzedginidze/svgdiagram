@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireKnownFields, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -50,8 +51,8 @@ export function validate(input) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutDiminishingStair(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutDiminishingStair(parameters, measureText, options, localize);
   return { body: React.createElement(DiminishingStairBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

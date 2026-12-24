@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, Marker, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, markerExtent, measureBadgeLabel, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, BADGE_SIZES, Badge, Connector, Marker, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, markerExtent, measureBadgeLabel, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // One exact anchor belongs to every binary membership region; uniform circles and points encode classification only.
 const CIRCLES = Object.freeze({ radius: 115, centers: [[140, 134], [300, 134], [220, 260]], width: 440, nameWidth: 164, nameWordCap: 240, captionWidth: 154, legendInner: 202, wordCap: 320, keySize: "sm", keyGap: 10, marker: "sm", captionGap: 12, nameGap: 14, nameCircleGap: 4, fillOpacity: 0.09, edge: 1.5 });
@@ -9,7 +9,7 @@ export function circleMembership(point, centers = CIRCLES.centers, radius = CIRC
   return centers.map(([cx, cy]) => Math.hypot(point[0] - cx, point[1] - cy) < radius);
 }
 
-export function layoutSetMembership({ itemLabel, sets, nodes }, measureText, options) {
+export function layoutSetMembership({ itemLabel, sets, nodes }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), shadow = cardShadowReach(options);
   const { padding, gap, textScale } = treatment;
   const extent = markerExtent(CIRCLES.marker);
@@ -33,8 +33,8 @@ export function layoutSetMembership({ itemLabel, sets, nodes }, measureText, opt
   });
   const entries = nodes.map(node => ({ ...node, key: measureBadgeLabel(node.id, { size: CIRCLES.keySize, measureText }), block: wrapTitleBlock(node, { maxWidth: CIRCLES.legendInner * textScale, wordCap: CIRCLES.wordCap * textScale, measureText, style: { title: TYPE_SCALE.bodyStrong, description: TYPE_SCALE.small, gap: 4 } }) }));
   const heading = wrapEyebrow(itemLabel, { maxWidth: CIRCLES.legendInner * textScale, measureText });
-  const outside = wrapLines("Outside all three", { maxWidth: 130, wordCap: 200, measureText, style: TYPE_SCALE.small });
-  const note = wrapLines("Supplied membership only · areas are schematic", { maxWidth: CIRCLES.width, wordCap: CIRCLES.width, measureText, style: TYPE_SCALE.small });
+  const outside = wrapLines(localize("Outside all three"), { maxWidth: 130, wordCap: 200, measureText, style: TYPE_SCALE.small });
+  const note = wrapLines(localize("Supplied membership only · areas are schematic"), { maxWidth: CIRCLES.width, wordCap: CIRCLES.width, measureText, style: TYPE_SCALE.small });
 
   const topNameHeight = Math.max(setNames[0].height, setNames[1].height);
   const nameSpacing = Math.max(CIRCLES.centers[1][0] - CIRCLES.centers[0][0], (setNames[0].width + setNames[1].width) / 2 + CIRCLES.nameGap);

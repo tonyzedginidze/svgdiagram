@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   PLOT_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -101,8 +102,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutTreemap(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTreemap(parameters, measureText, options, localize);
   return {
     body: React.createElement(TreemapBody, { layout, options }),
     width: layout.width,

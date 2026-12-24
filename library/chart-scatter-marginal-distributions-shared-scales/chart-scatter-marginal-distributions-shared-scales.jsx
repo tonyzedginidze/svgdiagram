@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, measureLines, mixHex, placePointLabels, roundCoordinate, sectorPath,
   seriesColors, styleGeometry, styleText, useTheme, valueScale, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -56,14 +57,14 @@ function coincidentPositions(nodes, memberships, groupCount) {
   return [...positions.values()];
 }
 
-export function layoutMarginalScatter({ xAxis, yAxis, groups, nodes }, measureText, options) {
+export function layoutMarginalScatter({ xAxis, yAxis, groups, nodes }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options);
   const { padding, gap, textScale } = treatment;
   const groupCount = groups ? groups.length : 1;
   const memberships = nodes.map((node) => (groups ? groups.indexOf(node.group) : 0));
   const ticks = tickTarget(nodes.length);
   const xScale = valueScale(nodes.map((node) => node.x), { ticks }), yScale = valueScale(nodes.map((node) => node.y), { ticks });
-  const xFormat = amountFormatter(xScale.ticks), yFormat = amountFormatter(yScale.ticks);
+  const xFormat = amountFormatter(xScale.ticks, undefined, localize.language), yFormat = amountFormatter(yScale.ticks, undefined, localize.language);
   const xTickText = xScale.ticks.map((value) => measureLines([xFormat(value)], { style: style.description, measureText }));
   const yTickText = yScale.ticks.map((value) => measureLines([yFormat(value)], { style: style.description, measureText }));
 
@@ -71,7 +72,7 @@ export function layoutMarginalScatter({ xAxis, yAxis, groups, nodes }, measureTe
   const yBins = binCounts(nodes.map((node) => node.y), yScale.ticks, memberships, groupCount);
   const totals = [...xBins, ...yBins].map(sum);
   const peak = Math.max(...totals);
-  const countFormat = amountFormatter(totals);
+  const countFormat = amountFormatter(totals, undefined, localize.language);
   const countText = (counts) => measureLines([countFormat(sum(counts))], { style: TYPE_SCALE.smallStrong, measureText });
   const xCounts = xBins.map(countText), yCounts = yBins.map(countText);
 
@@ -83,7 +84,7 @@ export function layoutMarginalScatter({ xAxis, yAxis, groups, nodes }, measureTe
   const plotHeight = evenCeil(Math.max(PLOT.height, yName.height, yScale.minimumLength(yTickText.map((tick) => tick.height), gap / 2), binHeightNeeded * yBins.length));
 
 
-  const eyebrow = wrapEyebrow(`${countFormat(nodes.length)} observations`, { maxWidth: KEY.nameWidth * 2, measureText });
+  const eyebrow = wrapEyebrow(localize("{0} observations", [countFormat(nodes.length)]), { maxWidth: KEY.nameWidth * 2, measureText });
   const groupCounts = Array.from({ length: groupCount }, (_, group) => memberships.filter((member) => member === group).length);
   const keyRows = (groups ?? []).map((name, group) => ({
     name: wrapLines(name, { style: TYPE_SCALE.small, maxWidth: KEY.nameWidth * textScale, wordCap: PLOT.wordCap, measureText }),
@@ -130,7 +131,7 @@ export function layoutMarginalScatter({ xAxis, yAxis, groups, nodes }, measureTe
 
   const tickTop = plotBottom + PLOT.tickGap;
   const xNameTop = tickTop + Math.max(...xTickText.map((tick) => tick.height)) + gap / 2;
-  const note = wrapLines(BIN_NOTE, { style: TYPE_SCALE.small, maxWidth: plotWidth, wordCap: PLOT.wordCap, measureText });
+  const note = wrapLines(localize(BIN_NOTE), { style: TYPE_SCALE.small, maxWidth: plotWidth, wordCap: PLOT.wordCap, measureText });
   const noteTop = xNameTop + xName.height + gap;
   const keyLeft = rightBaseline;
 

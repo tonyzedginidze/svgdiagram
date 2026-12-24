@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TYPE_SCALE, TextFitError, TextLines, amountFormatter, anyBoxesOverlap, evenCeil, measureLines, mixHex, placeRadialLabel, pointOnCircle, roundCoordinate, styleGeometry,
   styleText, sumAmounts, useTheme, valuePosition, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -150,7 +151,7 @@ function leaderEnd(box, x, y) {
   return [x, box.top - LABEL.tail];
 }
 
-export function layoutRatchet(parameters, measureText, options) {
+export function layoutRatchet(parameters, measureText, options, localize = englishLabels) {
   const { observations, target, targetLabel, valueLabel, remainingLabel, prefix, suffix } = parameters;
   const { padding } = styleGeometry(options);
   const style = styleText(options);
@@ -159,7 +160,7 @@ export function layoutRatchet(parameters, measureText, options) {
   const total = totals.at(-1);
   const remaining = sumAmounts([target, -total]);
   const full = remaining === 0;
-  const format = amountFormatter([...values, ...totals, target, remaining], { prefix, suffix });
+  const format = amountFormatter([...values, ...totals, target, remaining], { prefix, suffix }, localize.language);
   const angles = [0, ...totals.map((sum) => valuePosition(sum, 0, target) * 360)];
 
   const eyebrow = wrapEyebrow(valueLabel, { maxWidth: HUB.text, measureText });

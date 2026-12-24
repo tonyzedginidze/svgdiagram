@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LINE_WIDTHS, Marker, SolidShadow, TYPE_SCALE, TextLines, accentShade, amountFormatter, contactShadow, evenCeil, extrudedWalls, extrusionFaces, markerExtent, mixHex,
   offsetBand, prismFaceFills, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -84,10 +85,10 @@ function runIndices(points, indexOf) {
   return indices;
 }
 
-export function layoutRollingRibbon({ milestones, valueLabel, prefix, suffix }, measureText, options) {
+export function layoutRollingRibbon({ milestones, valueLabel, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const values = milestones.map((milestone) => milestone.value), top = Math.max(...values);
-  const format = amountFormatter(values, { prefix, suffix });
+  const format = amountFormatter(values, { prefix, suffix }, localize.language);
   const line = (text, textStyle) => wrapLines(text, { style: textStyle, maxWidth: LABEL.width, wordCap: Infinity, measureText });
   const texts = milestones.map((milestone) => {
     const parts = [line(milestone.date, TYPE_SCALE.smallStrong), line(milestone.title, style.title), line(format(milestone.value), TYPE_SCALE.bodyStrong), line(milestone.description, TYPE_SCALE.small)];
@@ -95,7 +96,7 @@ export function layoutRollingRibbon({ milestones, valueLabel, prefix, suffix }, 
   });
   const labelHeight = Math.max(...texts.map((text) => text.height));
   const noteHeading = wrapLines(valueLabel, { style: TYPE_SCALE.smallStrong, maxWidth: NOTE.width, measureText });
-  const noteText = wrapLines(`Crest height to scale from 0 at the floor to ${format(top)}. Even spacing shows order only.`, { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
+  const noteText = wrapLines(localize("Crest height to scale from 0 at the floor to {0}. Even spacing shows order only.", [format(top)]), { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
 
   const { width, thickness } = RIBBON, half = thickness / 2;
   const heights = values.map((value) => (value / top) * PLOT.plotHeight);

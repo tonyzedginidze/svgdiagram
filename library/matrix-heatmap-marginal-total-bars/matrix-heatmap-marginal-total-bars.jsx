@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   ColorScale, LegendItem, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, layoutHeaderGrid, measureColorScale, measureLegendItem, measureLines, mixHex, roundCoordinate, styleGeometry,
   styleText, sumAmounts, textOn, useTheme, valuePosition, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -19,7 +20,7 @@ const FADE = 0.88;
 const BAR_FADE = 0.45;
 const SCALE_NOTE = "Total bars share one scale from 0";
 
-export function layoutMarginalHeatmap({ rowAxis, columnAxis, rows, columns, cells, prefix, suffix }, measureText, options) {
+export function layoutMarginalHeatmap({ rowAxis, columnAxis, rows, columns, cells, prefix, suffix }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), text = styleText(options);
   const { padding, gap, textScale } = treatment;
   const values = cells.map((cell) => cell.value);
@@ -28,8 +29,8 @@ export function layoutMarginalHeatmap({ rowAxis, columnAxis, rows, columns, cell
   const columnTotals = columns.map((_, column) => sumAmounts(rows.map((__, row) => valueAt(row, column))));
   const grandTotal = sumAmounts(values);
   const lowest = Math.min(...values), highest = Math.max(...values), highestTotal = Math.max(...rowTotals, ...columnTotals);
-  const format = amountFormatter([...values, ...rowTotals, ...columnTotals, grandTotal]);
-  const formatUnit = amountFormatter([...values, grandTotal], { prefix, suffix });
+  const format = amountFormatter([...values, ...rowTotals, ...columnTotals, grandTotal], undefined, localize.language);
+  const formatUnit = amountFormatter([...values, grandTotal], { prefix, suffix }, localize.language);
   const label = (value, style) => measureLines([format(value)], { style, measureText });
 
   const measured = cells.map((cell) => ({ ...cell, label: label(cell.value, text.title), intensity: valuePosition(cell.value, lowest, highest) }));
@@ -52,7 +53,7 @@ export function layoutMarginalHeatmap({ rowAxis, columnAxis, rows, columns, cell
   const rowAxisText = wrapEyebrow(rowAxis, { maxWidth: rowHeadWidth, wordCap: HEAD.wordCap, measureText });
   const columnAxisText = wrapEyebrow(columnAxis, { maxWidth: rowHeadWidth, wordCap: HEAD.wordCap, measureText });
 
-  const grand = { eyebrow: wrapEyebrow("Total", { maxWidth: HEAD.columnWidth, measureText }), value: measureLines([formatUnit(grandTotal)], { style: TYPE_SCALE.bodyStrong, measureText }) };
+  const grand = { eyebrow: wrapEyebrow(localize("Total"), { maxWidth: HEAD.columnWidth, measureText }), value: measureLines([formatUnit(grandTotal)], { style: TYPE_SCALE.bodyStrong, measureText }) };
   const grandHeight = grand.eyebrow.height + grand.value.height;
   const columnLabelHeight = Math.max(...columnBars.map((bar) => bar.label.height));
   const columnZone = Math.max(BAR.length + BAR.labelGap + columnLabelHeight, rowAxisText.height, grandHeight);
@@ -68,11 +69,11 @@ export function layoutMarginalHeatmap({ rowAxis, columnAxis, rows, columns, cell
 
   const constant = lowest === highest;
   const scale = constant ? null : measureColorScale({ low: formatUnit(lowest), high: formatUnit(highest) }, { measureText });
-  const constantKey = constant ? measureLegendItem({ label: formatUnit(lowest), description: "Every cell" }, {
+  const constantKey = constant ? measureLegendItem({ label: formatUnit(lowest), description: localize("Every cell") }, {
     size: "sm", maxWidth: HEAD.wordCap, measureText, style: { title: TYPE_SCALE.smallStrong, description: TYPE_SCALE.small },
   }) : null;
   const key = constantKey ?? scale;
-  const note = measureLines([SCALE_NOTE], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize(SCALE_NOTE)], { style: TYPE_SCALE.small, measureText });
   const keyTop = headsTop + headsHeight + gap;
   const keyHeight = Math.max(key.height, note.height);
   const noteLeft = gridLeft + key.width + gap * 2;

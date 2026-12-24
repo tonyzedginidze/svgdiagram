@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, evenCeil, extrusionFaces, mixHex, roundCoordinate, styleGeometry, styleText, wordFitWidth, useTheme, valuePosition,
   wrapLines,
 } from "svgdiagram-ai/kit";
@@ -80,17 +81,17 @@ function wedgeProfile(contact, center, incoming, radius) {
   return { ring: [heel, foot, touch], reach };
 }
 
-function measureTexts({ cycles, valueLabel, unit: valueUnit, minimum, maximum, stageNames }, measureText, options) {
+function measureTexts({ cycles, valueLabel, unit: valueUnit, minimum, maximum, stageNames }, measureText, options, localize) {
   const style = styleText(options);
-  const quarters = (stageNames ?? PDCA_QUARTERS).map((name) => wrapLines(name, { style: TYPE_SCALE.smallStrong, maxWidth: 120, wordCap: Infinity, measureText }));
-  const format = amountFormatter([minimum, maximum, ...cycles.map((cycle) => cycle.value)], { suffix: valueUnit ?? "" });
+  const quarters = (stageNames ?? PDCA_QUARTERS.map((name) => localize(name))).map((name) => wrapLines(name, { style: TYPE_SCALE.smallStrong, maxWidth: 120, wordCap: Infinity, measureText }));
+  const format = amountFormatter([minimum, maximum, ...cycles.map((cycle) => cycle.value)], { suffix: valueUnit ?? "" }, localize.language);
   return { style, quarters, format, header: wrapLines(valueLabel, { style: TYPE_SCALE.smallStrong, maxWidth: ROW.header, wordCap: Infinity, measureText }) };
 }
 
-export function layoutPdcaSlope(parameters, measureText, options) {
+export function layoutPdcaSlope(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const { cycles, minimum, maximum } = parameters;
-  const { style, quarters, format, header } = measureTexts(parameters, measureText, options);
+  const { style, quarters, format, header } = measureTexts(parameters, measureText, options, localize);
 
   const labelWidth = Math.max(...quarters.map((text) => text.width)), labelHeight = Math.max(...quarters.map((text) => text.height));
   const half = WHEEL.gap / 2;

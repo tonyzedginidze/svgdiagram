@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, evenCeil, mixHex, readableInk, roundedPolygonPath, seriesColors, styleText,
   useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -14,20 +15,20 @@ function paperPath(x, y, width, height) {
   return roundedPolygonPath([[x, y], [x + width - SHEET.fold, y], [x + width, y + SHEET.fold], [x + width, y + height], [x, y + height]], 3);
 }
 
-export function layoutEvidenceSourceFolds({ evidenceRecords }, measureText, options) {
+export function layoutEvidenceSourceFolds({ evidenceRecords }, measureText, options, localize = englishLabels) {
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 168) => wrapLines(text, { measureText, style, maxWidth, wordCap: maxWidth + 26 });
   const children = new Map(evidenceRecords.map(({ id }) => [id, evidenceRecords.filter(({ parent }) => parent === id)]));
   const roots = evidenceRecords.filter(({ parent }) => parent === undefined);
   const leaves = evidenceRecords.filter(({ id }) => children.get(id).length === 0);
   const summary = wrapTitleBlock({
-    eyebrow: "Traceable reports and source artifacts", title: leaves.length + " reports · " + roots.length + " roots",
-    description: "Each branch ends at a report with one recorded provenance path",
+    eyebrow: localize("Traceable reports and source artifacts"), title: localize("{0} reports · {1} roots", [leaves.length, roots.length]),
+    description: localize("Each branch ends at a report with one recorded provenance path"),
   }, { measureText, style: styleText(options), maxWidth: 431, wordCap: 470 });
   const labels = new Map(evidenceRecords.map(({ id, label }) => [id, fit(label, TYPE_SCALE.smallStrong)]));
   const countUnder = (id) => children.get(id).length === 0 ? 1 : children.get(id).reduce((sum, item) => sum + countUnder(item.id), 0);
   const rootNotes = new Map(roots.map(({ id }) => {
     const count = countUnder(id);
-    return [id, fit(count + (count === 1 ? " final report" : " final reports"))];
+    return [id, fit(localize(count === 1 ? "{0} final report" : "{0} final reports", [count]))];
   }));
   const level = (item) => item.parent === undefined ? 0 : children.get(item.id).length > 0 ? 1 : 2;
   const tiers = [...new Set(evidenceRecords.map(level))].sort((a, b) => a - b);
@@ -59,8 +60,8 @@ export function layoutEvidenceSourceFolds({ evidenceRecords }, measureText, opti
     groups.push({ family, top: start - 4, height: cursor - start + 5 });
     cursor += SHEET.groupGap;
   });
-  const headers = tiers.map((tier) => fit(["Original artifacts", "Intermediate reuse", "Final reports"][tier], TYPE_SCALE.smallStrong));
-  const note = fit("One sheet layer per final report · line width follows downstream report count", TYPE_SCALE.small, 650);
+  const headers = tiers.map((tier) => fit([localize("Original artifacts"), localize("Intermediate reuse"), localize("Final reports")][tier], TYPE_SCALE.smallStrong));
+  const note = fit(localize("One sheet layer per final report · line width follows downstream report count"), TYPE_SCALE.small, 650);
   return {
     width: evenCeil(Math.max(columns.at(-1) + widths.at(-1) + 19, note.width + 17, summary.width + 22)),
     height: evenCeil(cursor + 17 + note.height),

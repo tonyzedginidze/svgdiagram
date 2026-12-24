@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalText,
@@ -122,8 +123,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutFaderLevels(parameters, measureText);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutFaderLevels(parameters, measureText, localize);
   return {
     body: React.createElement(FaderLevelsBody, { layout, options }),
     width: layout.width,

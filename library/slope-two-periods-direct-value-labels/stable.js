@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   PLOT_STYLE_OPTIONS,
   NUMERIC_AXIS_SCHEMA,
   STABLE_RESPONSE_PROPERTIES,
@@ -72,8 +73,8 @@ export function validate(v) {
     changes,
   };
 }
-export function render({ title, subtext, ...v }, { measureText, options }) {
-  const layout = layoutSlope(v, measureText, options);
+export function render({ title, subtext, ...v }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSlope(v, measureText, options, localize);
   return {
     body: React.createElement(SlopeBody, { layout, options }),
     width: layout.width,

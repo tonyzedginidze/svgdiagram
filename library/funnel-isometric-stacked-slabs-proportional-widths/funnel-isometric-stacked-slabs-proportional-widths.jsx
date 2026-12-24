@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   StyleSolid,
   TYPE_SCALE,
   TextLines,
@@ -54,17 +55,17 @@ function pageStep(project, [du, dv]) {
   return [x - x0, y - y0];
 }
 
-export function layoutSlabFunnel(stages, measureText, options) {
+export function layoutSlabFunnel(stages, measureText, options, localize = englishLabels) {
   const text = styleText(options),
     geometry = styleGeometry(options),
     padX = evenCeil(geometry.padding * 0.75),
     padY = evenCeil(geometry.padding * 0.5),
-    formatCount = amountFormatter(stages.map((stage) => stage.count)),
+    formatCount = amountFormatter(stages.map((stage) => stage.count), undefined, localize.language),
     first = stages[0].count,
     labels = stages.map((stage, index) => ({
       count: measureLines([formatCount(stage.count)], { style: text.title, measureText }),
-      share: index ? measureLines([`${countShareText(stage.count, first)} of start`], { style: TYPE_SCALE.small, measureText }) : null,
-      rate: index ? measureLines([countShareText(stage.count, stages[index - 1].count)], { style: TYPE_SCALE.smallStrong, measureText }) : null,
+      share: index ? measureLines([localize("{0} of start", [countShareText(stage.count, first, localize.language)])], { style: TYPE_SCALE.small, measureText }) : null,
+      rate: index ? measureLines([countShareText(stage.count, stages[index - 1].count, localize.language)], { style: TYPE_SCALE.smallStrong, measureText }) : null,
     })),
     needs = stages.map((stage, index) =>
       evenCeil(Math.max(widestWord(stage.title, text.description, measureText), labels[index].count.width, labels[index].share?.width ?? 0, labels[index].rate?.width ?? 0) + padX * 2),
@@ -111,7 +112,7 @@ export function layoutSlabFunnel(stages, measureText, options) {
     maxX = Math.max(...points.map(([x]) => x)),
     maxY = Math.max(...points.map(([, y]) => y)),
     project = isometricProjection({ x: MARGIN - minX, y: MARGIN - minY, ...unit }),
-    note = wrapLines(NOTE, { style: TYPE_SCALE.small, maxWidth: widths[0] - padX * 2, measureText });
+    note = wrapLines(localize(NOTE), { style: TYPE_SCALE.small, maxWidth: widths[0] - padX * 2, measureText });
   return {
     width: evenCeil(maxX - minX + MARGIN * 2),
     height: evenCeil(maxY - minY + MARGIN * 2),

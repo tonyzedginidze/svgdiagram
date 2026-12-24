@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, countShareText, evenCeil,
   isometricPaintOrder, isometricProjection, mixHex, readableInk, seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -7,20 +8,20 @@ import {
 const GRID = Object.freeze({ ux: 58, uy: 39, uz: 41, base: 0.16, gap: 24, inset: 11, size: 0.46 });
 const TABLE = Object.freeze({ margin: 18, gap: 15, row: 32 });
 
-export function layoutTransitionRelief({ states, beforeLabel, afterLabel, transitions }, measureText, options) {
+export function layoutTransitionRelief({ states, beforeLabel, afterLabel, transitions }, measureText, options, localize = englishLabels) {
   const transition = new Map(transitions.map(({ from, to, count }) => [from + ":" + to, count]));
   const aligned = states.map(({ id }) => states.map(({ id: to }) => transition.get(id + ":" + to)));
   const totals = transitions.reduce((sum, { count }) => sum + count, 0);
   const same = aligned.reduce((sum, row, i) => sum + row[i], 0);
   const max = Math.max(...transitions.map(({ count }) => count));
-  const format = amountFormatter([totals, same, max]);
+  const format = amountFormatter([totals, same, max], undefined, localize.language);
   const fit = (value, style = TYPE_SCALE.small, maxWidth = 138) =>
     wrapLines(value, { measureText, style, maxWidth, wordCap: maxWidth + 27 });
   const summary = wrapTitleBlock({
-    eyebrow: "Stayed in the same state", title: format(same) + " of " + format(totals),
-    description: countShareText(same, totals) + " of matched records",
+    eyebrow: localize("Stayed in the same state"), title: localize("{0} of {1}", [format(same), format(totals)]),
+    description: localize("{0} of matched records", [countShareText(same, totals, localize.language)]),
   }, { measureText, style: styleText(options), maxWidth: 230, wordCap: 258 });
-  const keys = ["Same state", "Changed state"].map((label) => fit(label));
+  const keys = [localize("Same state"), localize("Changed state")].map((label) => fit(label));
   const n = states.length;
   const extent = n * GRID.ux;
   const cellLabel = states.map(({ label }) => fit(label, TYPE_SCALE.smallStrong, 138));
@@ -48,14 +49,14 @@ export function layoutTransitionRelief({ states, beforeLabel, afterLabel, transi
   const x0 = centerX + extent + GRID.gap;
   const headings = [
     fit(beforeLabel, TYPE_SCALE.smallStrong), ...states.map(({ label }, i) => fit(index[i].destination.lines[0] + "  " + label, TYPE_SCALE.smallStrong, 110)),
-    fit("Total", TYPE_SCALE.smallStrong),
+    fit(localize("Total"), TYPE_SCALE.smallStrong),
   ];
   const rows = aligned.map((row, r) => ({
     title: fit(index[r].origin.lines[0] + "  " + cellLabel[r].lines.join(" "), TYPE_SCALE.smallStrong),
     measure: [...row, row.reduce((sum, count) => sum + count, 0)].map((count) => fit(format(count), TYPE_SCALE.smallStrong)),
   }));
   const margin = {
-    title: fit("Total", TYPE_SCALE.smallStrong),
+    title: fit(localize("Total"), TYPE_SCALE.smallStrong),
     measure: [...aligned[0].map((_, c) => aligned.reduce((sum, row) => sum + row[c], 0)), totals].map((count) => fit(format(count), TYPE_SCALE.smallStrong)),
   };
   const widths = headings.map((text, i) => Math.max(text.width, ...[...rows, margin].map(({ title, measure }) => (i ? measure[i - 1] : title).width)));
@@ -65,7 +66,7 @@ export function layoutTransitionRelief({ states, beforeLabel, afterLabel, transi
   const tableTop = peakY + 8;
   const headerY = tableTop + tableTitle.height + 15;
   const rowStart = headerY + Math.max(...headings.map(({ height }) => height)) + 17;
-  const foot = fit("Column height equals count · zero stays flat", TYPE_SCALE.small, 282);
+  const foot = fit(localize("Column height equals count · zero stays flat"), TYPE_SCALE.small, 282);
   return {
     summary, keys, centerX, plinth, floor, blocks, axis, fieldBottom,
     headings, rows: [...rows, margin], columns, rowPitch, tableTitle, tableTop, headerY, rowStart, foot,

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, decimalIntegerGrid, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -102,10 +103,10 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
   const chips = chipCounts(parameters.unitValue, parameters.allocations);
   const allocations = parameters.allocations.map((allocation, index) => ({ ...allocation, chips: chips[index] }));
-  const layout = layoutChipStackZones({ ...parameters, allocations }, measureText, options);
+  const layout = layoutChipStackZones({ ...parameters, allocations }, measureText, options, localize);
   return { body: React.createElement(ChipStackZonesBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

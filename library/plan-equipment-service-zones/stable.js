@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireChoice, requireDistinctText, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { EquipmentServiceZonesBody, layoutEquipmentServiceZones, floorBounds, footprintOverlap } from "./plan-equipment-service-zones.jsx";
@@ -148,8 +149,8 @@ export function validate(input) {
   return {...presentationText(input),unit,width,depth,equipment,obstacles};
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutEquipmentServiceZones(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutEquipmentServiceZones(parameters, measureText, options, localize);
   return { body: React.createElement(EquipmentServiceZonesBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

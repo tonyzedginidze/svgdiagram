@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, countShareText, evenCeil,
   mixHex, readableInk, seriesColors, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -21,24 +22,24 @@ function changingShape(left, right, a1, a2, b1, b2) {
   return `M${left} ${a1}C${left + between} ${a1} ${right - between} ${b1} ${right} ${b1}V${b2}C${right - between} ${b2} ${left + between} ${a2} ${left} ${a2}Z`;
 }
 
-export function layoutSegmentMixReversal({ leftLabel, rightLabel, outcomeLabel, segments }, measureText, options) {
+export function layoutSegmentMixReversal({ leftLabel, rightLabel, outcomeLabel, segments }, measureText, options, localize = englishLabels) {
   const leftData = segments.map(({ leftSampleCount, leftSuccessCount }) => [leftSampleCount, leftSuccessCount]);
   const rightData = segments.map(({ rightSampleCount, rightSuccessCount }) => [rightSampleCount, rightSuccessCount]);
   const overall = (records) => records.reduce(([count, pass], [size, success]) => [count + size, pass + success], [0, 0]);
   const pools = [leftData, rightData].map(overall);
-  const count = amountFormatter(pools.flat());
-  const rates = pools.map(([size, passes]) => countShareText(passes, size));
+  const count = amountFormatter(pools.flat(), undefined, localize.language);
+  const rates = pools.map(([size, passes]) => countShareText(passes, size, localize.language));
   const compare = ([n1, a], [n2, b]) => Math.sign(a * n2 - b * n1);
   const winner = compare(...pools);
   const reversed = winner !== 0 && leftData.every((record, i) => compare(record, rightData[i]) === -winner);
   const fit = (value, style = TYPE_SCALE.small, maxWidth = 200) => wrapLines(value, { measureText, style, maxWidth, wordCap: Math.max(maxWidth, 360) });
   const summary = wrapTitleBlock({
-    eyebrow: "Pooled " + outcomeLabel, title: rates[0] + " vs " + rates[1],
-    description: reversed ? "The pooled comparison reverses the result in every segment" : leftLabel + " to " + rightLabel + " across all measured segments",
+    eyebrow: localize("Pooled {0}", [outcomeLabel]), title: localize("{0} vs {1}", [rates[0], rates[1]]),
+    description: reversed ? localize("The pooled comparison reverses the result in every segment") : localize("{0} to {1} across all measured segments", [leftLabel, rightLabel]),
   }, { measureText, style: styleText(options), maxWidth: 425, wordCap: 470 });
-  const headers = [leftLabel, rightLabel].map((label, i) => ({ name: fit(label, TYPE_SCALE.bodyStrong), count: fit("Sample " + count(pools[i][0])) }));
+  const headers = [leftLabel, rightLabel].map((label, i) => ({ name: fit(label, TYPE_SCALE.bodyStrong), count: fit(localize("Sample {0}", [count(pools[i][0])])) }));
   const heading = summary.height + 27;
-  const scaleLabels = [fit("0%"), fit("50%"), fit("100%")];
+  const scaleLabels = [fit(localize.decimal("0%")), fit(localize.decimal("50%")), fit(localize.decimal("100%"))];
   const top = heading + Math.max(...headers.map(({ name, count }) => name.height + count.height)) + 26;
   const bottom = top + FRAME.height;
   const tableTop = bottom + 9 + Math.max(...scaleLabels.map(({ height }) => height)) + 39;
@@ -46,7 +47,7 @@ export function layoutSegmentMixReversal({ leftLabel, rightLabel, outcomeLabel, 
   const matrix = segments.map((_, index) => {
     const text = [leftData[index], rightData[index]].map(([total, success]) => {
       const sized = [
-        fit(countShareText(success, total), TYPE_SCALE.smallStrong),
+        fit(countShareText(success, total, localize.language), TYPE_SCALE.smallStrong),
         fit(count(success) + " / " + count(total), TYPE_SCALE.small, 145),
       ];
       return sized;
@@ -54,15 +55,15 @@ export function layoutSegmentMixReversal({ leftLabel, rightLabel, outcomeLabel, 
     return { text, label: names[index], index };
   });
   const notes = [
-    fit("Height shows share of that option’s sample · filled width shows the rate for " + outcomeLabel, TYPE_SCALE.small, 616),
-    fit("Ribbons pair the same segment across the two options", TYPE_SCALE.small, 616),
+    fit(localize("Height shows share of that option’s sample · filled width shows the rate for {0}", [outcomeLabel]), TYPE_SCALE.small, 616),
+    fit(localize("Ribbons pair the same segment across the two options"), TYPE_SCALE.small, 616),
   ];
   const columnWidth = evenCeil(Math.max(FRAME.width, ...headers.map(({ name, count }) => Math.max(name.width, count.width) + 12),
     ...matrix.flatMap(({ text }) => text.map(([rate, counts]) => rate.width + counts.width + 30))));
   const arms = [leftData, rightData].map((sample, i) => positions(sample, pools[i][0], top, columnWidth));
   const left = FRAME.pad;
   const right = left + columnWidth + Math.max(FRAME.gap, ...names.map(({ width }) => width + 40));
-  const title = fit(outcomeLabel + " by segment", TYPE_SCALE.smallStrong);
+  const title = fit(localize("{0} by segment", [outcomeLabel]), TYPE_SCALE.smallStrong);
   const rowPitch = Math.max(FRAME.row, ...matrix.flatMap(({ label, text }) => [label.height, ...text.flat().map(({ height }) => height)]).map((height) => height + 10));
   const firstRow = tableTop + title.height + 10;
   const tail = firstRow + matrix.length * rowPitch + 10;

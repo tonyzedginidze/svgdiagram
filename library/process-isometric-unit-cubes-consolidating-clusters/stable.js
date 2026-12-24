@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { ConsolidatingClustersBody, layoutConsolidatingClusters } from "./process-isometric-unit-cubes-consolidating-clusters.jsx";
@@ -53,8 +54,8 @@ export function validate(value) {
   return { ...presentationText(value), unit: requiredText(value.unit, "unit", { max: LIMITS.unit }), stages };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutConsolidatingClusters(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutConsolidatingClusters(parameters, measureText, options, localize);
   return { body: React.createElement(ConsolidatingClustersBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

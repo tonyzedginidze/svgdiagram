@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, directedChordPath, evenCeil,
   measureLegendItem, mixHex, placePointLabels, pointOnCircle, readableInk, sectorPath, seriesColors, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -7,13 +8,13 @@ import {
 const RING = Object.freeze({ minRadius: 128, maxRadius: 242, rail: 13, gap: 6, split: 2.6, margin: 44, headLength: 10, minRibbonWidth: 2, row: 29 });
 const LEGEND_GAP = 17;
 
-export function layoutTransferBalanceRing({ unit, nodes, edges }, measureText, options) {
+export function layoutTransferBalanceRing({ unit, nodes, edges }, measureText, options, localize = englishLabels) {
   const total = edges.reduce((sum, { count }) => sum + count, 0);
-  const fmt = amountFormatter(edges.map(({ count }) => count));
+  const fmt = amountFormatter(edges.map(({ count }) => count), undefined, localize.language);
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 156) => wrapLines(text, { style, measureText, maxWidth, wordCap: Math.max(maxWidth, 310) });
   const summary = wrapTitleBlock({
-    eyebrow: "Total transferred", title: fmt(total) + " " + unit,
-    description: "Each transfer counts once",
+    eyebrow: localize("Total transferred"), title: fmt(total) + " " + unit,
+    description: localize("Each transfer counts once"),
   }, { measureText, style: styleText(options), maxWidth: 229, wordCap: 350 });
   const parties = nodes.map((node, index) => {
     const out = edges.flatMap((edge, i) => edge.from === node.id ? [{ ...edge, i }] : []);
@@ -66,7 +67,7 @@ export function layoutTransferBalanceRing({ unit, nodes, edges }, measureText, o
       return Math.hypot(dx, dy) >= rim + 6;
     }),
   });
-  const headers = ["Participant", "Sent", "Received", "Net"].map((label) => fit(label, TYPE_SCALE.smallStrong));
+  const headers = [localize("Participant"), localize("Sent"), localize("Received"), localize("Net")].map((label) => fit(label, TYPE_SCALE.smallStrong));
   const rows = parties.map(({ code, label, sent, received }) => ({
     values: [fit(code + "  " + label, TYPE_SCALE.smallStrong), fit(fmt(sent)), fit(fmt(received)),
       fit((received > sent ? "+" : "") + fmt(received - sent), TYPE_SCALE.smallStrong)],
@@ -74,10 +75,10 @@ export function layoutTransferBalanceRing({ unit, nodes, edges }, measureText, o
   const start = centerX * 2 + 12;
   const sizes = headers.map((text, i) => Math.max(text.width, ...rows.map(({ values }) => values[i].width)));
   const columns = sizes.map((width, i) => start + sizes.slice(0, i).reduce((sum, item) => sum + item + 14, 0) + (i ? width + 17 : 0));
-  const legend = ["Sending arc", "Receiving arc"].map((label) => measureLegendItem({ label }, { measureText, size: "sm", maxWidth: 110, style: { title: TYPE_SCALE.small } }));
+  const legend = [localize("Sending arc"), localize("Receiving arc")].map((label) => measureLegendItem({ label }, { measureText, size: "sm", maxWidth: 110, style: { title: TYPE_SCALE.small } }));
   const legendWidth = legend.reduce((sum, item) => sum + item.width, 0) + LEGEND_GAP;
   const rowPitch = Math.max(RING.row, ...rows.flatMap(({ values }) => values.map(({ height }) => height + 11)));
-  const foot = fit("Band width follows count · tapered ends show receiving direction", TYPE_SCALE.small, 436);
+  const foot = fit(localize("Band width follows count · tapered ends show receiving direction"), TYPE_SCALE.small, 436);
   const tableY = summary.height + 84;
   const firstRowY = tableY + Math.max(...headers.map(({ height }) => height)) + 13;
   const footerY = Math.max(bodyY + radius + RING.margin + 5, firstRowY + rowPitch * rows.length);

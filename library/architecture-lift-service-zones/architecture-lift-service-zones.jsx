@@ -1,12 +1,13 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, boxFaces, evenCeil, mixHex, seriesColors,
   styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const pad=18,levelHeight=48;
 
-export function layoutLiftServiceZones({levels,cars,from,to},measureText,options) {
+export function layoutLiftServiceZones({levels,cars,from,to},measureText,options, localize = englishLabels) {
   const fit=(text,style=TYPE_SCALE.small,maxWidth=151)=>wrapLines(text,{measureText,style,maxWidth,wordCap:Math.max(180,maxWidth)});
   const direct=cars.flatMap(({stops},i)=>stops.includes(from)&&stops.includes(to)?[i]:[]);
   const candidates=[];
@@ -20,8 +21,8 @@ export function layoutLiftServiceZones({levels,cars,from,to},measureText,options
   });
   const transferLevels=levels.filter((level)=>candidates.some(({via})=>via.includes(level)));
   const title=wrapTitleBlock({
-    eyebrow:"Lift stops",title:from+" to "+to,
-    description:direct.length+" direct "+(direct.length===1?"car":"cars")+" · "+transferLevels.length+" "+(transferLevels.length===1?"transfer floor":"transfer floors")+" with one change",
+    eyebrow:localize("Lift stops"),title:localize("{0} to {1}", [from, to]),
+    description:localize(direct.length===1 ? transferLevels.length===1 ? "{0} direct car · {1} transfer floor with one change" : "{0} direct car · {1} transfer floors with one change" : transferLevels.length===1 ? "{0} direct cars · {1} transfer floor with one change" : "{0} direct cars · {1} transfer floors with one change", [direct.length, transferLevels.length]),
   },{measureText,style:styleText(options),maxWidth:698,wordCap:726});
   const labels=levels.map((level)=>fit(level,TYPE_SCALE.smallStrong,115));
   const left=evenCeil(pad+27+Math.max(...labels.map(({width})=>width)));
@@ -30,8 +31,8 @@ export function layoutLiftServiceZones({levels,cars,from,to},measureText,options
   const carNames=cars.map(({name})=>fit(name,TYPE_SCALE.bodyStrong,106));
   const shaftPitch=Math.ceil(Math.max(117,...carNames.map(({width})=>width+12)));
   const deckW=shaftPitch*cars.length+7;
-  const endpoint=fit("Trip endpoints",TYPE_SCALE.smallStrong);
-  const transfer=fit("Transfer",TYPE_SCALE.smallStrong);
+  const endpoint=fit(localize("Trip endpoints"),TYPE_SCALE.smallStrong);
+  const transfer=fit(localize("Transfer"),TYPE_SCALE.smallStrong);
   const transferLegendX=left+Math.ceil(Math.max(132,20+endpoint.width+16));
   const legendRight=transferLegendX+20+transfer.width;
   const side=Math.ceil(Math.max(left+deckW+64,legendRight+18));
@@ -48,11 +49,11 @@ export function layoutLiftServiceZones({levels,cars,from,to},measureText,options
     return {x,name:carNames[i],stops:used,from:floorY(stops[0])-16,to:floorY(stops.at(-1))-16,i,
       routed:direct.includes(i)||candidates.some((route)=>route.i===i||route.j===i)};
   });
-  const note=fit("A door marks an exact stop · floors are schematic · shaded decks mark the trip endpoints and transfer floors",TYPE_SCALE.small,708);
+  const note=fit(localize("A door marks an exact stop · floors are schematic · shaded decks mark the trip endpoints and transfer floors"),TYPE_SCALE.small,708);
   let listY=firstY-27;
   const list=[
-    {title:"Direct cars",items:direct.length?direct.map((i)=>cars[i].name):["None for this trip"]},
-    {title:"One-transfer options",items:candidates.length?candidates.map(({i,j,via})=>cars[i].name+" to "+cars[j].name+" via "+via.join(", ")):["None for this trip"]},
+    {title:localize("Direct cars"),items:direct.length?direct.map((i)=>cars[i].name):[localize("None for this trip")]},
+    {title:localize("One-transfer options"),items:candidates.length?candidates.map(({i,j,via})=>localize("{0} to {1} via {2}", [cars[i].name, cars[j].name, via.join(", ")])):[localize("None for this trip")]},
   ].map(({title,items})=>{
     const heading=fit(title,TYPE_SCALE.bodyStrong,220),at=listY;
     listY+=heading.height+10;

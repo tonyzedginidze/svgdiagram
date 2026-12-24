@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, TextFitError, TextLines, TitleBlock, TYPE_SCALE, evenCeil, geographicMap, markerExtent,
   mixHex, placePointLabels, readableInk, roundCoordinate, seriesColors, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -33,14 +34,14 @@ function sharedSpans(sites) {
   return shared;
 }
 
-export function layoutTeamHoursMap({ sites }, measureText, options) {
+export function layoutTeamHoursMap({ sites }, measureText, options, localize = englishLabels) {
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 151) => wrapLines(text, { measureText, style, maxWidth, wordCap: Math.max(maxWidth + 30, Math.ceil(measureText(text, style))) });
   const spans = sites.map(windowSpans);
   const shared = sharedSpans(spans);
   const summary = wrapTitleBlock({
-    eyebrow: "Everyone staffed",
-    title: shared.length ? shared.map(([start, end]) => clock(start) + "–" + clock(end)).join(", ") : "No shared window",
-    description: shared.length ? "UTC · shared working time" : "UTC · no overlap among all sites",
+    eyebrow: localize("Everyone staffed"),
+    title: shared.length ? shared.map(([start, end]) => clock(start) + "–" + clock(end)).join(", ") : localize("No shared window"),
+    description: shared.length ? localize("UTC · shared working time") : localize("UTC · no overlap among all sites"),
   }, { measureText, style: styleText(options), maxWidth: 310, wordCap: 380 });
   const originMap = FRAME.pad;
   const trackSites = sites.map((site, i) => {
@@ -59,8 +60,8 @@ export function layoutTeamHoursMap({ sites }, measureText, options) {
   const labelX = FRAME.mapWidth + FRAME.gap + FRAME.pad;
   const left = labelX + columnWidth + 19;
   const right = left + FRAME.span;
-  const header = fit("UTC working windows", TYPE_SCALE.smallStrong, 215);
-  const mapCaption = fit("Team locations", TYPE_SCALE.smallStrong);
+  const header = fit(localize("UTC working windows"), TYPE_SCALE.smallStrong, 215);
+  const mapCaption = fit(localize("Team locations"), TYPE_SCALE.smallStrong);
   const mapY = summary.height + 24;
   const top = mapY + 25;
   const rowPitch = Math.max(FRAME.row, ...trackSites.map(({ name, local }) => name.height + local.height + 14));
@@ -76,7 +77,7 @@ export function layoutTeamHoursMap({ sites }, measureText, options) {
     bounds: { x: originMap + 3, y: mapY + 3, width: map.width - 6, height: map.height - 6 },
     reach: markerExtent("sm"), gap: 4, round: true, leader: 23, acceptLayout: () => true,
   });
-  const note = fit("Offsets apply to the supplied workday · shared hours use UTC", TYPE_SCALE.small, 333);
+  const note = fit(localize("Offsets apply to the supplied workday · shared hours use UTC"), TYPE_SCALE.small, 333);
   return {
     summary, map, originMap, mapY, mapCaption, rows: trackSites.map((site, i) => ({
       ...site, y: top + rowPitch * (i + 0.5), spans: spans[i].map(([start, end]) => [x(start), x(end)]),

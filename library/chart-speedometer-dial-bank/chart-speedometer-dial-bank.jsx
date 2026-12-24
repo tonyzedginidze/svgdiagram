@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Surface, TYPE_SCALE, TextLines, TitleBlock, amountFormatter, decimalIntegerGrid, evenCeil, itemColors, mixHex, pointOnCircle, roundCoordinate,
   scopedId, sectorPath, styleGeometry, styleText, useTheme, valuePosition, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -47,8 +48,8 @@ function boundaryValue(start, end, index) {
   return Number(`${low * BigInt(SEGMENTS) + BigInt(index) * (high - low)}e${exponent - 1}`);
 }
 
-function measureReadout(metric, targetLabel, measureText) {
-  const format = amountFormatter([metric.start, metric.end, metric.value, ...(metric.target === undefined ? [] : [metric.target])], metric);
+function measureReadout(metric, targetLabel, measureText, localize) {
+  const format = amountFormatter([metric.start, metric.end, metric.value, ...(metric.target === undefined ? [] : [metric.target])], metric, localize.language);
   const value = wrapLines(format(metric.value), { style: TYPE_SCALE.display, maxWidth: READOUT.maxWidth, wordCap: Infinity, measureText });
   const target = metric.target === undefined
     ? undefined
@@ -64,9 +65,9 @@ function readoutFit(readout, scale) {
   return { top, face: Math.hypot(readout.width / 2, top + readout.height) + READOUT.pad };
 }
 
-function measureNumbers(metric, measureText) {
+function measureNumbers(metric, measureText, localize) {
   const values = NUMBERED.map((index) => boundaryValue(metric.start, metric.end, index));
-  const format = amountFormatter(values);
+  const format = amountFormatter(values, undefined, localize.language);
   return NUMBERED.map((index, order) => ({ index, lines: wrapLines(format(values[order]), { style: TYPE_SCALE.small, maxWidth: READOUT.maxWidth, wordCap: Infinity, measureText }) }));
 }
 
@@ -93,16 +94,16 @@ function placeNumbers(face, numbers) {
   return { numbers: placed, radius: reach + DIAL.margin };
 }
 
-export function layoutDialBank({ metrics, focus, targetLabel }, measureText, options) {
+export function layoutDialBank({ metrics, focus, targetLabel }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), text = styleText(options);
   const focusIndex = focus === undefined ? -1 : metrics.findIndex((metric) => metric.label === focus);
   const scales = metrics.map((_, index) => (index === focusIndex ? DIAL.focusScale : 1));
-  const readouts = metrics.map((metric) => measureReadout(metric, targetLabel, measureText));
+  const readouts = metrics.map((metric) => measureReadout(metric, targetLabel, measureText, localize));
   const peers = metrics.map((_, index) => index).filter((index) => index !== focusIndex);
   const faceFor = (index) => Math.max(DIAL.face * scales[index], readoutFit(readouts[index], scales[index]).face);
   const peerFace = Math.max(...peers.map(faceFor));
   const faces = metrics.map((_, index) => (index === focusIndex ? Math.max(peerFace * DIAL.focusScale, faceFor(index)) : peerFace));
-  const bezels = metrics.map((metric, index) => placeNumbers(faces[index], measureNumbers(metric, measureText)));
+  const bezels = metrics.map((metric, index) => placeNumbers(faces[index], measureNumbers(metric, measureText, localize)));
   const peerRadius = Math.max(...peers.map((index) => bezels[index].radius));
   const radii = metrics.map((_, index) => (index === focusIndex ? bezels[index].radius : peerRadius));
 

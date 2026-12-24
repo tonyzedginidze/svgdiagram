@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Pill, STATUS_TONES, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, boxFaces, castShadow, contactShadow,
   decimalIntegerGrid, evenCeil, isometricPaintOrder, measurePill, rationalNumber, roundCoordinate, scopedId, shadowFootprint, styleGeometry, styleText, sumAmountProducts,
   sumAmounts, unionParts, useTheme, wrapLines,
@@ -33,20 +34,20 @@ const UNIT = "min";
 
 // The budget, what each incident leaves before and after it, what stands at the end of each elapsed day, and the burn
 // rate against an even pace, all in exact decimal arithmetic.
-export function budgetLedger({ target, horizonLength, elapsed, events }) {
+export function budgetLedger({ target, horizonLength, elapsed, events }, unit = UNIT, language) {
   const budget = sumAmountProducts([[100, horizonLength, MINUTES_PER_DAY_PERCENT], [-target, horizonLength, MINUTES_PER_DAY_PERCENT]]);
   const spentThrough = (count) => sumAmounts([budget, ...events.slice(0, count).map((event) => -event.value)]);
   const steps = events.map((event, index) => ({ ...event, before: spentThrough(index), after: spentThrough(index + 1) }));
   const days = Array.from({ length: elapsed + 1 }, (_, day) => spentThrough(events.filter((event) => event.start <= day).length));
   const consumed = sumAmounts(events.map((event) => event.value)), remaining = spentThrough(events.length);
-  const format = amountFormatter([budget, consumed, remaining, ...days, ...events.map((event) => event.value)]);
+  const format = amountFormatter([budget, consumed, remaining, ...days, ...events.map((event) => event.value)], undefined, language);
   const { values: [spent, whole] } = decimalIntegerGrid([consumed, budget]);
   const numerator = spent * BigInt(horizonLength) * 100n, denominator = whole * BigInt(elapsed);
   const rate = rationalNumber(spent * BigInt(horizonLength), denominator);
   return {
     budget, steps, days, consumed, remaining, format,
     burn: { text: `${rate.toFixed(2)}×`, exact: numerator % denominator === 0n },
-    chips: steps.map((step) => `${step.label} · ${format(step.value)} ${UNIT}`),
+    chips: steps.map((step) => `${step.label} · ${format(step.value)} ${unit}`),
   };
 }
 
@@ -137,14 +138,14 @@ function stackLabels(labels) {
   return placed;
 }
 
-function layoutAt(parameters, ledger, scene, measureText, options, origin) {
+function layoutAt(parameters, ledger, scene, measureText, options, origin, localize) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const { horizonLength, elapsed, markValue, target } = parameters;
   const { format } = ledger;
   const project = viewProjection(...origin);
   const solids = projectScene(scene, project);
 
-  const budget = { ...measureBlock({ title: "Budget", number: format(ledger.budget), unit: UNIT, note: `${target}% over ${horizonLength} days` }, style, measureText), key: "budget", anchor: solids.budgetAnchor };
+  const budget = { ...measureBlock({ title: localize("Budget"), number: format(ledger.budget), unit: localize(UNIT), note: localize("{0}% over {1} days", [target, horizonLength]) }, style, measureText), key: "budget", anchor: solids.budgetAnchor };
   const chips = ledger.chips.map((text, index) => {
     const pill = measurePill(text, { size: "sm", dot: true, measureText });
     return { kind: "chip", key: `event-${index}`, pill, width: pill.width, height: pill.height, anchor: solids.spent[index].anchor };
@@ -160,7 +161,7 @@ function layoutAt(parameters, ledger, scene, measureText, options, origin) {
   }));
 
   const remaining = format(ledger.remaining);
-  const today = measureBlock({ title: `Day ${elapsed} of ${horizonLength}`, number: remaining, unit: `${UNIT} left`, note: `${ledger.burn.exact ? "" : "About "}${ledger.burn.text} the even pace` }, style, measureText);
+  const today = measureBlock({ title: localize("Day {0} of {1}", [elapsed, horizonLength]), number: remaining, unit: localize("{0} left", [localize(UNIT)]), note: localize(ledger.burn.exact ? "{0} the even pace" : "About {0} the even pace", [localize.decimal(ledger.burn.text)]) }, style, measureText);
   const todayEdge = solids.floorEdge(elapsed + 0.5);
   const todayBlock = { ...today, left: roundCoordinate(todayEdge[0] - today.width / 2), top: roundCoordinate(todayEdge[1] + AXIS.gap * 2), edge: todayEdge };
   todayBlock.center = roundCoordinate(todayBlock.left + today.width / 2);
@@ -170,7 +171,7 @@ function layoutAt(parameters, ledger, scene, measureText, options, origin) {
   const ticks = [];
   const clearOf = (box, other) => box.left + box.width + AXIS.tickGap <= other.left || other.left + other.width + AXIS.tickGap <= box.left;
   for (const day of [horizonLength, ...candidates.filter((day) => day !== horizonLength)]) {
-    const lines = wrapLines(day === 1 ? "Day 1" : String(day), { style: tickStyle, maxWidth: 80, wordCap: Infinity, measureText });
+    const lines = wrapLines(day === 1 ? localize("Day 1") : String(day), { style: tickStyle, maxWidth: 80, wordCap: Infinity, measureText });
     const [x, y] = solids.floorEdge(day + 0.5);
     const tick = { day, lines, left: roundCoordinate(x - lines.width / 2), width: lines.width, top: roundCoordinate(y + AXIS.gap), x: roundCoordinate(x) };
     if (clearOf(tick, todayBlock) && ticks.every((other) => clearOf(tick, other))) ticks.push(tick);
@@ -179,10 +180,10 @@ function layoutAt(parameters, ledger, scene, measureText, options, origin) {
   const keyStyle = TYPE_SCALE.small;
   const partial = ledger.days.some((minutes) => minutes % markValue !== 0) || ledger.steps.some((step) => step.value % markValue !== 0);
   const keyTexts = [
-    `= ${format(markValue)} ${UNIT} of budget`,
-    `Spent by an incident`,
-    `Even pace to zero on day ${horizonLength}`,
-    ...(partial ? [`Shorter cube = part of ${format(markValue)} ${UNIT}`] : []),
+    localize("= {0} {1} of budget", [format(markValue), localize(UNIT)]),
+    localize("Spent by an incident"),
+    localize("Even pace to zero on day {0}", [horizonLength]),
+    ...(partial ? [localize("Shorter cube = part of {0} {1}", [format(markValue), localize(UNIT)])] : []),
   ].map((text) => wrapLines(text, { style: keyStyle, maxWidth: 400, wordCap: Infinity, measureText }));
   const swatchBox = pieceBox(0, 0, 1);
   const swatchExtent = extentOf(facePoints(boxFaces(viewProjection(0, 0), swatchBox.at, swatchBox.size)));
@@ -206,11 +207,11 @@ function layoutAt(parameters, ledger, scene, measureText, options, origin) {
   return { padding, solids, labels, today: todayBlock, ticks, key: entries, bounds: { minX, minY, maxX, maxY: keyTop + rowHeight } };
 }
 
-export function layoutErrorBudgetSlices(parameters, measureText, options) {
-  const ledger = budgetLedger(parameters);
+export function layoutErrorBudgetSlices(parameters, measureText, options, localize = englishLabels) {
+  const ledger = budgetLedger(parameters, localize(UNIT), localize.language);
   const scene = buildScene(parameters, ledger);
-  const draft = layoutAt(parameters, ledger, scene, measureText, options, [0, 0]);
-  const layout = layoutAt(parameters, ledger, scene, measureText, options, [draft.padding - draft.bounds.minX, draft.padding - draft.bounds.minY]);
+  const draft = layoutAt(parameters, ledger, scene, measureText, options, [0, 0], localize);
+  const layout = layoutAt(parameters, ledger, scene, measureText, options, [draft.padding - draft.bounds.minX, draft.padding - draft.bounds.minY], localize);
   return { ...layout, width: evenCeil(layout.bounds.maxX + layout.padding), height: evenCeil(layout.bounds.maxY + layout.padding) };
 }
 

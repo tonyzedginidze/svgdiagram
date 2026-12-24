@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { ForceFieldBody, layoutForceField } from "./framework-force-field-opposed-tapered-arrows.jsx";
@@ -64,8 +65,8 @@ export function validate(value) {
   return { ...presentationText(value), center: requiredText(value.center, "center", { max: LIMITS.center }), drivingLabel, restrainingLabel, driving, restraining };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutForceField(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutForceField(parameters, measureText, localize);
   return {
     body: React.createElement(ForceFieldBody, { layout, options }),
     width: layout.width,

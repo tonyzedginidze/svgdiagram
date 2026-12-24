@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   contactShadow,
   countShareText,
@@ -81,7 +82,7 @@ const floorPoint = (along, depth) => [(along + depth) / 2, (depth - along) / 2];
 const alongOf = ([u, v]) => u - v;
 const depthOf = ([u, v]) => u + v;
 
-export function layoutBusFactorCutColumns({ majorityLabel, categories, series }, measureText, options) {
+export function layoutBusFactorCutColumns({ majorityLabel, categories, series }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
   const level = (count, total) => roundCoordinate(valuePosition(count, 0, total) * PRISM.plotHeight);
   const columns = columnStacks(categories, series).map(({ total, stacked, majority }) => {
@@ -89,7 +90,7 @@ export function layoutBusFactorCutColumns({ majorityLabel, categories, series },
     const segments = stacked.map((entry, rank) => {
       const shift = rank < majority ? 0 : lift;
       const bottom = level(entry.bottom, total) + shift, top = level(entry.top, total) + shift;
-      const text = `${series[entry.holder].id} ${countShareText(entry.count, total)}`;
+      const text = `${series[entry.holder].id} ${countShareText(entry.count, total, localize.language)}`;
       const value = measureLines([text], { style: VALUE_STYLE, measureText });
       return { holder: entry.holder, bottom, top, text, value, onFace: top - bottom >= value.height + FACE.padY * 2, rounded: (entry.count * 1000) % total !== 0 };
     });
@@ -135,8 +136,8 @@ export function layoutBusFactorCutColumns({ majorityLabel, categories, series },
   const keyItems = series.map((entry) => measureLegendItem({ label: `${entry.name} (${entry.id})` }, { size: "sm", maxWidth: KEY.maxWidth, measureText, style: { title: style.description } }));
   const keyRowHeight = Math.max(...keyItems.map((item) => item.height));
   const rounded = columns.some((column) => column.segments.some((segment) => segment.rounded));
-  const caption = wrapEyebrow(`Heights to scale · the gap marks the cut and carries no data${rounded ? " · shares rounded" : ""}`, { maxWidth: KEY.captionWidth, measureText });
-  const halfText = measureLines([HALF.text], { style: VALUE_STYLE, measureText });
+  const caption = wrapEyebrow(localize("Heights to scale · the gap marks the cut and carries no data{0}", [rounded ? localize(" · shares rounded") : ""]), { maxWidth: KEY.captionWidth, measureText });
+  const halfText = measureLines([localize.decimal(HALF.text)], { style: VALUE_STYLE, measureText });
   const lastLeft = stands.at(-1).left;
 
   const place = (project) => {

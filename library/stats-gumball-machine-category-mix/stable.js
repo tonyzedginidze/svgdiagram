@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText,
   requiredNumber, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -76,8 +77,8 @@ export function validate(value) {
   return { ...presentationText(value), unit, segments, ...(newest && { newest }) };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutGumballMachine(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutGumballMachine(parameters, measureText, options, localize);
   return { body: React.createElement(GumballMachineBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

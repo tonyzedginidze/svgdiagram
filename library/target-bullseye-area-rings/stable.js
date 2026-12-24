@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber,
   requiredText,
 } from "svgdiagram-ai/kit";
@@ -63,8 +64,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), levels };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutBullseye(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBullseye(parameters, measureText, options, localize);
   return { body: React.createElement(BullseyeBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

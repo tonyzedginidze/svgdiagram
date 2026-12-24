@@ -1,6 +1,6 @@
 {
   "name": "svgdiagram-ai",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "1,073 publication-grade SVG diagram templates (svgdiagram.ai). Local CLI, stdio MCP server, Agent Skill, and JS SDK.",
   "license": "AGPL-3.0-only",
   "type": "module",
@@ -44,8 +44,13 @@
     "dist/",
     "skills/",
     "docs/",
+    "assets/gallery/",
+    "assets/icons/",
+    "assets/readme-hero.png",
+    "assets/before-after.png",
     "LICENSE",
     "README.md",
+    "CONTRIBUTING.md",
     "SKILL.md"
   ],
   "scripts": {
@@ -83,8 +88,8 @@
     "fontkit": "^2.0.4",
     "polygon-clipping": "0.15.7",
     "polylabel": "2.1.0",
-    "react": "^19.1.1",
-    "react-dom": "^19.1.1",
+    "react": "~19.2.9",
+    "react-dom": "~19.2.9",
     "subset-font": "^2.9.0",
     "svg-path-properties": "2.2.0",
     "topojson-client": "3.1.0",

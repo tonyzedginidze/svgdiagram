@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Bracket,
   Connector,
   LINE_WIDTHS,
@@ -46,7 +47,7 @@ const RAMP = Object.freeze({ faintest: 0.62, deepest: 0 });
 // The tick under each period on the axis.
 const AXIS = Object.freeze({ tick: 4 });
 
-const ratioText = (range, base) => `${(range / base).toFixed(1)}×`;
+const ratioText = (range, base, localize) => localize.decimal(`${(range / base).toFixed(1)}×`);
 
 // The front top edge of a ribbon through its exact points: a monotone cubic sampled between neighbouring periods, so the
 // curve never overshoots and its highest and lowest points are the supplied extremes.
@@ -64,22 +65,22 @@ function sampledEdge(xs, ys) {
   return points;
 }
 
-export function layoutWaveRibbons({ categories, series, unit }, measureText, options) {
+export function layoutWaveRibbons({ categories, series, unit }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options);
   const style = styleText(options);
   const amounts = series.flatMap((entry) => entry.values);
-  const format = amountFormatter(amounts);
+  const format = amountFormatter(amounts, undefined, localize.language);
   const stats = series.map((entry) => {
     const max = Math.max(...entry.values), min = Math.min(...entry.values);
     return { max, min, range: sumAmounts([max, -min]) };
   });
-  const formatRange = amountFormatter(stats.map((stat) => stat.range), { suffix: unit });
+  const formatRange = amountFormatter(stats.map((stat) => stat.range), { suffix: unit }, localize.language);
   const unitScale = RIBBON.swing / Math.max(...stats.map((stat) => stat.range));
   const [depthX, depthY] = RIBBON.depth;
 
   const names = series.map((entry) => wrapTitleBlock({ title: entry.name }, { maxWidth: NAME.maxWidth * textScale, wordCap: 480, measureText, style }));
   const captions = stats.map((stat) => wrapTitleBlock(
-    { title: ratioText(stat.range, stats[0].range), description: `Range ${formatRange(stat.range)} · ${format(stat.min)}–${format(stat.max)}` },
+    { title: ratioText(stat.range, stats[0].range, localize), description: localize("Range {0} · {1}–{2}", [formatRange(stat.range), format(stat.min), format(stat.max)]) },
     { maxWidth: CAPTION.maxWidth * textScale, wordCap: 480, measureText, style },
   ));
   const periods = categories.map((category) => measureLines([category], { style: style.description, measureText }));
@@ -129,7 +130,7 @@ export function layoutWaveRibbons({ categories, series, unit }, measureText, opt
   const captionX = roundCoordinate(bracketX + rows[0].bracket.reach + gap / 2);
   const right = Math.max(captionX + captionWidth, plotRight + periods.at(-1).width / 2);
   const note = wrapLines(
-    `Each ribbon's front edge is its value in each period on one shared scale, so taller rows swing more · Brackets span the lowest to the highest period · Ratios compare each range with ${series[0].name}, rounded to 0.1`,
+    localize("Each ribbon's front edge is its value in each period on one shared scale, so taller rows swing more · Brackets span the lowest to the highest period · Ratios compare each range with {0}, rounded to 0.1", [series[0].name]),
     { style: style.description, maxWidth: right - padding, measureText },
   );
   const noteTop = roundCoordinate(periodTop + periodHeight + gap);

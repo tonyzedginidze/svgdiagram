@@ -23,8 +23,16 @@ export function boxFaces(project, [u, v, z], [du, dv, dz]) {
   };
 }
 
-const behind = (a, b) =>
+const separated = (a, b) =>
   a.at[0] + a.size[0] <= b.at[0] || a.at[1] + a.size[1] <= b.at[1] || a.at[2] + a.size[2] <= b.at[2];
+
+// Preserve an exact paint order on any axis. Only consider rounding when neither direction separates
+// the boxes. Shared edges can differ by a floating-point step (34.46 + 40 vs 74.46).
+const touches = (a, b) => a.at.some((start, axis) => {
+  const end = start + a.size[axis], next = b.at[axis];
+  return end - next <= Number.EPSILON * Math.max(Math.abs(end), Math.abs(next));
+});
+const behind = (a, b) => separated(a, b) || (!separated(b, a) && touches(a, b));
 
 // Orders non-intersecting boxes ({ at, size }) back to front, so painting in order lets nearer boxes cover farther ones.
 export function isometricPaintOrder(boxes) {

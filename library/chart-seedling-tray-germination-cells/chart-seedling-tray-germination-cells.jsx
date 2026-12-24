@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleCard, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, castShadow, cardShadowReach, contactShadow,
   countShareText, diagonalFloorPoint, evenCeil, isometricProjection, mixHex, paletteColor, prismFaceFills, prismFaces,
   roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
@@ -61,7 +62,7 @@ function trayBounds(geometry) {
   return { left: Math.min(...xs), right: Math.max(...xs), top: Math.min(...ys), bottom: Math.max(...ys) };
 }
 
-export function layoutSeedlingTrays({ positiveLabel, negativeLabel, unit, groups }, measureText, options) {
+export function layoutSeedlingTrays({ positiveLabel, negativeLabel, unit, groups }, measureText, options, localize = englishLabels) {
   const capacity = Math.max(...groups.map(({ count }) => count));
   const grid = trayGrid(capacity);
   const local = trayGeometry(isometricProjection({ x: 0, y: 0, ...VIEW }), grid);
@@ -72,12 +73,12 @@ export function layoutSeedlingTrays({ positiveLabel, negativeLabel, unit, groups
   const best = groups.reduce((top, group) => (compareRates(group, top) > 0 ? group : top), groups[0]);
   const allTied = groups.every((group) => compareRates(group, best) === 0);
   const leaders = allTied ? [] : groups.filter((group) => compareRates(group, best) === 0);
-  const rateOf = ({ positiveCount, count }) => countShareText(positiveCount, count);
+  const rateOf = ({ positiveCount, count }) => countShareText(positiveCount, count, localize.language);
 
   const tagText = groups.map((group) => {
     const name = wrapLines(group.name, { style: TYPE_SCALE.bodyStrong, measureText, maxWidth: trayWidth - TAG.padX * 2, wordCap: trayWidth + 24 });
     const rate = wrapLines(rateOf(group), { style: TYPE_SCALE.title, measureText, maxWidth: 200 });
-    const counts = wrapLines(`${group.positiveCount} of ${group.count}`, { style: TYPE_SCALE.small, measureText, maxWidth: 200 });
+    const counts = wrapLines(localize("{0} of {1}", [group.positiveCount, group.count]), { style: TYPE_SCALE.small, measureText, maxWidth: 200 });
     return { name, rate, counts, valueWidth: rate.width + TAG.valueGap + counts.width };
   });
   const tagInner = Math.max(...tagText.flatMap(({ name, valueWidth }) => [name.width, valueWidth]));
@@ -90,15 +91,15 @@ export function layoutSeedlingTrays({ positiveLabel, negativeLabel, unit, groups
   const keyItems = [
     { kind: "sprout", label: positiveLabel },
     { kind: "seed", label: negativeLabel },
-    ...(unused ? [{ kind: "empty", label: "Unused cell" }] : []),
+    ...(unused ? [{ kind: "empty", label: localize("Unused cell") }] : []),
   ].map((item) => ({ ...item, text: wrapLines(item.label, { style: TYPE_SCALE.small, measureText, maxWidth: 150, wordCap: 190 }) }));
   const keyItemWidth = (item) => KEY.glyph + KEY.gap + item.text.width;
   const keyWidth = keyItems.reduce((sum, item) => sum + keyItemWidth(item), 0) + KEY.itemGap * (keyItems.length - 1);
 
   const summary = wrapTitleBlock({
-    eyebrow: "Highest rate",
-    title: leaders.length ? `${leaders.map(({ name }) => name).join(", ")} · ${rateOf(best)}` : `Every group · ${rateOf(best)}`,
-    description: `One cell = one ${unit} · rates rounded to 0.1%`,
+    eyebrow: localize("Highest rate"),
+    title: leaders.length ? `${leaders.map(({ name }) => name).join(", ")} · ${rateOf(best)}` : localize("Every group · {0}", [rateOf(best)]),
+    description: localize("One cell = one {0} · rates rounded to 0.1%", [unit]),
   }, { measureText, style: styleText(options), maxWidth: 380, wordCap: 420 });
 
   const width = evenCeil(Math.max(sceneWidth + 16, summary.width + keyWidth + KEY.ruleGap * 2 + 16));

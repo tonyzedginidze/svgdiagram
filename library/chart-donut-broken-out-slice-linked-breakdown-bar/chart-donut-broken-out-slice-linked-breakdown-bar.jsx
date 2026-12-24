@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, Surface, TITLE_BLOCK_STYLE, TYPE_SCALE, TextFitError, TextLines, TitleBlock, amountFormatter, evenCeil, itemColors, legendColumns, measureLegendItem,
   pointOnCircle, rampColors, roundCoordinate, sectorPath, sharesOf, shareTexts, spreadLabels, styleGeometry, styleText, sumAmounts, useTheme, wrapEyebrow, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -13,17 +14,17 @@ const LEGEND = Object.freeze({ labelWidth: 150, labelWordCap: 240, rowGap: 10 })
 // The middle of the broken-out slice faces the bar, to the right (degrees clockwise from the top).
 const FACING = 90;
 
-export function layoutBarOfPie({ segments, breakdownOf, breakdown, prefix, suffix, totalLabel }, measureText, options) {
+export function layoutBarOfPie({ segments, breakdownOf, breakdown, prefix, suffix, totalLabel }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), scale = treatment.textScale;
   const values = segments.map((segment) => segment.value);
   const total = sumAmounts(values);
   const focusIndex = segments.findIndex((segment) => segment.label === breakdownOf);
-  const format = amountFormatter([...values, ...breakdown.map((part) => part.value), total], { prefix, suffix });
+  const format = amountFormatter([...values, ...breakdown.map((part) => part.value), total], { prefix, suffix }, localize.language);
   const valuesAreShares = suffix === "%";
   // Every share is of the whole: the broken-out part's sub-parts stand in for it, so the whole still sums once.
   const wholeParts = [...values.filter((_, index) => index !== focusIndex), ...breakdown.map((part) => part.value)];
-  const wholeTexts = valuesAreShares ? null : shareTexts(wholeParts);
-  const segmentTexts = valuesAreShares ? null : shareTexts(values);
+  const wholeTexts = valuesAreShares ? null : shareTexts(wholeParts, localize.language);
+  const segmentTexts = valuesAreShares ? null : shareTexts(values, localize.language);
   const partTexts = wholeTexts?.slice(values.length - 1);
 
   const center = totalLabel === undefined ? null : wrapTitleBlock(
@@ -49,7 +50,7 @@ export function layoutBarOfPie({ segments, breakdownOf, breakdown, prefix, suffi
     { size: "sm", maxWidth: LEGEND.labelWidth * scale, wordCap: LEGEND.labelWordCap * scale, measureText, style },
   ));
   const columns = legendColumns(entries);
-  const shareCaption = (columnsWidth) => wrapEyebrow("Rounded share of the total", { maxWidth: Math.max(columnsWidth, LEGEND.labelWidth * scale), measureText });
+  const shareCaption = (columnsWidth) => wrapEyebrow(localize("Rounded share of the total"), { maxWidth: Math.max(columnsWidth, LEGEND.labelWidth * scale), measureText });
   const legendCaption = segmentTexts ? shareCaption(columns.width) : null;
   const rowHeight = evenCeil(Math.max(...entries.map((entry) => entry.height)));
   const legendHeight = (legendCaption ? legendCaption.height + treatment.gap : 0) + entries.length * rowHeight + (entries.length - 1) * LEGEND.rowGap;

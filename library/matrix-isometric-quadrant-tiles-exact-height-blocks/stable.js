@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   matrixAxisSchema,
@@ -114,8 +115,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...matrix }, { measureText, options }) {
-  const layout = layoutQuadrantBlocks(matrix, measureText, options);
+export function render({ title, subtext, ...matrix }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutQuadrantBlocks(matrix, measureText, options, localize);
   return { body: React.createElement(QuadrantBlocksBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

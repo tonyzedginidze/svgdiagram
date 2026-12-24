@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requiredNumber, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
 import { FastenerCircleBody, layoutFastenerCircle } from "./plan-fastener-circle.jsx";
@@ -41,8 +42,8 @@ export function validate(value) {
   }
   return { ...presentationText(value), unit, radius, pitchRadius, holeRadius, count, rotation };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutFastenerCircle(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutFastenerCircle(parameters, measureText, options, localize);
   return { body: React.createElement(FastenerCircleBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

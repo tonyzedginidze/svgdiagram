@@ -1,24 +1,25 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, StyleSolid, Surface, TextLines, TitleBlock, TYPE_SCALE, amountFormatter,
   decimalIntegerGrid, evenCeil, markerExtent, mixHex, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const BAY = Object.freeze({ inner: 111, branch: 37, gap: 22, end: 16, pad: 8, rise: 69, depth: 12, thickness: 5 });
 
-function displayProbability(numerator, denominator) {
-  if (numerator === denominator) return "100%";
-  if (numerator === 0n) return "0%";
+function displayProbability(numerator, denominator, localize) {
+  if (numerator === denominator) return localize.decimal("100%");
+  if (numerator === 0n) return localize.decimal("0%");
   const thousandths = (numerator * 200000n + denominator) / (2n * denominator);
-  if (thousandths === 100000n) return ">99.999%";
-  if (thousandths === 0n) return "<0.001%";
-  return `${Number(thousandths) / 1000}%`;
+  if (thousandths === 100000n) return localize.decimal(">99.999%");
+  if (thousandths === 0n) return localize.decimal("<0.001%");
+  return localize.decimal(`${Number(thousandths) / 1000}%`);
 }
 
-export function layoutBackupBays({ stages, routes }, measureText, options) {
+export function layoutBackupBays({ stages, routes }, measureText, options, localize = englishLabels) {
   const fit = (value, style = TYPE_SCALE.small, maxWidth = 156) =>
     wrapLines(value, { measureText, style, maxWidth, wordCap: Math.max(maxWidth + 38, Math.ceil(measureText(value, style))) });
-  const format = amountFormatter(routes.map(({ probability }) => probability), { suffix: "%" });
+  const format = amountFormatter(routes.map(({ probability }) => probability), { suffix: "%" }, localize.language);
   const draft = stages.map(({ label }) => {
     const paths = routes.filter(({ stage }) => stage === label);
     const { values: [whole, ...probabilities] } = decimalIntegerGrid([100, ...paths.map(({ probability }) => probability)]);
@@ -28,7 +29,7 @@ export function layoutBackupBays({ stages, routes }, measureText, options) {
     return {
       numerator, denominator,
       name: fit(label, TYPE_SCALE.title),
-      availability: fit(displayProbability(numerator, denominator), TYPE_SCALE.bodyStrong),
+      availability: fit(displayProbability(numerator, denominator, localize), TYPE_SCALE.bodyStrong),
       paths: paths.map(({ label: name, probability }) => ({
         title: fit(name, TYPE_SCALE.smallStrong, BAY.inner),
         percent: fit(format(probability), TYPE_SCALE.small, BAY.inner),
@@ -38,12 +39,12 @@ export function layoutBackupBays({ stages, routes }, measureText, options) {
   const numerator = draft.reduce((product, bay) => product * bay.numerator, 1n);
   const denominator = draft.reduce((product, bay) => product * bay.denominator, 1n);
   const summary = wrapTitleBlock({
-    eyebrow: "End-to-end availability",
-    title: displayProbability(numerator, denominator),
-    description: "Estimated under independent failures",
+    eyebrow: localize("End-to-end availability"),
+    title: displayProbability(numerator, denominator, localize),
+    description: localize("Estimated under independent failures"),
   }, { measureText, style: styleText(options), maxWidth: 224, wordCap: 266 });
-  const model = fit("Any route in a bay · every bay in the chain", TYPE_SCALE.smallStrong, 284);
-  const caption = fit("Availability at bays and chain rounded to 0.001%", TYPE_SCALE.small, 315);
+  const model = fit(localize("Any route in a bay · every bay in the chain"), TYPE_SCALE.smallStrong, 284);
+  const caption = fit(localize("Availability at bays and chain rounded to 0.001%"), TYPE_SCALE.small, 315);
   const moduleWidth = evenCeil(Math.max(BAY.inner, ...draft.flatMap(({ paths }) => paths.flatMap(({ title, percent }) => [title.width, percent.width]))) + 20);
   const titleHeight = Math.max(...draft.map(({ name, availability }) => name.height + availability.height + 4));
   const routeHeight = Math.max(...draft.flatMap(({ paths }) => paths.map(({ title, percent }) => title.height + percent.height + 13)));

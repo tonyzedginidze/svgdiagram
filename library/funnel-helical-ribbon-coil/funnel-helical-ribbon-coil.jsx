@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Callout,
   StyleShape,
   TYPE_SCALE,
@@ -117,9 +118,9 @@ function countFaces(radii, counts) {
   throw new TextFitError("Stage counts must fit across their front bands");
 }
 
-export function layoutCoilFunnel({ unit, stages }, measureText, options) {
+export function layoutCoilFunnel({ unit, stages }, measureText, options, localize = englishLabels) {
   const text = styleText(options);
-  const format = amountFormatter(stages.map((stage) => stage.count));
+  const format = amountFormatter(stages.map((stage) => stage.count), undefined, localize.language);
   const counts = stages.map((stage) => measureLines([format(stage.count)], { style: text.title, measureText }));
   const scale = Math.max(COIL.minTopRadius / stages[0].count, ...counts.map((count, index) => ((count.width / 2 + COIL.padX) * COIL.fit) / stages[index].count));
   const radii = stages.map((stage) => stage.count * scale);
@@ -129,7 +130,7 @@ export function layoutCoilFunnel({ unit, stages }, measureText, options) {
   const allPoints = [...fronts, ...backs].flat();
   const extentAcross = (top, bottom) => Math.max(0, ...allPoints.filter(([, y]) => y >= top - LABEL.clearance && y <= bottom + LABEL.clearance).map(([x]) => Math.abs(x)));
   const callouts = stages.map((stage, index) => {
-    const description = index ? `${countShareText(stage.count, stages[index - 1].count)} of previous` : undefined;
+    const description = index ? localize("{0} of previous", [countShareText(stage.count, stages[index - 1].count, localize.language)]) : undefined;
     const callout = measureCallout({ title: stage.title, description }, {
       maxWidth: wordFitWidth(stage.title, text.title, { maxWidth: LABEL.maxWidth, wordCap: Infinity, measureText }),
       measureText,
@@ -151,7 +152,7 @@ export function layoutCoilFunnel({ unit, stages }, measureText, options) {
     });
   });
 
-  const note = wrapLines(`Band widths to scale at mid-height · counts of ${unit}`, { style: TYPE_SCALE.small, maxWidth: 360, wordCap: Infinity, measureText });
+  const note = wrapLines(localize("Band widths to scale at mid-height · counts of {0}", [unit]), { style: TYPE_SCALE.small, maxWidth: 360, wordCap: Infinity, measureText });
   const xs = [...allPoints.map(([x]) => x), ...callouts.map((entry) => entry.side === "left" ? entry.x - entry.callout.width : entry.x + entry.callout.width), -note.width / 2, note.width / 2];
   const coilBottom = Math.max(...allPoints.map(([, y]) => y), ...callouts.map((entry) => entry.y + entry.callout.height));
   const ys = [...allPoints.map(([, y]) => y), ...callouts.map((entry) => entry.y)];

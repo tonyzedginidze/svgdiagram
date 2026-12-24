@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   ColorScale, LegendItem, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, layoutHeaderGrid, measureColorScale, measureLegendItem, measureLines, mixHex, roundCoordinate, styleGeometry,
   styleText, textOn, useTheme, valuePosition, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -22,16 +23,16 @@ const FADE = 0.9;
 
 // A rounded whole percentage as drawn: a positive share that rounds to 0 reads "<1%" and an incomplete one that rounds to
 // 100 reads ">99%", so rounding never shows a loss or retention that did not happen. The shade uses the unrounded share.
-const shareText = (rounded, positive, incomplete) => (positive && rounded === 0 ? "<1%" : incomplete && rounded === 100 ? ">99%" : `${rounded}%`);
+const shareText = (rounded, positive, incomplete, localize) => (positive && rounded === 0 ? localize.decimal("<1%") : incomplete && rounded === 100 ? localize.decimal(">99%") : localize.decimal(`${rounded}%`));
 
 // The share of retained over count (BigInts), rounded exactly at any magnitude.
-function countedCell(retained, count) {
+function countedCell(retained, count, localize) {
   const rounded = Number((200n * retained + count) / (2n * count));
-  return { retained, count, share: Number(retained) / Number(count), text: shareText(rounded, retained > 0n, retained < count) };
+  return { retained, count, share: Number(retained) / Number(count), text: shareText(rounded, retained > 0n, retained < count, localize) };
 }
 
 // A supplied percentage of the starting members.
-const percentCell = (percent) => ({ share: percent / 100, text: shareText(Math.round(percent), percent > 0, percent < 100) });
+const percentCell = (percent, localize) => ({ share: percent / 100, text: shareText(Math.round(percent), percent > 0, percent < 100, localize) });
 
 // Orders counted cells by their exact ratios, so the observed ends never depend on floating-point division; supplied
 // percentages order by their own values.
@@ -43,28 +44,28 @@ const comparePercent = (a, b) => Math.sign(a.share - b.share);
 
 // Each period's share over the cohorts observed in it: retained members summed over starting members summed, never an
 // average of rounded percentages.
-function averageCells(cohorts, periods) {
+function averageCells(cohorts, periods, localize) {
   return periods.flatMap((_, column) => {
     const observed = cohorts.filter((cohort) => cohort.values.length > column);
     if (!observed.length) return [];
     const retained = observed.reduce((sum, cohort) => sum + BigInt(cohort.values[column]), 0n);
     const count = observed.reduce((sum, cohort) => sum + BigInt(cohort.count), 0n);
-    return [{ column, ...countedCell(retained, count) }];
+    return [{ column, ...countedCell(retained, count, localize) }];
   });
 }
 
-export function layoutCohortTriangle({ periods, countLabel, averageLabel, cohorts }, measureText, options) {
+export function layoutCohortTriangle({ periods, countLabel, averageLabel, cohorts }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), text = styleText(options);
   const { padding, gap, textScale } = treatment;
   const counted = cohorts[0].count !== undefined, compareShares = counted ? compareCounted : comparePercent;
   const measureValue = (label) => measureLines([label], { style: text.title, measureText });
   const shares = cohorts.flatMap((cohort, row) => (counted
-    ? cohort.values.map((retained, column) => ({ row, column, ...countedCell(BigInt(retained), BigInt(cohort.count)) }))
-    : cohort.values.map((percent, column) => ({ row, column, ...percentCell(percent) }))));
+    ? cohort.values.map((retained, column) => ({ row, column, ...countedCell(BigInt(retained), BigInt(cohort.count), localize) }))
+    : cohort.values.map((percent, column) => ({ row, column, ...percentCell(percent, localize) }))));
   const sorted = shares.toSorted(compareShares), lowest = sorted[0], highest = sorted.at(-1);
   const shaded = (cell) => ({ ...cell, label: measureValue(cell.text), intensity: valuePosition(cell.share, lowest.share, highest.share) });
   const cells = shares.map(shaded);
-  const average = averageLabel ? averageCells(cohorts, periods).map(shaded) : [];
+  const average = averageLabel ? averageCells(cohorts, periods, localize).map(shaded) : [];
   const valueLabels = [...cells, ...average].map((cell) => cell.label);
   const valueWidth = Math.max(CELL.minWidth, ...valueLabels.map((label) => label.width + CELL.labelInset * 2));
   const measureHead = (label) => measureLines([label], { style: text.description, measureText });
@@ -75,7 +76,7 @@ export function layoutCohortTriangle({ periods, countLabel, averageLabel, cohort
   const wrapName = (name) => wrapLines(name, { style: TYPE_SCALE.bodyStrong, maxWidth: HEAD.nameWidth, wordCap: CELL.wordCap * textScale, measureText });
   const names = cohorts.map((cohort) => wrapName(cohort.name));
   const averageName = averageLabel ? wrapName(averageLabel) : null;
-  const formatCount = counted ? amountFormatter(cohorts.map((cohort) => cohort.count)) : null;
+  const formatCount = counted ? amountFormatter(cohorts.map((cohort) => cohort.count), undefined, localize.language) : null;
   const counts = counted ? cohorts.map((cohort) => measureLines([formatCount(cohort.count)], { style: TYPE_SCALE.body, measureText })) : [];
   const nameWidth = Math.max(...names.map((name) => name.width), averageName?.width ?? 0);
   const countWidth = counted ? Math.max(countHead.width, ...counts.map((count) => count.width)) : 0;
@@ -92,11 +93,11 @@ export function layoutCohortTriangle({ periods, countLabel, averageLabel, cohort
   const gridHeight = averageLabel ? averageTop + cellHeight : frame.height;
   const constant = compareShares(lowest, highest) === 0;
   const scale = constant ? null : measureColorScale({ low: lowest.text, high: highest.text }, { measureText });
-  const constantKey = constant ? measureLegendItem({ label: lowest.text, description: "All observed shares" }, {
+  const constantKey = constant ? measureLegendItem({ label: lowest.text, description: localize("All observed shares") }, {
     size: "sm", maxWidth: KEY.keyWidth, measureText, style: { title: TYPE_SCALE.smallStrong, description: TYPE_SCALE.small },
   }) : null;
   const scaleWidth = (scale ?? constantKey).width, scaleHeight = (scale ?? constantKey).height;
-  const noteText = [counted ? "Share of starting count, rounded" : "Supplied share of starting members, rounded", "Blank: not yet reached", averageLabel && "Average weighted by cohort size"]
+  const noteText = [counted ? localize("Share of starting count, rounded") : localize("Supplied share of starting members, rounded"), localize("Blank: not yet reached"), averageLabel && localize("Average weighted by cohort size")]
     .filter(Boolean).join(" · ");
   const noteLine = measureLines([noteText], { style: TYPE_SCALE.small, measureText });
   const noteBeside = scaleWidth + KEY.noteGap + noteLine.width <= frame.width;

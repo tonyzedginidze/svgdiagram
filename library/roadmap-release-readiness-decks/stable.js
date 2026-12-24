@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireChoice, requireDistinctText, requireList, requiredExactText, requiredText,
 } from "svgdiagram-ai/kit";
 import { ReleaseReadinessDecksBody, layoutReleaseReadinessDecks } from "./roadmap-release-readiness-decks.jsx";
@@ -131,8 +132,8 @@ export function validate(input) {
   return {...presentationText(input),workstreams,stages,requirements};
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutReleaseReadinessDecks(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutReleaseReadinessDecks(parameters, measureText, options, localize);
   return { body: React.createElement(ReleaseReadinessDecksBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

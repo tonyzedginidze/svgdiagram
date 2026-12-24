@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, nodeIds, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, nodeIds, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram-ai/kit";
 import { STRATEGY_PERSPECTIVES, StrategyMapBody, layoutStrategyMap } from "./framework-strategy-map-perspective-owned-objective-links.jsx";
 
 export const id = "framework-strategy-map-perspective-owned-objective-links";
@@ -47,8 +47,8 @@ export function validate(value) {
   for (const node of nodes) if (edges.filter(edge => edge.from === node.id).length > 2 || edges.filter(edge => edge.to === node.id).length > 2) throw new TypeError(`${node.id} supports at most two incoming and two outgoing hypotheses`);
   return { ...presentationText(value), nodes, edges };
 }
-export async function render({ title, subtext, ...parameters }, { measureText, options = {} }) {
-  const layout = await layoutStrategyMap(parameters, measureText, options);
+export async function render({ title, subtext, ...parameters }, { measureText, options = {}, label: localize = englishLabels }) {
+  const layout = await layoutStrategyMap(parameters, measureText, options, localize);
   return { body: React.createElement(StrategyMapBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, responseSchema, systemInstruction, options, validate, render };

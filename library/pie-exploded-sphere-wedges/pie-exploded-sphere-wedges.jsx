@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Callout, SOLID_FACE_RADIUS, SolidShadow, StyleShape, TYPE_SCALE, TextLines, amountFormatter, contactShadow, evenCeil, floorCirclePoint, interiorLabelPoint,
   isometricProjection, markerExtent, measureCallout, measureLines, pieSlices, prismFaceFills, roundCoordinate, roundedPolygonPath, scopedId, seriesColors,
   shareTexts, spreadLabels, styleGeometry, styleText, sumAmounts, useTheme, visibleParts,
@@ -89,9 +90,9 @@ function sphereTurn(values) {
   return turns.reduce((best, turn) => (edgeOn(turn - largest) > edgeOn(best - largest) + 1e-9 ? turn : best)) - largest;
 }
 
-export function layoutExplodedSphere({ segments, prefix = "", suffix = "" }, measureText, options = {}) {
+export function layoutExplodedSphere({ segments, prefix = "", suffix = "" }, measureText, options = {}, localize = englishLabels) {
   const values = segments.map(({ value }) => value), total = sumAmounts(values);
-  const format = amountFormatter([...values, total], { prefix, suffix }), shares = shareTexts(values);
+  const format = amountFormatter([...values, total], { prefix, suffix }, localize.language), shares = shareTexts(values, localize.language);
   const project = isometricProjection({ x: 0, y: 0, unitX: Math.SQRT1_2, unitY: Math.SQRT1_2 * Math.sin(elevation), unitZ: Math.cos(elevation) });
   const wedges = pieSlices(values, { start: sphereTurn(values) }).map(wedgeSolid.bind(null, project));
   const painted = [...wedges].sort((a, b) => a.nearness - b.nearness);
@@ -121,8 +122,8 @@ export function layoutExplodedSphere({ segments, prefix = "", suffix = "" }, mea
   }
   placed.sort((a, b) => a.index - b.index);
 
-  const exactness = "Each wedge's angle is its exact share";
-  const note = measureLines([suffix === "%" ? exactness : `Total ${format(total)} · ${exactness.toLowerCase()}`], { measureText, style: TYPE_SCALE.small });
+  const exactness = localize("Each wedge's angle is its exact share");
+  const note = measureLines([suffix === "%" ? exactness : localize("Total {0} · {1}", [format(total), exactness.toLowerCase()])], { measureText, style: TYPE_SCALE.small });
   const noteY = roundCoordinate(solid.bottom + NOTE.gap);
   const left = Math.min(solid.left, -note.width / 2, ...placed.map((entry) => (entry.side === "left" ? entry.x - entry.callout.width : entry.x))) - LABEL.inkGutter;
   const right = Math.max(solid.right, note.width / 2, ...placed.map((entry) => (entry.side === "right" ? entry.x + entry.callout.width : entry.x))) + LABEL.inkGutter;

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, contactShadow, cylinderFaces, decimalIntegerGrid, evenCeil, extrusionFaces,
   floorCirclePoint, isometricProjection, markerExtent, measureLines, mixHex, rampColors, ringSectorFaces, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -139,9 +140,9 @@ function captionBlock(lines, measureText) {
   return { blocks, width: Math.max(...blocks.map((block) => block.width)), height: blocks.reduce((sum, block) => sum + block.height, 0) + LABEL.lineGap * (blocks.length - 1) };
 }
 
-export function layoutOceanBasin({ wholeLabel, total, capacityLabel, capacity, periodLabel, unit, parts = [] }, measureText, options) {
+export function layoutOceanBasin({ wholeLabel, total, capacityLabel, capacity, periodLabel, unit, parts = [] }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter([total, capacity, ...parts.map((part) => part.value)]);
+  const format = amountFormatter([total, capacity, ...parts.map((part) => part.value)], undefined, localize.language);
   const [whole, delivered] = decimalIntegerGrid([total, capacity]).values;
   const periods = (whole + delivered - 1n) / delivered;
   const ratio = ratioText(whole, delivered);
@@ -169,7 +170,7 @@ export function layoutOceanBasin({ wholeLabel, total, capacityLabel, capacity, p
   const basinCaption = captionBlock([[wholeLabel, style.title], [`${format(total)} ${unit}`, TYPE_SCALE.small]], measureText);
   const potCaption = captionBlock([
     [capacityLabel, style.title], [`${format(capacity)} ${unit}`, TYPE_SCALE.small],
-    [`${format(total)} ÷ ${format(capacity)} = ${ratio.text}${ratio.rounded ? " (rounded)" : ""}`, TYPE_SCALE.smallStrong], [`${periodLabel}: ${periods}`, TYPE_SCALE.smallStrong],
+    [localize(ratio.rounded ? "{0} ÷ {1} = {2} (rounded)" : "{0} ÷ {1} = {2}", [format(total), format(capacity), ratio.text]), TYPE_SCALE.smallStrong], [`${periodLabel}: ${periods}`, TYPE_SCALE.smallStrong],
   ], measureText);
   const along = Math.max(basinReach + GAP.vessels + potReach, (basinCaption.width + potCaption.width) / 2 + GAP.vessels);
   const plan = { potCenter: [along / 2, -along / 2], potRadius, potDepth, potFreeboard, basinRings, anchors };
@@ -199,7 +200,7 @@ export function layoutOceanBasin({ wholeLabel, total, capacityLabel, capacity, p
 
   const left = Math.min(...points.map(([x]) => x), ...placed.map((entry) => entry.x), ...captions.map(({ block, x }) => x - block.width / 2));
   const right = Math.max(...points.map(([x]) => x), ...captions.map(({ block, x }) => x + block.width / 2));
-  const note = wrapLines("Water volumes are drawn to one scale · the front quarter of both vessels is cut away", {
+  const note = wrapLines(localize("Water volumes are drawn to one scale · the front quarter of both vessels is cut away"), {
     style: TYPE_SCALE.small, maxWidth: Math.max(260, right - left), measureText,
   });
   const upper = Math.min(...points.map(([, y]) => y), ...placed.map((entry) => entry.y));

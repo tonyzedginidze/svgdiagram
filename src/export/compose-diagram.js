@@ -1,6 +1,7 @@
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { resolveFont, textLanguage } from "../fonts/font-families.js";
+import { diagramLabels } from "../library/diagram-labels.js";
 import { loadFont } from "../fonts/load-font.js";
 import { drawableMarkup } from "../text/drawable-text.js";
 import { Composition } from "./composition/composition.jsx";
@@ -87,13 +88,16 @@ export async function composeDiagram(content, { text, ...options } = {}) {
     text: hostText,
     ...options,
   });
+  // A hidden heading can still name the image for screen readers. A replacement takes precedence.
+  const heading = visibleText.title ?? contentText.title;
+  const label = heading?.trim() ? heading : (await diagramLabels(language))("Diagram");
   const render = (fontCss) => renderToStaticMarkup(React.createElement(Composition, {
     layout,
     font,
     fontCss,
-    label: visibleText.title ?? contentText.title,
+    label,
     hiddenText,
-    description: contentText.subtext,
+    description: visibleText.subtext ?? contentText.subtext,
     bodyMarkup: body.markup,
     language,
   }));

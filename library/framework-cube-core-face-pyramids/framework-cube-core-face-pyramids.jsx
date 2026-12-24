@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, Marker, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, boxFaces, contactShadow, evenCeil,
   isometricProjection, markerExtent, mixHex, prismFaceFills, roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -76,7 +77,7 @@ const boundsOf = (points) => ({
   top: Math.min(...points.map(([, y]) => y)), bottom: Math.max(...points.map(([, y]) => y)),
 });
 
-export function layoutCubePyramids({ hub, components }, measureText, options) {
+export function layoutCubePyramids({ hub, components }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const project = isometricProjection({ x: 0, y: 0, ...VIEW });
   const size = CUBE.size;
@@ -123,7 +124,7 @@ export function layoutCubePyramids({ hub, components }, measureText, options) {
   const hubBadgeY = roundCoordinate(Math.max(structure.bottom, ground.bottom) + HUB.gap);
   const hubTitleY = hubBadgeY + hubBadge + HUB.badgeGap, hubDescriptionY = hubTitleY + hubTitle.height + HUB.titleGap;
   const hubWidth = Math.max(hubBadge, hubTitle.width, hubDescription.width);
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: HUB.text, measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: HUB.text, measureText });
   const noteY = roundCoordinate(hubDescriptionY + hubDescription.height + NOTE.gap);
 
   const extent = {

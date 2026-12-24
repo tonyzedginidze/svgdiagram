@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   SolidShadow,
   StyleSolid,
@@ -99,9 +100,9 @@ function linkedRuns(nodes, edges) {
   return { linked, runs };
 }
 
-export function layoutSiloBridges({ valueLabel, maximum, prefix, suffix, edgeLabel, nodes, edges }, measureText, options) {
+export function layoutSiloBridges({ valueLabel, maximum, prefix, suffix, edgeLabel, nodes, edges }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter([maximum, ...nodes.map((node) => node.value)], { prefix, suffix });
+  const format = amountFormatter([maximum, ...nodes.map((node) => node.value)], { prefix, suffix }, localize.language);
   const maxWidth = LABEL.maxWidth * geometry.textScale;
   const columns = nodes.map((node) => ({
     name: wrapLines(node.name, { style: TYPE_SCALE.bodyStrong, maxWidth, wordCap: Infinity, measureText }),
@@ -118,7 +119,7 @@ export function layoutSiloBridges({ valueLabel, maximum, prefix, suffix, edgeLab
   const zBody = PAD.height, zEave = zBody + SILO.bodyHeight, zPeak = zEave + SILO.roofHeight, zVent = zPeak + SILO.ventHeight;
   const zLow = zBody + WINDOW.inset, zHigh = zEave - WINDOW.inset;
   const seams = Array.from({ length: Math.floor((SILO.bodyHeight - 1) / SILO.bandPitch) }, (_, index) => zBody + (index + 1) * SILO.bandPitch);
-  const keyTexts = [edgeLabel, `${valueLabel}, full window = ${format(maximum)}`].map((text) => measureLines([text], { style: TYPE_SCALE.small, measureText }));
+  const keyTexts = [edgeLabel, localize("{0}, full window = {1}", [valueLabel, format(maximum)])].map((text) => measureLines([text], { style: TYPE_SCALE.small, measureText }));
   const glyphBounds = bounds(catwalkPoints(catwalk(isometricProjection({ x: 0, y: 0, ...PROJECTION }), 0, KEY.bridgeLength, 0)));
 
   const place = (x, y) => {

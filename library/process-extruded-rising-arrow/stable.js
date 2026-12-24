@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredIcon, requiredText,
 } from "svgdiagram-ai/kit";
@@ -58,8 +59,8 @@ export function validate(value) {
   return { ...presentationText(value), steps };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutExtrudedRisingArrow(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutExtrudedRisingArrow(parameters, measureText, options, localize);
   return {
     body: React.createElement(ExtrudedRisingArrowBody, { layout, options, icons: parameters.steps.map((step) => step.icon) }),
     width: layout.width,

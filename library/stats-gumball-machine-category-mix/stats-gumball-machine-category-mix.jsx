@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Surface, TYPE_SCALE, TextLines, amountFormatter, centeredBaseline, evenCeil, measureLines, mixHex, paletteColor, roundCoordinate, scopedId, seededRandom,
   seriesColors, shareTexts, styleGeometry, styleText, sumAmounts, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -101,11 +102,11 @@ function machineGeometry(cx, diameter) {
   };
 }
 
-export function layoutGumballMachine({ unit, segments, newest }, measureText, options) {
+export function layoutGumballMachine({ unit, segments, newest }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const values = segments.map((segment) => segment.value);
   const total = sumAmounts(values);
-  const format = amountFormatter([total, ...values]);
+  const format = amountFormatter([total, ...values], undefined, localize.language);
   const newestIndex = newest ? segments.findIndex((segment) => segment.label === newest.group) : -1;
   const globeCounts = values.map((value, index) => (index === newestIndex ? value - 1 : value));
   const pack = packGlobe(sumAmounts(globeCounts), GLOBE.radius - GLOBE.wall, GLOBE.radius * GLOBE.floor);
@@ -117,12 +118,12 @@ export function layoutGumballMachine({ unit, segments, newest }, measureText, op
   const totalText = line(`${format(total)} ${unit}`, style.title);
   const labels = segments.map((segment) => wrapLines(segment.label, { style: TYPE_SCALE.body, maxWidth: KEY.labelMax, measureText }));
   const counts = values.map((value) => line(format(value), TYPE_SCALE.bodyStrong));
-  const shares = shareTexts(values).map((share) => line(share, TYPE_SCALE.small));
+  const shares = shareTexts(values, localize.language).map((share) => line(share, TYPE_SCALE.small));
   const labelWidth = Math.max(...labels.map((label) => label.width));
   const countWidth = Math.max(...counts.map((count) => count.width)), shareWidth = Math.max(...shares.map((share) => share.width));
   const rowsWidth = KEY.swatch + KEY.swatchGap + labelWidth + KEY.columnGap + countWidth + KEY.columnGap + shareWidth;
   const keyWidth = evenCeil(Math.max(KEY.minWidth, rowsWidth, totalText.width));
-  const note = wrapLines(`Each ball is one of the ${format(total)} ${unit}${newest ? ", the newest waiting in the chute" : ""}. Shares are rounded.`, {
+  const note = wrapLines(localize("Each ball is one of the {0} {1}{2}. Shares are rounded.", [format(total), unit, newest ? localize(", the newest waiting in the chute") : ""]), {
     style: TYPE_SCALE.small, maxWidth: keyWidth, measureText,
   });
 
@@ -137,7 +138,7 @@ export function layoutGumballMachine({ unit, segments, newest }, measureText, op
   const keyHeight = noteTop + note.height;
 
   const newestBlock = newest && (() => {
-    const eyebrow = wrapEyebrow("Newest", { maxWidth: keyWidth, measureText });
+    const eyebrow = wrapEyebrow(localize("Newest"), { maxWidth: keyWidth, measureText });
     const group = wrapLines(newest.group, { style: TYPE_SCALE.smallStrong, maxWidth: keyWidth - KEY.swatch - KEY.swatchGap, measureText });
     const label = wrapLines(newest.label, { style: TYPE_SCALE.body, maxWidth: keyWidth, measureText });
     const rowTop = eyebrow.height + NEWEST.eyebrowGap, labelTop = rowTop + group.height + NEWEST.labelGap;

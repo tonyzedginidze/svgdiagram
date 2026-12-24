@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   DESIGN_STYLE_OPTIONS,
   SOLID_FACE_RADIUS,
@@ -41,7 +42,7 @@ const distinctPoints = points => points.filter((point, index) => {
 });
 const smooth = t => t * t * (3 - 2 * t);
 
-export function layoutConservedPool({ inputsLabel, outputsLabel, subject, inputs, outputs, prefix, suffix }, measureText, options) {
+export function layoutConservedPool({ inputsLabel, outputsLabel, subject, inputs, outputs, prefix, suffix }, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
   const total = sumAmounts(inputs.map(part => part.value));
   const numericParts = [inputs, outputs].map(parts => {
@@ -58,7 +59,7 @@ export function layoutConservedPool({ inputsLabel, outputsLabel, subject, inputs
       return { ...part, before, after, start, stop, height };
     });
   });
-  const format = amountFormatter([...inputs.map(part => part.value), ...outputs.map(part => part.value), total], { prefix, suffix });
+  const format = amountFormatter([...inputs.map(part => part.value), ...outputs.map(part => part.value), total], { prefix, suffix }, localize.language);
   const wrapPart = part => wrapTitleBlock({ title: part.label, description: format(part.value) }, {
     style: { title: TYPE_SCALE.bodyStrong, description: textStyle.title, gap: 3 },
     maxWidth: LABEL.width, wordCap: 280, measureText,

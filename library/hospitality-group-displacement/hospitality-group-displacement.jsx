@@ -1,12 +1,13 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, readableInk, styleText, sumAmountProducts, useTheme,
 } from "svgdiagram-ai/kit";
 
 
-export function measure(P, measureText, options) {
+export function measure(P, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
-  const fmt=amountFormatter(P.rows.flatMap(({transientRate,groupRate})=>[transientRate,groupRate]));
+  const fmt=amountFormatter(P.rows.flatMap(({transientRate,groupRate})=>[transientRate,groupRate]), undefined, localize.language);
   const records=P.rows.map(r=>{const retained=Math.min(r.demand,P.capacity-r.quantity),displaced=Math.min(r.demand,P.capacity)-retained;
     const net=sumAmountProducts([[r.quantity,r.groupRate],[-displaced,r.transientRate]]);
     return {...r,retained,displaced,net,name:line(r.label),lost:line(displaced),money:line((net>0?"+":"")+fmt(net))};
@@ -14,11 +15,11 @@ export function measure(P, measureText, options) {
   const net=sumAmountProducts(records.flatMap(({quantity,groupRate,displaced,transientRate})=>[[quantity,groupRate],[-displaced,transientRate]]));
   const left=Math.max(88,...records.map(r=>r.name.width+12)),cols=Math.min(30,P.capacity),step=Math.max(7,Math.min(10,263/cols)),chart=cols*step;
   const lines=Math.ceil(P.capacity/cols),rowH=Math.max(36,lines*11+15);
-  const legend=["Transient","Group · spare","Group · displaced","Vacant"].map(s=>line(s,TYPE_SCALE.small));
+  const legend=[localize("Transient"),localize("Group · spare"),localize("Group · displaced"),localize("Vacant")].map(s=>line(s,TYPE_SCALE.small));
   const metric=line((net>0?"+":"")+fmt(net)+" "+P.unit,styleText(options).title);
-  const sum=line("Net incremental contribution");
-  const note=line("One mark shows one sellable room-night",TYPE_SCALE.small);
-  const lost=line("Displaced",TYPE_SCALE.small),margin=line("Net · "+P.unit,TYPE_SCALE.small);
+  const sum=line(localize("Net incremental contribution"));
+  const note=line(localize("One mark shows one sellable room-night"),TYPE_SCALE.small);
+  const lost=line(localize("Displaced"),TYPE_SCALE.small),margin=line(localize("Net · {0}", [P.unit]),TYPE_SCALE.small);
   const netWidth=Math.max(margin.width,...records.map(r=>r.money.width));
   const lostWidth=Math.max(lost.width,...records.map(r=>r.lost.width));
   const width=evenCeil(Math.max(left+chart+netWidth+lostWidth+36,legend.reduce((w,k)=>w+k.width+27,0),sum.width+metric.width+24,note.width+6));

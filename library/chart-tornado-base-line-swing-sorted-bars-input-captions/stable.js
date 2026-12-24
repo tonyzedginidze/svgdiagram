@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText } from "svgdiagram-ai/kit";
 import { TornadoBody, layoutTornado } from "./chart-tornado-base-line-swing-sorted-bars-input-captions.jsx";
 
 export const id = "chart-tornado-base-line-swing-sorted-bars-input-captions";
@@ -35,8 +35,8 @@ export function validate(value) {
   return { ...presentationText(value), valueLabel, baseLabel, base, ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), sensitivities };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutTornado(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTornado(parameters, measureText, options, localize);
   return { body: React.createElement(TornadoBody, { layout, options }), width: layout.width, height: layout.height, text: { title: parameters.title, subtext: parameters.subtext } };
 }
 

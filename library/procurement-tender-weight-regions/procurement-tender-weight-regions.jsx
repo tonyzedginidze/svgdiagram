@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   TextLines, TYPE_SCALE, amountFormatter, decimalIntegerGrid, interiorLabelPoint, measureLines, mixHex, rationalNumber, readableInk, styleText, useTheme,
 } from "svgdiagram-ai/kit";
 
@@ -19,14 +20,14 @@ function winningSide(polygon,advantage){
   return result;
 }
 
-export function measure(P, measureText, styleOptions) {
+export function measure(P, measureText, styleOptions, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
-  const criteria=P.criteria.map(c=>({name:line(c.label),weight:line(c.weight+"%",TYPE_SCALE.small)}));
+  const criteria=P.criteria.map(c=>({name:line(c.label),weight:line(localize.decimal(c.weight+"%"),TYPE_SCALE.small)}));
   const mapWidth=Math.max(250,criteria[1].name.width+criteria[2].name.width+11);
   const corners=[[26+mapWidth/2,35],[26+mapWidth,235],[26,235]],weights=P.criteria.map(c=>c.weight/100);
   const project=w=>corners.reduce(([x,y],p,i)=>[x+w[i]*p[0],y+w[i]*p[1]],[0,0]);
   const decimals=decimalIntegerGrid(P.ratings.map(({value})=>value));
-  const format=amountFormatter(P.ratings.map(({value})=>value));
+  const format=amountFormatter(P.ratings.map(({value})=>value), undefined, localize.language);
   const options=P.candidates.map((c,index)=>{
     const scores=P.criteria.map(k=>decimals.values[P.ratings.findIndex(r=>r.from===c.label&&r.to===k.label)]);
     const score=scores.reduce((sum,value,i)=>sum+value*BigInt(P.criteria[i].weight),0n);
@@ -41,14 +42,14 @@ export function measure(P, measureText, styleOptions) {
     a.result=line(format(rationalNumber(a.score,100n,decimals.exponent)));
   }
   const summary=[...options].sort((a,b)=>a.score===b.score?0:a.score>b.score?-1:1);
-  const heading=line("Review weights",styleText(styleOptions).title);
-  const score=line("Weighted score / 100",styleText(styleOptions).title);
+  const heading=line(localize("Review weights"),styleText(styleOptions).title);
+  const score=line(localize("Weighted score / 100"),styleText(styleOptions).title);
   const side=corners[1][0]+32,width=side+Math.max(185,heading.width+6,score.width+6,
     ...options.map(o=>o.name.width+o.result.width+43),...criteria.map(c=>c.name.width+c.weight.width+25));
   const firstCriterion=heading.height+11,scoreY=firstCriterion+3*21+12;
   const firstResult=scoreY+score.height+13;
   return {options,criteria,corners,project,review:project(weights),summary,side,width,firstCriterion,scoreY,firstResult,
-    height:Math.max(282,firstResult+options.length*26+28),heading,score,marker:line("Review weighting",TYPE_SCALE.small)};
+    height:Math.max(282,firstResult+options.length*26+28),heading,score,marker:line(localize("Review weighting"),TYPE_SCALE.small)};
 }
 
 export function Body({ layout }) {

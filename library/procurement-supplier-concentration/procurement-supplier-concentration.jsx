@@ -1,19 +1,20 @@
 import React from "react";
 import {
+  englishLabels,
   TextLines, TYPE_SCALE, amountFormatter, layoutVoronoiTreemap, measureLines,
   mixHex, readableInk, seriesColors, styleText, sumAmounts, useTheme,
 } from "svgdiagram-ai/kit";
 
 
-export function measure(P, measureText, options) {
+export function measure(P, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
   const categories=[...new Set(P.rows.map(r=>r.category))],suppliers=[...new Set(P.rows.map(r=>r.supplier))];
   const total=sumAmounts(P.rows.map(({value})=>value));
-  const format=amountFormatter(P.rows.map(({value})=>value));
+  const format=amountFormatter(P.rows.map(({value})=>value), undefined, localize.language);
   const records=suppliers.map((name,i)=>{
     const spend=sumAmounts(P.rows.filter(r=>r.supplier===name).map(({value})=>value));
     const rounded=Number((100*spend/total).toFixed(1));
-    const share=spend===total?"100%":rounded===100?">99.9%":rounded===0?"<0.1%":rounded+"%";
+    const share=spend===total?localize.decimal("100%"):rounded===100?localize.decimal(">99.9%"):rounded===0?localize.decimal("<0.1%"):localize.decimal(rounded+"%");
     return {name,spend,code:line(String.fromCharCode(65+i)),text:line(name),share:line(share),details:[]};
   });
   const items=categories.map((c,i)=>({id:"g"+i,children:P.rows.map((row,j)=>({...row,j})).filter(r=>r.category===c).map(r=>({id:"p"+r.j,value:r.value}))}));
@@ -30,8 +31,8 @@ export function measure(P, measureText, options) {
   const ranked=[...records].sort((a,b)=>b.spend-a.spend);
   const groupWidth=Math.max(144,...groups.map(({width})=>width+27));
   const reg=Math.max(311,2*groupWidth+18);
-  const focus=line("Supplier share",styleText(options).title);
-  const unit=line("Spend in "+P.unit+" · approximate shares and areas",TYPE_SCALE.small);
+  const focus=line(localize("Supplier share"),styleText(options).title);
+  const unit=line(localize("Spend in {0} · approximate shares and areas", [P.unit]),TYPE_SCALE.small);
   let y=focus.height+unit.height+29;
   for(const record of ranked){
     record.y=y;

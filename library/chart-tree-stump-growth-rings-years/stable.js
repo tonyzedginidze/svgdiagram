@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireKnownFields, requireList,
   requiredNumber, requiredText, sharesOf, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -76,8 +77,8 @@ export function validate(input) {
   return { ...presentationText(input), rings, valueLabel, ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }) };
 }
 
-export function render(parameters, { measureText, options: chosen, theme }) {
-  const layout = layoutGrowthRings(parameters, measureText, chosen);
+export function render(parameters, { measureText, options: chosen, theme, label: localize = englishLabels }) {
+  const layout = layoutGrowthRings(parameters, measureText, chosen, localize);
   return {
     body: React.createElement(GrowthRingsBody, { layout, accent: chosen?.accent ?? theme.colors.accent }),
     width: layout.width, height: layout.height, text: presentationText(parameters),

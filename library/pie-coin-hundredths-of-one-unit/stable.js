@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requirePercentageTotal,
   requiredText, segmentsSchema, validSegments,
 } from "svgdiagram-ai/kit";
@@ -33,8 +34,8 @@ export function validate(input) {
   return { ...presentationText(input), center, unit, segments };
 }
 
-export function render(parameters, { measureText, options: chosen }) {
-  const layout = layoutCoinPie(parameters, measureText, chosen);
+export function render(parameters, { measureText, options: chosen, label: localize = englishLabels }) {
+  const layout = layoutCoinPie(parameters, measureText, chosen, localize);
   return { body: React.createElement(CoinPieBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

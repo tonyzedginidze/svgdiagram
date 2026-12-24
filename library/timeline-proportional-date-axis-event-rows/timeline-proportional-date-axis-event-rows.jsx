@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   Marker,
@@ -18,7 +19,7 @@ import {
 } from "svgdiagram-ai/kit";
 const DAY_MS = 86400000;
 const PLOT = Object.freeze({ length: 380, labelWidth: 200, wordCap: 480 });
-export function layoutDateTimeline({ milestones }, measureText, options) {
+export function layoutDateTimeline({ milestones }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options),
     style = styleText(options),
     { padding, gap, textScale } = treatment,
@@ -65,7 +66,7 @@ export function layoutDateTimeline({ milestones }, measureText, options) {
         ),
     ),
     right = left + length;
-  const head = wrapLines("Calendar date; elapsed-day positions", {
+  const head = wrapLines(localize("Calendar date; elapsed-day positions"), {
       style: style.title,
       maxWidth: length,
       wordCap: PLOT.wordCap * textScale,
@@ -84,7 +85,7 @@ export function layoutDateTimeline({ milestones }, measureText, options) {
   }
   const width = evenCeil(right + reach + padding),
     note = wrapLines(
-      "Horizontal distances show elapsed calendar days; event rows retain supplied order. Coincident dates align. Markers do not imply durations or time of day.",
+      localize("Horizontal distances show elapsed calendar days; event rows retain supplied order. Coincident dates align. Markers do not imply durations or time of day."),
       {
         style: style.description,
         maxWidth: width - padding * 2,

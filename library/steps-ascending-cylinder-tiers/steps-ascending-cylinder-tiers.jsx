@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge,
   Connector,
   FONT_WEIGHTS,
@@ -85,10 +86,10 @@ function frontArcPath(cx, y, rx, ry) {
   return `M${l} ${cy}A${rx} ${ry} 0 0 0 ${r} ${cy}`;
 }
 
-export function layoutAscendingCylinderTiers({ steps, unit }, measureText) {
+export function layoutAscendingCylinderTiers({ steps, unit }, measureText, localize = englishLabels) {
   const count = steps.length;
   const hasValues = steps[0].value !== undefined;
-  const formatValue = hasValues ? amountFormatter(steps.map((step) => step.value), { suffix: unit ?? "" }) : null;
+  const formatValue = hasValues ? amountFormatter(steps.map((step) => step.value), { suffix: unit ?? "" }, localize.language) : null;
   const maxVal = hasValues ? Math.max(...steps.map((step) => step.value)) : 1;
 
   const badgeSizePx = badgeDimensions(TIER.badgeSize).badgeSize;

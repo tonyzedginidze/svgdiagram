@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Avatar, BADGE_SIZES, Surface, TextLines, TitleBlock, TYPE_SCALE,
   accentShade, anyBoxesOverlap, evenCeil, itemColors, measureAvatar, personAvatar, personText, placeRadialLabel, pointOnCircle,
   radialBounds, rampColors, roundCoordinate, sectorPath, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock,
@@ -39,7 +40,7 @@ function departmentSpans(departments, members) {
   });
 }
 
-const headcount = count => `${count} ${count === 1 ? "person" : "people"}`;
+const headcount = (count, localize) => localize(count === 1 ? "{0} person" : "{0} people", [count]);
 
 function departmentDepths(count) {
   return Array.from({ length: count }, (_, index) => DEPTHS[count % 2 && index === count - 1 ? 2 : index % 2]);
@@ -89,7 +90,7 @@ function placeRings({ memberRadius, avatarSize, minDisc, spans, members, blocks,
   return { discRadius, inner, outer, memberInner, memberRadius, ringOuter, people, centers };
 }
 
-export function layoutRadialOrg({ leader, departments, members }, measureText, options) {
+export function layoutRadialOrg({ leader, departments, members }, measureText, options, localize = englishLabels) {
   members = departments.flatMap(department => members.filter(member => member.department === department.name));
   const treatment = styleGeometry(options), style = styleText(options);
   const memberSize = treatment.icon, leaderSize = LEADER_SIZES[treatment.icon];
@@ -104,7 +105,7 @@ export function layoutRadialOrg({ leader, departments, members }, measureText, o
   const spans = departmentSpans(departments, members);
   const departmentLabels = departments.map((department, index) => {
     const name = wrapEyebrow(department.name, { maxWidth: DEPARTMENT.maxWidth, wordCap: DEPARTMENT.wordCap * wordScale, measureText });
-    const count = wrapLines(headcount(spans[index].count), { maxWidth: DEPARTMENT.maxWidth, measureText, style: TYPE_SCALE.small });
+    const count = wrapLines(headcount(spans[index].count, localize), { maxWidth: DEPARTMENT.maxWidth, measureText, style: TYPE_SCALE.small });
     return { name, count, width: Math.max(name.width, count.width), height: name.height + DEPARTMENT.lineGap + count.height };
   });
   const band = evenCeil(Math.max(...departmentLabels.map(label => label.height)) + RING.bandPad * 2);

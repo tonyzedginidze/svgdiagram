@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Pill, StyleShape, cardShadowReach, TextLines, evenCeil, flowRows, itemColors, measureBadgeLabel,
   measurePill, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -11,7 +12,7 @@ const TAGS = Object.freeze({ gap: 8 });
 // The seam's comparison label is measured in its own badge.
 const VS = Object.freeze({ label: "VS", size: "lg" });
 
-export function layoutThisOrThat(sides, measureText, options) {
+export function layoutThisOrThat(sides, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options);
   const iconSize = BADGE_SIZES[treatment.icon].badgeSize;
   const measured = sides.map((side) => {
@@ -28,7 +29,7 @@ export function layoutThisOrThat(sides, measureText, options) {
   return {
     width: halfWidth * 2, height, halfWidth, contentWidth, nameTop, tagsTop, treatment,
     sides: measured.map((side, index) => ({ ...side, left: index ? halfWidth + PANEL.slant + PANEL.centerGap + treatment.padding : treatment.padding })),
-    vs: measureBadgeLabel(VS.label, { size: VS.size, measureText }),
+    vs: measureBadgeLabel(localize(VS.label), { size: VS.size, measureText }),
   };
 }
 

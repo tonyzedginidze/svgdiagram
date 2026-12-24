@@ -1,9 +1,9 @@
 import React from "react";
-import { TYPE_SCALE, styleText, TextLines, wrapLines, useTheme, itemColors, mixHex, textOn, amountFormatter, sectorPath, pointOnCircle, intersectParts, visibleParts, TextFitError, evenCeil } from "svgdiagram-ai/kit";
+import { englishLabels, TYPE_SCALE, styleText, TextLines, wrapLines, useTheme, itemColors, mixHex, textOn, amountFormatter, sectorPath, pointOnCircle, intersectParts, visibleParts, TextFitError, evenCeil } from "svgdiagram-ai/kit";
 const PETALS=Object.freeze({inner:44,outer:142,halfAngle:34,gap:18,margin:18});
-export function layoutAreaPetals(parameters,measureText,options={}){
+export function layoutAreaPetals(parameters,measureText,options={}, localize = englishLabels){
  const wrap=(text,style,width)=>wrapLines(text,{style,maxWidth:width,wordCap:Infinity,measureText});
- const unit=wrap(parameters.unit,TYPE_SCALE.smallStrong,74),format=amountFormatter(parameters.nodes.map(node=>node.value)),peak=Math.max(...parameters.nodes.map(node=>node.value));
+ const unit=wrap(parameters.unit,TYPE_SCALE.smallStrong,74),format=amountFormatter(parameters.nodes.map(node=>node.value), undefined, localize.language),peak=Math.max(...parameters.nodes.map(node=>node.value));
  const inner=Math.max(PETALS.inner,Math.hypot(unit.width/2+8,unit.height/2+8));
  const entries=parameters.nodes.map((node,i)=>({...node,label:wrap(node.label,styleText(options).title,124),valueText:wrap(format(node.value),TYPE_SCALE.display,170),angle:i*90}));
  let outer=Math.max(PETALS.outer,inner+86),nodes;

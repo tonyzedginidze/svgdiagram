@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, GRID_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject,
   requiredIcon, requiredText,
 } from "svgdiagram-ai/kit";
@@ -57,8 +58,8 @@ export function validate(value) {
   return { ...presentationText(value), steps: value.steps.map(validStep) };
 }
 
-export function render({ title, subtext, steps }, { measureText, options }) {
-  const layout = layoutSnake(steps, measureText, options);
+export function render({ title, subtext, steps }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSnake(steps, measureText, options, localize);
   return {
     body: React.createElement(SnakeBody, { steps, layout, options }),
     width: layout.width,

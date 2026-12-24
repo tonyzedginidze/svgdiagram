@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem,
   SolidShadow,
   StyleSolid,
@@ -69,14 +70,14 @@ const polygonDiscs = (polygon, gap) => {
 // A sector nearer the front of the floor than the center, by its middle angle (180 is the front).
 const inFront = (sector) => -Math.cos((((sector.startAngle + sector.endAngle) / 2) * Math.PI) / 180) > 0;
 
-export function layoutSteppedSunburst({ groups, segments, prefix, suffix, totalLabel }, measureText, options) {
+export function layoutSteppedSunburst({ groups, segments, prefix, suffix, totalLabel }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options);
   const text = styleText(options);
   const pad = geometry.padding;
   const gap = geometry.gap;
   const total = sumAmounts(segments.map((segment) => segment.value));
   const groupTotals = groups.map((group) => sumAmounts(segments.filter((segment) => segment.group === group.name).map((segment) => segment.value)));
-  const format = amountFormatter([...segments.map((segment) => segment.value), ...groupTotals, total], { prefix, suffix });
+  const format = amountFormatter([...segments.map((segment) => segment.value), ...groupTotals, total], { prefix, suffix }, localize.language);
   const labels = segments.map((segment) => wrapTitleBlock({ title: format(segment.value), description: segment.label }, { maxWidth: LABEL.maxWidth * geometry.textScale, wordCap: LABEL.wordCap * geometry.textScale, measureText, style: text }));
   const center = wrapTitleBlock({ title: format(total), ...(totalLabel && { description: totalLabel }) }, { maxWidth: CENTER.width * geometry.textScale, wordCap: Infinity, measureText, style: text });
   const centerRadius = Math.hypot((center.width + gap) / 2, ((center.height + gap) * ROUND) / 2) / Math.SQRT2;
@@ -114,13 +115,31 @@ export function layoutSteppedSunburst({ groups, segments, prefix, suffix, totalL
       ...Array.from({ length: Math.ceil((PLINTH.height * ROUND) / DISC_STEP) + 1 }, (_, index) => ({ x: cx, y: Math.min(cy + PLINTH.height, cy + (index * DISC_STEP) / ROUND) * ROUND, radius: halfWidth + gap / 2 })),
       ...[...groupSectors, ...partSectors].flatMap((sector) => facesOf(sector.faces).flatMap((face) => polygonDiscs(face, gap / 2))),
     ];
-    const placed = partSectors.map((sector) => {
+    const placed = [];
+    for (const sector of partSectors) {
       const label = labels[sector.index];
       const angle = (sector.startAngle + sector.endAngle) / 2;
       const [x, y] = project([...floorCirclePoint([0, 0], plinth, angle), 0]);
       const box = placeRadialLabel({ x, y: y * ROUND, angle, offset: 0, width: label.width, height: label.height * ROUND, discs });
-      return { anchor: box.anchor, textX: box.textX, left: box.left, right: box.right, top: roundCoordinate(box.top / ROUND), bottom: roundCoordinate(box.top / ROUND + label.height) };
-    });
+      // Compact labels normally clear their neighbours as the ring grows. At the final radius,
+      // move any remaining translated label outward instead of enlarging the empty centre.
+      const bounds = { anchor: box.anchor, textX: box.textX, left: box.left, right: box.right, top: roundCoordinate(box.top / ROUND), bottom: roundCoordinate(box.top / ROUND + label.height) };
+      if (localize.language && inner >= startInner + RINGS.tries * RINGS.growStep) {
+        while (placed.some(other => boxesOverlap(bounds, other, gap / 2))) {
+          if (box.anchor === "middle") {
+            const dy = y < cy ? -2 : 2;
+            bounds.top += dy;
+            bounds.bottom += dy;
+          } else {
+            const dx = box.anchor === "start" ? 2 : -2;
+            bounds.left += dx;
+            bounds.right += dx;
+            bounds.textX += dx;
+          }
+        }
+      }
+      placed.push(bounds);
+    }
     const touching = placed.some((box, index) => placed.slice(index + 1).some((other) => boxesOverlap(box, other, gap / 2)));
     return { inner, plinth, groupSectors, partSectors, labels: placed, touching, center: [cx, cy] };
   }

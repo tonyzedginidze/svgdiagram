@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, Pill, StyleCard, TitleBlock, evenCeil, itemColors,
   measurePill, styleGeometry, styleText, useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -9,12 +10,12 @@ const CARD = Object.freeze({ minTextWidth: 136, maxTextWidth: 180, wordCap: 460 
 // Arrows stop clear of both surfaces, including an offset card shadow.
 const ARROW = Object.freeze({ gap: 48, inset: 8 });
 
-export function layoutArrowCards({ steps, chipKind }, measureText, options) {
+export function layoutArrowCards({ steps, chipKind }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options);
   const style = styleText(options);
   const iconSize = BADGE_SIZES[treatment.icon].badgeSize;
   const blocks = steps.map((step) => wrapTitleBlock(step, { maxWidth: CARD.maxTextWidth, wordCap: CARD.wordCap * treatment.textScale, measureText, style }));
-  const chips = steps.map((step) => step.chip ? measurePill(`${chipKind === "duration" ? "Duration" : "Owner"}: ${step.chip}`, { measureText }) : null);
+  const chips = steps.map((step) => step.chip ? measurePill(localize(chipKind === "duration" ? "Duration: {0}" : "Owner: {0}", [step.chip]), { measureText }) : null);
   const textWidth = evenCeil(Math.max(CARD.minTextWidth, ...blocks.map((block) => block.width), ...chips.map((chip) => chip?.width ?? 0)));
   const cardWidth = textWidth + treatment.padding * 2;
   const textTop = treatment.padding + iconSize + treatment.gap;

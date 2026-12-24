@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireList, requireObject, requiredNumber,
   requiredText,
 } from "svgdiagram-ai/kit";
@@ -74,8 +75,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText }) {
-  const layout = layoutCarrotStick(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, label: localize = englishLabels }) {
+  const layout = layoutCarrotStick(parameters, measureText, localize);
   return {
     body: React.createElement(CarrotStickBody, { layout }),
     width: layout.width,

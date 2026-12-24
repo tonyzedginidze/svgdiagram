@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields,
   LOCATED_VALUE_PROPERTIES, locatedNodesInstruction, locatedNodesSchema, validLocatedNodes, validLocatedValueLabels,
 } from "svgdiagram-ai/kit";
@@ -18,8 +19,8 @@ export function validate(value) {
   requireKnownFields(value, "parameters", responseSchema.properties);
   return { ...presentationText(value), ...validLocatedValueLabels(value), nodes: validLocatedNodes(value.nodes, limits) };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutLatitudeRegister(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutLatitudeRegister(parameters, measureText, options, localize);
   return { body: React.createElement(LatitudeRegisterBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

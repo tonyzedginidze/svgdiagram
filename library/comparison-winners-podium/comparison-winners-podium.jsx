@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, BADGE_SIZES, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, evenCeil, measureBadgeLabel, measureLines,
   mixHex, roundCoordinate, seriesColors, styleGeometry, styleText, uprightFaceTransform, useTheme, wordFitWidth, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -34,9 +35,9 @@ const podiumOrder = (count) => {
   return [...indices.filter((index) => index % 2).reverse(), 0, ...indices.filter((index) => index && !(index % 2))];
 };
 
-export function layoutWinnersPodium({ entries, unit }, measureText, options) {
+export function layoutWinnersPodium({ entries, unit }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter(entries.map((entry) => entry.value));
+  const format = amountFormatter(entries.map((entry) => entry.value), undefined, localize.language);
   const unitText = unit === undefined ? undefined : measureLines([unit], { style: TYPE_SCALE.smallStrong, measureText });
   const numbers = entries.map((entry) => measureLines([format(entry.value)], { style: TYPE_SCALE.display, measureText }));
   const valueWidths = numbers.map((number) => number.width + (unitText ? COLUMN.unitGap + unitText.width : 0));
@@ -66,7 +67,7 @@ export function layoutWinnersPodium({ entries, unit }, measureText, options) {
   const stageFootprint = [[stageAt[0], stageAt[1]], [stageAt[0] + stageSize[0], stageAt[1]], [stageAt[0] + stageSize[0], stageAt[1] + stageSize[1]], [stageAt[0], stageAt[1] + stageSize[1]]];
   const draftFloorShadow = contactShadow(draft, stageFootprint, -STAGE.height, STAGE.shadowSpread);
   const stageCorners = stageFootprint.flatMap(([u, v]) => [0, -STAGE.height].map((z) => draft([u, v, z])));
-  const note = measureLines(["Block heights show the values to scale, from zero at the stage"], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize("Block heights show the values to scale, from zero at the stage")], { style: TYPE_SCALE.small, measureText });
   if (note.width > stageSize[0]) throw new TextFitError("The podium stage is too short for its scale note");
   const points = [...blocks.flatMap((block) => block.corners), ...stageCorners, ...draftFloorShadow];
   const minX = Math.min(...points.map(([x]) => x), ...blocks.map((block) => block.centerX - columnWidth / 2));

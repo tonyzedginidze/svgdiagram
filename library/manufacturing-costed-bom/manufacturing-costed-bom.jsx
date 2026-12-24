@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, Connector, TextLines, TYPE_SCALE, amountFormatter, badgeDimensions, evenCeil, measureBadgeLabel, measureLines,
   mixHex, pointOnCircle, sectorPath, seriesColors, styleText, sumAmountProducts, sumAmounts, textOn, useTheme, valuePosition, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -10,9 +11,9 @@ const BADGE_SIZE = badgeDimensions("xs").badgeSize;
 const ROW_HEIGHT = BADGE_SIZE + 4;
 const COLUMN_GAP = 14;
 
-export function layoutCostedBom({ unit, groups, components, allocations }, measureText, options) {
+export function layoutCostedBom({ unit, groups, components, allocations }, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([text], { measureText, style });
-  const format = amountFormatter(components.map(({ price }) => price));
+  const format = amountFormatter(components.map(({ price }) => price), undefined, localize.language);
   const indexed = new Map(components.map((part, i) => [part.label, { ...part, id: String.fromCharCode(65 + i), quantity: 0 }]));
   const assemblies = groups.map(({ label, quantity }) => {
     const parts = allocations.filter(({ from }) => from === label).map(({ to, quantity: perAssembly }) => {
@@ -40,7 +41,7 @@ export function layoutCostedBom({ unit, groups, components, allocations }, measu
   const outer = partInner + RINGS.partWidth;
   const cx = outer + PAD;
   const cy = outer + PAD;
-  const note = wrapLines("Angles show cost shares · zero costs appear in the list", { style: TYPE_SCALE.small, maxWidth: outer * 2, measureText });
+  const note = wrapLines(localize("Angles show cost shares · zero costs appear in the list"), { style: TYPE_SCALE.small, maxWidth: outer * 2, measureText });
   const base = { cx, cy };
   const position = (terms) => valuePosition(sumAmountProducts(terms), 0, total) * 360;
   let cursor = 0;
@@ -66,9 +67,9 @@ export function layoutCostedBom({ unit, groups, components, allocations }, measu
   });
   const ledgerX = cx + outer + 31;
   const nameX = ledgerX + BADGE_SIZE + 6;
-  const purchaseList = line("Purchase list");
-  const quantityHeading = line("Qty", TYPE_SCALE.small);
-  const groupHeading = line("Assemblies · pieces per assembly");
+  const purchaseList = line(localize("Purchase list"));
+  const quantityHeading = line(localize("Qty"), TYPE_SCALE.small);
+  const groupHeading = line(localize("Assemblies · pieces per assembly"));
   const amounts = assemblies.map(({ total }) => line(format(total)));
   const quantityX = nameX + Math.max(purchaseList.width, ...parts.map(({ name }) => name.width)) + COLUMN_GAP;
   const amountX = quantityX + Math.max(quantityHeading.width, ...parts.map(({ quantity }) => quantity.width)) + COLUMN_GAP;

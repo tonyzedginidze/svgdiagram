@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, NUMERIC_AXIS_SCHEMA, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requiredNumber, requiredText, validNumericAxis,
 } from "svgdiagram-ai/kit";
@@ -62,8 +63,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutFruitTree(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutFruitTree(parameters, measureText, options, localize);
   return {
     body: React.createElement(FruitTreeBody, { layout, options }),
     width: layout.width,

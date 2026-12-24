@@ -1,9 +1,9 @@
 import React from 'react';
-import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, cardShadowReach, StyleCard, StyleShape, Connector, itemColors, useTheme } from 'svgdiagram-ai/kit';
+import { englishLabels, wrapTitleBlock, TitleBlock, styleText, styleGeometry, cardShadowReach, StyleCard, StyleShape, Connector, itemColors, useTheme } from 'svgdiagram-ai/kit';
 
 const PAN_HALF_WIDTH = 62;
 
-export function layoutBalance(parameters, measureText, options) {
+export function layoutBalance(parameters, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), { padding, gap } = treatment, shadow = cardShadowReach(options);
   const blocks = [parameters.left, parameters.right].map(entry => wrapTitleBlock({ title: entry.label, description: entry.description }, { maxWidth: 202 * treatment.textScale, wordCap: 480, measureText, style: styleText(options) }));
   const cardWidth = Math.max(PAN_HALF_WIDTH * 2, Math.max(...blocks.map(block => block.width)) + padding * 2) + shadow;
@@ -12,7 +12,7 @@ export function layoutBalance(parameters, measureText, options) {
   const beamY = padding + cardHeight + gap * 2;
   const centers = [padding + cardWidth / 2, width - padding - cardWidth / 2];
   const panY = beamY + 100, baseY = panY + 66;
-  const note = wrapTitleBlock({ title: 'Illustrative balance' }, { maxWidth: 260, measureText, style: { title: styleText(options).description } });
+  const note = wrapTitleBlock({ title: localize("Illustrative balance") }, { maxWidth: 260, measureText, style: { title: styleText(options).description } });
   return { note, treatment, blocks, cardWidth, cardHeight, centers, beamY, panY, baseY, cx, width, height: baseY + padding + shadow, shadow };
 }
 function BalanceBody({ layout: l }) {
@@ -32,7 +32,7 @@ function BalanceBody({ layout: l }) {
     </g>)}
   </g>;
 }
-export function renderBody(parameters, { measureText, options }) {
-  const layout = layoutBalance(parameters, measureText, options);
+export function renderBody(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBalance(parameters, measureText, options, localize);
   return { body: <g><BalanceBody layout={layout} /><TitleBlock titleBlock={layout.note} x={layout.width / 2} y={layout.height + layout.treatment.gap} anchor="middle" /></g>, width: layout.width, height: layout.height + layout.treatment.gap + layout.note.height + layout.treatment.padding };
 }

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireKnownFields, requireList, requiredIcon,
   requiredText,
 } from "svgdiagram-ai/kit";
@@ -59,8 +60,8 @@ export function validate(value) {
   return { ...presentationText(value), doors: raw.map((door, index) => validDoor(door, index, todayDoor)), todayDoor };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutAdventDoors(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutAdventDoors(parameters, measureText, options, localize);
   return { body: React.createElement(AdventDoorsBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

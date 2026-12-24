@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, LegendItem, Marker, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, boxFaces, contactShadow, evenCeil, flatFaceTransform,
   intersectParts, isometricPaintOrder, itemColors, measureLegendItem, mixHex, roundCoordinate, spreadLabels, styleGeometry, styleText, uprightFaceTransform, useTheme,
   measureBadgeLabel, visibleParts, wrapLines,
@@ -98,7 +99,7 @@ const boundsOf = (points) => ({
   top: Math.min(...points.map(([, y]) => y)), bottom: Math.max(...points.map(([, y]) => y)),
 });
 
-export function layoutCubeLattice({ layers, nodes, edges }, measureText, options) {
+export function layoutCubeLattice({ layers, nodes, edges }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const { edge, cube: size, rod } = FRAME, half = size / 2;
   const layerLabels = layers.map((layer) => layer.label);
@@ -183,7 +184,7 @@ export function layoutCubeLattice({ layers, nodes, edges }, measureText, options
     keyX = roundCoordinate(keyX + item.width + KEY.itemGap);
     return entry;
   });
-  const note = wrapLines(KEY.note, { style: TYPE_SCALE.small, maxWidth: LABEL.text, measureText });
+  const note = wrapLines(localize(KEY.note), { style: TYPE_SCALE.small, maxWidth: LABEL.text, measureText });
   const noteX = roundCoordinate(middle), noteY = roundCoordinate(keyTop + keyHeight + KEY.noteGap);
 
   const extent = {

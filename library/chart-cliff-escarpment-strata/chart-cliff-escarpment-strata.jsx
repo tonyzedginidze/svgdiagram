@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   CALLOUT,
   Callout,
   Connector,
@@ -78,7 +79,7 @@ function bandRuns(lower, upper, phases) {
   return runs;
 }
 
-export function layoutCliffStrata(parameters, measureText) {
+export function layoutCliffStrata(parameters, measureText, localize = englishLabels) {
   const { categories, series, prefix, suffix, eventLabel, changeLabel, afterLabel, totalLabel } = parameters;
   const last = categories.length - 1;
   const boundaries = [categories.map(() => 0), ...series.map((_, stratum) =>
@@ -88,7 +89,7 @@ export function layoutCliffStrata(parameters, measureText) {
   const changes = series.map((entry, stratum) => eventAt[stratum] === null ? null
     : sumAmounts([entry.values[eventAt[stratum]], -entry.values[eventAt[stratum] - 1]]));
   const format = amountFormatter([...series.flatMap(entry => entry.values), ...totals,
-    ...changes.filter(change => change !== null)], { prefix, suffix });
+    ...changes.filter(change => change !== null)], { prefix, suffix }, localize.language);
   const signed = amount => amount > 0 ? `+${format(amount)}` : format(amount);
   const peak = Math.max(...totals);
   const level = amount => amount / peak * PLOT.height;

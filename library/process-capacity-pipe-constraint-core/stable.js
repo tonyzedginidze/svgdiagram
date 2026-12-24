@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { CapacityPipeBody, layoutCapacityPipe } from "./process-capacity-pipe-constraint-core.jsx";
@@ -58,8 +59,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(unit !== undefined && { unit }), stages };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutCapacityPipe(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCapacityPipe(parameters, measureText, localize);
   return {
     body: React.createElement(CapacityPipeBody, { layout, options }),
     width: layout.width,

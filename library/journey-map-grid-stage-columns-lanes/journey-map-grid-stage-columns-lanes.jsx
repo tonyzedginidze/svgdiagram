@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Pill, StyleCard, Surface, TextLines, TitleBlock, evenCeil, itemColors, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
+import { englishLabels, BADGE_SIZES, Badge, Pill, StyleCard, Surface, TextLines, TitleBlock, evenCeil, itemColors, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
 
 export const JOURNEY_LANES = Object.freeze([
   Object.freeze({ key: "action", title: "Actions", icon: "tabler:hand-click" }),
@@ -13,7 +13,7 @@ const COLUMN = Object.freeze({ textWidth: 190, wordCap: 450 });
 const LANE = Object.freeze({ textWidth: 120, wordCap: 240, icon: "md" });
 const MISSING = "—";
 
-export function layoutJourneyMap(stages, measureText, options) {
+export function layoutJourneyMap(stages, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options);
   const style = styleText(options);
   const iconSize = BADGE_SIZES[treatment.icon].badgeSize;
@@ -21,7 +21,7 @@ export function layoutJourneyMap(stages, measureText, options) {
   const shadow = cardShadowReach(options);
   const titles = stages.map(stage => wrapTitleBlock({ title: stage.title }, { maxWidth: COLUMN.textWidth, wordCap: COLUMN.wordCap * treatment.textScale, measureText, style }));
   const lanes = JOURNEY_LANES.filter(lane => stages.some(stage => stage[lane.key] !== undefined));
-  const labels = lanes.map(lane => wrapTitleBlock({ title: lane.title }, { maxWidth: LANE.textWidth, wordCap: LANE.wordCap * treatment.textScale, measureText, style }));
+  const labels = lanes.map(lane => wrapTitleBlock({ title: localize(lane.title) }, { maxWidth: LANE.textWidth, wordCap: LANE.wordCap * treatment.textScale, measureText, style }));
   const rows = lanes.map((lane, index) => ({ lane, label: labels[index], cells: stages.map(stage => ({ missing: stage[lane.key] === undefined, text: wrapLines(stage[lane.key] ?? MISSING, { maxWidth: COLUMN.textWidth, wordCap: COLUMN.wordCap, measureText, style: style.description }) })) }));
   const headerWidths = titles.map(title => treatment.centered ? Math.max(iconSize, title.width) : iconSize + treatment.gap + title.width);
   const headerHeights = titles.map(title => treatment.centered ? iconSize + treatment.gap + title.height : Math.max(iconSize, title.height));
@@ -38,7 +38,7 @@ export function layoutJourneyMap(stages, measureText, options) {
     cursor += row.height;
   }
   const gridHeight = cursor + treatment.padding;
-  const note = rows.some(row => row.cells.some(cell => cell.missing)) ? measurePill(`${MISSING} Not supplied`, { measureText }) : undefined;
+  const note = rows.some(row => row.cells.some(cell => cell.missing)) ? measurePill(localize("{0} Not supplied", [MISSING]), { measureText }) : undefined;
   const noteTop = gridHeight + treatment.gap;
   return { width: Math.max(columns.at(-1) + columnWidth + treatment.padding, note ? note.width + treatment.padding * 2 : 0), height: note ? noteTop + note.height : gridHeight, gridHeight, columnWidth, laneWidth, headerHeight, titles, headerHeights, columns, rows, treatment, iconSize, laneIconSize, shadow, note, noteTop };
 }

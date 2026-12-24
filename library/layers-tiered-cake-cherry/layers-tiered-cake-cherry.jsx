@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, contactShadow, cylinderFaces, evenAngles, evenCeil, floorCirclePoint, isometricProjection, mixHex,
   prismFaceFills, roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -47,7 +48,7 @@ function dripOutline(project, radius, level) {
   return [...steps.map((step) => at(step, level)), ...steps.reverse().map((step) => at(step, level - dripDepth(step / span, lobes)))];
 }
 
-export function layoutTieredCake({ layers }, measureText, options) {
+export function layoutTieredCake({ layers }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const badgeSize = BADGE_SIZES[LABEL.badge].badgeSize;
   const project = isometricProjection({ x: 0, y: 0, unitX: VIEW.unitX, unitY: VIEW.unitY, unitZ: VIEW.unitZ });
@@ -121,7 +122,7 @@ export function layoutTieredCake({ layers }, measureText, options) {
     };
   });
 
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: LABEL.text, measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: LABEL.text, measureText });
   const noteY = floorY(STAND.footRadius + STAND.floorSpread) + NOTE.gap;
   const sideWidth = (side) => Math.max(0, ...labels.filter((label) => label.side === side).map((label) => label.entry.width));
   const left = -column - badgeSize - LABEL.textGap - sideWidth(-1), right = column + badgeSize + LABEL.textGap + sideWidth(1);

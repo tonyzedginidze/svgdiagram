@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, cylinderFaces, evenCeil, extrusionFaces, isometricProjection, itemColors,
   mixHex, roundCoordinate, shareTexts, styleGeometry, styleText, sumAmounts, unionParts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -51,10 +52,10 @@ function branchFaces(project, along, radius, headerRadius, top) {
 
 const facePoints = (faces) => [faces.top, ...faces.sides.map((side) => side.points)].flat();
 
-export function layoutPipeManifold({ parts, prefix, suffix, totalLabel }, measureText, options) {
+export function layoutPipeManifold({ parts, prefix, suffix, totalLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const values = parts.map((part) => part.value), total = sumAmounts(values);
-  const format = amountFormatter([...values, total], { prefix, suffix }), shares = shareTexts(values);
+  const format = amountFormatter([...values, total], { prefix, suffix }, localize.language), shares = shareTexts(values, localize.language);
   const scale = PIPE.diameter / 2 / total;
   const radii = values.map((value) => value * scale);
   const running = values.map((_, index) => sumAmounts(values.slice(0, index + 1)) * scale);
@@ -62,13 +63,13 @@ export function layoutPipeManifold({ parts, prefix, suffix, totalLabel }, measur
   const texts = parts.map((part, index) => stack([
     wrapLines(part.name, { style: style.title, maxWidth: LABEL.width, wordCap: Infinity, measureText }),
     wrapLines(format(part.value), { style: TYPE_SCALE.bodyStrong, maxWidth: LABEL.width, wordCap: Infinity, measureText }),
-    wrapLines(`${shares[index]} of total`, { style: TYPE_SCALE.small, maxWidth: LABEL.width, wordCap: Infinity, measureText }),
+    wrapLines(localize("{0} of total", [shares[index]]), { style: TYPE_SCALE.small, maxWidth: LABEL.width, wordCap: Infinity, measureText }),
   ]));
   const outletText = stack([
     wrapLines(totalLabel, { style: style.title, maxWidth: LABEL.width, wordCap: Infinity, measureText }),
     wrapLines(format(total), { style: TYPE_SCALE.bodyStrong, maxWidth: LABEL.width, wordCap: Infinity, measureText }),
   ]);
-  const note = wrapLines("Pipe diameters drawn to scale with each amount · shares rounded", { style: TYPE_SCALE.small, maxWidth: LABEL.noteWidth, measureText });
+  const note = wrapLines(localize("Pipe diameters drawn to scale with each amount · shares rounded"), { style: TYPE_SCALE.small, maxWidth: LABEL.noteWidth, measureText });
 
   const pageRate = (Math.cos(VIEW.turn) + Math.sin(VIEW.turn)) * VIEW.unitX;
   const hopperWidth = 2 * Math.SQRT2 * VIEW.unitX * HOPPER.mouth;

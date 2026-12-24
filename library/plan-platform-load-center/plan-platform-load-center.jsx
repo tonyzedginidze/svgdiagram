@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, evenCeil, flowRows,
   isometricPaintOrder, isometricProjection, mixHex, roundCoordinate, seriesColors, styleGeometry, styleText,
   sumAmountProducts, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
@@ -8,20 +9,20 @@ import {
 const VIEW = Object.freeze({ scene: 398, plot: 266, depth: 218, pad: 10, gutter: 55, badgeRadius: 8 });
 const codes = "ABCDE";
 
-export function layoutPlatformLoadCenter({ platformLength, platformDepth, positionUnit, unit, appliedLoads }, measureText, options) {
+export function layoutPlatformLoadCenter({ platformLength, platformDepth, positionUnit, unit, appliedLoads }, measureText, options, localize = englishLabels) {
   const loads = appliedLoads.map((item) => ({ ...item, u: item.x + item.width / 2, v: item.y + item.depth / 2 }));
   const total = sumAmounts(loads.map(({ loadAmount }) => loadAmount));
   const u = sumAmountProducts(loads.map(({ u, loadAmount }) => [u, loadAmount])) / total;
   const v = sumAmountProducts(loads.map(({ v, loadAmount }) => [v, loadAmount])) / total;
-  const format = amountFormatter([platformLength, platformDepth, total]);
+  const format = amountFormatter([platformLength, platformDepth, total], undefined, localize.language);
   const show = (value) => format(Number(value.toFixed(1)));
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 175) => wrapLines(text, { measureText, style, maxWidth, wordCap: maxWidth + 34 });
   const summary = wrapTitleBlock({
-    eyebrow: "Footprint-weighted load center",
+    eyebrow: localize("Footprint-weighted load center"),
     title: show(u) + " × " + show(v) + " " + positionUnit,
-    description: format(total) + " " + unit + " total · coordinates from the same origin, rounded to one decimal",
+    description: localize("{0} {1} total · coordinates from the same origin, rounded to one decimal", [format(total), unit]),
   }, { measureText, style: styleText(options), maxWidth: 490, wordCap: 522 });
-  const titles = ["Loaded platform", "Top view · same placement"].map((text) => fit(text, TYPE_SCALE.smallStrong));
+  const titles = [localize("Loaded platform"), localize("Top view · same placement")].map((text) => fit(text, TYPE_SCALE.smallStrong));
   const maxHeight = Math.max(...loads.map(({ height }) => height));
   const isoUnit = Math.min(VIEW.scene / (platformLength + platformDepth), VIEW.depth * Math.sqrt(3) / (platformLength + platformDepth + maxHeight * 2));
   const unitZ = 2 * isoUnit / Math.sqrt(3);
@@ -47,8 +48,8 @@ export function layoutPlatformLoadCenter({ platformLength, platformDepth, positi
   const edge = [px(platformLength), py(platformDepth)];
   const axisX = fit("X · " + format(platformLength) + " " + positionUnit);
   const axisY = fit("Y · " + format(platformDepth) + " " + positionUnit);
-  const metric = fit("Center · " + show(u) + ", " + show(v) + " " + positionUnit, TYPE_SCALE.smallStrong);
-  const legend = fit("Box geometry follows dimensions · the marker uses each box’s supplied weight", TYPE_SCALE.small, 562);
+  const metric = fit(localize("Center · {0}, {1} {2}", [show(u), show(v), positionUnit]), TYPE_SCALE.smallStrong);
+  const legend = fit(localize("Box geometry follows dimensions · the marker uses each box’s supplied weight"), TYPE_SCALE.small, 562);
   const metricY = edge[1] + Math.max(31, 9 + axisX.height + 8);
   const ledger = Math.max(...deck.left.map(([, y]) => y + 14), metricY + metric.height + 14, top + VIEW.depth + 24);
   const keys = loads.map(({ label, loadAmount }, index) => {

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, evenCeil, layoutVenn, mixHex, readableInk, roundedRectPath, seriesColors,
   styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -32,21 +33,21 @@ function pairLenses(first, second, shared) {
   };
 }
 
-export function layoutMembershipLenses({ sets }, measureText, options) {
+export function layoutMembershipLenses({ sets }, measureText, options, localize = englishLabels) {
   const fit = (value, style = TYPE_SCALE.small, maxWidth = 112) => wrapLines(value, { measureText, style, maxWidth, wordCap: maxWidth + 22 });
   const unit = MATRIX.radius / Math.sqrt(Math.max(...sets.map(({ members }) => members.length)));
   const groups = sets.map(({ name, members }, i) => ({
-    i, name: fit(name, TYPE_SCALE.smallStrong), count: fit(String(members.length) + (members.length === 1 ? " member" : " members")), size: members.length,
+    i, name: fit(name, TYPE_SCALE.smallStrong), count: fit(localize(members.length === 1 ? "{0} member" : "{0} members", [String(members.length)])), size: members.length,
     ids: new Set(members), unit,
   }));
   const pairs = groups.flatMap((first, i) => groups.slice(i + 1).map((second) => {
     const shared = [...first.ids].filter((id) => second.ids.has(id)).length;
-    return { i, j: second.i, shared, ...pairLenses(first, second, shared), text: fit(shared ? shared + " shared" : "None shared", TYPE_SCALE.smallStrong) };
+    return { i, j: second.i, shared, ...pairLenses(first, second, shared), text: fit(shared ? localize("{0} shared", [shared]) : localize("None shared"), TYPE_SCALE.smallStrong) };
   }));
   const most = Math.max(...pairs.map(({ shared }) => shared));
   const summary = wrapTitleBlock({
-    eyebrow: "Largest pairwise overlap", title: most + (most === 1 ? " member" : " members"),
-    description: "Circle area shows set size · the lens shows the shared members",
+    eyebrow: localize("Largest pairwise overlap"), title: localize(most === 1 ? "{0} member" : "{0} members", [most]),
+    description: localize("Circle area shows set size · the lens shows the shared members"),
   }, { measureText, style: styleText(options), maxWidth: 480, wordCap: 530 });
   const length = Math.max(MATRIX.cell, ...groups.map(({ name }) => name.width + 16));
   const gutter = Math.max(...groups.map(({ name }) => name.width)) + 34;

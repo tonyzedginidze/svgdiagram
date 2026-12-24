@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, decimalIntegerGrid, presentationInstruction, presentationText, requireKnownFields, segmentsInstruction, segmentsSchema, validSegments,
 } from "svgdiagram-ai/kit";
 import { LAYER_PERCENT, LatteGlassBody, layoutLatteGlass } from "./layers-latte-glass-strata.jsx";
@@ -34,8 +35,8 @@ export function validate(input) {
   return { ...presentationText(input), ...content };
 }
 
-export function render(parameters, { measureText, options: chosen }) {
-  const layout = layoutLatteGlass(parameters, measureText, chosen);
+export function render(parameters, { measureText, options: chosen, label: localize = englishLabels }) {
+  const layout = layoutLatteGlass(parameters, measureText, chosen, localize);
   return { body: React.createElement(LatteGlassBody, { layout, options: chosen }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

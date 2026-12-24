@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BULLET,
   BULLET_GEOMETRY,
   Bracket,
@@ -66,12 +67,12 @@ function shares(traits, key) {
   return { self: count(["open", "hidden"]), others: count(["open", "blind"]), total: traits.length };
 }
 
-export function layoutJohariWindow({ traits, beforeLabel, afterLabel }, measureText, options) {
+export function layoutJohariWindow({ traits, beforeLabel, afterLabel }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
   const indent = BULLET_GEOMETRY.dot.width + BULLET.gap;
   const panes = QUADRANTS.map((quadrant, index) => {
     const members = traits.filter((trait) => trait.quadrant === quadrant);
-    const name = wrapEyebrow(PANE_NAMES[quadrant], { maxWidth: TRAIT.maxWidth, wordCap: Infinity, measureText });
+    const name = wrapEyebrow(localize(PANE_NAMES[quadrant]), { maxWidth: TRAIT.maxWidth, wordCap: Infinity, measureText });
     const count = wrapLines(String(members.length), { style: style.title, maxWidth: TRAIT.maxWidth, wordCap: Infinity, measureText });
     const lines = members.map((trait) => wrapLines(trait.label, { style: style.description, maxWidth: TRAIT.maxWidth * geometry.textScale, wordCap: Infinity, measureText }));
     const header = Math.max(name.height, count.height);
@@ -139,13 +140,13 @@ export function layoutJohariWindow({ traits, beforeLabel, afterLabel }, measureT
   const headBack = -z.top - D * DEPTH.dy;
   const columnBrackets = columnSpans.map(([start, end], index) => {
     const length = roundCoordinate(end - start);
-    const label = wrapLines(`${AXIS_NAMES.columns[index]} · ${index === 0 ? now.self : now.total - now.self}`, { style: style.description, maxWidth: Math.max(length - 8, TRAIT.maxWidth / 2), wordCap: Infinity, measureText });
+    const label = wrapLines(`${localize(AXIS_NAMES.columns[index])} · ${index === 0 ? now.self : now.total - now.self}`, { style: style.description, maxWidth: Math.max(length - 8, TRAIT.maxWidth / 2), wordCap: Infinity, measureText });
     return { x: roundCoordinate(start), y: roundCoordinate(headBack - AXIS.topGap), bracket: measureBracket({ label }, { length, shape: "square", side: "top" }) };
   });
   const transomMiddle = z.transom + M / 2;
   const rowSpans = [[-z.head, -transomMiddle - AXIS.split], [-transomMiddle + AXIS.split, -z.glass]];
   const rowBrackets = rowSpans.map(([start, end], index) => {
-    const label = wrapLines(`${AXIS_NAMES.rows[index]} · ${index === 0 ? now.others : now.total - now.others}`, { style: style.description, maxWidth: AXIS.rowLabelWidth, wordCap: Infinity, measureText });
+    const label = wrapLines(`${localize(AXIS_NAMES.rows[index])} · ${index === 0 ? now.others : now.total - now.others}`, { style: style.description, maxWidth: AXIS.rowLabelWidth, wordCap: Infinity, measureText });
     return { x: -AXIS.leftGap, y: roundCoordinate(start), bracket: measureBracket({ label }, { length: roundCoordinate(end - start), shape: "square", side: "left" }) };
   });
 

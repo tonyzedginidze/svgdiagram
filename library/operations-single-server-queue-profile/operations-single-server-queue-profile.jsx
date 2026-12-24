@@ -1,12 +1,13 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, mixHex,
   readableInk, roundCoordinate, scopedId, seriesColors, styleText, useTheme, valueScale, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const QUEUE = Object.freeze({ span: 521, lane: 29, parcel: 12, lip: 4, top: 44, inset: 10, waitingStep: 21, gap: 28 });
 
-export function layoutSingleServerQueue({ unit, jobs }, measureText, options) {
+export function layoutSingleServerQueue({ unit, jobs }, measureText, options, localize = englishLabels) {
   let freeAt = 0;
   const schedule = jobs.map(({ label, arrival, duration }) => {
     const start = Math.max(arrival, freeAt);
@@ -22,21 +23,21 @@ export function layoutSingleServerQueue({ unit, jobs }, measureText, options) {
   const maximum = Math.max(...buffer.map(({ waiting }) => waiting.length));
   const maxWait = Math.max(...schedule.map(({ wait }) => wait));
   const text = (value, style = TYPE_SCALE.small, maxWidth = 132) => wrapLines(value, { measureText, style, maxWidth, wordCap: maxWidth + 32 });
-  const format = amountFormatter([freeAt, maximum, maxWait]);
+  const format = amountFormatter([freeAt, maximum, maxWait], undefined, localize.language);
   const blocks = [
-    { eyebrow: "Longest wait", title: format(maxWait) + " " + unit, description: "Arrival to service start" },
-    { eyebrow: "Peak queue", title: format(maximum) + (maximum === 1 ? " job" : " jobs"), description: "Waiting for the server" },
+    { eyebrow: localize("Longest wait"), title: format(maxWait) + " " + unit, description: localize("Arrival to service start") },
+    { eyebrow: localize("Peak queue"), title: localize(maximum === 1 ? "{0} job" : "{0} jobs", [format(maximum)]), description: localize("Waiting for the server") },
   ].map((summary) => wrapTitleBlock(summary, { measureText, style: styleText(options), maxWidth: 175, wordCap: 220 }));
   const titleHeight = Math.max(...blocks.map(({ height }) => height));
   const scale = valueScale([0, freeAt], { ticks: 6 });
   const tickTexts = scale.ticks.map((value) => text(format(value)));
   const ticksWidth = scale.minimumLength(tickTexts.map(({ width }) => width), 12);
   const laneLabels = schedule.map(({ label }) => text(label, TYPE_SCALE.smallStrong));
-  const queueLabel = text("Jobs waiting", TYPE_SCALE.smallStrong);
-  const waitLabel = text("Wait", TYPE_SCALE.smallStrong);
-  const axisLabel = text("Elapsed time (" + unit + ")", TYPE_SCALE.smallStrong, 208);
-  const key = ["Waiting", "In service"].map((label) => text(label));
-  const tickHeading = text("Single-server timeline", TYPE_SCALE.smallStrong);
+  const queueLabel = text(localize("Jobs waiting"), TYPE_SCALE.smallStrong);
+  const waitLabel = text(localize("Wait"), TYPE_SCALE.smallStrong);
+  const axisLabel = text(localize("Elapsed time ({0})", [unit]), TYPE_SCALE.smallStrong, 208);
+  const key = [localize("Waiting"), localize("In service")].map((label) => text(label));
+  const tickHeading = text(localize("Single-server timeline"), TYPE_SCALE.smallStrong, 240);
   const left = evenCeil(Math.max(...laneLabels.map(({ width }) => width), queueLabel.width, tickHeading.width) + QUEUE.inset + 19);
   const span = evenCeil(Math.max(QUEUE.span, ticksWidth));
   const right = left + span;

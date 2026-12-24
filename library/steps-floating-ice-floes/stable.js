@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredIcon, requiredText,
 } from "svgdiagram-ai/kit";
@@ -55,8 +56,8 @@ export function validate(value) {
   return { ...presentationText(value), steps };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutFloatingIceFloes(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutFloatingIceFloes(parameters, measureText, options, localize);
   return { body: React.createElement(FloatingIceFloesBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

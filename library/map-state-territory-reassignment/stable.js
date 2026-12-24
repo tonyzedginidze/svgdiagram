@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, GEOGRAPHIC_FEATURES, requireDistinctText, requireList, requiredExactText, requiredText,
 } from "svgdiagram-ai/kit";
 import { TerritoryReassignmentBody, layoutTerritoryReassignment } from "./map-state-territory-reassignment.jsx";
@@ -108,8 +109,8 @@ export function validate(input) {
   return { ...presentationText(input), beforeLabel, afterLabel, groups, regions };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutTerritoryReassignment(parameters, measureText, options);
-  return { body: React.createElement(TerritoryReassignmentBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTerritoryReassignment(parameters, measureText, options, localize);
+  return { body: React.createElement(TerritoryReassignmentBody, { layout, localize }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

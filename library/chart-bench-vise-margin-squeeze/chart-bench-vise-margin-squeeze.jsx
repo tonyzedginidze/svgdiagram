@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, boxFaces, contactShadow, evenCeil, mixHex, paletteColor, prismFaceFills, roundCoordinate, spreadLabels,
   styleGeometry, styleText, unionParts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -80,10 +81,10 @@ function viseParts(width) {
   };
 }
 
-const signedPoints = (value) => `${value > 0 ? "+" : value < 0 ? "-" : ""}${Math.abs(Math.round(value * 10) / 10)} pts`;
-const percentText = (value) => `${Math.round(value * 10) / 10}%`;
+const signedPoints = (value, localize) => localize("{0}{1} pts", [value > 0 ? "+" : value < 0 ? "-" : "", Math.abs(Math.round(value * 10) / 10)]);
+const percentText = (value, localize) => localize.decimal(`${Math.round(value * 10) / 10}%`);
 
-export function layoutBenchVise({ periods, leftLabel, rightLabel }, measureText, options) {
+export function layoutBenchVise({ periods, leftLabel, rightLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const wrap = (text, textStyle, maxWidth = LABEL.width) => wrapLines(text, { style: textStyle, maxWidth, wordCap: LABEL.wordCap, measureText });
   const scale = SPAN / Math.max(...periods.map((period) => period.value));
@@ -93,7 +94,7 @@ export function layoutBenchVise({ periods, leftLabel, rightLabel }, measureText,
   const ticks = periods.map((period, index) => ({
     latest: index === periods.length - 1,
     from: project([period.value * scale, stripBack, base.height]), to: project([period.value * scale, base.depth, base.height]),
-    name: wrap(period.label, TYPE_SCALE.smallStrong), value: wrap(percentText(period.value), TYPE_SCALE.small),
+    name: wrap(period.label, TYPE_SCALE.smallStrong), value: wrap(percentText(period.value, localize), TYPE_SCALE.small),
   }));
   const solidPoints = [...Object.values(parts.base).flat(), ...parts.contact, ...Object.values(parts.fixed).flat(), ...Object.values(parts.moving).flat(), ...parts.screw.outline, ...parts.knobs.flatMap((knob) => knob.outline)];
   const solids = extentOf(solidPoints);
@@ -110,8 +111,8 @@ export function layoutBenchVise({ periods, leftLabel, rightLabel }, measureText,
   const labelBottom = ticks.at(-1).y + rowHeight - RULE.rowGap;
 
   const readout = {
-    value: wrap(percentText(latest.value), style.title), name: wrap(latest.label, TYPE_SCALE.small),
-    change: wrap(`${signedPoints(latest.value - periods[0].value)} since ${periods[0].label}`, TYPE_SCALE.small),
+    value: wrap(percentText(latest.value, localize), style.title), name: wrap(latest.label, TYPE_SCALE.small),
+    change: wrap(localize("{0} since {1}", [signedPoints(latest.value - periods[0].value, localize), periods[0].label]), TYPE_SCALE.small),
   };
   readout.height = readout.value.height + readout.name.height + readout.change.height + LABEL.lineGap * 2;
   readout.x = parts.blockTop[0];

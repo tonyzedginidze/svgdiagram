@@ -1,22 +1,23 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, evenCeil,
   mixHex, prismFaceFills, readableInk, roundCoordinate, seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const STOCK = Object.freeze({ span: 432, depth: 32, slope: 0.47, tray: 6, block: 36, gutter: 16, swatchArea: 14, tableau: 28 });
 
-export function layoutFifoCutaway({ unit, issuedCount, lots }, measureText, options) {
+export function layoutFifoCutaway({ unit, issuedCount, lots }, measureText, options, localize = englishLabels) {
   const total = lots.reduce((sum, { receiptQuantity }) => sum + receiptQuantity, 0);
-  const number = amountFormatter([total]);
+  const number = amountFormatter([total], undefined, localize.language);
   const line = (text, style = TYPE_SCALE.small, maxWidth = 174) =>
     wrapLines(text, { measureText, style, maxWidth, wordCap: maxWidth + 33 });
   const summary = wrapTitleBlock({
-    eyebrow: "Stock after issue", title: number(total - issuedCount) + " " + unit,
-    description: number(issuedCount) + " issued from the oldest receipts",
+    eyebrow: localize("Stock after issue"), title: number(total - issuedCount) + " " + unit,
+    description: localize("{0} issued from the oldest receipts", [number(issuedCount)]),
   }, { measureText, style: styleText(options), maxWidth: 244, wordCap: 310 });
-  const captions = ["Receipt lots", "After FIFO issue", "Issued portion"].map((value) => line(value, TYPE_SCALE.bodyStrong, 205));
-  const tableHeaders = ["Lot", "Received", "Original", "Left"].map((value) => line(value, TYPE_SCALE.smallStrong));
+  const captions = [localize("Receipt lots"), localize("After FIFO issue"), localize("Issued portion")].map((value) => line(value, TYPE_SCALE.bodyStrong, 205));
+  const tableHeaders = [localize("Lot"), localize("Received"), localize("Original"), localize("Left")].map((value) => line(value, TYPE_SCALE.smallStrong));
   const rows = [];
   let consumed = 0;
   for (const { label, date, receiptQuantity } of lots) {
@@ -49,7 +50,7 @@ export function layoutFifoCutaway({ unit, issuedCount, lots }, measureText, opti
   const tableX = origin + STOCK.span + STOCK.tableau;
   const rowPitch = Math.max(30, ...rows.map((row) => Math.max(row.name.height, row.date.height, row.quantity.height, row.remaining.height) + 11));
   const tableTop = maxY - 56;
-  const footer = line("Tray length shows quantity · lot colors match the ledger", TYPE_SCALE.small, STOCK.span);
+  const footer = line(localize("Tray length shows quantity · lot colors match the ledger"), TYPE_SCALE.small, STOCK.span);
   return {
     width: evenCeil(tableX + columnX.at(-1) + 10),
     height: evenCeil(Math.max(tableTop + 23 + rowPitch * rows.length, nextY + footer.height + 39)),

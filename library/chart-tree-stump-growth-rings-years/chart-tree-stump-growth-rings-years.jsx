@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, Pill, SolidShadow, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, accentShade, amountFormatter, contactShadow, evenCeil, extrusionFaces,
   floorCirclePoint, isometricProjection, markerExtent, measureLines, measurePill, mixHex, paletteColor, readableInk, roundCoordinate, seededRandom, styleGeometry,
   styleText, sumAmounts, useTheme, wrapTitleBlock,
@@ -42,9 +43,9 @@ function outline() {
   return (angle) => 1 + WOBBLE.amplitude * WOBBLE.waves.reduce((sum, wave, index) => sum + WOBBLE.weights[index] * Math.sin(wave * radians(angle) + phases[index]), 0);
 }
 
-export function layoutGrowthRings({ rings, valueLabel, prefix = "", suffix = "" }, measureText, options = {}) {
+export function layoutGrowthRings({ rings, valueLabel, prefix = "", suffix = "" }, measureText, options = {}, localize = englishLabels) {
   const values = rings.map(({ value }) => value), total = sumAmounts(values);
-  const format = amountFormatter([...values, total], { prefix, suffix });
+  const format = amountFormatter([...values, total], { prefix, suffix }, localize.language);
   const textStyle = styleText(options);
   const shape = outline();
   const bounds = values.reduce((radii, value) => [...radii, radii.at(-1) + value / total], [0]);
@@ -116,7 +117,7 @@ export function layoutGrowthRings({ rings, valueLabel, prefix = "", suffix = "" 
     };
   });
 
-  const note = measureLines([`Ring width = ${valueLabel} per year · Total ${format(total)}`], { measureText, style: TYPE_SCALE.small });
+  const note = measureLines([localize("Ring width = {0} per year · Total {1}", [valueLabel, format(total)])], { measureText, style: TYPE_SCALE.small });
   const contentBottom = Math.max(placed.box.bottom, ...events.map(({ y, label }) => y + label.height));
   const noteY = roundCoordinate(contentBottom + NOTE.gap);
   const labelsRight = events.length ? labelX + Math.max(...events.map(({ label }) => label.width)) : placed.box.right;

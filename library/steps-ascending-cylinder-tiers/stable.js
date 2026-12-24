@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalUnit,
@@ -138,8 +139,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutAscendingCylinderTiers(parameters, measureText);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutAscendingCylinderTiers(parameters, measureText, localize);
   return {
     body: React.createElement(AscendingCylinderTiersBody, { layout, options }),
     width: layout.width,

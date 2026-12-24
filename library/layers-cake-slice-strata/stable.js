@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requiredText, segmentsInstruction,
   segmentsSchema, sharesOf, validSegments,
 } from "svgdiagram-ai/kit";
@@ -36,8 +37,8 @@ export function validate(input) {
   return { ...presentationText(input), ...content, totalLabel };
 }
 
-export function render(parameters, { measureText, options: chosen }) {
-  const layout = layoutCakeSlice(parameters, measureText, chosen);
+export function render(parameters, { measureText, options: chosen, label: localize = englishLabels }) {
+  const layout = layoutCakeSlice(parameters, measureText, chosen, localize);
   return { body: React.createElement(CakeSliceBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

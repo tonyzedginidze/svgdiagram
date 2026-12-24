@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { WeeklyDemandBody, layoutWeeklyDemand } from "./chart-weekly-demand-density.jsx";
@@ -75,8 +76,8 @@ export function validate(input) {
   return { ...presentationText(input), measureLabel, weekdays, observations };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutWeeklyDemand(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutWeeklyDemand(parameters, measureText, options, localize);
   return { body: React.createElement(WeeklyDemandBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

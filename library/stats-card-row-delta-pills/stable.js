@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalText,
@@ -63,8 +64,8 @@ export function validate(value) {
   });
   return { ...presentationText(value), cards };
 }
-export function render({ title, subtext, cards }, { measureText, options }) {
-  const layout = layoutKpiCards(cards, measureText, options);
+export function render({ title, subtext, cards }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutKpiCards(cards, measureText, options, localize);
   return { body: React.createElement(KpiCardsBody, { cards, layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

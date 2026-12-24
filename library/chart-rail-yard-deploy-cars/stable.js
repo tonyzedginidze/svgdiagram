@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredExactText, requiredNumber, requiredText, validPeriods,
 } from "svgdiagram-ai/kit";
@@ -70,8 +71,8 @@ export function validate(value) {
   return { ...presentationText(value), periods, lanes, positiveLabel, negativeLabel, countLabel, totalLabel, events };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutRailYard(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRailYard(parameters, measureText, options, localize);
   return { body: React.createElement(RailYardBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

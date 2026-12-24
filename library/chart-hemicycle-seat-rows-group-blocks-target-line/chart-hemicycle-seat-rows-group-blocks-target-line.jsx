@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Pill, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, itemColors, measureLines, measurePill,
   mixHex, roundCoordinate, shareTexts, styleGeometry, sumAmounts, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -68,13 +69,13 @@ function seatPositions(rows, total) {
 
 const RADIANS = Math.PI / 180;
 
-export function layoutHemicycle({ segments, totalLabel, unit, referenceLine }, measureText, options) {
+export function layoutHemicycle({ segments, totalLabel, unit, referenceLine }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options);
   const style = styleText(options);
   const { padding, gap, textScale } = treatment;
   const counts = segments.map(({ count }) => count);
   const total = sumAmounts(counts);
-  const format = amountFormatter(counts);
+  const format = amountFormatter(counts, undefined, localize.language);
 
   const figure = measureLines([format(total)], { style: TYPE_SCALE.display, measureText });
   const centerLabel = wrapLines(totalLabel, { style: TYPE_SCALE.small, maxWidth: CENTER.labelWidth * textScale, wordCap: CENTER.wordCap * textScale, measureText });
@@ -108,7 +109,7 @@ export function layoutHemicycle({ segments, totalLabel, unit, referenceLine }, m
   const at = (x, y) => [roundCoordinate(cx + x), roundCoordinate(cy + y)];
   for (const seat of seats) [seat.x, seat.y] = at(seat.radius * Math.cos(seat.angle * RADIANS), -seat.radius * Math.sin(seat.angle * RADIANS));
 
-  const shares = shareTexts(counts);
+  const shares = shareTexts(counts, localize.language);
   const key = segments.map(({ label, count }, index) => ({
     name: wrapLines(label, { style: style.title, maxWidth: KEY.nameWidth * textScale, wordCap: KEY.wordCap * textScale, measureText }),
     value: measureLines([`${format(count)} · ${shares[index]}`], { style: style.description, measureText }),
@@ -123,7 +124,7 @@ export function layoutHemicycle({ segments, totalLabel, unit, referenceLine }, m
     y += row.name.height + KEY.lineGap + row.value.height + KEY.rowGap;
   }
 
-  const note = wrapLines(`Each dot is one of ${format(total)} ${unit ?? "units"}, filled left to right in key order; shares are rounded.`, {
+  const note = wrapLines(localize("Each dot is one of {0} {1}, filled left to right in key order; shares are rounded.", [format(total), unit ?? localize("units")]), {
     style: TYPE_SCALE.small, maxWidth: Math.max(2 * reach, NOTE_MIN_WIDTH), wordCap: KEY.wordCap * textScale, measureText,
   });
   const noteY = roundCoordinate(Math.max(arcBottom, y - KEY.rowGap) + gap);

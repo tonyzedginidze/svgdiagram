@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
 import { BucketBody, bucketWaterDepth, layoutBucket, leakWidths, minimumLeakWidth, minimumWaterDepth } from "./chart-leaky-bucket-inflow-leak-streams-kept-level.jsx";
@@ -70,8 +71,8 @@ export function validate(value) {
   return { ...presentationText(value), ...fields, capacityLabel, capacity, remainingLabel, segments };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutBucket(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBucket(parameters, measureText, localize);
   return {
     body: React.createElement(BucketBody, { layout, options }),
     width: layout.width,

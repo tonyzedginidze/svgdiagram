@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireChoice, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredNumber, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -104,8 +105,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutPeelBand(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPeelBand(parameters, measureText, options, localize);
   return {
     body: React.createElement(PeelBandBody, { layout }),
     width: layout.width,

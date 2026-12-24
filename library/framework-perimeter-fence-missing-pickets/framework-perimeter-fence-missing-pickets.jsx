@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, boxFaces, boxesOverlap, contactShadow, evenCeil, floorCirclePoint,
   intersectParts, isometricProjection, mixHex, paletteColor, prismFaces, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -202,7 +203,7 @@ const leaderEnd = (box) => ({
   right: [box.left - 4, box.top + box.titleCenter], left: [box.right + 4, box.top + box.titleCenter],
 })[box.side];
 
-export function layoutPerimeterFence({ sections, valueLabel }, measureText, options) {
+export function layoutPerimeterFence({ sections, valueLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const geometry = fenceGeometry(sections);
   const project = isometricProjection({ x: 0, y: 0, ...VIEW });
@@ -217,7 +218,7 @@ export function layoutPerimeterFence({ sections, valueLabel }, measureText, opti
   const labels = geometry.fence.map((part) => {
     const { section } = part, missing = section.plannedCount - section.actualCount;
     const title = wrapLines(section.label, { style: style.title, maxWidth: LABEL.maxText, wordCap: Infinity, measureText });
-    const counts = wrapLines(`${section.actualCount} of ${section.plannedCount} in place, ${missing} missing`, { style: TYPE_SCALE.small, maxWidth: LABEL.maxText, wordCap: Infinity, measureText });
+    const counts = wrapLines(localize("{0} of {1} in place, {2} missing", [section.actualCount, section.plannedCount, missing]), { style: TYPE_SCALE.small, maxWidth: LABEL.maxText, wordCap: Infinity, measureText });
     const text = { title, counts, width: Math.ceil(Math.max(title.width, counts.width)), height: title.height + LABEL.lineGap + counts.height };
     const anchor = project([...part.middle, PICKET.height]);
     const box = { ...placeLabel(anchor, labelSide(anchor, center), text, obstacles, placed), titleCenter: title.height / 2 };
@@ -227,8 +228,8 @@ export function layoutPerimeterFence({ sections, valueLabel }, measureText, opti
 
   const planned = sections.reduce((sum, section) => sum + section.plannedCount, 0), actual = sections.reduce((sum, section) => sum + section.actualCount, 0);
   const keyLines = [
-    wrapLines(`${valueLabel}: ${actual} of ${planned} in place, ${planned - actual} missing`, { style: TYPE_SCALE.smallStrong, maxWidth: KEY.maxText, measureText }),
-    wrapLines("One picket per item; gaps are spaced evenly within each section", { style: TYPE_SCALE.small, maxWidth: KEY.maxText, measureText }),
+    wrapLines(localize("{0}: {1} of {2} in place, {3} missing", [valueLabel, actual, planned, planned - actual]), { style: TYPE_SCALE.smallStrong, maxWidth: KEY.maxText, measureText }),
+    wrapLines(localize("One picket per item; gaps are spaced evenly within each section"), { style: TYPE_SCALE.small, maxWidth: KEY.maxText, measureText }),
   ];
 
   const points = [...obstacles.flat(), ...placed.flatMap((box) => [[box.left, box.top], [box.right, box.bottom]])];

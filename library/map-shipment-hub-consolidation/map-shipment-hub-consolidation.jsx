@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, geographicMap, mixHex,
   placePointLabels, readableInk, scopedId, seriesColors, styleText, sumAmountProducts, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -18,21 +19,21 @@ export function projectShipmentSite(site) {
   return at;
 }
 
-export function layoutShipmentHubConsolidation({ unit, distanceUnit, origins, hub, deliverySite, onwardDistance }, measureText, options) {
+export function layoutShipmentHubConsolidation({ unit, distanceUnit, origins, hub, deliverySite, onwardDistance }, measureText, options, localize = englishLabels) {
   const count = origins.reduce((sum, site) => sum + site.count, 0);
   const directLegs = origins.map(({ count, directDistance }) => [count, directDistance]);
   const hubLegs = [...origins.map(({ count, hubDistance }) => [count, hubDistance]), [count, onwardDistance]];
   const direct = sumAmountProducts(directLegs);
   const withHub = sumAmountProducts(hubLegs);
   const diff = sumAmountProducts([...hubLegs, ...directLegs.map(([units, distance]) => [-units, distance])]);
-  const format = amountFormatter([count, direct, withHub]);
+  const format = amountFormatter([count, direct, withHub], undefined, localize.language);
   const amount = format;
   const signed = (value) => (value > 0 ? "+" : "") + amount(value);
   const fit = (value, style = TYPE_SCALE.small, maxWidth = 145) => wrapLines(value, { measureText, style, maxWidth, wordCap: Math.max(maxWidth + 29, Math.ceil(measureText(value, style))) });
   const summary = wrapTitleBlock({
-    eyebrow: "Change in weighted distance",
+    eyebrow: localize("Change in weighted distance"),
     title: signed(diff) + " " + unit + " × " + distanceUnit,
-    description: "Via hub minus direct for the same " + amount(count) + " " + unit,
+    description: localize("Via hub minus direct for the same {0} {1}", [amount(count), unit]),
   }, { measureText, style: styleText(options), maxWidth: 455, wordCap: 495 });
   const maxStroke = VIEW.maxTrack / count;
   const sites = [...origins, hub, deliverySite].map((site, index) => {
@@ -65,10 +66,10 @@ export function layoutShipmentHubConsolidation({ unit, distanceUnit, origins, hu
     return { points, legs: activeLegs.map(([from, to, size]) => leg(from, to, size)) };
   };
   const panels = [panel(false), panel(true)];
-  const headers = [fit("Direct shipping", TYPE_SCALE.smallStrong), fit("Through " + hub.label, TYPE_SCALE.smallStrong, VIEW.width - 24)];
+  const headers = [fit(localize("Direct shipping"), TYPE_SCALE.smallStrong), fit(localize("Through {0}", [hub.label]), TYPE_SCALE.smallStrong, VIEW.width - 24)];
   const top = summary.height + 60;
   const ledgerTop = top + VIEW.height + 22;
-  const table = [fit("Origin", TYPE_SCALE.smallStrong), fit(unit, TYPE_SCALE.smallStrong), fit("Direct · " + distanceUnit, TYPE_SCALE.smallStrong), fit("Via hub · " + distanceUnit, TYPE_SCALE.smallStrong)];
+  const table = [fit(localize("Origin"), TYPE_SCALE.smallStrong), fit(unit, TYPE_SCALE.smallStrong), fit(localize("Direct · {0}", [distanceUnit]), TYPE_SCALE.smallStrong), fit(localize("Via hub · {0}", [distanceUnit]), TYPE_SCALE.smallStrong)];
   let y = ledgerTop + Math.max(...table.map(({ height }) => height)) + 8;
   const rows = origins.map(({ label, count, directDistance, hubDistance }, index) => {
     const text = [fit(label, TYPE_SCALE.smallStrong), fit(amount(count)), fit(amount(directDistance)), fit(amount(sumAmounts([hubDistance, onwardDistance])))];
@@ -76,9 +77,9 @@ export function layoutShipmentHubConsolidation({ unit, distanceUnit, origins, hu
     y += result.height + 9;
     return result;
   });
-  const footer = [fit("Weighted distance", TYPE_SCALE.smallStrong), fit(amount(count), TYPE_SCALE.smallStrong),
+  const footer = [fit(localize("Weighted distance"), TYPE_SCALE.smallStrong), fit(amount(count), TYPE_SCALE.smallStrong),
     fit(amount(direct), TYPE_SCALE.smallStrong), fit(amount(withHub), TYPE_SCALE.smallStrong)];
-  const note = fit("Line width shows " + unit + " · map lines connect endpoints · weighted distance = sum of count × supplied distance", TYPE_SCALE.small, 730);
+  const note = fit(localize("Line width shows {0} · map lines connect endpoints · weighted distance = sum of count × supplied distance", [unit]), TYPE_SCALE.small, 730);
   const side = VIEW.width + VIEW.gap;
   const widths = table.map((item, index) => Math.max(item.width, footer[index].width,
     ...rows.map(({ text }) => text[index].width + (index === 0 ? 13 : 0))));

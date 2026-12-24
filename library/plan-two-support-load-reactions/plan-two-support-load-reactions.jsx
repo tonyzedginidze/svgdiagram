@@ -1,23 +1,24 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, evenCeil,
   mixHex, roundCoordinate, seriesColors, styleGeometry, styleText, sumAmountProducts, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const BEAM = Object.freeze({ span: 612, maxSpan: 900, depth: 25, deck: 12, loadHeight: 111, loadWidth: 51, pad: 18, reaction: 62 });
 
-export function layoutSupportReactions({ platformLength, leftSupport, rightSupport, positionUnit, unit, appliedLoads }, measureText, options) {
+export function layoutSupportReactions({ platformLength, leftSupport, rightSupport, positionUnit, unit, appliedLoads }, measureText, options, localize = englishLabels) {
   const net = sumAmounts(appliedLoads.map(({ loadAmount }) => loadAmount));
   const resultant = sumAmountProducts(appliedLoads.map(({ loadAmount, loadPosition }) => [loadAmount, loadPosition])) / net;
   const supportSpan = rightSupport - leftSupport;
   const rightForce = sumAmountProducts(appliedLoads.map(({ loadAmount, loadPosition }) => [loadAmount, loadPosition - leftSupport])) / supportSpan;
   const leftForce = sumAmountProducts(appliedLoads.map(({ loadAmount, loadPosition }) => [loadAmount, rightSupport - loadPosition])) / supportSpan;
-  const fmt = amountFormatter([net, platformLength, leftSupport, rightSupport]);
-  const approximate = (value) => value > 0 && value < 0.1 ? "under 0.1" : fmt(Number(value.toFixed(1)));
+  const fmt = amountFormatter([net, platformLength, leftSupport, rightSupport], undefined, localize.language);
+  const approximate = (value) => value > 0 && value < 0.1 ? localize("under 0.1") : fmt(Number(value.toFixed(1)));
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 154) => wrapLines(text, { style, measureText, maxWidth, wordCap: maxWidth + 34 });
   const top = wrapTitleBlock({
-    eyebrow: "Same total applied and supported load", title: fmt(net) + " " + unit,
-    description: "Center of load · " + approximate(resultant) + " " + positionUnit + " from left",
+    eyebrow: localize("Same total applied and supported load"), title: fmt(net) + " " + unit,
+    description: localize("Center of load · {0} {1} from left", [approximate(resultant), positionUnit]),
   }, { measureText, style: styleText(options), maxWidth: 250, wordCap: 307 });
   const prepared = appliedLoads.map(({ label, loadAmount, loadPosition }, index) => ({
     index, amount: loadAmount, loadPosition, name: fit(label, TYPE_SCALE.smallStrong), text: fit(fmt(loadAmount) + " " + unit, TYPE_SCALE.small),
@@ -43,13 +44,13 @@ export function layoutSupportReactions({ platformLength, leftSupport, rightSuppo
     };
   });
   const notes = [
-    fit("Reactions and load center rounded to one decimal · block widths are schematic", TYPE_SCALE.small, span),
-    fit("Positions from platform left (" + positionUnit + ")", TYPE_SCALE.smallStrong, 245),
+    fit(localize("Reactions and load center rounded to one decimal · block widths are schematic"), TYPE_SCALE.small, span),
+    fit(localize("Positions from platform left ({0})", [positionUnit]), TYPE_SCALE.smallStrong, span),
   ];
   const arrowMax = Math.max(leftForce, rightForce);
   const supports = [leftSupport, rightSupport].map((loadPosition, i) => ({
     center: x(loadPosition), force: fit(approximate(i ? rightForce : leftForce) + " " + unit, TYPE_SCALE.bodyStrong),
-    label: fit((i ? "Right" : "Left") + " support at " + fmt(loadPosition) + " " + positionUnit),
+    label: fit(localize(i ? "Right support at {0} {1}" : "Left support at {0} {1}", [fmt(loadPosition), positionUnit])),
     amount: (i ? rightForce : leftForce) / arrowMax * BEAM.reaction,
     status: fit(fmt(loadPosition), TYPE_SCALE.small),
   }));

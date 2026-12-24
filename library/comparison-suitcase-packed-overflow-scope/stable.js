@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -75,8 +76,8 @@ export function validate(value) {
   return { ...presentationText(value), commitments, capacity, ...(unit !== undefined && { unit }), ...headings };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutSuitcase({ ...parameters, packed: packedCount(parameters.commitments, parameters.capacity) }, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSuitcase({ ...parameters, packed: packedCount(parameters.commitments, parameters.capacity) }, measureText, options, localize);
   return { body: React.createElement(SuitcaseBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

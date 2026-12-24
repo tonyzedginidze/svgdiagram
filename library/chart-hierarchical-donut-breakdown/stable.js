@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalUnit,
@@ -156,8 +157,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions }) {
-  const layout = layoutHierarchicalDonutBreakdown(parameters, measureText, renderOptions);
+export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions, label: localize = englishLabels }) {
+  const layout = layoutHierarchicalDonutBreakdown(parameters, measureText, renderOptions, localize);
   return {
     body: React.createElement(HierarchicalDonutBreakdownBody, { layout, options: renderOptions }),
     width: layout.width,

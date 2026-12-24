@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   monotoneTangents,
   Connector,
   Surface,
@@ -43,18 +44,18 @@ function ridgeEdge(xs, ys, pitch) {
   return `M${point(xs[0], ys[0])} ${curves.join(" ")}`;
 }
 
-export function layoutRidgeline({ categories, series, prefix, suffix }, measureText, options) {
+export function layoutRidgeline({ categories, series, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options);
   const style = styleText(options);
   const amounts = series.flatMap((entry) => entry.values);
-  const format = amountFormatter(amounts, { prefix, suffix });
+  const format = amountFormatter(amounts, { prefix, suffix }, localize.language);
   const scale = valueScale([0, ...amounts], { ticks: 3 });
-  const formatTick = amountFormatter(scale.ticks, { prefix, suffix });
+  const formatTick = amountFormatter(scale.ticks, { prefix, suffix }, localize.language);
 
   const names = series.map((entry) => {
     const peak = Math.max(...entry.values);
     return wrapTitleBlock(
-      { title: entry.name, description: `Peak ${format(peak)} · ${categories[entry.values.indexOf(peak)]}` },
+      { title: entry.name, description: localize("Peak {0} · {1}", [format(peak), categories[entry.values.indexOf(peak)]]) },
       { maxWidth: NAME.maxWidth * textScale, wordCap: 480, measureText, style },
     );
   });
@@ -97,7 +98,7 @@ export function layoutRidgeline({ categories, series, prefix, suffix }, measureT
   const periodHeight = Math.max(...periods.map((block) => block.height));
   const right = Math.max(tickLabelX + Math.max(...tickLabels.map((block) => block.width)), x + plotWidth + periods.at(-1).width / 2);
   const note = wrapLines(
-    "Height above a row's own baseline is its amount, exact at each period · Every row uses the scale at top right · Front rows cover the rows behind",
+    localize("Height above a row's own baseline is its amount, exact at each period · Every row uses the scale at top right · Front rows cover the rows behind"),
     { style: style.description, maxWidth: right - padding, measureText },
   );
   const noteTop = roundCoordinate(periodTop + periodHeight + gap);

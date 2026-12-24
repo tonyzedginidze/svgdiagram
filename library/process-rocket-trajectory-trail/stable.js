@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
 } from "svgdiagram-ai/kit";
 import { RocketTrajectoryBody, layoutRocketTrajectory } from "./process-rocket-trajectory-trail.jsx";
@@ -48,8 +49,8 @@ export function validate(value) {
   return { ...presentationText(value), steps };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutRocketTrajectory(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRocketTrajectory(parameters, measureText, options, localize);
   return { body: React.createElement(RocketTrajectoryBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

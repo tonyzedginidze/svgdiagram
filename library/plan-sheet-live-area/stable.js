@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { SheetLiveAreaBody, layoutSheetLiveArea } from "./plan-sheet-live-area.jsx";
@@ -32,8 +33,8 @@ export function validate(value) {
   if (inset * 2 >= Math.min(width, height)) throw new TypeError("inset: the safe area must have positive width and height");
   return { ...presentationText(value), unit, width, height, bleed, inset };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutSheetLiveArea(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSheetLiveArea(parameters, measureText, options, localize);
   return { body: React.createElement(SheetLiveAreaBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

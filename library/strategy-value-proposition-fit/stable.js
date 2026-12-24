@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requiredText,
 } from "svgdiagram-ai/kit";
 import { measure, Body } from "./strategy-value-proposition-fit.jsx";
@@ -38,8 +39,8 @@ export function validate(input) {
   if(!kinds.every(k=>blocks.some(b=>b.block===k))) throw new TypeError("the six value proposition blocks must each occur exactly once");
   return { ...presentationText(input), beforeLabel, afterLabel, blocks };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = measure(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = measure(parameters, measureText, options, localize);
   return { body: React.createElement(Body, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

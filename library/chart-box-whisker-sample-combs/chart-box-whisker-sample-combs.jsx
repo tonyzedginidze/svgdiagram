@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, layoutBeeswarm, mixHex,
   readableInk, sampleQuantile, seriesColors, styleText, sumAmountProducts, useTheme, valueScale, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -19,19 +20,19 @@ function groupStats(values) {
   return { ordered, low: kept[0], high: kept.at(-1), q1, q3, median: sampleQuantile(ordered, 0.5), outliers };
 }
 
-export function layoutBoxWhiskerSampleCombs({ beforeLabel, afterLabel, unit, samples }, measureText, options) {
+export function layoutBoxWhiskerSampleCombs({ beforeLabel, afterLabel, unit, samples }, measureText, options, localize = englishLabels) {
   const names = [beforeLabel, afterLabel];
   const groups = names.map((name) => groupStats(samples.filter(({ group }) => group === name).map(({ value }) => value)));
   const values = samples.map(({ value }) => value);
   const scale = valueScale(values, { ticks: 7 });
-  const format = amountFormatter([...values, ...scale.ticks, ...groups.map(({ median }) => median)]);
+  const format = amountFormatter([...values, ...scale.ticks, ...groups.map(({ median }) => median)], undefined, localize.language);
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 169) => wrapLines(text, {
     measureText, style, maxWidth, wordCap: Math.max(maxWidth, 355),
   });
   const summary = wrapTitleBlock({
-    eyebrow: "Observations beyond the whiskers",
-    title: groups[0].outliers.length + " to " + groups[1].outliers.length,
-    description: "Each group uses its own quartile fences on one measurement scale",
+    eyebrow: localize("Observations beyond the whiskers"),
+    title: localize("{0} to {1}", [groups[0].outliers.length, groups[1].outliers.length]),
+    description: localize("Each group uses its own quartile fences on one measurement scale"),
   }, { measureText, style: styleText(options), maxWidth: 437, wordCap: 471 });
   const tickText = scale.ticks.map((value) => fit(format(value)));
   const left = evenCeil(Math.max(27, tickText[0].width / 2 + VIEW.inset));
@@ -46,9 +47,9 @@ export function layoutBoxWhiskerSampleCombs({ beforeLabel, afterLabel, unit, sam
     const markBase = plotTop + 5 + swarm.above;
     const box = markBase + swarm.below + 31;
     const start = next;
-    const medianText = fit("Median · " + format(group.median), TYPE_SCALE.smallStrong);
-    const sampleText = fit(group.ordered.length + " supplied observations");
-    const outlierText = fit(group.outliers.length ? "Outside whiskers · " + group.outliers.length : "No points outside whiskers");
+    const medianText = fit(localize("Median · {0}", [format(group.median)]), TYPE_SCALE.smallStrong);
+    const sampleText = fit(localize("{0} supplied observations", [group.ordered.length]));
+    const outlierText = fit(group.outliers.length ? localize("Outside whiskers · {0}", [group.outliers.length]) : localize("No points outside whiskers"));
     const detailY = Math.max(start, markBase - 16);
     const sampleY = detailY + medianText.height + 4;
     const outlierY = sampleY + sampleText.height + 4;
@@ -59,8 +60,8 @@ export function layoutBoxWhiskerSampleCombs({ beforeLabel, afterLabel, unit, sam
       medianText, sampleText, outlierText, detailY, sampleY, outlierY,
     };
   });
-  const axis = fit("Observed value (" + unit + ")", TYPE_SCALE.smallStrong);
-  const foot = fit("Quartiles use half-sample medians, excluding the middle point for odd counts · whiskers end at observed points within 1.5 × IQR fences", TYPE_SCALE.small, 625);
+  const axis = fit(localize("Observed value ({0})", [unit]), TYPE_SCALE.smallStrong);
+  const foot = fit(localize("Quartiles use half-sample medians, excluding the middle point for odd counts · whiskers end at observed points within 1.5 × IQR fences"), TYPE_SCALE.small, 625);
   const detailWidth = Math.max(...runs.flatMap(({ medianText, sampleText, outlierText }) => [medianText.width, sampleText.width, outlierText.width + 14]));
   const axisY = next - 10;
   const axisLabelY = axisY + 11 + Math.max(...tickText.map(({ height }) => height)) + 10;

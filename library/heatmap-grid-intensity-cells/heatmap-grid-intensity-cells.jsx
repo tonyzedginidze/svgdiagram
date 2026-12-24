@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   ColorScale, LegendItem, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, layoutHeaderGrid, measureColorScale, measureLegendItem, measureLines, mixHex, roundCoordinate, styleGeometry, styleText, textOn, useTheme,
   valuePosition, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -11,15 +12,15 @@ const CELL = Object.freeze({ minWidth: 44, minHeight: 34, gap: 4, labelInset: 12
 const HEAD_PAD = Object.freeze({ row: 10, column: 6 });
 const FADE = 0.88;
 
-export function layoutHeatmap({ columns, rows, cells, prefix, suffix }, measureText, options) {
+export function layoutHeatmap({ columns, rows, cells, prefix, suffix }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), text = styleText(options);
   const { padding, gap, textScale } = treatment;
   const values = cells.map((cell) => cell.value);
   const lowest = Math.min(...values), highest = Math.max(...values);
-  const format = amountFormatter(values), formatUnit = amountFormatter(values, { prefix, suffix });
+  const format = amountFormatter(values, undefined, localize.language), formatUnit = amountFormatter(values, { prefix, suffix }, localize.language);
   const measured = cells.map((cell) => ({ ...cell, label: measureLines([format(cell.value)], { style: text.title, measureText }), intensity: valuePosition(cell.value, lowest, highest) }));
   const missing = measureLines(["—"], { style: text.title, measureText });
-  const missingKey = cells.length < rows.length * columns.length ? measureLines(["— No data"], { style: TYPE_SCALE.smallStrong, measureText }) : null;
+  const missingKey = cells.length < rows.length * columns.length ? measureLines([localize("— No data")], { style: TYPE_SCALE.smallStrong, measureText }) : null;
   const columnHeads = columns.map((label) => wrapLines(label, { style: text.description, maxWidth: CELL.headWidth, wordCap: CELL.wordCap * textScale, measureText }));
   const rowHeads = rows.map((label) => wrapLines(label, { style: TYPE_SCALE.bodyStrong, maxWidth: CELL.headWidth * 2, wordCap: CELL.wordCap * textScale, measureText }));
   const columnWidths = columns.map((_, column) => Math.max(CELL.minWidth, missing.width + CELL.labelInset * 2, ...measured.filter((cell) => cell.column === column).map((cell) => cell.label.width + CELL.labelInset * 2)));
@@ -31,7 +32,7 @@ export function layoutHeatmap({ columns, rows, cells, prefix, suffix }, measureT
   });
   const constant = lowest === highest;
   const constantLabel = constant ? measureLines([formatUnit(lowest)], { style: TYPE_SCALE.smallStrong, measureText }) : null;
-  const constantKey = constant ? measureLegendItem({ label: formatUnit(lowest), description: "All observed values" }, {
+  const constantKey = constant ? measureLegendItem({ label: formatUnit(lowest), description: localize("All observed values") }, {
     size: "sm", maxWidth: Math.max(CELL.headWidth, constantLabel.width), measureText, style: { title: TYPE_SCALE.smallStrong, description: TYPE_SCALE.small },
   }) : null;
   const scale = constant ? null : measureColorScale({ low: formatUnit(lowest), high: formatUnit(highest) }, { measureText });

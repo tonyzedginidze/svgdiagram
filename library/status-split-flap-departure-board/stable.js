@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalTimeLabel, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requiredText,
 } from "svgdiagram-ai/kit";
 import { DEPARTURE_STATUSES, DepartureBoardBody, layoutDepartureBoard } from "./status-split-flap-departure-board.jsx";
@@ -63,8 +64,8 @@ export function validate(value) {
   return { ...presentationText(value), ...headings, ...(value.asOf !== undefined && { asOf: value.asOf }), entries };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutDepartureBoard(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutDepartureBoard(parameters, measureText, options, localize);
   return { body: React.createElement(DepartureBoardBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

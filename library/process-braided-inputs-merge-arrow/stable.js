@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredIcon, requiredNumber, requiredText, sharesOf,
 } from "svgdiagram-ai/kit";
@@ -87,8 +88,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutBraidedInputs(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBraidedInputs(parameters, measureText, options, localize);
   return { body: React.createElement(BraidedInputsBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

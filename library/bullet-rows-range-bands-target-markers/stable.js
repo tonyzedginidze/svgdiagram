@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   PLOT_STYLE_OPTIONS,
   NUMERIC_AXIS_SCHEMA,
   STABLE_RESPONSE_PROPERTIES,
@@ -101,8 +102,8 @@ export function validate(v) {
     bars,
   };
 }
-export function render({ title, subtext, ...v }, { measureText, options }) {
-  const layout = layoutBullet(v, measureText, options);
+export function render({ title, subtext, ...v }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBullet(v, measureText, options, localize);
   return {
     body: React.createElement(BulletBody, { layout, options }),
     width: layout.width,

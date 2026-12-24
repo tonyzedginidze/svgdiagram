@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   AmountLabel,
   Badge,
   Connector,
@@ -83,7 +84,7 @@ function frustumPath(x1, y1Top, y1Bot, x2, y2Top, y2Bot) {
   ].join("");
 }
 
-export function layoutHorizontalConeDiscs(parameters, measureText, options = {}) {
+export function layoutHorizontalConeDiscs(parameters, measureText, options = {}, localize = englishLabels) {
   const { subject, outcome, stages, prefix, suffix } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -95,7 +96,7 @@ export function layoutHorizontalConeDiscs(parameters, measureText, options = {})
   const markerR = markerExtent("sm", "ring");
   const badgeBox = badgeDimensions("sm").badgeSize;
 
-  const formatValue = hasValues ? amountFormatter(stages.map((s) => s.value), { prefix: prefix ?? "", suffix: suffix ?? "" }) : null;
+  const formatValue = hasValues ? amountFormatter(stages.map((s) => s.value), { prefix: prefix ?? "", suffix: suffix ?? "" }, localize.language) : null;
 
   // 1. Measure stage callout cards at a shared uniform width so alternating top/bottom rows never collide.
   const measuredStages = stages.map((stage, index) => {
@@ -232,7 +233,7 @@ export function layoutHorizontalConeDiscs(parameters, measureText, options = {})
   );
 
   const cy = evenCeil(CONE.topPad + maxTopReach);
-  const noteText = hasValues ? "Disc area proportional to value" : "Schematic shape";
+  const noteText = hasValues ? localize("Disc area proportional to value") : localize("Schematic shape");
   const noteBlock = measureLines([noteText], { style: TYPE_SCALE.small, measureText });
   const contentBottom = evenCeil(cy + maxBotReach);
   const noteTop = evenCeil(contentBottom + CONE.noteGap);

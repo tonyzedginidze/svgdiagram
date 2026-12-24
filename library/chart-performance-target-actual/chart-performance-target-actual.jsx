@@ -1,11 +1,11 @@
 import React from 'react';
-import { layoutCategoryPlot, CategoryPlotAxes, measureChartLegend, ChartLegend, amountFormatter, Surface, Connector, TitleBlock, useTheme } from 'svgdiagram-ai/kit';
+import { englishLabels, layoutCategoryPlot, CategoryPlotAxes, measureChartLegend, ChartLegend, amountFormatter, Surface, Connector, TitleBlock, useTheme } from 'svgdiagram-ai/kit';
 
-export function layoutPerformance(parameters, measureText, options) {
+export function layoutPerformance(parameters, measureText, options, localize = englishLabels) {
   const values = parameters.metrics.flatMap(entry => [entry.value, entry.target]);
-  const format = amountFormatter(values, parameters);
+  const format = amountFormatter(values, parameters, localize.language);
   const legend = measureChartLegend([parameters.beforeLabel, parameters.afterLabel], measureText, options);
-  const plot = layoutCategoryPlot({ labels: parameters.metrics.map(entry => entry.label), values,
+  const plot = layoutCategoryPlot({ language: localize.language, labels: parameters.metrics.map(entry => entry.label), values,
     valueLabels: parameters.metrics.map(entry => `${format(entry.value)} / ${format(entry.target)}`), horizontal: true, top: legend.height, minimumWidth: legend.width, measureText, options });
   return { ...plot, options, legend, metrics: parameters.metrics };
 }
@@ -19,7 +19,7 @@ function PerformanceBody({ layout: l }) {
       <TitleBlock titleBlock={l.annotations[i]} x={l.x + l.length + l.gap} y={y - l.annotations[i].height / 2} />
     </g>; })}</g>;
 }
-export function renderBody(parameters, { measureText, options }) {
-  const layout = layoutPerformance(parameters, measureText, options);
+export function renderBody(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPerformance(parameters, measureText, options, localize);
   return { body: <PerformanceBody layout={layout} />, width: layout.width, height: layout.height };
 }

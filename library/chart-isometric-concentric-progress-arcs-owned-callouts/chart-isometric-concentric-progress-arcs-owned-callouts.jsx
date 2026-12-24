@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   CALLOUT,
   Callout,
   DESIGN_STYLE_OPTIONS,
@@ -45,9 +46,9 @@ const annotationBounds = entry => {
 const box = bounds => ({ x: bounds.left, y: bounds.top,
   width: bounds.right - bounds.left, height: bounds.bottom - bounds.top });
 
-export function layoutConcentricProgress({ rows }, measureText, options) {
+export function layoutConcentricProgress({ rows }, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
-  const format = amountFormatter(rows.map(row => row.value), { suffix: "%" });
+  const format = amountFormatter(rows.map(row => row.value), { suffix: "%" }, localize.language);
   const captionExtent = plotAnnotationCorners({ x: 0, y: 0, width: 1, height: textStyle.title.lineSpacing });
   const radialPitch = evenCeil(Math.max(TRACK.band + TRACK.gap,
     (captionExtent[1][1] - captionExtent[0][1] + LABEL.clearance) * Math.sqrt(3)));
@@ -73,7 +74,7 @@ export function layoutConcentricProgress({ rows }, measureText, options) {
     }
     return { ...row, index, inner, outer, boundary, callout };
   });
-  const endLabels = ["0%", "100%"].map(text => wrapLines(text, {
+  const endLabels = [localize.decimal("0%"), localize.decimal("100%")].map(text => wrapLines(text, {
     style: TYPE_SCALE.smallStrong, maxWidth: 100, measureText,
   }));
   const outer = measured[0].outer;

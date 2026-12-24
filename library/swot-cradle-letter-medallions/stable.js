@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   SWOT_LABEL_MAX,
   presentationInstruction,
@@ -48,8 +49,8 @@ export function validate(value) {
   return { ...presentationText(value), ...parts };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutSwotCradle(parameters, measureText);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSwotCradle(parameters, measureText, localize);
   return {
     body: React.createElement(SwotCradleBody, { layout, options }),
     width: layout.width,

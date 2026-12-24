@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, castShadow, contactShadow, countShareText, evenCeil,
   extrusionFaces, mixHex, paletteColor, roundCoordinate, scopedId, seededRandom, styleGeometry, styleText, sumAmounts, unionParts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -98,27 +99,27 @@ function foilOutline(length, depth) {
   return [[0, back], ...torn, [0, front]];
 }
 
-export function layoutChocolateBar({ wholeLabel, total, unitValue, remainingLabel, segments, prefix, suffix }, measureText, options) {
+export function layoutChocolateBar({ wholeLabel, total, unitValue, remainingLabel, segments, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const squareCount = Math.round(total / unitValue), rows = barRows(squareCount), columns = squareCount / rows;
   const counts = segments.map((segment) => Math.round(segment.value / unitValue));
   const leftCount = squareCount - counts.reduce((sum, count) => sum + count, 0);
   const left = sumAmounts([total, ...segments.map((segment) => -segment.value)]);
-  const format = amountFormatter([total, unitValue, left, ...segments.map((segment) => segment.value)], { prefix, suffix });
-  const squares = (count) => `${count} ${count === 1 ? "square" : "squares"}`;
+  const format = amountFormatter([total, unitValue, left, ...segments.map((segment) => segment.value)], { prefix, suffix }, localize.language);
+  const squares = (count) => localize(count === 1 ? "{0} square" : "{0} squares", [count]);
   const wrap = (text, type, maxWidth) => wrapLines(text, { style: type, maxWidth, wordCap: Infinity, measureText });
 
   const wholeText = stackText([
     wrap(wholeLabel, style.title, LABEL.barWidth), wrap(format(total), TYPE_SCALE.bodyStrong, LABEL.barWidth),
-    wrap(`${squares(squareCount)} · 1 square = ${format(unitValue)}`, TYPE_SCALE.small, LABEL.barWidth),
+    wrap(localize("{0} · 1 square = {1}", [squares(squareCount), format(unitValue)]), TYPE_SCALE.small, LABEL.barWidth),
   ]);
   const leftText = stackText([
     wrap(remainingLabel, style.title, LABEL.barWidth), wrap(format(left), TYPE_SCALE.bodyStrong, LABEL.barWidth),
-    wrap(`${squares(leftCount)} · ${countShareText(leftCount, squareCount)}`, TYPE_SCALE.small, LABEL.barWidth),
+    wrap(`${squares(leftCount)} · ${countShareText(leftCount, squareCount, localize.language)}`, TYPE_SCALE.small, LABEL.barWidth),
   ]);
   const pieceTexts = segments.map((segment, index) => stackText([
     wrap(segment.label, style.title, LABEL.width), wrap(format(segment.value), TYPE_SCALE.bodyStrong, LABEL.width),
-    wrap(`${squares(counts[index])} · ${countShareText(counts[index], squareCount)}`, TYPE_SCALE.small, LABEL.width),
+    wrap(`${squares(counts[index])} · ${countShareText(counts[index], squareCount, localize.language)}`, TYPE_SCALE.small, LABEL.width),
   ]));
 
   const s = SQUARE.size, depth = rows * s, length = columns * s;

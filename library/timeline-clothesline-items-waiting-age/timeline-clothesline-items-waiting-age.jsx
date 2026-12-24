@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, PILL_SIZES, Pill, SolidShadow, StyleCard, StyleShape, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, cardShadowReach, contactShadow, evenCeil, extrusionFaces, measurePill,
   mixHex, paletteColor, roundCoordinate, roundedPolygonPath, spreadLabels, styleGeometry, textOn, useTheme, valueScale, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -66,10 +67,10 @@ function extent(points) {
   return { minX: Math.min(...xs), maxX: Math.max(...xs), minY: Math.min(...ys), maxY: Math.max(...ys) };
 }
 
-export function layoutClothesline({ entries, target, durationLabel, targetLabel }, measureText, options) {
+export function layoutClothesline({ entries, target, durationLabel, targetLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), reach = cardShadowReach(options);
   const scale = valueScale([0, target, ...entries.map((entry) => entry.days)], { ticks: DAY_TICKS });
-  const format = amountFormatter([...scale.ticks, target, ...entries.map((entry) => entry.days)]);
+  const format = amountFormatter([...scale.ticks, target, ...entries.map((entry) => entry.days)], undefined, localize.language);
   const ticks = scale.ticks.map((value) => ({ value, text: wrapLines(format(value), { style: TYPE_SCALE.smallStrong, maxWidth: SPAN.minimum, measureText }) }));
 
   const texts = entries.map((entry) => ({

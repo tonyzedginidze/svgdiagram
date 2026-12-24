@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Pill, STATUS_TONES, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE,
   amountFormatter, evenCeil, itemColors, measurePill, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach,
 } from "svgdiagram-ai/kit";
@@ -15,7 +16,7 @@ function measuredBlock(text, style, measureText, maxWidth) {
   const wordCap = Math.max(maxWidth, ...text.split(/\s+/).map(word => Math.ceil(measureText(word, style))));
   return wrapLines(text, { style, maxWidth, wordCap, measureText });
 }
-export function layoutKpiCards(cards, measureText, options) {
+export function layoutKpiCards(cards, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), badgeSize = BADGE_SIZES[treatment.icon].badgeSize;
   const shadow = cardShadowReach(options);
   const measured = cards.map(card => {
@@ -23,7 +24,7 @@ export function layoutKpiCards(cards, measureText, options) {
     const cap = Math.max(labelWidth, ...card.label.split(/\s+/).map(word => Math.ceil(measureText(word, style.title))));
     const label = wrapTitleBlock({ title: card.label }, { style, maxWidth: labelWidth, wordCap: cap, measureText });
     const value = measuredBlock(card.value, TYPE_SCALE.display, measureText, CARD.textWidth);
-    const pill = card.delta === undefined ? null : measurePill(amountFormatter([card.delta])(card.delta), { icon: DELTA_ICONS[card.direction], measureText });
+    const pill = card.delta === undefined ? null : measurePill(amountFormatter([card.delta], undefined, localize.language)(card.delta), { icon: DELTA_ICONS[card.direction], measureText });
     const unit = measuredBlock(card.deltaUnit, TYPE_SCALE.small, measureText, CARD.textWidth);
     const description = measuredBlock(card.description, style.description, measureText, CARD.textWidth * treatment.textScale);
     const headerWidth = badgeSize + treatment.gap + label.width;

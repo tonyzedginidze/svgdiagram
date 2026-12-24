@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   equalAmountSums,
@@ -64,8 +65,8 @@ export function validate(value) {
   return { ...presentationText(value), totalLabel: requiredText(value.totalLabel, "totalLabel", { max: 24 }),
     segments, breakdownOf, breakdown, ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }) };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutBudgetTree(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBudgetTree(parameters, measureText, options, localize);
   return { body: React.createElement(BudgetTreeBody, { layout, options }), width: layout.width, height: layout.height,
     text: presentationText(parameters) };
 }

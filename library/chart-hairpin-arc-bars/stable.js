@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalText,
@@ -91,8 +92,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, unit, bars }, { measureText, options: renderOptions }) {
-  const layout = layoutHairpinArcBars({ unit, bars }, measureText, renderOptions);
+export function render({ title, subtext, unit, bars }, { measureText, options: renderOptions, label: localize = englishLabels }) {
+  const layout = layoutHairpinArcBars({ unit, bars }, measureText, renderOptions, localize);
   return {
     body: React.createElement(HairpinArcBarsBody, { layout, options: renderOptions }),
     width: layout.width,

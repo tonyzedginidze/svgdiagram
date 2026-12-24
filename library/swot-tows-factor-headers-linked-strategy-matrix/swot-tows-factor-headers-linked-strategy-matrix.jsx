@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   StyleCard, Surface, TextLines, TitleBlock, Icon, SWOT_PARTS, TYPE_SCALE,
   wrapLines, wrapTitleBlock, stackOffsets, evenCeil, useTheme,
   styleGeometry, styleText, cardShadowReach, itemColors,
@@ -10,14 +11,14 @@ const INTERNAL = Object.freeze(["strengths", "weaknesses"]);
 const EXTERNAL = Object.freeze(["opportunities", "threats"]);
 const PURPOSE = Object.freeze([["Use strengths to seize opportunities", "Address weaknesses to pursue opportunities"], ["Use strengths to counter threats", "Reduce weaknesses exposed by threats"]]);
 
-export function layoutTowsMatrix({ factors, strategies, groups }, measureText, options) {
+export function layoutTowsMatrix({ factors, strategies, groups }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), textStyle = styleText(options);
   const { padding, gap, textScale } = treatment;
   const iconSize = evenCeil(MATRIX.iconSize * textScale);
   const headingGap = gap / 2;
   const shadow = cardShadowReach(options);
   const measure = (text, style, width) => wrapLines(text, { style, maxWidth: width * textScale, wordCap: MATRIX.wordCap * textScale, measureText });
-  const labels = Object.fromEntries((groups ?? SWOT_PARTS.map(part => ({ group: part.key, label: part.label }))).map(group => [group.group, group.label]));
+  const labels = Object.fromEntries((groups ?? SWOT_PARTS.map(part => ({ group: part.key, label: localize(part.label) }))).map(group => [group.group, group.label]));
   const byId = new Map(factors.map(factor => [factor.id, factor]));
   const heads = [...INTERNAL, ...EXTERNAL].map(group => {
     const inner = INTERNAL.includes(group) ? MATRIX.cellWidth : MATRIX.labelWidth;
@@ -35,8 +36,8 @@ export function layoutTowsMatrix({ factors, strategies, groups }, measureText, o
       const action = wrapTitleBlock({ title: strategy.description }, { maxWidth: MATRIX.cellWidth * textScale, wordCap: MATRIX.wordCap * textScale, measureText, style: textStyle });
       return { reference, action, width: Math.max(reference.width, action.width), height: reference.height + gap / 2 + action.height };
     });
-    const purpose = measure(PURPOSE[row][column], TYPE_SCALE.smallStrong, MATRIX.cellWidth);
-    const unknown = entries.length ? undefined : measure("No strategy proposed", TYPE_SCALE.small, MATRIX.cellWidth);
+    const purpose = measure(localize(PURPOSE[row][column]), TYPE_SCALE.smallStrong, MATRIX.cellWidth);
+    const unknown = entries.length ? undefined : measure(localize("No strategy proposed"), TYPE_SCALE.small, MATRIX.cellWidth);
     const offsets = stackOffsets(blocks.map(block => block.height), gap);
     const contentHeight = blocks.length ? offsets.at(-1) + blocks.at(-1).height : unknown.height;
     return { purpose, blocks, unknown, offsets, width: Math.max(purpose.width, unknown?.width ?? 0, ...blocks.map(block => block.width)), height: purpose.height + gap + contentHeight };
@@ -48,7 +49,7 @@ export function layoutTowsMatrix({ factors, strategies, groups }, measureText, o
   const columnX = [MATRIX.edge + labelWidth + gap, MATRIX.edge + labelWidth + gap * 2 + columnWidths[0]];
   const rowY = [MATRIX.edge + headerHeight + gap, MATRIX.edge + headerHeight + gap * 2 + rowHeights[0]];
   const width = columnX[1] + columnWidths[1] + MATRIX.edge;
-  const note = measure("Proposed strategies reference supplied factors. Empty intersections have no supplied action.", TYPE_SCALE.small, (width - padding * 2) / textScale);
+  const note = measure(localize("Proposed strategies reference supplied factors. Empty intersections have no supplied action."), TYPE_SCALE.small, (width - padding * 2) / textScale);
   const noteY = rowY[1] + rowHeights[1] + gap;
   const height = noteY + note.height + padding;
   return { treatment, shadow, iconSize, headingGap, heads, cells, labelWidth, columnWidths, headerHeight, rowHeights, columnX, rowY, note, noteY, width, height };

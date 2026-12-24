@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, boxFaces, evenCeil, mixHex, readableInk, roundedPolygonPath,
   seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -10,9 +11,9 @@ function panel(points) {
   return roundedPolygonPath(points, 3);
 }
 
-export function layoutClaimChallengeBridge({claim,reasons,challenges},measureText,options) {
+export function layoutClaimChallengeBridge({claim,reasons,challenges},measureText,options, localize = englishLabels) {
   const fit=(text,style=TYPE_SCALE.small,maxWidth=176)=>wrapLines(text,{measureText,style,maxWidth,wordCap:maxWidth+36});
-  const headline=wrapTitleBlock({ eyebrow:"Proposal to test", title:claim },
+  const headline=wrapTitleBlock({ eyebrow:localize("Proposal to test"), title:claim },
     {measureText,style:styleText(options),maxWidth:580,wordCap:616});
   const marks=reasons.map(({id,label,evidence},index)=>{
     const issue=challenges.find(({from})=>from===id);
@@ -27,8 +28,8 @@ export function layoutClaimChallengeBridge({claim,reasons,challenges},measureTex
   const deck=boxFaces(project,[0,0,-BRIDGE.base],[cap,BRIDGE.deckDepth,BRIDGE.base]);
   const supportHeight=Math.max(94,...marks.map(({title,evidence})=>title.height+evidence.height+49));
   const top=y+BRIDGE.base-2;
-  const challengeHead = fit("Challenge", TYPE_SCALE.smallStrong);
-  const responseHead = fit("Response", TYPE_SCALE.smallStrong);
+  const challengeHead = fit(localize("Challenge"), TYPE_SCALE.smallStrong);
+  const responseHead = fit(localize("Response"), TYPE_SCALE.smallStrong);
   const questionHeight = Math.max(...marks.map(({ issue }) => issue?.question.height ?? 0)) + challengeHead.height + 27;
   const lanes=marks.map((mark,i)=>{
     const laneX=x+(laneWidth+BRIDGE.gap)*i;
@@ -40,7 +41,7 @@ export function layoutClaimChallengeBridge({claim,reasons,challenges},measureTex
   });
   const footer = Math.max(...lanes.map(({ issue, bottom, foldY }) =>
     issue ? foldY + (issue.answer ? responseHead.height + issue.answer.height + 46 : 24) : bottom + 18));
-  const evidenceHead = fit("Supporting evidence", TYPE_SCALE.smallStrong);
+  const evidenceHead = fit(localize("Supporting evidence"), TYPE_SCALE.smallStrong);
   return {width:evenCeil(Math.max(cap+2*x+19,headline.width+2*x)),height:evenCeil(footer+29),
     headline, deck, lanes, footer, challengeHead, responseHead, evidenceHead };
 }

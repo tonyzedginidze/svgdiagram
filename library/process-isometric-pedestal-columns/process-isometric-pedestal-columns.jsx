@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   AmountLabel, Badge, Connector, LINE_WIDTHS, SolidShadow, StyleSolid, TYPE_SCALE, TextFitError,
   TextLines, TitleBlock, accentTint, amountFormatter, badgeDimensions, boxFaces, castShadow,
   contactShadow, evenCeil, flatFaceTransform, isometricProjection, itemColors, measureAmountLabel,
@@ -35,7 +36,7 @@ const FRAME = Object.freeze({
 
 const pt = ([x, y]) => `${roundCoordinate(x)} ${roundCoordinate(y)}`;
 
-export function layoutIsometricPedestals({ unit, steps }, measureText, options = {}) {
+export function layoutIsometricPedestals({ unit, steps }, measureText, options = {}, localize = englishLabels) {
   const treatment = styleGeometry({
     cardFill: "solid",
     borderWeight: "none",
@@ -48,7 +49,7 @@ export function layoutIsometricPedestals({ unit, steps }, measureText, options =
   const numStyle = { size: 30, weight: 700, lineSpacing: 32 };
   const { badgeSize } = badgeDimensions("lg");
   const hasValues = steps[0].value !== undefined;
-  const formatAmount = hasValues ? amountFormatter(steps.map((s) => s.value), { suffix: unit }) : null;
+  const formatAmount = hasValues ? amountFormatter(steps.map((s) => s.value), { suffix: unit }, localize.language) : null;
   const amountLabels = steps.map(step => hasValues ? measureAmountLabel(formatAmount(step.value), measureText) : null);
 
   const textMaxWidth = Math.max(...steps.map(step => Math.max(

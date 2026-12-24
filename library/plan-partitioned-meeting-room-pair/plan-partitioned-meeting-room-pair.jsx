@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces,
   evenCeil, isometricPaintOrder, isometricProjection, mixHex, scopedId, styleGeometry, styleText, useTheme,
   wrapLines, wrapTitleBlock,
@@ -29,11 +30,11 @@ function makeChairs(project) {
   return { seat, backs };
 }
 
-export function layoutMeetingRoomPair({ width: roomWidth, depth, partitionX, beforeLabel, afterLabel, tables }, measureText, options) {
-  const format = amountFormatter([roomWidth, depth]);
+export function layoutMeetingRoomPair({ width: roomWidth, depth, partitionX, beforeLabel, afterLabel, tables }, measureText, options, localize = englishLabels) {
+  const format = amountFormatter([roomWidth, depth], undefined, localize.language);
   const line = (text, style = TYPE_SCALE.small, limit = 139) => wrapLines(text, { measureText, style, maxWidth: limit, wordCap: limit + 25 });
-  const dimensions = line(format(roomWidth) + " m × " + format(depth) + " m · same scale", TYPE_SCALE.smallStrong, 310);
-  const note = line("Low walls show the partition position · each chair counts as one seat", TYPE_SCALE.small, 418);
+  const dimensions = line(localize("{0} m × {1} m · same scale", [format(roomWidth), format(depth)]), TYPE_SCALE.smallStrong, 310);
+  const note = line(localize("Low walls show the partition position · each chair counts as one seat"), TYPE_SCALE.small, 418);
   const projection = { unitX: ROOM.unitX, unitY: ROOM.unitY, unitZ: ROOM.unitZ };
   const floorSpan = (roomWidth + depth) * ROOM.unitX;
   const designHeight = roomWidth * ROOM.unitY + depth * ROOM.unitY + ROOM.floor * ROOM.unitZ;
@@ -41,9 +42,9 @@ export function layoutMeetingRoomPair({ width: roomWidth, depth, partitionX, bef
     const furniturePlan = tables.filter((table) => table.layout === layout);
     const capacity = furniturePlan.reduce((sum, table) => sum + table.seats, 0);
     const heading = wrapTitleBlock({
-      eyebrow: index ? "Partition open" : "Partition in use",
+      eyebrow: index ? localize("Partition open") : localize("Partition in use"),
       title: index ? afterLabel : beforeLabel,
-      description: capacity + " seats",
+      description: localize("{0} seats", [capacity]),
     }, { measureText, style: styleText(options), maxWidth: floorSpan - 18, wordCap: floorSpan });
     return { furniturePlan, heading };
   });

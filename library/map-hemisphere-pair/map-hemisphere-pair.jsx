@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, Surface, TextFitError, TitleBlock, amountFormatter, evenCeil, geographicMap, markerExtent,
   measureMarkerLabel, mixHex, placePointLabels, readableInk, segmentBoxRange, styleText, useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -45,8 +46,8 @@ function locatePins(entries) {
   return points.map((point) => ({ ...point, offset: offsets.get(point.index) }));
 }
 
-export function layoutHemispherePair({ nodes, unit, valueLabel }, measureText, options) {
-  const format = amountFormatter(nodes.map(({ value }) => value), { suffix: unit });
+export function layoutHemispherePair({ nodes, unit, valueLabel }, measureText, options, localize = englishLabels) {
+  const format = amountFormatter(nodes.map(({ value }) => value), { suffix: unit }, localize.language);
   const style = styleText(options);
   const fit = (title, description, maxWidth) =>
     wrapTitleBlock({ title, description }, {

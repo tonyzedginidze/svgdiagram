@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -62,8 +63,8 @@ export function validate(value) {
   if (edges.length !== nodes.length - 1 || edges.some(edge => edge.from !== hub) || nodes.some(node => node.id !== hub && !edges.some(edge => edge.to === node.id))) throw new TypeError("Every supplied regional location needs exactly one directed connection from the same supplied hub");
   return { ...presentationText(value), nodes, edges };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutGlobe(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutGlobe(parameters, measureText, options, localize);
   return { body: React.createElement(GlobeBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, responseSchema, systemInstruction, options, validate, render };

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, countShareText, evenCeil, legendColumns, measureLegendItem,
   mixHex, rampColors, roundCoordinate, scopedId, spreadLabels, styleGeometry, styleText, sumAmountProducts, uprightFaceTransform, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -147,7 +148,7 @@ const bounds = (points) => ({
   minY: Math.min(...points.map(([, y]) => y)), maxY: Math.max(...points.map(([, y]) => y)),
 });
 
-export function layoutTheater(parameters, measureText, options, theme) {
+export function layoutTheater(parameters, measureText, options, theme, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const order = parameters.classes.map((priceClass, index) => index).sort((a, b) => parameters.classes[b].price - parameters.classes[a].price || a - b);
   const shades = rampColors(options.accent ?? theme.colors.accent, order.length, { faintest: RAMP.faintest, theme });
@@ -166,15 +167,15 @@ export function layoutTheater(parameters, measureText, options, theme) {
   const offset = [Math.round(padding - extent.minX), Math.round(padding - extent.minY)];
   const shift = ([x, y]) => [x + offset[0], y + offset[1]];
 
-  const stageLabel = wrapEyebrow("Stage", { maxWidth: hall.stage.width, measureText });
+  const stageLabel = wrapEyebrow(localize("Stage"), { maxWidth: hall.stage.width, measureText });
   const capacity = hall.sections.reduce((sum, section) => sum + section.capacity, 0), sold = hall.sections.reduce((sum, section) => sum + section.sold, 0);
   const total = sumAmountProducts(hall.rows.map((row) => [row.activeCount, row.priceClass.price]));
-  const money = amountFormatter([...hall.sections.map((section) => section.revenue), total], { suffix: parameters.unit });
-  const price = amountFormatter(parameters.classes.map((priceClass) => priceClass.price), { suffix: parameters.unit });
+  const money = amountFormatter([...hall.sections.map((section) => section.revenue), total], { suffix: parameters.unit }, localize.language);
+  const price = amountFormatter(parameters.classes.map((priceClass) => priceClass.price), { suffix: parameters.unit }, localize.language);
   const figures = (soldSeats, seats, revenue) => [
-    [{ text: countShareText(soldSeats, seats), style: TYPE_SCALE.bodyStrong, tone: "strong" }, { text: "sold", style: TYPE_SCALE.small, tone: "muted" }],
-    [{ text: `${soldSeats} of ${seats} seats`, style: TYPE_SCALE.small, tone: "body" }],
-    [{ text: money(revenue), style: TYPE_SCALE.bodyStrong, tone: "strong" }, { text: "revenue", style: TYPE_SCALE.small, tone: "muted" }],
+    [{ text: countShareText(soldSeats, seats, localize.language), style: TYPE_SCALE.bodyStrong, tone: "strong" }, { text: localize("sold"), style: TYPE_SCALE.small, tone: "muted" }],
+    [{ text: localize("{0} of {1} seats", [soldSeats, seats]), style: TYPE_SCALE.small, tone: "body" }],
+    [{ text: money(revenue), style: TYPE_SCALE.bodyStrong, tone: "strong" }, { text: localize("revenue"), style: TYPE_SCALE.small, tone: "muted" }],
   ];
   const left = roundCoordinate(extent.maxX + offset[0] + READOUT.gap);
   const readouts = [...hall.sections].reverse().map((section) => {
@@ -188,13 +189,13 @@ export function layoutTheater(parameters, measureText, options, theme) {
     leader: { from: readout.anchor, to: [left, roundCoordinate(tops[index] + readout.title.height / 2)] },
   }));
   const summary = {
-    ...measureReadout({ name: "All sections", lines: figures(sold, capacity, total) }, style, measureText),
+    ...measureReadout({ name: localize("All sections"), lines: figures(sold, capacity, total) }, style, measureText),
     x: padding, y: roundCoordinate(extent.maxY + offset[1] + READOUT.blockGap * 2),
   };
   const key = {
     ...measureKey([
       ...parameters.classes.map((priceClass, index) => ({ label: priceClass.label, value: price(priceClass.price), color: colors[index] })),
-      { label: "Unsold", value: `${capacity - sold}`, color: null },
+      { label: localize("Unsold"), value: `${capacity - sold}`, color: null },
     ], measureText),
     x: summary.x + summary.width + READOUT.gap, y: summary.y + summary.title.height + READOUT.lineGap,
   };

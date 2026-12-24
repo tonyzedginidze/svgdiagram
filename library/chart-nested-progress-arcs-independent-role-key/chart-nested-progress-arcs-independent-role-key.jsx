@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   amountFormatter,
   pointOnCircle,
   Connector,
@@ -23,9 +24,9 @@ const ARC = Object.freeze({
   sweep: 270,
   gap: 42,
 });
-export function layout(p, measureText, options) {
+export function layout(p, measureText, options, localize = englishLabels) {
   const style = styleText(options),
-    format = amountFormatter(p.rows.map((r) => r.value)),
+    format = amountFormatter(p.rows.map((r) => r.value), undefined, localize.language),
     rows = p.rows.map((r) => ({
       ...r,
       text: wrapTitleBlock(r, {
@@ -35,7 +36,7 @@ export function layout(p, measureText, options) {
         style,
       }),
       valueText: wrapTitleBlock(
-        { title: format(r.value) + "%" },
+        { title: format(r.value) + localize.percent },
         { maxWidth: 130, wordCap: 300, measureText, style },
       ),
     })),
@@ -54,7 +55,7 @@ export function layout(p, measureText, options) {
       measureText,
       style: TYPE_SCALE.small,
     }),
-    endLabels = ["0%", "100%"].map((title) =>
+    endLabels = [localize.decimal("0%"), localize.decimal("100%")].map((title) =>
       wrapTitleBlock(
         { title },
         {

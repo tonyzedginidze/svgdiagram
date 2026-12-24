@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, Pill, StyleShape, TYPE_SCALE, TextFitError, TextLines, amountFormatter, badgeDimensions, evenCeil, insidePolygon, itemColors, measureLines, measurePill,
   mixHex, rampColors, roundCoordinate, scopedId, sharesOf, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -47,13 +48,13 @@ function circleInside(center, radius, polygon) {
     && polygon.every((point, index) => pointSegmentDistance(center, point, polygon[(index + 1) % polygon.length]) >= radius);
 }
 
-export function layoutFoldedSliceRows({ levels, unit: valueUnit, valueLabel }, measureText, options) {
+export function layoutFoldedSliceRows({ levels, unit: valueUnit, valueLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const titleStyle = styleText(options).title;
   const count = levels.length;
   const scaled = levels[0].value !== undefined;
   const icons = levels[0].icon !== undefined;
-  const format = scaled ? amountFormatter(levels.map((level) => level.value), { suffix: valueUnit }) : undefined;
+  const format = scaled ? amountFormatter(levels.map((level) => level.value), { suffix: valueUnit }, localize.language) : undefined;
 
   const texts = levels.map((level) => {
     const title = wrapLines(level.title, { style: titleStyle, maxWidth: TEXT.maxWidth, wordCap: TEXT.wordCap, measureText });
@@ -155,7 +156,7 @@ export function layoutFoldedSliceRows({ levels, unit: valueUnit, valueLabel }, m
     to: at(shift([base, 0], [SIN, 0.5], SHADOW.exit)),
   };
 
-  const notes = (scaled ? [NOTE.scaled, valueLabel] : [NOTE.schematic]).map((label) => measurePill(label, { measureText }));
+  const notes = (scaled ? [localize(NOTE.scaled), valueLabel] : [localize(NOTE.schematic)]).map((label) => measurePill(label, { measureText }));
   const noteY = roundCoordinate(originY + height + NOTE.gap);
   let noteX = originX;
   const pills = notes.map((pill) => {

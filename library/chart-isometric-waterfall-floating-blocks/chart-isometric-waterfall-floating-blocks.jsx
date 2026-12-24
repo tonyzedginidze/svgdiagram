@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   amountFormatter,
   boxFaces,
   contactShadow,
@@ -58,10 +59,10 @@ function waterfallBars(chart) {
   ];
 }
 
-export function layoutFloatingWaterfall(chart, measureText, options) {
+export function layoutFloatingWaterfall(chart, measureText, options, localize = englishLabels) {
   const text = styleText(options), geometry = styleGeometry(options);
   const bars = waterfallBars(chart);
-  const format = amountFormatter(bars.map((bar) => bar.value), chart);
+  const format = amountFormatter(bars.map((bar) => bar.value), chart, localize.language);
   const wrap = (content, style) => wrapLines(content, { style, maxWidth: LABEL.maxWidth * geometry.textScale, wordCap: LABEL.wordCap * geometry.textScale, measureText });
   const values = bars.map((bar) => wrap(`${bar.kind === "increase" && bar.value > 0 ? "+" : ""}${format(bar.value)}`, text.title));
   const names = bars.map((bar) => wrap(bar.label, text.description));

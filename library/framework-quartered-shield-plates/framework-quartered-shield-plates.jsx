@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Callout, Pill, SolidShadow, StyleShape, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, evenCeil,
   interiorLabelPoint, intersectParts, measureCallout, measurePill, mixHex, roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, styleText, unionParts,
   useTheme, wordFitWidth, wrapLines,
@@ -158,7 +159,7 @@ function fitShield(left, top, keyWidth, reaches) {
   }
 }
 
-export function layoutQuarteredShield({ valueLabel, pillars }, measureText, options) {
+export function layoutQuarteredShield({ valueLabel, pillars }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const sideOf = (index) => (index % 2 === 0 ? -1 : 1);
   const callouts = pillars.map((pillar) => {
@@ -169,7 +170,7 @@ export function layoutQuarteredShield({ valueLabel, pillars }, measureText, opti
   const sideWidth = (side) => Math.max(...callouts.filter((_, index) => sideOf(index) === side).map((callout) => callout.width));
   const keyText = wrapLines(valueLabel, { style: TYPE_SCALE.small, maxWidth: KEY.maxWidth, wordCap: Infinity, measureText });
   const keyWidth = KEY.swatch + KEY.gap + keyText.width;
-  const format = amountFormatter(pillars.map((pillar) => pillar.value), { suffix: "%" });
+  const format = amountFormatter(pillars.map((pillar) => pillar.value), { suffix: "%" }, localize.language);
   const badgeSize = BADGE_SIZES[MARK.badge].badgeSize;
   const marks = pillars.map(({ value }) => {
     const pill = measurePill(format(value), { size: MARK.pill, measureText });

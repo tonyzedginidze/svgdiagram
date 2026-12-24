@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText, sumAmountProducts,
 } from "svgdiagram-ai/kit";
 import { ComponentPartsRollupBody, layoutComponentPartsRollup } from "./process-component-parts-rollup.jsx";
@@ -146,8 +147,8 @@ export function validate(input) {
   return {...presentationText(input),assemblies,parts,componentUses};
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutComponentPartsRollup(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutComponentPartsRollup(parameters, measureText, options, localize);
   return { body: React.createElement(ComponentPartsRollupBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

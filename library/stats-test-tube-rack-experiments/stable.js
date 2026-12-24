@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, STATUS_TONE_IDS, optionalText, presentationInstruction, presentationText, requireChoice, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -82,8 +83,8 @@ export function validate(value) {
   return { ...presentationText(value), ...units, valueLabel, targetLabel, ...(concludedLabel === undefined ? {} : { concludedLabel }), tubes };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutTubeRack(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTubeRack(parameters, measureText, options, localize);
   return { body: React.createElement(TubeRackBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

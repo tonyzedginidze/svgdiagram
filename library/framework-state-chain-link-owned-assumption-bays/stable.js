@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredText } from "svgdiagram-ai/kit";
 import { StateChainBody, layoutStateChain } from "./framework-state-chain-link-owned-assumption-bays.jsx";
 
 export const id = "framework-state-chain-link-owned-assumption-bays";
@@ -46,8 +46,8 @@ export function validate(value) {
   return { ...presentationText(value), nodes, edges };
 }
 
-export async function render(parameters, { measureText, options }) {
-  const layout = await layoutStateChain(parameters, measureText, options);
+export async function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = await layoutStateChain(parameters, measureText, options, localize);
   return { body: React.createElement(StateChainBody, { layout, options }), width: layout.width, height: layout.height, text: { title: parameters.title, subtext: parameters.subtext } };
 }
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, optionalText, optionalTimeLabel, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber,
 } from "svgdiagram-ai/kit";
 import { SnowballBody, layoutSnowball, minimumSnowballRadius, snowballRadii } from "./chart-snowball-slope-growing-area-values.jsx";
@@ -59,8 +60,8 @@ export function validate(value) {
   return { ...presentationText(value), ...fields, bars };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutSnowball(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSnowball(parameters, measureText, localize);
   return {
     body: React.createElement(SnowballBody, { layout, options }),
     width: layout.width,

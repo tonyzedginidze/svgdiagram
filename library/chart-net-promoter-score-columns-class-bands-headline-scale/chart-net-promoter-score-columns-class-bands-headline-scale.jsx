@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, STATUS_TONES, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, evenCeil, markerExtent,
   measureLines, mixHex, roundCoordinate, shareTexts, styleGeometry, styleText, sumAmounts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -29,20 +30,20 @@ function scoreText(value) {
   return rounded > 0 ? `+${rounded}` : `${rounded}`;
 }
 
-export function layoutNetPromoter({ label, question, unit, responses, classLabels }, measureText, options) {
+export function layoutNetPromoter({ label, question, unit, responses, classLabels }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options);
   const style = styleText(options);
   const { padding, gap, textScale } = treatment;
   const total = sumAmounts(responses);
-  const format = amountFormatter(responses);
+  const format = amountFormatter(responses, undefined, localize.language);
   const classTotals = NPS_CLASSES.map(({ from, to }) => sumAmounts(responses.slice(from, to + 1)));
-  const shares = shareTexts(classTotals);
+  const shares = shareTexts(classTotals, localize.language);
   const [detractors, , promoters] = classTotals;
   const score = ((promoters - detractors) / total) * 100;
 
   const figure = measureLines([scoreText(score)], { style: TYPE_SCALE.display, measureText });
   const name = wrapLines(label, { style: style.title, maxWidth: HEADLINE.labelWidth * textScale, wordCap: HEADLINE.wordCap * textScale, measureText });
-  const caption = measureLines([`${format(total)} ${unit ?? "responses"} · score rounded`], { style: TYPE_SCALE.small, measureText });
+  const caption = measureLines([localize("{0} {1} · score rounded", [format(total), unit ?? localize("responses")])], { style: TYPE_SCALE.small, measureText });
   const headlineWidth = Math.max(figure.width, name.width, caption.width);
   const headlineHeight = figure.height + HEADLINE.lineGap + name.height + HEADLINE.lineGap + caption.height;
 
@@ -56,7 +57,7 @@ export function layoutNetPromoter({ label, question, unit, responses, classLabel
 
   const bands = NPS_CLASSES.map((entry, index) => ({
     ...entry,
-    heading: measureLines([classLabels?.[entry.field] ?? entry.name], { style: style.title, measureText }),
+    heading: measureLines([classLabels?.[entry.field] ?? localize(entry.name)], { style: style.title, measureText }),
     value: measureLines([`${format(classTotals[index])} · ${shares[index]}`], { style: TYPE_SCALE.small, measureText }),
   }));
   const counts = responses.map((count) => measureLines([format(count)], { style: TYPE_SCALE.smallStrong, measureText }));
@@ -101,7 +102,7 @@ export function layoutNetPromoter({ label, question, unit, responses, classLabel
   const scaleLeft = roundCoordinate(padding + textWidth - ticks[2].text.width / 2 - scaleWidth);
   const questionLines = question ? wrapLines(`"${question}"`, { style: TYPE_SCALE.small, maxWidth: textWidth, wordCap: NOTE_WORD_CAP * textScale, measureText }) : undefined;
   const questionTop = bandTop + bandHeight + gap;
-  const note = wrapLines("Score is the promoter share minus the detractor share, from -100 to 100. Shares and score are rounded.", { style: TYPE_SCALE.small, maxWidth: textWidth, wordCap: NOTE_WORD_CAP * textScale, measureText });
+  const note = wrapLines(localize("Score is the promoter share minus the detractor share, from -100 to 100. Shares and score are rounded."), { style: TYPE_SCALE.small, maxWidth: textWidth, wordCap: NOTE_WORD_CAP * textScale, measureText });
   const noteTop = questionLines ? questionTop + questionLines.height + gap / 2 : questionTop;
   return {
     width: evenCeil(padding + Math.max(textWidth, note.width, questionLines?.width ?? 0) + padding),

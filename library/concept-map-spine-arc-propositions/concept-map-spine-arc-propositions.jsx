@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, DASHES, Surface, TYPE_SCALE, TextLines, conceptLevels, evenCeil, measureLines, rampColors, roundCoordinate, styleGeometry, styleText, textOn,
   useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -21,7 +22,7 @@ const KEY = Object.freeze({ sample: 30, textGap: 8, itemGap: 24, gap: 16 });
 
 const boxesMeet = (first, second, gap) => !(first.x + first.width + gap <= second.x || second.x + second.width + gap <= first.x || first.y + first.height + gap <= second.y || second.y + second.height + gap <= first.y);
 
-export function layoutArcConceptMap({ nodes, edges }, measureText, options) {
+export function layoutArcConceptMap({ nodes, edges }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), text = styleText(options);
   const levels = conceptLevels(nodes, edges);
   const ordered = nodes.map((node, index) => ({ ...node, index })).sort((first, second) => levels.get(first.id) - levels.get(second.id) || first.index - second.index);
@@ -90,7 +91,7 @@ export function layoutArcConceptMap({ nodes, edges }, measureText, options) {
   }));
 
   const mapBottom = pad + ordered.length * pitch - NODE.gap;
-  const keyTexts = ["Leads to", "Links back"].map((entry) => measureLines([entry], { style: TYPE_SCALE.small, measureText }));
+  const keyTexts = [localize("Leads to"), localize("Links back")].map((entry) => measureLines([entry], { style: TYPE_SCALE.small, measureText }));
   let keyX = pad;
   const key = up.length ? keyTexts.map((textLines, index) => {
     const entry = { back: index === 1, x: keyX, y: mapBottom + KEY.gap, textLines };

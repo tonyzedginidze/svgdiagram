@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, evenCeil,
   extrusionFaces, prismFaceFills, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -169,9 +170,9 @@ function buildScene({ stages, repeatIndex, heights, loop, pitch, texts, repeatTe
   };
 }
 
-export function layoutTrackItemStacks({ unit, markValue, stages, repeatStage, repeatLabel }, measureText, options) {
+export function layoutTrackItemStacks({ unit, markValue, stages, repeatStage, repeatLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter([markValue, ...stages.map((stage) => stage.count)]);
+  const format = amountFormatter([markValue, ...stages.map((stage) => stage.count)], undefined, localize.language);
   const texts = stages.map((stage) => measureStage(stage, unit, format, style, measureText));
   const repeatLines = wrapLines(repeatLabel, { style: style.title, maxWidth: LABEL.repeatWidth, wordCap: Infinity, measureText });
   const repeatText = { lines: repeatLines, width: Math.ceil(repeatLines.width), height: repeatLines.height };
@@ -184,7 +185,7 @@ export function layoutTrackItemStacks({ unit, markValue, stages, repeatStage, re
   const plan = { stages, repeatIndex, heights, loop, pitch, texts, repeatText };
 
   const partial = stages.some((stage) => stage.count % markValue !== 0);
-  const keyLines = [`= ${format(markValue)} ${unit}`, ...(partial ? [`Thinner slab = part of ${format(markValue)}`] : [])]
+  const keyLines = [`= ${format(markValue)} ${unit}`, ...(partial ? [localize("Thinner slab = part of {0}", [format(markValue)])] : [])]
     .map((text) => wrapLines(text, { style: TYPE_SCALE.small, maxWidth: 400, wordCap: Infinity, measureText }));
   const swatchAt = (project) => boxFaces(project, kitPoint([SLAB.length, 0, 0]), [SLAB.length, SLAB.depth, SLAB.thickness]);
   const swatchPoints = facePoints(swatchAt(viewProjection(0, 0))).flat();

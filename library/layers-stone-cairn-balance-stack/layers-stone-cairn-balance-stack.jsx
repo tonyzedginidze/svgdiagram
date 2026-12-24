@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, Pill, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, contactShadow, cylinderFaces, evenCeil, measurePill, mixHex,
   paletteColor, roundCoordinate, spreadLabels, styleGeometry, styleText, unionParts, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -51,15 +52,15 @@ function pebble(center, baseY, halfWidth, height, bulge, slices) {
   };
 }
 
-function readoutText(share) {
-  const percent = Math.abs(share) * 100, side = share > 0 ? "right" : "left";
-  if (share === 0) return { detail: "Over the centre of the base", status: "within" };
-  if (percent === 100) return { detail: `On the ${side} edge of the base`, status: "edge" };
+function readoutText(share, localize) {
+  const percent = Math.abs(share) * 100, side = share > 0 ? localize("right") : localize("left");
+  if (share === 0) return { detail: localize("Over the centre of the base"), status: "within" };
+  if (percent === 100) return { detail: localize("On the {0} edge of the base", [side]), status: "edge" };
   const shown = percent > 100 ? percent - 100 : percent, rounded = Math.round(shown);
-  const amount = `${rounded === shown ? "" : "about "}${rounded}%`;
+  const amount = localize(rounded === shown ? "{0}%" : "about {0}%", [rounded]);
   return percent > 100
-    ? { detail: `${amount} of a half-width past the ${side} edge`, status: "tips" }
-    : { detail: `${amount} of the way to the ${side} edge`, status: "within" };
+    ? { detail: localize("{0} of a half-width past the {1} edge", [amount, side]), status: "tips" }
+    : { detail: localize("{0} of the way to the {1} edge", [amount, side]), status: "within" };
 }
 
 const STATUS = Object.freeze({
@@ -68,7 +69,7 @@ const STATUS = Object.freeze({
   tips: { label: "Tips past the base edge", tone: "negative" },
 });
 
-export function layoutStoneCairn({ layers, valueLabel, prefix, suffix, leftLabel, rightLabel }, measureText, options) {
+export function layoutStoneCairn({ layers, valueLabel, prefix, suffix, leftLabel, rightLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const heaviest = Math.max(...layers.map((layer) => layer.value));
   const halfWidths = layers.map((layer) => STONE.maxHalfWidth * Math.sqrt(layer.value / heaviest));
@@ -98,21 +99,21 @@ export function layoutStoneCairn({ layers, valueLabel, prefix, suffix, leftLabel
     };
   });
 
-  const reading = readoutText(share);
-  const heading = wrapLines("Load centre", { style: TYPE_SCALE.smallStrong, maxWidth: PLUMB.readoutWidth, measureText });
+  const reading = readoutText(share, localize);
+  const heading = wrapLines(localize("Load centre"), { style: TYPE_SCALE.smallStrong, maxWidth: PLUMB.readoutWidth, measureText });
   const detail = wrapLines(reading.detail, { style: TYPE_SCALE.small, maxWidth: PLUMB.readoutWidth, measureText });
-  const pill = measurePill(STATUS[reading.status].label, { size: "sm", measureText });
+  const pill = measurePill(localize(STATUS[reading.status].label), { size: "sm", measureText });
   const readoutWidth = Math.max(heading.width, detail.width, pill.width);
   const readoutTop = roundCoordinate(gaugeY + Math.max(PLUMB.tick, ...sides.map((side) => side.lines.height / 2)) + PLUMB.readoutGap);
   const readout = { x: loadX, top: readoutTop, heading, detail, pill, pillY: roundCoordinate(readoutTop + heading.height + detail.height + PLUMB.pillGap), status: reading.status };
   readout.bottom = readout.pillY + pill.height;
 
-  const format = amountFormatter(layers.map((layer) => layer.value), { prefix, suffix });
+  const format = amountFormatter(layers.map((layer) => layer.value), { prefix, suffix }, localize.language);
   const colX = roundCoordinate(Math.max(rock.right, ...stones.map((stone) => stone.right)) + LABEL.gap);
   const texts = layers.map((layer, index) => {
     const title = wrapLines(layer.label, { style: style.title, maxWidth: LABEL.width, wordCap: Infinity, measureText });
     const lean = layer.leanPercentage;
-    const where = index === 0 ? "base" : lean === 0 ? "centred on the layer below" : `${Math.abs(lean)}% ${lean > 0 ? "right" : "left"}`;
+    const where = index === 0 ? localize("base") : lean === 0 ? localize("centred on the layer below") : localize(lean > 0 ? "{0}% right" : "{0}% left", [Math.abs(lean)]);
     const info = wrapLines(`${format(layer.value)} · ${where}`, { style: TYPE_SCALE.small, maxWidth: LABEL.width, wordCap: Infinity, measureText });
     return { title, info, height: title.height + LABEL.lineGap + info.height, width: Math.max(title.width, info.width) };
   });

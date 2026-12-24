@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   TextLines,
   wrapLines,
@@ -25,13 +26,13 @@ const FLOW = Object.freeze({
 export function layoutSankey(
   { sources, destinations, edges, unit },
   measureText,
-  options,
+  options, localize = englishLabels,
 ) {
   const treatment = styleGeometry(options),
     style = styleText(options),
     { padding, gap, textScale } = treatment,
     total = sumAmounts(edges.map((e) => e.value)),
-    format = amountFormatter([total, ...edges.map((e) => e.value)]);
+    format = amountFormatter([total, ...edges.map((e) => e.value)], undefined, localize.language);
   const column = (names, key) =>
     names.map((name) => {
       const amounts = edges.filter((e) => e[key] === name).map((e) => e.value),
@@ -85,7 +86,7 @@ export function layoutSankey(
   });
   const keyLeft = right + FLOW.nodeWidth + gap + labelWidth + gap;
   const rows = edges.map((e, i) => ({
-    name: wrapLines(`${i + 1}. ${e.from} to ${e.to}`, {
+    name: wrapLines(localize("{0}. {1} to {2}", [i + 1, e.from, e.to]), {
       style: style.title,
       maxWidth: FLOW.keyWidth * textScale,
       wordCap: FLOW.wordCap * textScale,
@@ -102,7 +103,7 @@ export function layoutSankey(
     y += r.name.height + 4 + r.amount.height + gap;
   }
   const note = wrapLines(
-    `Flow runs left to right; thickness shows amount on one shared scale${unit ? ` (${unit})` : ""}. Node totals derive from supplied flows.`,
+    localize("Flow runs left to right; thickness shows amount on one shared scale{0}. Node totals derive from supplied flows.", [unit ? ` (${unit})` : ""]),
     {
       style: style.description,
       maxWidth: keyLeft - padding - gap,

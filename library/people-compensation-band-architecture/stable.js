@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { measure, Body } from "./people-compensation-band-architecture.jsx";
@@ -55,8 +56,8 @@ export function validate(input) {
   if(grades.some(g=>g.minimum>=g.midpoint||g.midpoint>=g.maximum||!observations.some(o=>o.grade===g.label))||observations.some(o=>!grades.some(g=>g.label===o.grade))||new Set(observations.map(o=>o.id)).size!==observations.length) throw new TypeError("bands must surround their midpoints and each identified observation must belong to an occupied grade");
   return { ...presentationText(input), unit, grades, observations };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = measure(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = measure(parameters, measureText, options, localize);
   return { body: React.createElement(Body, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

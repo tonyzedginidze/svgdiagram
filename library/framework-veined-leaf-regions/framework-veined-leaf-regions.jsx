@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, anyBoxesOverlap, evenCeil, interiorLabelPoint, markerExtent, mixHex, roundCoordinate,
   scopedId, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -318,7 +319,7 @@ function textRows(block, top) {
   return { titleY: roundCoordinate(top), descriptionY: roundCoordinate(top + block.title.height + CALLOUT.lineGap) };
 }
 
-export function layoutVeinedLeaf({ parts }, measureText, options = {}) {
+export function layoutVeinedLeaf({ parts }, measureText, options = {}, localize = englishLabels) {
   const { padding, spacing, textScale } = styleGeometry(options);
   const style = styleText(options);
   const count = parts.length;
@@ -425,7 +426,7 @@ export function layoutVeinedLeaf({ parts }, measureText, options = {}) {
 
   labels.sort((a, b) => a.index - b.index);
 
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
   const noteY = roundCoordinate(Math.max(leafBounds.bottom, stem.bounds.bottom, ...labels.map((label) => label.box.bottom)) + NOTE.gap);
   const noteX = roundCoordinate(bottomLobe.markerPoint[0]);
   const noteBox = { left: noteX - note.width / 2, right: noteX + note.width / 2, top: noteY, bottom: noteY + note.height };

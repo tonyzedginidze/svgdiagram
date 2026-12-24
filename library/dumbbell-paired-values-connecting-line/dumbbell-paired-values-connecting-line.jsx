@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LINE_WIDTHS, LegendItem, Marker, Surface, TextLines, amountFormatter, evenCeil, markerExtent, measureLegendItem, measureLines, roundCoordinate, styleGeometry,
   styleText, useTheme, valueScale, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -9,11 +10,11 @@ import {
 // its left and the higher to its right.
 const PLOT = Object.freeze({ width: 320, labelWidth: 180, labelWordCap: 360, valueGap: 8, axisGap: 8, ticks: 5, markerSize: "sm", legendWidth: 220 });
 
-export function layoutDumbbell({ changes, beforeLabel, afterLabel, prefix, suffix }, measureText, options) {
+export function layoutDumbbell({ changes, beforeLabel, afterLabel, prefix, suffix }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), scale = treatment.textScale;
   const values = changes.flatMap((row) => [row.before, row.after]);
   const axis = valueScale(values, { ticks: PLOT.ticks });
-  const formatValue = amountFormatter(values, { prefix, suffix }), formatTick = amountFormatter(axis.ticks, { prefix, suffix });
+  const formatValue = amountFormatter(values, { prefix, suffix }, localize.language), formatTick = amountFormatter(axis.ticks, { prefix, suffix }, localize.language);
   const legend = [beforeLabel, afterLabel].map((name) => measureLegendItem({ label: name }, { size: "sm", shape: "circle", maxWidth: PLOT.legendWidth * scale, measureText, style }));
   const legendHeight = Math.max(...legend.map((item) => item.height));
   const labels = changes.map((row) => wrapLines(row.aspect, { style: style.title, maxWidth: PLOT.labelWidth * scale, wordCap: PLOT.labelWordCap * scale, measureText }));

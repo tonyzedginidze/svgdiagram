@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, calendarDay, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
 } from "svgdiagram-ai/kit";
 import { RelayTrackBody, layoutRelayTrack } from "./timeline-relay-track-baton-exchange-zones.jsx";
@@ -59,8 +60,8 @@ export function validate(value) {
   return { ...presentationText(value), phases };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutRelayTrack(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRelayTrack(parameters, measureText, options, localize);
   return { body: React.createElement(RelayTrackBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

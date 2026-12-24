@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SolidShadow, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, floorCirclePoint, isometricProjection, measureLines,
   pieSlices, rampColors, readableInk, ringSectorFaces, ringSectorPaintOrder, roundCoordinate, seriesColors, shareTexts, spreadLabels,
   styleGeometry, styleText, sumAmounts, useTheme, wrapTitleBlock,
@@ -13,10 +14,10 @@ export const FOCUS_SHARE = Object.freeze({ min: 0.1, max: 0.45 });
 const DISC = Object.freeze({ unit: 116, thickness: 22, draw: 0.52, column: 104, label: 0.9, samples: 48 });
 const CALLOUT = Object.freeze({ gap: 26, bend: 12, between: 9, maxWidth: 156, cap: 350, dot: 2.6, inkGutter: 8 });
 
-export function layoutLiftedWedge({ segments, breakdownOf, breakdown, prefix = "", suffix = "" }, measureText, options = {}) {
+export function layoutLiftedWedge({ segments, breakdownOf, breakdown, prefix = "", suffix = "" }, measureText, options = {}, localize = englishLabels) {
   const values = segments.map(({ value }) => value), total = sumAmounts(values);
-  const format = amountFormatter([...values, total, ...breakdown.map(({ value }) => value)], { prefix, suffix });
-  const shares = shareTexts(values), focusIndex = segments.findIndex(({ label }) => label === breakdownOf);
+  const format = amountFormatter([...values, total, ...breakdown.map(({ value }) => value)], { prefix, suffix }, localize.language);
+  const shares = shareTexts(values, localize.language), focusIndex = segments.findIndex(({ label }) => label === breakdownOf);
   // The disc turns so the wedge faces the viewer: floor angle 180 is the front of the floor.
   const unturned = pieSlices(values);
   const slices = pieSlices(values, { start: 180 - unturned[focusIndex].middle });
@@ -53,14 +54,14 @@ export function layoutLiftedWedge({ segments, breakdownOf, breakdown, prefix = "
   // layers in a column on its right.
   const entries = [
     ...flat.disc.map(({ index, anchor }) => ({ kind: "slice", index, anchor, side: anchor[0] < 0 ? -1 : 1, block: title(segments[index].label, `${format(values[index])} · ${shares[index]}`) })),
-    { kind: "focus", index: focusIndex, anchor: flat.crown, side: -1, block: title(breakdownOf, `${format(focusValue)} · ${shares[focusIndex]}`, "Broken out") },
+    { kind: "focus", index: focusIndex, anchor: flat.crown, side: -1, block: title(breakdownOf, `${format(focusValue)} · ${shares[focusIndex]}`, localize("Broken out")) },
     ...flat.layers.map(({ position, anchor }) => ({ kind: "layer", index: position, anchor, side: 1, block: title(breakdown[position].label, format(breakdown[position].value)) })),
   ];
   const widths = { [-1]: Math.max(0, ...entries.filter(({ side }) => side < 0).map(({ block }) => block.width)), 1: Math.max(0, ...entries.filter(({ side }) => side > 0).map(({ block }) => block.width)) };
   const shiftX = roundCoordinate(-solidLeft + widths[-1] + CALLOUT.gap + CALLOUT.inkGutter + 2);
   const columnX = { [-1]: roundCoordinate(widths[-1] + CALLOUT.inkGutter), 1: roundCoordinate(solidRight + shiftX + CALLOUT.gap) };
   const stackHeight = Math.max(...[-1, 1].map((side) => entries.filter((entry) => entry.side === side).reduce((sum, { block }) => sum + block.height + CALLOUT.between, -CALLOUT.between)));
-  const note = measureLines(["Layer thickness shows each sub-part's share of the wedge"], { measureText, style: TYPE_SCALE.small });
+  const note = measureLines([localize("Layer thickness shows each sub-part's share of the wedge")], { measureText, style: TYPE_SCALE.small });
   const bodyHeight = Math.max(solidBottom - solidTop + 4, stackHeight);
   const shiftY = roundCoordinate(-solidTop + 2 + (bodyHeight - (solidBottom - solidTop + 4)) / 2);
   const placed = [];

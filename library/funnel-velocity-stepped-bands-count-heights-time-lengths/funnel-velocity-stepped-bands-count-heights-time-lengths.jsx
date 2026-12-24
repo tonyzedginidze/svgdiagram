@@ -1,5 +1,5 @@
 import React from "react";
-import { accentShade, amountFormatter, Bracket, Connector, countShareText, evenCeil, measureBracket, measureLines, rampColors, roundCoordinate, styleGeometry, styleText, sumAmounts, Surface, TextFitError, TextLines, TYPE_SCALE, useTheme, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, accentShade, amountFormatter, Bracket, Connector, countShareText, evenCeil, measureBracket, measureLines, rampColors, roundCoordinate, styleGeometry, styleText, sumAmounts, Surface, TextFitError, TextLines, TYPE_SCALE, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 // The bands: the first stage's height (every other height is its count at the same scale), and the shortest and longest
 // the whole run of stages is drawn.
@@ -25,21 +25,21 @@ function tallestUnder(bands, from, to) {
   return Math.max(0, ...bands.filter((band) => band.x < to && band.x + band.length > from).map((band) => band.height / 2));
 }
 
-export function layoutVelocityFunnel({ stages, unit, countLabel, durationLabel, rateLabel, totalLabel }, measureText, options) {
+export function layoutVelocityFunnel({ stages, unit, countLabel, durationLabel, rateLabel, totalLabel }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options),
     text = styleText(options),
     { padding, gap, textScale } = geometry,
     count = stages.length,
-    formatCount = amountFormatter(stages.map((stage) => stage.count)),
+    formatCount = amountFormatter(stages.map((stage) => stage.count), undefined, localize.language),
     total = sumAmounts(stages.map((stage) => stage.duration)),
-    formatDuration = amountFormatter([...stages.map((stage) => stage.duration), total], { suffix: unit });
+    formatDuration = amountFormatter([...stages.map((stage) => stage.duration), total], { suffix: unit }, localize.language);
 
   const blocks = stages.map((stage, index) => {
     const lines = [
       wrapLines(stage.title, { style: TYPE_SCALE.bodyStrong, maxWidth: BLOCK.titleWidth * textScale, wordCap: BLOCK.wordCap * textScale, measureText }),
       measureLines([formatCount(stage.count)], { style: text.title, measureText }),
       measureLines([formatDuration(stage.duration)], { style: TYPE_SCALE.small, measureText }),
-      ...(index ? [measureLines([countShareText(stage.count, stages[index - 1].count)], { style: TYPE_SCALE.smallStrong, measureText })] : []),
+      ...(index ? [measureLines([countShareText(stage.count, stages[index - 1].count, localize.language)], { style: TYPE_SCALE.smallStrong, measureText })] : []),
     ];
     return { ...stack(lines), above: index % 2 === 0 };
   });

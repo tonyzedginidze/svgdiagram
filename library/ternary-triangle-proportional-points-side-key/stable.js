@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   PLOT_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   requiredText,
@@ -78,8 +79,8 @@ export function validate(v) {
   );
   return { ...presentationText(v), poles, nodes };
 }
-export function render({ title, subtext, ...v }, { measureText, options }) {
-  const layout = layoutTernary(v, measureText, options);
+export function render({ title, subtext, ...v }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTernary(v, measureText, options, localize);
   return {
     body: React.createElement(TernaryBody, { layout, options }),
     width: layout.width,

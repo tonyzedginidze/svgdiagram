@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   Surface,
   TextLines,
@@ -46,8 +47,8 @@ const MUTED = Object.freeze({ toSurface: 0.45 });
 const endLabelPad = (highlighted) => (highlighted ? { x: END_LABEL.padX, y: END_LABEL.padY } : { x: 0, y: 0 });
 
 // Every supplied amount in one row per series, aligned under its period, then the period totals.
-function layoutLedger({ series, totals, unit, measureText }, textScale) {
-  const format = amountFormatter([...series.flatMap((entry) => entry.values), ...totals]);
+function layoutLedger({ series, totals, unit, measureText }, textScale, localize) {
+  const format = amountFormatter([...series.flatMap((entry) => entry.values), ...totals], undefined, localize.language);
   const cell = (value, style) => measureLines([format(value)], { style, measureText });
   const rows = series.map((entry) => ({
     key: measureLegendItem(
@@ -61,33 +62,33 @@ function layoutLedger({ series, totals, unit, measureText }, textScale) {
   });
   const indent = rows[0].key.swatch.width + rows[0].key.swatch.gap;
   const total = {
-    label: measureLines(["Total"], { style: TYPE_SCALE.bodyStrong, measureText }),
+    label: measureLines([localize("Total")], { style: TYPE_SCALE.bodyStrong, measureText }),
     cells: totals.map((value) => cell(value, TYPE_SCALE.bodyStrong)),
   };
-  const caption = measureLines([unit ? `Amounts in ${unit}` : "Amounts"], { style: TYPE_SCALE.body, measureText });
+  const caption = measureLines([unit ? localize("Amounts in {0}", [unit]) : localize("Amounts")], { style: TYPE_SCALE.body, measureText });
   const labelWidth = Math.max(caption.width, indent + total.label.width, ...rows.map((row) => row.key.width));
   const columnWidths = totals.map((_, i) => Math.max(total.cells[i].width, ...rows.map((row) => row.cells[i].width)));
   return { rows, total, indent, caption, labelWidth, columnWidths };
 }
 
-export function layoutShareArea({ categories, series, highlight, unit }, measureText, options) {
+export function layoutShareArea({ categories, series, highlight, unit }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options);
   const style = styleText(options);
   const totals = categories.map((_, i) => sumAmounts(series.map((entry) => entry.values[i])));
   const highlightIndex = highlight ? series.findIndex((entry) => entry.name === highlight.name) : -1;
 
-  const ticks = TICKS.map((share) => ({ share, text: measureLines([`${share * 100}%`], { style: style.description, measureText }) }));
+  const ticks = TICKS.map((share) => ({ share, text: measureLines([localize.decimal(`${share * 100}%`)], { style: style.description, measureText }) }));
   const tickWidth = Math.max(...ticks.map((tick) => tick.text.width));
   const tickHeight = Math.max(...ticks.map((tick) => tick.text.height));
   const periods = measureChartLabels(categories, measureText, options, PERIOD.maxWidth);
   const periodHeight = Math.max(...periods.map((block) => block.height));
-  const ledger = layoutLedger({ series, totals, unit, measureText }, textScale);
+  const ledger = layoutLedger({ series, totals, unit, measureText }, textScale, localize);
   const columnWidths = periods.map((block, i) => Math.max(block.width, ledger.columnWidths[i]));
 
-  const first = shareTexts(series.map((entry) => entry.values[0]));
-  const last = shareTexts(series.map((entry) => entry.values.at(-1)));
+  const first = shareTexts(series.map((entry) => entry.values[0]), localize.language);
+  const last = shareTexts(series.map((entry) => entry.values.at(-1)), localize.language);
   const labels = series.map((entry, k) => wrapTitleBlock(
-    { title: entry.name, description: `${first[k]} to ${last[k]}` },
+    { title: entry.name, description: localize("{0} to {1}", [first[k], last[k]]) },
     { maxWidth: END_LABEL.maxWidth * textScale, wordCap: 480, measureText, style },
   ));
   const pads = series.map((_, k) => endLabelPad(k === highlightIndex));
@@ -129,7 +130,7 @@ export function layoutShareArea({ categories, series, highlight, unit }, measure
   const ledgerRight = xs.at(-1) + columnWidths.at(-1) / 2;
 
   const note = measureLines(
-    ["Bands: each period's share of its own total · End labels: first and last period shares, rounded"],
+    [localize("Bands: each period's share of its own total · End labels: first and last period shares, rounded")],
     { style: style.description, measureText },
   );
   const noteTop = ledgerBottom + gap;

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalTimeLabel, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredIcon, requiredText,
 } from "svgdiagram-ai/kit";
@@ -72,8 +73,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutChevronRoad(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutChevronRoad(parameters, measureText, options, localize);
   return {
     body: React.createElement(ChevronRoadBody, { layout, options }),
     width: layout.width,

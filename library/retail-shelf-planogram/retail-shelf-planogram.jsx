@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   TextLines, TYPE_SCALE, amountFormatter, measureLines, mixHex, seriesColors, styleText, sumAmountProducts, useTheme,
 } from "svgdiagram-ai/kit";
 
@@ -21,21 +22,21 @@ function Pack({x,base,w,kind,ink,paper,dark}){
   </g>;
 }
 
-export function measure(P, measureText, options) {
+export function measure(P, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
-  const fmt=amountFormatter([P.width,...P.products.map(p=>p.width)]);
+  const fmt=amountFormatter([P.width,...P.products.map(p=>p.width)], undefined, localize.language);
   const products=P.products.map((p,index)=>({...p,index,code:line(String.fromCharCode(65+index),TYPE_SCALE.smallStrong),name:line(p.label),
-    metric:line(p.facings+" × "+fmt(p.width)+" cm",TYPE_SCALE.small),shelfLabel:line(p.shelf,TYPE_SCALE.small)}));
+    metric:line(localize("{0} × {1} cm", [p.facings, fmt(p.width)]),TYPE_SCALE.small),shelfLabel:line(p.shelf,TYPE_SCALE.small)}));
   const shelves=P.shelves.map(s=>{
     const items=products.filter(p=>p.shelf===s.label);
     const terms=items.map(p=>[p.facings,p.width]);
     const used=sumAmountProducts(terms);
     return {items:items.map((p,i)=>({...p,start:i?sumAmountProducts(terms.slice(0,i)):0,end:sumAmountProducts(terms.slice(0,i+1))})),
-      label:line(s.label),used:line(fmt(used)+" / "+fmt(P.width)+" cm",TYPE_SCALE.small)};
+      label:line(s.label),used:line(localize("{0} / {1} cm", [fmt(used), fmt(P.width)]),TYPE_SCALE.small)};
   });
   const face=Math.max(321,...shelves.map(({label,used})=>label.width+used.width+24)),register=face+27;
-  const key=line("Facing allocation",styleText(options).title);
-  const note=line("Widths to scale · pack heights schematic",TYPE_SCALE.small);
+  const key=line(localize("Facing allocation"),styleText(options).title);
+  const note=line(localize("Widths to scale · pack heights schematic"),TYPE_SCALE.small);
   const firstLegend=key.height+20;
   const rowHeight=Math.max(...products.map(p=>Math.max(p.name.height,p.metric.height)+p.shelfLabel.height+16));
   const legendWidth=Math.max(...products.map(p=>Math.max(p.name.width+p.metric.width+47,p.shelfLabel.width+28)),key.width+5,185);

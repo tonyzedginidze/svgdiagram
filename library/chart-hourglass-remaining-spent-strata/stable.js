@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
 import { HourglassBody, hourglassSandGeometry, layoutHourglass, minimumRemainingLevel, minimumSandBand } from "./chart-hourglass-remaining-spent-strata.jsx";
@@ -75,8 +76,8 @@ export function validate(value) {
   return { ...presentationText(value), ...fields, capacityLabel, capacity, valueLabel, remainingLabel, segments };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutHourglass(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutHourglass(parameters, measureText, localize);
   return {
     body: React.createElement(HourglassBody, { layout, options }),
     width: layout.width,

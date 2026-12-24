@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber,
   requiredText,
 } from "svgdiagram-ai/kit";
@@ -64,8 +65,8 @@ export function validate(value) {
   return { ...presentationText(value), sections, valueLabel: requiredText(value.valueLabel, "valueLabel", { max: LIMITS.valueLabel }) };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutPerimeterFence(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPerimeterFence(parameters, measureText, options, localize);
   return { body: React.createElement(PerimeterFenceBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

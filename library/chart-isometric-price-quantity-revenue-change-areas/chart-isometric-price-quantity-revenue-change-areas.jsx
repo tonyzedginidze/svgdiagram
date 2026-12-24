@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   StyleSolid,
   TextFitError,
@@ -25,12 +26,12 @@ import { calculateRevenueChange } from "./revenue-change.js";
 const AREA = Object.freeze({ width: 360, height: 240, maxWidth: 960, maxHeight: 640, depth: 12, labelWidth: 152, padding: 12, axisOffset: 16, tick: 5, tickGap: 7, nameGap: 14, totalGap: 18, margin: 16 });
 const PROJECTION = Object.freeze({ unitX: 1, unitZ: 1 });
 
-export function layoutRevenueAreas(parameters, measureText, options) {
+export function layoutRevenueAreas(parameters, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
   const { amounts, increase } = calculateRevenueChange(parameters.before, parameters.after);
   const labels = Object.fromEntries(parameters.callouts.map(callout => [callout.id, callout.label]));
-  const money = amountFormatter([...Object.values(amounts), increase, parameters.before.unitPrice, parameters.after.unitPrice, 0], { prefix: parameters.prefix, suffix: parameters.suffix });
-  const quantity = amountFormatter([0, parameters.before.quantity, parameters.after.quantity]);
+  const money = amountFormatter([...Object.values(amounts), increase, parameters.before.unitPrice, parameters.after.unitPrice, 0], { prefix: parameters.prefix, suffix: parameters.suffix }, localize.language);
+  const quantity = amountFormatter([0, parameters.before.quantity, parameters.after.quantity], undefined, localize.language);
   const q0 = parameters.before.quantity / parameters.after.quantity;
   const p0 = parameters.before.unitPrice / parameters.after.unitPrice;
   const cells = [

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   DESIGN_STYLE_OPTIONS,
   PlotAnnotation,
@@ -35,19 +36,19 @@ const FIXED = Object.freeze(Object.fromEntries(Object.entries(DESIGN_STYLE_OPTIO
 const frontPoint = (x, z) => [x / 2, -x / 2, z];
 const allPoints = faces => [...faces.top, ...faces.sides.flatMap(side => side.points)];
 
-export function layoutHistogramSteps({ bins, label, prefix, suffix }, measureText, options) {
+export function layoutHistogramSteps({ bins, label, prefix, suffix }, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
   const edges = [bins[0].start, ...bins.map(bin => bin.end)];
-  const formatBoundary = amountFormatter(edges);
-  const formatCount = amountFormatter(bins.map(bin => bin.count));
+  const formatBoundary = amountFormatter(edges, undefined, localize.language);
+  const formatCount = amountFormatter(bins.map(bin => bin.count), undefined, localize.language);
   const boundaries = edges.map(value => ({ value,
     text: measureLines([formatBoundary(value)], { style: TYPE_SCALE.small, measureText }) }));
   const counts = bins.map(bin => measureLines([formatCount(bin.count)], { style: textStyle.title, measureText }));
-  const countTitle = measureLines(["Count"], { style: TYPE_SCALE.smallStrong, measureText });
+  const countTitle = measureLines([localize("Count")], { style: TYPE_SCALE.smallStrong, measureText });
   const axisTitle = wrapLines([label, [prefix, suffix].filter(Boolean).join("")].filter(Boolean).join(" · "), {
     style: TYPE_SCALE.bodyStrong, maxWidth: LABEL.maximumWidth, wordCap: 440, measureText,
   });
-  const numeric = measureNumericAxis(bins.every(bin => bin.count === 0) ? [0, 1] : [0, ...bins.map(bin => bin.count)], {
+  const numeric = measureNumericAxis(bins.every(bin => bin.count === 0) ? [0, 1] : [0, ...bins.map(bin => bin.count)], { language: localize.language,
     measureText, options: FIXED, length: PLOT.height,
   });
   const plotHeight = evenCeil(Math.max(PLOT.height,

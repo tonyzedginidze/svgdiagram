@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -133,8 +134,8 @@ export function validate(value) {
     ...validateSwot(value, { pointMax: 42 }),
   };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutDiagram(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutDiagram(parameters, measureText, options, localize);
   return {
     body: React.createElement(DiagramBody, { layout, options }),
     width: layout.width,

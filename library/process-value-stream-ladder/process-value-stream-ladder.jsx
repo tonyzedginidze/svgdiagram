@@ -1,5 +1,8 @@
 import React from "react";
 import {
+  englishLabels,
+  KEY_VALUE,
+  KEY_VALUE_STYLE,
   KeyValue,
   SolidShadow,
   StyleSolid,
@@ -24,6 +27,7 @@ import {
   styleText,
   sumAmounts,
   useTheme,
+  wordFitWidth,
   wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -64,14 +68,14 @@ const obliqueProjection = (x, y) => ([u, v, z]) => [
 const crateColumns = (queue) => Math.ceil(queue / CRATE.levels);
 const pileWidth = (queue) => (queue ? crateColumns(queue) * CRATE.size + (crateColumns(queue) - 1) * CRATE.gap : 0);
 
-export function layoutValueStreamLadder({ stages, suffix }, measureText, options) {
+export function layoutValueStreamLadder({ stages, suffix }, measureText, options, localize = englishLabels) {
   const text = styleText(options), geometry = styleGeometry(options);
   const totals = streamTotals(stages);
-  const format = amountFormatter([...stages.flatMap((stage) => [stage.wait, stage.duration]), ...Object.values(totals)], { suffix });
+  const format = amountFormatter([...stages.flatMap((stage) => [stage.wait, stage.duration]), ...Object.values(totals)], { suffix }, localize.language);
   const measure = (content, style) => measureLines([content], { style, measureText });
   const names = stages.map((stage) => wrapLines(stage.label, { style: text.title, maxWidth: LABEL.nameWidth * geometry.textScale, wordCap: Infinity, measureText }));
   const times = stages.map((stage) => measure(format(stage.duration), text.description));
-  const waits = stages.map((stage) => ({ value: measure(format(stage.wait), text.title), queue: measure(`${stage.queue} in queue`, TYPE_SCALE.small) }));
+  const waits = stages.map((stage) => ({ value: measure(format(stage.wait), text.title), queue: measure(localize("{0} in queue", [stage.queue]), TYPE_SCALE.small) }));
 
   // Time positions: each stage's wait, then its processing, end to end from zero.
   const spans = stages.reduce((list, stage) => {
@@ -120,15 +124,20 @@ export function layoutValueStreamLadder({ stages, suffix }, measureText, options
   const ordered = isometricPaintOrder(boxes);
   const footprint = ({ at: [u, v], size: [du, dv] }) => [[u, v], [u + du, v], [u + du, v + dv], [u, v + dv]];
 
-  const rows = [
-    ["Lead time", format(totals.lead)],
-    ["Waiting", format(totals.waiting)],
-    ["Processing", format(totals.processing)],
-    ["Flow efficiency", shareTexts([totals.processing, totals.waiting])[0]],
-  ].map(([label, value]) => measureKeyValue({ label, value }, { width: PANEL.width - 2 * PANEL.padding, measureText }));
+  const entries = [
+    [localize("Lead time"), format(totals.lead)],
+    [localize("Waiting"), format(totals.waiting)],
+    [localize("Processing"), format(totals.processing)],
+    [localize("Flow efficiency"), shareTexts([totals.processing, totals.waiting], localize.language)[0]],
+  ];
+  const rowWidth = evenCeil(Math.max(PANEL.width - 2 * PANEL.padding, ...entries.map(([label, value]) => {
+    const labelWidth = wordFitWidth(label, KEY_VALUE_STYLE.label, { maxWidth: KEY_VALUE.minLabel, wordCap: Infinity, measureText });
+    return labelWidth + KEY_VALUE.gap + measureText(value, KEY_VALUE_STYLE.value);
+  })));
+  const rows = entries.map(([label, value]) => measureKeyValue({ label, value }, { width: rowWidth, measureText }));
   const panelHeight = evenCeil(rows.reduce((sum, row) => sum + row.height, 0) + (rows.length - 1) * PANEL.rowGap + 2 * PANEL.padding);
 
-  const keyTexts = ["Raised step: wait before a stage", "Low step and block: processing", "Crate: one item in queue", "Step lengths share one time scale"]
+  const keyTexts = [localize("Raised step: wait before a stage"), localize("Low step and block: processing"), localize("Crate: one item in queue"), localize("Step lengths share one time scale")]
     .map((entry) => measure(entry, text.description));
 
   const place = (x, y) => {
@@ -150,7 +159,7 @@ export function layoutValueStreamLadder({ stages, suffix }, measureText, options
       };
     });
     const stripRight = project([at(spans.at(-1).processEnd), 0, 0])[0];
-    const panel = { x: roundCoordinate(stripRight + PANEL.gap), y: roundCoordinate(y - panelHeight), width: PANEL.width, height: panelHeight };
+    const panel = { x: roundCoordinate(stripRight + PANEL.gap), y: roundCoordinate(y - panelHeight), width: rowWidth + 2 * PANEL.padding, height: panelHeight };
     const panelRows = rows.reduce((list, row) => {
       const top = list.length ? list.at(-1).y + list.at(-1).keyValue.height + PANEL.rowGap : panel.y + PANEL.padding;
       return [...list, { keyValue: row, x: panel.x + PANEL.padding, y: roundCoordinate(top) }];

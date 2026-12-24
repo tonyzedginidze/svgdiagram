@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   FONT_WEIGHTS,
   Icon,
@@ -95,7 +96,7 @@ function orbitArrowPath({ cx, cy, radius, angle }) {
   return `M${roundCoordinate(tipX)} ${roundCoordinate(tipY)}L${roundCoordinate(leftX)} ${roundCoordinate(leftY)}L${roundCoordinate(rightX)} ${roundCoordinate(rightY)}Z`;
 }
 
-export function layoutOrbitalCore(parameters, measureText, options = {}) {
+export function layoutOrbitalCore(parameters, measureText, options = {}, localize = englishLabels) {
   const { hub, stages, foundation } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -112,7 +113,7 @@ export function layoutOrbitalCore(parameters, measureText, options = {}) {
   const hubDescStyle = { ...TYPE_SCALE.small, size: 11, lineSpacing: 15 };
   const hubTitle = wrapLines(hub.title, { style: hubTitleStyle, maxWidth: 126, wordCap: Infinity, measureText });
   const hubDesc = wrapLines(hub.description, { style: hubDescStyle, maxWidth: 132, wordCap: Infinity, measureText });
-  const cycleBadge = measurePill(`${stageCount}-STAGE CYCLE`, { size: "sm", measureText });
+  const cycleBadge = measurePill(localize("{0}-STAGE CYCLE", [stageCount]), { size: "sm", measureText });
 
   const hubStackH = ORBIT.coreIconSize + ORBIT.coreIconGap + hubTitle.height + ORBIT.coreTitleGap + hubDesc.height + ORBIT.corePillGap + cycleBadge.height;
   const hubHalfW = Math.max(hubTitle.width, hubDesc.width, cycleBadge.width) / 2;

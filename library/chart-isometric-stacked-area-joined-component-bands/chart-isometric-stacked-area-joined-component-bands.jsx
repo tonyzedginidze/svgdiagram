@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   CALLOUT,
   Callout,
   Connector,
@@ -56,13 +57,13 @@ function positiveRuns(values) {
   return runs;
 }
 
-export function layoutStackedArea({ categories, series, prefix, suffix }, measureText, options) {
+export function layoutStackedArea({ categories, series, prefix, suffix }, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
   const boundaries = [categories.map(() => 0), ...series.map((_, component) =>
     categories.map((__, period) => sumAmounts(series.slice(0, component + 1).map(entry => entry.values[period]))))];
   const totals = boundaries.at(-1);
-  const format = amountFormatter([...series.flatMap(entry => entry.values), ...totals], { prefix, suffix });
-  const numeric = measureNumericAxis(totals.every(total => total === 0) ? [0, 1] : [0, ...totals], {
+  const format = amountFormatter([...series.flatMap(entry => entry.values), ...totals], { prefix, suffix }, localize.language);
+  const numeric = measureNumericAxis(totals.every(total => total === 0) ? [0, 1] : [0, ...totals], { language: localize.language,
     measureText, options: FIXED, length: PLOT.height,
   });
   const plotHeight = evenCeil(Math.max(PLOT.height,
@@ -71,7 +72,7 @@ export function layoutStackedArea({ categories, series, prefix, suffix }, measur
   const periods = categories.map(category => wrapLines(category, {
     style: TYPE_SCALE.smallStrong, maxWidth: 110, wordCap: 280, measureText,
   }));
-  const totalTexts = totals.map(total => measureLines([`Total ${format(total)}`], {
+  const totalTexts = totals.map(total => measureLines([localize("Total {0}", [format(total)])], {
     style: TYPE_SCALE.smallStrong, measureText,
   }));
   const endTexts = series.map(entry => {

@@ -10,16 +10,24 @@ function modifiers(name) {
   return name.split("-").filter(segment => PROTECTED_SEGMENTS.has(segment) || /\d/.test(segment)).sort().join("-");
 }
 
-function similarity(left, right) {
-  let row = Array.from({ length: right.length + 1 }, (_, index) => index);
+function similarity(left, right, threshold = 0) {
+  const size = Math.max(left.length, right.length);
+  const maxEdits = Math.ceil(size * (1 - threshold));
+  if (Math.abs(left.length - right.length) > maxEdits) return 0;
+  const row = Array.from({ length: right.length + 1 }, (_, index) => index);
   for (let i = 1; i <= left.length; i++) {
-    const next = [i];
+    let diagonal = row[0];
+    let best = row[0] = i;
     for (let j = 1; j <= right.length; j++) {
-      next[j] = Math.min(next[j - 1] + 1, row[j] + 1, row[j - 1] + (left[i - 1] === right[j - 1] ? 0 : 1));
+      const above = row[j];
+      row[j] = Math.min(row[j - 1] + 1, above + 1, diagonal + (left[i - 1] === right[j - 1] ? 0 : 1));
+      diagonal = above;
+      best = Math.min(best, row[j]);
     }
-    row = next;
+    // Every remaining edit path crosses this row. Its distance cannot fall below the row minimum.
+    if (best > maxEdits) return 0;
   }
-  return 1 - row[right.length] / Math.max(left.length, right.length);
+  return 1 - row[right.length] / size;
 }
 
 // A name without its set (database) takes the generic tabler prefix when tabler has exactly that name and no logo
@@ -55,7 +63,9 @@ export function correctIconId(original) {
   if (name.startsWith("brand-")) return null;
 
   const ranked = names.filter(candidate => !candidate.startsWith("brand-"))
-    .map(candidate => ({ candidate, score: similarity(name, candidate) }))
+    // Keep every possible runner-up that could make the best match ambiguous.
+    .map(candidate => ({ candidate, score: similarity(name, candidate, MIN_SIMILARITY - MIN_MARGIN) }))
+    .filter(({ score }) => score > 0)
     .sort((left, right) => right.score - left.score || left.candidate.localeCompare(right.candidate));
   const [best, second] = ranked;
   if (best && best.score >= MIN_SIMILARITY && best.score - (second?.score ?? 0) >= MIN_MARGIN

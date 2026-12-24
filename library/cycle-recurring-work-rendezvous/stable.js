@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { RecurringWorkRendezvousBody, layoutRecurringWorkRendezvous } from "./cycle-recurring-work-rendezvous.jsx";
@@ -67,8 +68,8 @@ export function validate(input) {
   return { ...presentationText(input), timeUnit, horizonLength, routines };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutRecurringWorkRendezvous(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRecurringWorkRendezvous(parameters, measureText, options, localize);
   return { body: React.createElement(RecurringWorkRendezvousBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

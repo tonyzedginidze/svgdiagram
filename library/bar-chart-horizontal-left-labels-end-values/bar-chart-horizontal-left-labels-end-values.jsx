@@ -1,9 +1,9 @@
 import React from "react";
-import { Connector, Surface, TextLines, amountFormatter, evenCeil, itemColors, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, Surface, TextLines, amountFormatter, evenCeil, itemColors, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 const BAR = Object.freeze({ height: 18, plotWidth: 360, labelWidth: 220, wordCap: 480, valueGap: 10 });
-export function layoutBarChart({ bars, prefix, suffix }, measureText, options) {
+export function layoutBarChart({ bars, prefix, suffix }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter(bars.map(bar => bar.value), { prefix, suffix });
+  const format = amountFormatter(bars.map(bar => bar.value), { prefix, suffix }, localize.language);
   const labels = bars.map(bar => wrapLines(bar.label, { style: style.title, maxWidth: BAR.labelWidth * treatment.textScale, wordCap: BAR.wordCap, measureText }));
   const values = bars.map(bar => measureLines([format(bar.value)], { style: style.title, measureText }));
   const zero = measureLines(["0"], { style: style.description, measureText });

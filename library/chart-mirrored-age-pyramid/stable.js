@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
   presentationText,
@@ -87,8 +88,8 @@ export function validate(value) {
   return { ...presentationText(value), leftLabel, rightLabel, beforeLabel, afterLabel, unit, levels };
 }
 
-export function render(parameters, { measureText, options: renderOptions = {} }) {
-  const layout = layoutMirroredAgePyramid(parameters, measureText);
+export function render(parameters, { measureText, options: renderOptions = {}, label: localize = englishLabels }) {
+  const layout = layoutMirroredAgePyramid(parameters, measureText, localize);
   return {
     body: React.createElement(MirroredAgePyramidBody, { layout, accents: renderOptions.accents }),
     width: layout.width,

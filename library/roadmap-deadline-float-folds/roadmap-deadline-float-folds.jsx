@@ -1,23 +1,24 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, criticalPath, evenCeil, mixHex,
   readableInk, seriesColors, styleText, useTheme, valueScale, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const pad=19;
 
-export function layoutDeadlineFloatFolds({timeUnit,deadline,nodes,edges},measureText,options) {
+export function layoutDeadlineFloatFolds({timeUnit,deadline,nodes,edges},measureText,options, localize = englishLabels) {
   const fit=(text,style=TYPE_SCALE.small,maxWidth=139)=>wrapLines(text,{measureText,style,maxWidth,wordCap:Math.max(268,maxWidth)});
   const {edges:runs,duration}=criticalPath({nodes,edges});
   const buffer=deadline-duration;
-  const fmt=amountFormatter([deadline,duration]);
+  const fmt=amountFormatter([deadline,duration], undefined, localize.language);
   const title=wrapTitleBlock({
-    eyebrow:"Deadline float",title:"Earliest finish "+fmt(duration)+" · deadline "+fmt(deadline),
-    description:fmt(buffer)+" "+timeUnit+" of project-level buffer on the stated dependency network",
+    eyebrow:localize("Deadline float"),title:localize("Earliest finish {0} · deadline {1}", [fmt(duration), fmt(deadline)]),
+    description:localize("{0} {1} of project-level buffer on the stated dependency network", [fmt(buffer), timeUnit]),
   },{measureText,style:styleText(options),maxWidth:642,wordCap:674});
   const captions=edges.map(({label,duration})=>({
     name:fit(label,TYPE_SCALE.bodyStrong,137),
-    duration:fit(fmt(duration)+" "+timeUnit+" run"),
+    duration:fit(localize("{0} {1} run", [fmt(duration), timeUnit])),
   }));
   const left=evenCeil(pad+24+Math.max(...captions.flatMap(({name,duration})=>[name.width,duration.width])));
   const pitch=Math.max(80,...captions.map(({name,duration})=>name.height+duration.height+33));
@@ -31,19 +32,19 @@ export function layoutDeadlineFloatFolds({timeUnit,deadline,nodes,edges},measure
     const latestStart=earliestStart+float;
     const y=top+i*pitch;
     const early=[x(earliestStart),x(earliestFinish)],late=[x(latestStart),x(latestStart+duration)];
-    const shift=fit("Start "+fmt(earliestStart)+" to "+fmt(latestStart),TYPE_SCALE.smallStrong,151);
+    const shift=fit(localize("Start {0} to {1}", [fmt(earliestStart), fmt(latestStart)]),TYPE_SCALE.smallStrong,151);
     return {...captions[i],y,early,late,earlyStart:earliestStart,latestStart,float,critical,shift,
-      slack:fit("Can shift "+fmt(float)+" "+timeUnit,TYPE_SCALE.small,151)};
+      slack:fit(localize("Can shift {0} {1}", [fmt(float), timeUnit]),TYPE_SCALE.small,151)};
   });
   const bottom=top+rows.length*pitch;
   const right=x(scale.max),end=x(deadline),earliest=x(duration);
   const foot=bottom+73;
-  const note=fit("Ribbon width is task duration · latest starts depend on the full schedule and stated deadline",TYPE_SCALE.small,674);
+  const note=fit(localize("Ribbon width is task duration · latest starts depend on the full schedule and stated deadline"),TYPE_SCALE.small,674);
   return {title,rows,top,bottom,left,right,end,earliest,foot,note,buffer,duration,
     width:evenCeil(Math.max(right+204,right+38+Math.max(...rows.flatMap(({shift,slack})=>[shift.width,slack.width])),note.width+2*pad,title.width+2*pad)),
     height:evenCeil(foot+note.height+16),
     ticks:scale.ticks.map((tick,i)=>({x:x(tick),label:labels[i]})),
-    axis:fit("Elapsed time ("+timeUnit+")",TYPE_SCALE.smallStrong),headers:["Earliest run","Latest run","START AND FLOAT"].map((label)=>fit(label,TYPE_SCALE.smallStrong))};
+    axis:fit(localize("Elapsed time ({0})", [timeUnit]),TYPE_SCALE.smallStrong),headers:[localize("Earliest run"),localize("Latest run"),localize("START AND FLOAT")].map((label)=>fit(label,TYPE_SCALE.smallStrong,185))};
 }
 
 export function DeadlineFloatFoldsBody({layout}) {
@@ -63,7 +64,7 @@ export function DeadlineFloatFoldsBody({layout}) {
     </g>)}
     <Connector x1={earliest} x2={earliest} y1={top-6} y2={bottom} lineWidth={1} color={earlyInk} dash="dotted"/>
     <Connector x1={end} x2={end} y1={top-6} y2={bottom} lineWidth={1.2} color={lateInk} dash="dashed"/>
-    {headers.map((heading,i)=><TextLines key={i} x={i===2?right+18:left+i*104} y={top-33}
+    {headers.map((heading,i)=><TextLines key={i} x={i===2?right+18:left+i*Math.max(104,headers[0].width+16)} y={top-33}
       textLines={heading} textColor={[...headingInk,colors.muted][i]}/>)}
     {rows.map(({name,duration,y,early:[a,b],late:[c,d],float,critical,shift,slack},i)=>{
       const upper=y+21,lower=y+53;

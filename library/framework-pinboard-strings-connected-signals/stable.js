@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText,
   requiredText,
 } from "svgdiagram-ai/kit";
@@ -83,8 +84,8 @@ export function validate(value) {
   return { ...presentationText(value), nodes, edges, conclusion };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutPinboard(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPinboard(parameters, measureText, options, localize);
   return { body: React.createElement(PinboardBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

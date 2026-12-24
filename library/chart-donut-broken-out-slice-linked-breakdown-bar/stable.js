@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, equalAmountSums, optionalText, optionalUnit, requireKnownFields, presentationInstruction, presentationText, requireList, requireObject, requiredExactText,
   requirePercentageTotal, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -79,8 +80,8 @@ export function validate(value) {
   return { ...presentationText(value), ...fields, segments, breakdownOf, breakdown };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutBarOfPie(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBarOfPie(chart, measureText, options, localize);
   return { body: React.createElement(BarOfPieBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

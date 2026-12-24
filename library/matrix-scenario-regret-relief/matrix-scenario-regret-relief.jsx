@@ -1,12 +1,13 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, evenCeil, mixHex, prismFaceFills, readableInk,
   seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const VIEW = Object.freeze({ col:136, row:130, lift:65, brick:52, depth:24, pad:13 });
 
-export function layoutScenarioRegretRelief({unit,options,scenarios,costCells},measureText,settings) {
+export function layoutScenarioRegretRelief({unit,options,scenarios,costCells},measureText,settings, localize = englishLabels) {
   const cases=scenarios.map(({name})=>{
     const costs=options.map(({name:optionName})=>costCells.find((item)=>item.optionName===optionName&&item.scenarioName===name).cost);
     const least=Math.min(...costs);
@@ -15,14 +16,14 @@ export function layoutScenarioRegretRelief({unit,options,scenarios,costCells},me
   const maxima=options.map((_,i)=>Math.max(...cases.map(({penalties})=>penalties[i])));
   const smallest=Math.min(...maxima);
   const best=maxima.flatMap((value,i)=>value===smallest?[i]:[]);
-  const fmt=amountFormatter(maxima);
+  const fmt=amountFormatter(maxima, undefined, localize.language);
   const money=(value)=>fmt(value)+" "+unit;
   const fit=(label,style=TYPE_SCALE.small,maxWidth=147)=>wrapLines(label,{measureText,style,maxWidth,wordCap:maxWidth+28});
   const summary=wrapTitleBlock({
-    eyebrow:"Smallest worst-case cost penalty",title:money(smallest),
-    description:best.length===1?options[best[0]].name:best.length+" plans tie on worst-case penalty",
+    eyebrow:localize("Smallest worst-case cost penalty"),title:money(smallest),
+    description:best.length===1?options[best[0]].name:localize("{0} plans tie on worst-case penalty", [best.length]),
   },{measureText,style:styleText(settings),maxWidth:423,wordCap:461});
-  const labels=cases.map(({name,least})=>({name:fit(name,TYPE_SCALE.smallStrong),least:fit("Best cost · "+money(least))}));
+  const labels=cases.map(({name,least})=>({name:fit(name,TYPE_SCALE.smallStrong),least:fit(localize("Best cost · {0}", [money(least)]))}));
   const side=Math.max(137,...labels.map(({name,least})=>Math.max(name.width,least.width)+23));
   const optionText=options.map(({name},i)=>({name:fit(name,TYPE_SCALE.smallStrong),cost:fit(money(maxima[i]),TYPE_SCALE.bodyStrong)}));
   const col=Math.max(VIEW.col,...optionText.map(({name,cost})=>Math.max(name.width,cost.width)+25));
@@ -46,11 +47,11 @@ export function layoutScenarioRegretRelief({unit,options,scenarios,costCells},me
     const costY=start-17+TYPE_SCALE.bodyStrong.lineSpacing-item.cost.height;
     return {...item,x:x(i),chosen:best.includes(i),costY,nameY:costY-item.name.height-2};
   });
-  const note=fit("Height = extra cost over the cheapest option in that scenario · common scale in "+unit,TYPE_SCALE.small,661);
+  const note=fit(localize("Height = extra cost over the cheapest option in that scenario · common scale in {0}", [unit]),TYPE_SCALE.small,661);
   const footer=rows.at(-1).base+47;
   return {
     width:evenCeil(Math.max(side+col*options.length+37,note.width+26)),height:evenCeil(footer+note.height+19),
-    summary,rows,start,headings,note,footer,col,side,header:fit("Worst case",TYPE_SCALE.smallStrong),maxima,best,
+    summary,rows,start,headings,note,footer,col,side,header:fit(localize("Worst case"),TYPE_SCALE.smallStrong),maxima,best,
   };
 }
 

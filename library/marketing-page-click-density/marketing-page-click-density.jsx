@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, ColorScale, Connector, Surface, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxesOverlap,
   countShareText, decimalIntegerGrid, densityContours, evenCeil, measureBadgeLabel, measureColorScale, mixHex,
   placePointLabels, readableInk, scopedId, styleText, useTheme, wrapLines, wrapTitleBlock,
@@ -22,7 +23,7 @@ export function viewportGrid(regions, points = []) {
   return { edge: values[0], bounds, locations };
 }
 
-export function layoutClickDensity({ regions, points }, measureText, options) {
+export function layoutClickDensity({ regions, points }, measureText, options, localize = englishLabels) {
   const grid = viewportGrid(regions, points);
   const count = regions.map(() => 0);
   let outside = 0;
@@ -34,14 +35,14 @@ export function layoutClickDensity({ regions, points }, measureText, options) {
     else count[included] += points[i].count;
   });
   const total = count.reduce((sum, value) => sum + value, outside);
-  const format = amountFormatter([...count, outside, total]);
+  const format = amountFormatter([...count, outside, total], undefined, localize.language);
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 162) => wrapLines(text, { measureText, style, maxWidth, wordCap: 360 });
   const entries = regions.map(({ label, x, y, width, height }, index) => ({
     index, x: VIEW.x + x / 100 * VIEW.width, y: VIEW.y + y / 100 * VIEW.height,
     width: width / 100 * VIEW.width, height: height / 100 * VIEW.height,
     code: measureBadgeLabel(String.fromCharCode(65 + index), { size: KEY_SIZE, measureText }),
     name: fit(label, TYPE_SCALE.smallStrong), count: count[index],
-    share: fit(format(count[index]) + " · " + countShareText(count[index], total)),
+    share: fit(format(count[index]) + " · " + countShareText(count[index], total, localize.language)),
   }));
   const fixed = entries.flatMap(({ index, x, y, width, height }) => width >= KEY + 5 && height >= KEY + 5
     ? [{ index, left: x + 3, top: y + 3, right: x + 3 + KEY, bottom: y + 3 + KEY }] : []);
@@ -70,22 +71,22 @@ export function layoutClickDensity({ regions, points }, measureText, options) {
     points: points.map(({ x, y, count: weight }) => ({ x: x / 100 * VIEW.width, y: y / 100 * VIEW.height, weight })),
     bandwidth: 12, levels: 6,
   });
-  const summary = wrapTitleBlock({ eyebrow: "Recorded clicks", title: format(total), description: "Counts and shares by region" },
+  const summary = wrapTitleBlock({ eyebrow: localize("Recorded clicks"), title: format(total), description: localize("Counts and shares by region") },
     { measureText, maxWidth: 215, wordCap: 280, style: styleText(options) });
   const sorted = entries.toSorted((a, b) => b.count - a.count);
-  const ledgerX = VIEW.x + VIEW.width + VIEW.gutter;
+  const scaleTitle = fit(localize("Click density"), TYPE_SCALE.smallStrong);
+  const scale = measureColorScale({ low: localize("Low"), high: localize("High") }, { measureText });
+  const ledgerX = VIEW.x + Math.max(VIEW.width + VIEW.gutter, scaleTitle.width + 13 + scale.width + 26);
   const ledgerWidth = Math.max(summary.width, KEY + Math.max(...sorted.map(({ name }) => name.width))
     + Math.max(...sorted.map(({ share }) => share.width)) + 37);
-  const outsideText = fit(format(outside) + (outside === 1 ? " click" : " clicks") + " outside regions", TYPE_SCALE.smallStrong, ledgerWidth);
+  const outsideText = fit(localize("{0} outside regions", [format(outside) + (outside === 1 ? localize(" click") : localize(" clicks"))]), TYPE_SCALE.smallStrong, ledgerWidth);
   let nextY = summary.height + 18;
   const ledger = sorted.map((entry) => {
     const row = { ...entry, y: nextY };
     nextY += Math.max(KEY, entry.name.height, entry.share.height) + 11;
     return row;
   });
-  const scaleTitle = fit("Click density", TYPE_SCALE.smallStrong);
-  const scale = measureColorScale({ low: "Low", high: "High" }, { measureText });
-  const foot = fit("Contours show smoothed concentration", TYPE_SCALE.small, 260);
+  const foot = fit(localize("Contours show smoothed concentration"), TYPE_SCALE.small, 260);
   const scaleY = VIEW.y + VIEW.height + 19;
   return {
     width: evenCeil(Math.max(ledgerX + ledgerWidth, VIEW.x + scaleTitle.width + 13 + scale.width) + VIEW.pad),

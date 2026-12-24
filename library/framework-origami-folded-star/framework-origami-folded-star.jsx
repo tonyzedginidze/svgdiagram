@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, BADGE_SIZES, Connector, LINE_WIDTHS, Marker, SolidShadow, Surface, TYPE_SCALE, TextLines, evenCeil, markerExtent, measureMarkerLabel, mixHex, pointOnCircle,
   roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -36,7 +37,7 @@ function facetBrightness([a, b, c], light) {
   return dot(normal[2] < 0 ? normal.map((value) => -value) : normal, light);
 }
 
-export function layoutFoldedStar({ center, valueLabel, satellites }, measureText, options) {
+export function layoutFoldedStar({ center, valueLabel, satellites }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const light = normalize(LIGHT.direction);
   const count = satellites.length, half = 180 / count;
@@ -98,7 +99,7 @@ export function layoutFoldedStar({ center, valueLabel, satellites }, measureText
     });
   });
 
-  const note = wrapLines(`${valueLabel}: point length on a ${SCORE.min} to ${SCORE.max} scale`, { style: TYPE_SCALE.small, maxWidth: 2 * reach, measureText });
+  const note = wrapLines(localize("{0}: point length on a {1} to {2} scale", [valueLabel, SCORE.min, SCORE.max]), { style: TYPE_SCALE.small, maxWidth: 2 * reach, measureText });
   const noteY = reach + NOTE.gap;
   const left = Math.min(-reach, ...rows.map((row) => row.textLeft)), right = Math.max(reach, ...rows.map((row) => row.textRight));
   const top = Math.min(-reach, ...rows.map((row) => row.top)), bottom = Math.max(noteY + note.height, ...rows.map((row) => row.bottom));

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, countShareText, evenCeil, itemColors, measureLines, mixHex, paletteColor,
   rampColors, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -57,18 +58,18 @@ function plankFaces(profile, thickness, [v0, v1]) {
 // The track's top height at u: its high end at `high`, falling toward its low end on side `dir` (1 right, -1 left).
 const trackTop = (track, u) => track.high - TRACK.slope * (track.dir > 0 ? u - track.from : track.to - u);
 
-export function layoutMarbleRun({ lostLabel, markValue, stages, unit }, measureText, options) {
+export function layoutMarbleRun({ lostLabel, markValue, stages, unit }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const r = MARBLE.diameter / 2, depth = TRACK.channel + LIP.depth, channelMiddle = TRACK.channel / 2;
   const values = stages.map((stage) => stage.value), counts = values.map((value) => value / markValue);
   const losses = values.slice(1).map((value, index) => values[index] - value);
-  const format = amountFormatter([markValue, ...values, ...losses]);
+  const format = amountFormatter([markValue, ...values, ...losses], undefined, localize.language);
   const line = (text, textStyle) => measureLines([text], { style: textStyle, measureText });
 
   const labels = stages.map((stage, index) => {
     const name = wrapLines(stage.title, { style: style.title, maxWidth: LABEL.width, wordCap: Infinity, measureText });
     const count = line(`${format(stage.value)} ${unit}`, TYPE_SCALE.bodyStrong);
-    const rate = index ? line(`${countShareText(stage.value, values[index - 1])} of previous`, TYPE_SCALE.small) : null;
+    const rate = index ? line(localize("{0} of previous", [countShareText(stage.value, values[index - 1], localize.language)]), TYPE_SCALE.small) : null;
     const parts = [{ lines: name, tone: "strong" }, { lines: count, tone: "strong" }, ...(rate ? [{ lines: rate, tone: "body" }] : [])];
     const height = parts.reduce((sum, part) => sum + part.lines.height, 0) + LABEL.lineGap * (parts.length - 1);
     return { parts, height, width: Math.ceil(Math.max(...parts.map((part) => part.lines.width))) };
@@ -170,7 +171,7 @@ export function layoutMarbleRun({ lostLabel, markValue, stages, unit }, measureT
   const boardTop = -topY, boardBottom = -(contentBottom + BOARD.bottom);
   const board = boxFaces(project, [0, -BOARD.thickness, boardBottom], [boardWidth, BOARD.thickness, boardTop - boardBottom]);
 
-  const note = wrapLines(`Each marble = ${format(markValue)} ${unit}`, { style: TYPE_SCALE.small, maxWidth: boardWidth, measureText });
+  const note = wrapLines(localize("Each marble = {0} {1}", [format(markValue), unit]), { style: TYPE_SCALE.small, maxWidth: boardWidth, measureText });
   const plinthHeight = note.height + PLINTH.pad * 2, plinthBase = boardBottom - plinthHeight;
   const plinthOrigin = [-PLINTH.overhang, -BOARD.thickness - PLINTH.back, plinthBase];
   const plinthSize = [boardWidth + PLINTH.overhang * 2, BOARD.thickness + PLINTH.back + PLINTH.front, plinthHeight];

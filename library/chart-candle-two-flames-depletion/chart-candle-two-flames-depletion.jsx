@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Bracket, Connector, calendarDay, sumAmounts, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, calendarDate, contactShadow, cylinderFaces,
   decimalIntegerGrid, evenCeil, extrusionFaces, measureBracket, mixHex, prismFaceFills, roundCoordinate, styleGeometry, styleText, useTheme, valueScale,
   wrapEyebrow, wrapLines,
@@ -58,23 +59,24 @@ function addMonths(day, count) {
   return Date.UTC(year, month, Math.min(date.getUTCDate(), last)) / DAY_MS;
 }
 
-const displayDate = (day) => {
+const displayDate = (day, localize) => {
+  if (localize.language) return new Intl.DateTimeFormat(localize.language, { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" }).format(day * DAY_MS);
   const [year, month, date] = calendarDate(day).split("-");
   return `${Number(date)} ${MONTHS[Number(month) - 1]} ${year}`;
 };
 
 // Whole periods until the flames meet, their count rounded to tenths (marked ~ when rounded), and the calendar day the
 // capacity runs out when a start date is supplied.
-function depletion({ timeUnit, startDay }, { remaining, combined }) {
+function depletion({ timeUnit, startDay }, { remaining, combined }, localize) {
   const tenths = (remaining * 20n + combined) / (2n * combined), exact = (remaining * 10n) % combined === 0n;
-  const periods = `${exact ? "" : "~"}${tenths % 10n === 0n ? tenths / 10n : (Number(tenths) / 10).toFixed(1)} ${PERIODS[timeUnit].short}`;
+  const periods = `${exact ? "" : "~"}${tenths % 10n === 0n ? tenths / 10n : localize.decimal((Number(tenths) / 10).toFixed(1))} ${localize(PERIODS[timeUnit].short)}`;
   if (startDay === undefined) return { periods };
   let day;
   if (timeUnit === "month") {
     const whole = remaining / combined, anchor = addMonths(startDay, Number(whole)), next = addMonths(startDay, Number(whole) + 1);
     day = anchor + Number(((remaining - whole * combined) * BigInt(next - anchor)) / combined);
   } else day = startDay + Number((remaining * BigInt(PERIODS[timeUnit].days)) / combined);
-  return { periods, date: displayDate(day) };
+  return { periods, date: displayDate(day, localize) };
 }
 
 // A teardrop flame standing on its base point, its tip leaning sideways by lean.
@@ -104,24 +106,24 @@ const textBlock = (lines) => ({
   height: lines.reduce((sum, line) => sum + line.height, 0) + LABEL.lineGap * (lines.length - 1),
 });
 
-export function layoutCandle(parameters, measureText, options) {
+export function layoutCandle(parameters, measureText, options, localize = englishLabels) {
   const { capacity, left, right, timeUnit, prefix = "", suffix = "" } = parameters;
   const { padding } = styleGeometry(options), style = styleText(options);
   const grid = burnGrid(parameters);
-  const amount = amountFormatter([capacity, left.value, right.value, left.demandRate, right.demandRate], { prefix, suffix });
+  const amount = amountFormatter([capacity, left.value, right.value, left.demandRate, right.demandRate], { prefix, suffix }, localize.language);
   const remaining = sumAmounts([capacity, -left.value, -right.value]);
   const wrap = (text, type) => wrapLines(text, { style: type, maxWidth: LABEL.text, wordCap: Infinity, measureText });
-  const unit = PERIODS[timeUnit].short;
+  const unit = localize(PERIODS[timeUnit].short);
   const ends = [left, right].map((end) => textBlock([wrap(end.label, style.title), wrap(`${amount(end.demandRate)}/${unit}`, TYPE_SCALE.bodyStrong)]));
-  const meet = depletion({ timeUnit, startDay: parameters.start === undefined ? undefined : calendarDay(parameters.start, "start") }, grid);
+  const meet = depletion({ timeUnit, startDay: parameters.start === undefined ? undefined : calendarDay(parameters.start, "start") }, grid, localize);
   const meetText = textBlock([wrapEyebrow(parameters.depletionLabel, { maxWidth: LABEL.text, wordCap: Infinity, measureText }), wrap(meet.date ? `${meet.periods} · ${meet.date}` : meet.periods, TYPE_SCALE.bodyStrong)]);
   const spans = [
     textBlock([wrap(parameters.valueLabel, TYPE_SCALE.small), wrap(amount(left.value), TYPE_SCALE.bodyStrong)]),
-    textBlock([wrap(parameters.remainingLabel, TYPE_SCALE.small), wrap(amountFormatter([remaining], { prefix, suffix })(remaining), TYPE_SCALE.bodyStrong)]),
+    textBlock([wrap(parameters.remainingLabel, TYPE_SCALE.small), wrap(amountFormatter([remaining], { prefix, suffix }, localize.language)(remaining), TYPE_SCALE.bodyStrong)]),
     textBlock([wrap(parameters.valueLabel, TYPE_SCALE.small), wrap(amount(right.value), TYPE_SCALE.bodyStrong)]),
   ];
   const capacityText = textBlock([wrap(`${parameters.capacityLabel} ${amount(capacity)}`, TYPE_SCALE.bodyStrong)]);
-  const note = textBlock([wrapLines(`Each ring marks one ${timeUnit} of burn at that end's rate`, { style: TYPE_SCALE.small, maxWidth: CANDLE.length, measureText })]);
+  const note = textBlock([wrapLines(localize("Each ring marks one {0} of burn at that end's rate", [localize(timeUnit)]), { style: TYPE_SCALE.small, maxWidth: CANDLE.length, measureText })]);
 
   const R = CANDLE.radius, L = CANDLE.length, scale = L / capacity;
   const xLeft = left.value * scale, xRight = L - right.value * scale;
@@ -129,7 +131,7 @@ export function layoutCandle(parameters, measureText, options) {
   const xMeet = xLeft + (xRight - xLeft) * (left.demandRate / (left.demandRate + right.demandRate));
   const rings = Number((grid.remaining - 1n) / grid.combined);
 
-  const plain = (values) => amountFormatter(values);
+  const plain = (values) => amountFormatter(values, undefined, localize.language);
   const tickSet = (() => {
     for (let count = RULER.ticks; count >= 2; count--) {
       const { ticks } = valueScale([0, capacity], { ticks: count });

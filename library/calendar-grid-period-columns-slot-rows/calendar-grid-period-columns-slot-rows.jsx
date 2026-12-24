@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Divider, StyleCard, Surface, TYPE_SCALE, TextLines, cardShadowReach, evenCeil, layoutHeaderGrid, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -9,7 +10,7 @@ import {
 const CONTEXT = "Equal-height slots; start and end slots included.";
 const EVENT = Object.freeze({ minWidth: 104, maxWidth: 148, wordCap: 280, minHeight: 36, gap: 6, slotLabelWidth: 90 });
 
-export function layoutCalendar({ periods, slots, events }, measureText, options) {
+export function layoutCalendar({ periods, slots, events }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), text = styleText(options), shadow = cardShadowReach(options);
   const { padding, textScale } = treatment;
   const wordCap = EVENT.wordCap * textScale;
@@ -22,7 +23,7 @@ export function layoutCalendar({ periods, slots, events }, measureText, options)
     columnHeads, rowHeads: slotHeads.map((head) => ({ width: head.width + EVENT.gap, height: head.height })),
     columnWidths: periods.map(() => columnWidth), rowHeights: slots.map(() => slotHeight), gap: EVENT.gap,
   });
-  const context = wrapLines(CONTEXT, { style: TYPE_SCALE.small, maxWidth: frame.width, measureText });
+  const context = wrapLines(localize(CONTEXT), { style: TYPE_SCALE.small, maxWidth: frame.width, measureText });
   const contextTop = padding + frame.height + treatment.gap;
   return {
     context, contextTop, treatment, shadow, frame, columnHeads, slotHeads, events: measured,

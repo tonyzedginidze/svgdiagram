@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   TextLines,
   wrapLines,
   TYPE_SCALE,
@@ -15,8 +16,8 @@ const BAR = Object.freeze({
   height: 22,
   rowGap: 18,
 });
-export function layoutDiagram(p, measureText) {
-  const format = amountFormatter(p.changes.flatMap((r) => [r.before, r.after]));
+export function layoutDiagram(p, measureText, localize = englishLabels) {
+  const format = amountFormatter(p.changes.flatMap((r) => [r.before, r.after]), undefined, localize.language);
   const rows = p.changes.map((r) => ({
     ...r,
     text: wrapLines(r.aspect, {

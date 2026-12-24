@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   amountFormatter,
   boxFaces,
   contactShadow,
@@ -46,9 +47,9 @@ export function groupRuns(bars) {
   }, []);
 }
 
-export function layoutPrismColumns({ bars, prefix, suffix }, measureText, options) {
+export function layoutPrismColumns({ bars, prefix, suffix }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter(bars.map((bar) => bar.value), { prefix, suffix });
+  const format = amountFormatter(bars.map((bar) => bar.value), { prefix, suffix }, localize.language);
   const wrap = (text, textStyle) => wrapLines(text, { style: textStyle, maxWidth: LABEL.maxWidth * geometry.textScale, wordCap: LABEL.wordCap * geometry.textScale, measureText });
   const values = bars.map((bar) => wrap(format(bar.value), style.title));
   const labels = bars.map((bar) => wrap(bar.label, style.description));

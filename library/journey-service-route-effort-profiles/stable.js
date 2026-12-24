@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireChoice, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { ServiceRouteEffortProfilesBody, layoutServiceRouteEffortProfiles } from "./journey-service-route-effort-profiles.jsx";
@@ -106,8 +107,8 @@ export function validate(input) {
   return {...presentationText(input),timeUnit,routes,sections};
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutServiceRouteEffortProfiles(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutServiceRouteEffortProfiles(parameters, measureText, options, localize);
   return { body: React.createElement(ServiceRouteEffortProfilesBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

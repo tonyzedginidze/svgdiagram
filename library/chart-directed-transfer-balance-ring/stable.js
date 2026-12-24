@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { TransferBalanceRingBody, layoutTransferBalanceRing } from "./chart-directed-transfer-balance-ring.jsx";
@@ -102,8 +103,8 @@ export function validate(input) {
   return { ...presentationText(input), unit, nodes, edges };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutTransferBalanceRing(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTransferBalanceRing(parameters, measureText, options, localize);
   return { body: React.createElement(TransferBalanceRingBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

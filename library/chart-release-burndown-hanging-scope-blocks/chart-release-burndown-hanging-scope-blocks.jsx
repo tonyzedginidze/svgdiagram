@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   accentShade,
   amountFormatter,
   boxFaces,
@@ -92,7 +93,7 @@ function blockEdges(bottom, top, step) {
   return [...edges].sort((a, b) => a - b);
 }
 
-export function layoutReleaseBurndown({ suffix, total, openingLabel, doneLabel, introducedLabel, remainingLabel, projectionLabel, periods }, measureText, options) {
+export function layoutReleaseBurndown({ suffix, total, openingLabel, doneLabel, introducedLabel, remainingLabel, projectionLabel, periods }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
   const columns = burndownColumns(total, periods);
   const tops = columns.map((column) => column.top), bottoms = columns.map((column) => column.bottom);
@@ -105,7 +106,7 @@ export function layoutReleaseBurndown({ suffix, total, openingLabel, doneLabel, 
   const pointHeight = PRISM.plotHeight / (high - low);
 
   const amounts = [total, ...periods.flatMap((period) => [period.completed, period.added]), ...columns.map((column) => column.top - column.bottom), step];
-  const format = amountFormatter(amounts), formatUnit = amountFormatter(amounts, { suffix });
+  const format = amountFormatter(amounts, undefined, localize.language), formatUnit = amountFormatter(amounts, { suffix }, localize.language);
   const cell = (text, cellStyle) => measureLines([text], { style: cellStyle, measureText });
   const slotCount = columns.length + trend.future;
   const ledgerCells = Array.from({ length: slotCount }, (_, index) => {

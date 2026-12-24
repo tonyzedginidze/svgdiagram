@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, Surface, TITLE_BLOCK_STYLE, TYPE_SCALE, TextFitError, TextLines, TitleBlock, amountFormatter, evenCeil, legendColumns,
   measureLegendItem, measureLines, mixHex, roundCoordinate, sectorPath, seriesColors, sharesOf, shareTexts, spreadLabels, styleGeometry,
   styleText, sumAmounts, textOn, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock,
@@ -67,13 +68,13 @@ function stackSide(labels, { column, sign, bound, outer }) {
   return placed;
 }
 
-export function layoutSunburst({ groups, segments, prefix, suffix, totalLabel }, measureText, options) {
+export function layoutSunburst({ groups, segments, prefix, suffix, totalLabel }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), scale = treatment.textScale;
   const values = segments.map((segment) => segment.value);
   const groupTotals = groups.map((group) => sumAmounts(segments.filter((segment) => segment.group === group.name).map((segment) => segment.value)));
   const total = sumAmounts(values);
-  const format = amountFormatter([...values, ...groupTotals, total], { prefix, suffix });
-  const segmentShares = shareTexts(values), groupShares = shareTexts(groupTotals);
+  const format = amountFormatter([...values, ...groupTotals, total], { prefix, suffix }, localize.language);
+  const segmentShares = shareTexts(values, localize.language), groupShares = shareTexts(groupTotals, localize.language);
 
   const center = totalLabel === undefined ? null : wrapTitleBlock(
     { title: format(total), description: totalLabel },
@@ -133,10 +134,10 @@ export function layoutSunburst({ groups, segments, prefix, suffix, totalLabel },
     description: segments[index].group, value: format(values[index]), secondary: segmentShares[index],
   }, legendStyle));
   const columns = legendColumns([...groupEntries, ...segmentEntries]);
-  const groupCaption = wrapEyebrow("Groups", { maxWidth: columns.width, measureText });
-  const segmentCaption = segmentEntries.length ? wrapEyebrow(keyedOrder.length ? "Keyed segments" : "Zero segments", { maxWidth: columns.width, measureText }) : null;
+  const groupCaption = wrapEyebrow(localize("Groups"), { maxWidth: columns.width, measureText });
+  const segmentCaption = segmentEntries.length ? wrapEyebrow(keyedOrder.length ? localize("Keyed segments") : localize("Zero segments"), { maxWidth: columns.width, measureText }) : null;
   const zeros = listed.length > keyedOrder.length;
-  const noteText = `Angles proportional to amounts · Shares rounded${zeros ? " · Zero amounts listed, not drawn" : ""}`;
+  const noteText = localize("Angles proportional to amounts · Shares rounded{0}", [zeros ? localize(" · Zero amounts listed, not drawn") : ""]);
   let note = wrapLines(noteText, { style: TYPE_SCALE.small, maxWidth: columns.width, measureText });
 
   const rows = [];

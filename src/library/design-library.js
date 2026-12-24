@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import { access, lstat, readFile, readdir } from "node:fs/promises";
 import { dirname, resolve, sep } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -6,7 +7,10 @@ import { assertDesignCategories } from "./design-categories.js";
 import { assertDesignWet } from "./design-wet.js";
 
 export const PACKAGE_DIRECTORY = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
-export const LIBRARY_DIRECTORY = resolve(PACKAGE_DIRECTORY, "library");
+// The public build puts its indexed templates next to this module. The source checkout keeps them at the package root.
+export const LIBRARY_DIRECTORY = existsSync(new URL("./catalog-index.json", import.meta.url))
+  ? dirname(fileURLToPath(import.meta.url))
+  : resolve(PACKAGE_DIRECTORY, "library");
 export const DRAFT_DIRECTORY = resolve(PACKAGE_DIRECTORY, "drafts");
 const DESIGN_ID = /^[a-z0-9][a-z0-9-]{0,63}$/;
 const STABLE_FILE = "stable.js";

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, PILL, Pill, Surface, TYPE_SCALE, TextFitError, TextLines, amountFormatter, evenCeil, flowRows, markerExtent,
   measureLines, measurePill, roundCoordinate, spreadLabels, styleGeometry, styleText, useTheme, valuePosition, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -67,15 +68,15 @@ function trackLengthFor(metrics, formats, measureText) {
   return evenCeil(Math.max(TRACK.length, ...needed));
 }
 
-export function layoutBenchmark({ subjectLabel, peerLabel, metrics }, measureText, options) {
+export function layoutBenchmark({ subjectLabel, peerLabel, metrics }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options),
     style = styleText(options),
     { padding, gap, textScale } = treatment,
     markerReach = markerExtent(SUBJECT.marker),
     quartiles = metrics[0].lowerQuartile !== undefined;
-  const formats = metrics.map((m) => amountFormatter([...rowAmounts(m), m.value], { prefix: m.prefix, suffix: m.suffix }));
+  const formats = metrics.map((m) => amountFormatter([...rowAmounts(m), m.value], { prefix: m.prefix, suffix: m.suffix }, localize.language));
   const names = metrics.map((m) => wrapLines(m.label, { style: style.title, maxWidth: LABEL.width * textScale, wordCap: LABEL.wordCap * textScale, measureText }));
-  const hints = metrics.map((m) => m.better && measureLines([BETTER_TEXT[m.better]], { style: TYPE_SCALE.small, measureText }));
+  const hints = metrics.map((m) => m.better && measureLines([localize(BETTER_TEXT[m.better])], { style: TYPE_SCALE.small, measureText }));
   const labelWidth = Math.ceil(Math.max(...names.map((n) => n.width), ...hints.map((h) => (h ? h.width + HINT.gap + HINT.arrow : 0))));
   const trackLeft = padding + labelWidth + gap * 2,
     trackLength = trackLengthFor(metrics, formats, measureText);
@@ -117,9 +118,9 @@ export function layoutBenchmark({ subjectLabel, peerLabel, metrics }, measureTex
     return row;
   });
   const legendEntries = [
-    { kind: "range", label: `${peerLabel}, min–max` },
-    ...(quartiles ? [{ kind: "quartiles", label: "25th–75th percentile" }] : []),
-    { kind: "median", label: "Median" },
+    { kind: "range", label: localize("{0}, min–max", [peerLabel]) },
+    ...(quartiles ? [{ kind: "quartiles", label: localize("25th–75th percentile") }] : []),
+    { kind: "median", label: localize("Median") },
     { kind: "subject", label: subjectLabel },
   ].map((entry) => {
     const text = wrapLines(entry.label, { style: TYPE_SCALE.small, maxWidth: SWATCH.maxWidth, wordCap: SWATCH.wordCap, measureText });
@@ -128,7 +129,7 @@ export function layoutBenchmark({ subjectLabel, peerLabel, metrics }, measureTex
   const legendRowHeight = Math.max(...legendEntries.map((entry) => entry.height));
   const legend = flowRows(legendEntries, { maxWidth: right - padding, gap: SWATCH.itemGap, rowGap: SWATCH.rowGap, rowHeight: legendRowHeight });
   const legendY = y,
-    note = measureLines([SCALE_NOTE], { style: TYPE_SCALE.small, measureText }),
+    note = measureLines([localize(SCALE_NOTE)], { style: TYPE_SCALE.small, measureText }),
     noteY = legendY + legend.height + gap / 2;
   right = Math.max(right, padding + legend.width, padding + note.width);
   return {

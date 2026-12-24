@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, cylinderFaces, evenCeil, floorCirclePoint, isometricProjection, itemColors, measureLines,
   ringSectorFaces, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -35,11 +36,11 @@ function stageText(stage, formatValue, measureText, style) {
   };
 }
 
-export function layoutArrowShaftRings({ stages, valueLabel, unit }, measureText, options) {
+export function layoutArrowShaftRings({ stages, valueLabel, unit }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const project = isometricProjection({ x: 0, y: 0, ...VIEW });
   const count = stages.length, largest = Math.max(...stages.map((stage) => stage.value));
-  const formatValue = amountFormatter(stages.map((stage) => stage.value), { suffix: unit });
+  const formatValue = amountFormatter(stages.map((stage) => stage.value), { suffix: unit }, localize.language);
   const texts = stages.map((stage) => stageText(stage, formatValue, measureText, style));
   const outers = stages.map((stage) => (RING.radius * stage.value) / largest);
   const across = VIEW.unitY / VIEW.unitX;
@@ -90,7 +91,7 @@ export function layoutArrowShaftRings({ stages, valueLabel, unit }, measureText,
 
   const left = Math.min(solid.minX, ...rawLabels.map((label) => label.centerX - label.text.width / 2));
   const right = Math.max(solid.maxX, ...rawLabels.map((label) => label.centerX + label.text.width / 2));
-  const noteLines = wrapLines(`Ring diameter to scale: ${valueLabel} · equal spacing shows order only`, { style: TYPE_SCALE.small, maxWidth: right - left, measureText });
+  const noteLines = wrapLines(localize("Ring diameter to scale: {0} · equal spacing shows order only", [valueLabel]), { style: TYPE_SCALE.small, maxWidth: right - left, measureText });
   const contentTop = Math.min(solid.minY, ...rawLabels.map((label) => label.top));
   const contentBottom = Math.max(solid.maxY, ...rawLabels.map((label) => label.top + label.text.height));
   const shiftX = padding - left, shiftY = padding - contentTop;

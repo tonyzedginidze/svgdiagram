@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { ChecklistBody, layoutChecklist } from "./checklist-card-completion-markers-titled-tasks.jsx";
 export const id = "checklist-card-completion-markers-titled-tasks";
 const LIMITS = Object.freeze({ title: 48, description: 100, section: 28 });
@@ -26,8 +26,8 @@ export function validate(value) {
   if (sections.size > 3) throw new TypeError("Use at most three supplied sections");
   return { ...presentationText(value), tasks };
 }
-export function render({ title, subtext, tasks }, { measureText, options }) {
-  const layout = layoutChecklist(tasks, measureText, options);
+export function render({ title, subtext, tasks }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutChecklist(tasks, measureText, options, localize);
   return { body: React.createElement(ChecklistBody, { tasks, layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

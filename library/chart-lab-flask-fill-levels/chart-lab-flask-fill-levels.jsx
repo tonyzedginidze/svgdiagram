@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, measureLines, mixHex, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, textOn, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -57,9 +58,9 @@ function levelFor(points, share) {
 
 const pathOf = (points) => `M${points.map((point) => point.map(roundCoordinate).join(" ")).join("L")}Z`;
 
-export function layoutLabFlasks({ metrics }, measureText, options) {
+export function layoutLabFlasks({ metrics }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter(metrics.map(({ value }) => value), { suffix: "%" });
+  const format = amountFormatter(metrics.map(({ value }) => value), { suffix: "%" }, localize.language);
   const texts = metrics.map((metric) => {
     const title = wrapLines(metric.title, { style: style.title, maxWidth: TEXT.width, wordCap: TEXT.wordCap, measureText });
     const description = wrapLines(metric.description, { style: TYPE_SCALE.small, maxWidth: TEXT.width, wordCap: TEXT.wordCap, measureText });

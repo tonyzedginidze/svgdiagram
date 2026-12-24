@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Bullet,
   Surface,
   TYPE_SCALE,
@@ -77,20 +78,20 @@ function blobClearance(horizontal, { rx, ry }, gap) {
   return horizontal >= a ? 0 : b * Math.sqrt(1 - (horizontal / a) ** 2);
 }
 
-export function layoutCynefin(parameters, measureText, options) {
+export function layoutCynefin(parameters, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options);
   const styles = styleText(options);
   const pad = geometry.padding;
-  const unknown = parameters.unknownLabel ?? "Not specified";
+  const unknown = parameters.unknownLabel ?? localize("Not specified");
   const entryOf = (kind) => parameters.entries.find((entry) => entry.kind === kind);
 
   const domains = CYNEFIN_DOMAINS.map((domain) => {
     const entry = entryOf(domain.kind);
     const empty = entry.points.length === 0;
-    return { ...domain, empty, block: domainBlock(entry.label ?? domain.label, entry.description ?? domain.practice, empty ? [unknown] : entry.points, styles, measureText) };
+    return { ...domain, empty, block: domainBlock(entry.label ?? localize(domain.label), entry.description ?? localize(domain.practice), empty ? [unknown] : entry.points, styles, measureText) };
   });
   const confusionEntry = entryOf(CONFUSION.kind);
-  const confusionLabel = wrapLines(confusionEntry.label ?? CONFUSION.label, { style: styles.title, maxWidth: BLOB.textWidth, wordCap: Infinity, measureText });
+  const confusionLabel = wrapLines(confusionEntry.label ?? localize(CONFUSION.label), { style: styles.title, maxWidth: BLOB.textWidth, wordCap: Infinity, measureText });
   const confusionPoints = confusionEntry.points.map((value) => wrapLines(value, { style: TYPE_SCALE.small, maxWidth: BLOB.textWidth, wordCap: Infinity, measureText }));
   const confusionHeight = confusionLabel.height + confusionPoints.reduce((sum, line) => sum + BLOB.textGap + line.height, 0);
   const confusionWidth = Math.max(confusionLabel.width, ...confusionPoints.map((line) => line.width));

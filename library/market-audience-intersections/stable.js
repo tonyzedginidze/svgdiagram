@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { AudienceIntersectionsBody, layoutAudienceIntersections } from "./market-audience-intersections.jsx";
@@ -71,8 +72,8 @@ export function validate(input) {
   if (signatures.includes("[]") || new Set(signatures).size !== signatures.length) throw new TypeError("Combinations must represent distinct nonempty memberships");
   return { ...presentationText(input), sets, combinations, edges };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutAudienceIntersections(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutAudienceIntersections(parameters, measureText, options, localize);
   return { body: React.createElement(AudienceIntersectionsBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

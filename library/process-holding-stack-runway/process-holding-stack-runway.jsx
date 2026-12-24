@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, Connector, badgeDimensions, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, contactShadow, cylinderFaces, evenCeil, extrusionFaces, measureBadgeLabel, mixHex,
   roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -203,7 +204,7 @@ function buildScene(plan, project) {
   };
 }
 
-export function layoutHoldingStack({ name, description, inService, durationLabel, entries }, measureText, options) {
+export function layoutHoldingStack({ name, description, inService, durationLabel, entries }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const rows = entries.map((entry, index) => measureRow(entry, index, durationLabel, style, measureText));
   const gap = Math.max(LEVEL.minGap, Math.max(...rows.map((row) => row.height)) + LEVEL.rowGap);
@@ -226,7 +227,7 @@ export function layoutHoldingStack({ name, description, inService, durationLabel
     name: { title: nameLines, description: descriptionLines, width: Math.ceil(Math.max(nameLines.width, descriptionLines.width)), height: nameLines.height + CAPTION.lineGap + descriptionLines.height },
   };
   if (inService !== undefined) {
-    const eyebrow = wrapEyebrow("Landing now", { maxWidth: CAPTION.width, wordCap: Infinity, measureText });
+    const eyebrow = wrapEyebrow(localize("Landing now"), { maxWidth: CAPTION.width, wordCap: Infinity, measureText });
     const title = wrapLines(inService, { style: style.title, maxWidth: CAPTION.width, wordCap: Infinity, measureText });
     captions.landing = { eyebrow, title, width: Math.ceil(Math.max(eyebrow.width, title.width)), height: eyebrow.height + CAPTION.lineGap + title.height };
   }

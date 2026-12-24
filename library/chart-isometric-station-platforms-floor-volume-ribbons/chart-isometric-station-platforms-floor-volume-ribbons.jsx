@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   PlotAnnotation,
   SolidShadow,
   StyleSolid,
@@ -81,12 +82,12 @@ const overlaps = ([[ax1, ay1], [ax2, ay2]], [[bx1, by1], [bx2, by2]], gap) => ax
 const grown = ([[x1, y1], [x2, y2]], gap) => [[x1 - gap, y1 - gap], [x2 + gap, y1 - gap], [x2 + gap, y2 + gap], [x1 - gap, y2 + gap]];
 const bounds = (points) => [[Math.min(...points.map(([x]) => x)), Math.min(...points.map(([, y]) => y))], [Math.max(...points.map(([x]) => x)), Math.max(...points.map(([, y]) => y))]];
 
-export function layoutStationFlows({ stages, nodes, edges, valueLabel, unit }, measureText, options) {
+export function layoutStationFlows({ stages, nodes, edges, valueLabel, unit }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), text = styleText(options);
   const stageIndex = new Map(stages.map((stage, index) => [stage.name, index]));
   const stageOf = new Map(nodes.map((node) => [node.id, stageIndex.get(node.stage)]));
   const totals = new Map(nodes.map((node) => [node.id, sumAmounts(edges.filter((edge) => (stageOf.get(node.id) === 0 ? edge.from : edge.to) === node.id).map((edge) => edge.value))]));
-  const format = amountFormatter([...edges.map((edge) => edge.value), ...totals.values()], unit ? { suffix: unit } : {});
+  const format = amountFormatter([...edges.map((edge) => edge.value), ...totals.values()], unit ? { suffix: unit } : {}, localize.language);
   const order = orderColumns(stages.map((stage) => nodes.filter((node) => node.stage === stage.name).map((node) => node.id)), edges.map(({ from, to }) => [from, to])).columns;
 
   const names = new Map(nodes.map((node) => [node.id, wrapLines(node.label, { style: text.title, maxWidth: STATION.nameWidth, wordCap: STATION.wordCap, measureText })]));
@@ -147,7 +148,7 @@ export function layoutStationFlows({ stages, nodes, edges, valueLabel, unit }, m
     at: [-FLOOR.margin, shadowBack - FLOOR.margin, 0],
     size: [widest + FLOOR.margin * 2, (stages.length - 1) * pitch + STATION.depth - shadowBack + FLOOR.margin * 2, thickness],
   };
-  const caption = wrapLines(`Ribbon width: ${valueLabel}, on one shared scale · each station total adds up its ribbons`, { style: TYPE_SCALE.small, maxWidth: CAPTION.maxWidth, measureText });
+  const caption = wrapLines(localize("Ribbon width: {0}, on one shared scale · each station total adds up its ribbons", [valueLabel]), { style: TYPE_SCALE.small, maxWidth: CAPTION.maxWidth, measureText });
 
   const place = (project) => {
     const [pu, pv] = plinth.at, [du, dv] = plinth.size;

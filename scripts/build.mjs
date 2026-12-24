@@ -114,8 +114,13 @@ export async function buildAll() {
   await rm(DIST_DIR, { recursive: true, force: true });
   await mkdir(DIST_LIBRARY_DIR, { recursive: true });
 
-  const srcFiles = (await walkFiles(SRC_DIR)).filter((file) => file.endsWith(".js") || file.endsWith(".jsx"));
-  await runPool(srcFiles, 16, (file) => compileCodeFile(file, resolve(DIST_DIR, relative(SRC_DIR, file))));
+  const srcFiles = (await walkFiles(SRC_DIR)).filter(file => [".js", ".jsx", ".json"].includes(extname(file)));
+  await runPool(srcFiles, 16, async file => {
+    const output = resolve(DIST_DIR, relative(SRC_DIR, file));
+    if (extname(file) !== ".json") return compileCodeFile(file, output);
+    await mkdir(dirname(output), { recursive: true });
+    await copyFile(file, output);
+  });
 
   const entries = await readdir(LIBRARY_DIR, { withFileTypes: true });
   const designIds = entries.filter((entry) => entry.isDirectory()).map((entry) => entry.name).sort();

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STATUS_TONES, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, boxFaces, evenCeil, measureLines, mixHex, paletteColor, roundCoordinate, scopedId,
   styleGeometry, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -73,14 +74,14 @@ function layoutArc(group, radiusOf, pitch) {
   };
 }
 
-export function layoutJugglingArcs({ unit, sizeUnit, groups }, measureText, options) {
+export function layoutJugglingArcs({ unit, sizeUnit, groups }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const sizes = groups.flatMap((group) => [...group.active, ...group.dropped]);
   const largest = Math.max(...sizes), smallest = Math.min(...sizes);
   const radiusOf = (size) => BALL.radius * Math.sqrt(size / largest);
   const pitch = 2 * BALL.radius + BALL.gap;
-  const format = amountFormatter(sizes);
-  const count = amountFormatter(groups.flatMap((group) => [group.active.length, group.capacity, group.dropped.length]));
+  const format = amountFormatter(sizes, undefined, localize.language);
+  const count = amountFormatter(groups.flatMap((group) => [group.active.length, group.capacity, group.dropped.length]), undefined, localize.language);
 
   const arcs = groups.map((group) => layoutArc(group, radiusOf, pitch));
   const piles = groups.map((group) => {
@@ -90,8 +91,8 @@ export function layoutJugglingArcs({ unit, sizeUnit, groups }, measureText, opti
   const labels = groups.map((group, index) => {
     const maxWidth = Math.max(COLUMN.minWidth, arcs[index].width + 2 * CUP.radius);
     const name = wrapLines(group.name, { style: TYPE_SCALE.bodyStrong, maxWidth, measureText });
-    const load = measureLines([`${count(group.active.length)} in the air · limit ${count(group.capacity)}`], { style: TYPE_SCALE.small, measureText });
-    const dropped = measureLines([`${count(group.dropped.length)} dropped`], { style: TYPE_SCALE.small, measureText });
+    const load = measureLines([localize("{0} in the air · limit {1}", [count(group.active.length), count(group.capacity)])], { style: TYPE_SCALE.small, measureText });
+    const dropped = measureLines([localize("{0} dropped", [count(group.dropped.length)])], { style: TYPE_SCALE.small, measureText });
     return { name, load, dropped, width: Math.max(name.width, load.width, dropped.width), height: name.height + LABEL.lineGap + load.height + dropped.height };
   });
   const columnWidths = groups.map((_, index) => evenCeil(Math.max(COLUMN.minWidth, arcs[index].width + 2 * CUP.radius, piles[index].width, labels[index].width)));
@@ -107,10 +108,10 @@ export function layoutJugglingArcs({ unit, sizeUnit, groups }, measureText, opti
 
   // The key: ball states that occur, then the size scale with the smallest and largest supplied sizes.
   const states = [
-    ["within", "In the air, within limit"],
-    ["over", "In the air, over limit"],
-    ["open", "Open slot under limit"],
-    ["dropped", "Dropped"],
+    ["within", localize("In the air, within limit")],
+    ["over", localize("In the air, over limit")],
+    ["open", localize("Open slot under limit")],
+    ["dropped", localize("Dropped")],
   ].filter(([kind]) => (kind === "dropped" ? piles.some((pile) => pile.radii.length) : arcs.some((arc) => arc.balls.some((ball) => ball.kind === kind))));
   let stateX = 0;
   const stateEntries = states.map(([kind, text]) => {
@@ -119,7 +120,7 @@ export function layoutJugglingArcs({ unit, sizeUnit, groups }, measureText, opti
     stateX += 2 * KEY.swatch + KEY.swatchGap + label.width + KEY.itemGap;
     return entry;
   });
-  const scaleText = measureLines([`Each ball is one ${unit}; its area shows its size in ${sizeUnit}`], { style: TYPE_SCALE.small, measureText });
+  const scaleText = measureLines([localize("Each ball is one {0}; its area shows its size in {1}", [unit, sizeUnit])], { style: TYPE_SCALE.small, measureText });
   const scaleValues = (smallest === largest ? [largest] : [smallest, largest]).map((size) => ({
     radius: radiusOf(size), label: measureLines([format(size)], { style: TYPE_SCALE.smallStrong, measureText }),
   }));

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
 import { BridgeBody, SPAN, layoutBridge, spanLengths } from "./roadmap-bridge-spans-duration-lengths-pier-marks.jsx";
@@ -50,8 +51,8 @@ export function validate(value) {
   return { ...presentationText(value), unit: requiredText(value.unit, "unit", { max: LIMITS.unit }), phases };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutBridge(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBridge(parameters, measureText, localize);
   return {
     body: React.createElement(BridgeBody, { layout, options }),
     width: layout.width,

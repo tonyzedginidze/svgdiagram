@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { layoutTicketedAuditorium, TicketedAuditoriumBody } from "./events-ticketed-auditorium.jsx";
@@ -64,8 +65,8 @@ export function validate(input) {
   if (used.size !== classes.length) throw new TypeError("Every ticket class must be used by at least one supplied row");
   return { ...presentationText(input), unit, classes, rows };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutTicketedAuditorium(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTicketedAuditorium(parameters, measureText, options, localize);
   return { body: React.createElement(TicketedAuditoriumBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

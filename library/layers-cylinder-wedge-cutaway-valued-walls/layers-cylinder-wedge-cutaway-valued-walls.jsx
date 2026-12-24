@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Bracket, Connector, Marker, SolidShadow, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, contactShadow, evenCeil, floorCirclePoint,
   isometricProjection, markerExtent, measureBracket, measureLines, rampColors, readableInk, ringSectorFaces, roundCoordinate, shareTexts, spreadLabels,
   styleGeometry, styleText, sumAmounts, useTheme, wrapTitleBlock,
@@ -38,9 +39,9 @@ function cutStrip(project, innerRadius, outerRadius, angle) {
   return [at(innerRadius, 0), at(outerRadius, 0), at(outerRadius, CYLINDER.height), at(innerRadius, CYLINDER.height)];
 }
 
-export function layoutCylinderCutaway({ layers, totalLabel, prefix = "", suffix = "" }, measureText, options = {}) {
+export function layoutCylinderCutaway({ layers, totalLabel, prefix = "", suffix = "" }, measureText, options = {}, localize = englishLabels) {
   const values = layers.map(({ value }) => value), total = sumAmounts(values);
-  const format = amountFormatter([...values, total], { prefix, suffix }), shares = shareTexts(values);
+  const format = amountFormatter([...values, total], { prefix, suffix }, localize.language), shares = shareTexts(values, localize.language);
   const textStyle = styleText(options);
   const radii = values.reduce((bounds, value) => [...bounds, bounds.at(-1) + value / total], [0]);
   radii[radii.length - 1] = 1;
@@ -111,7 +112,7 @@ export function layoutCylinderCutaway({ layers, totalLabel, prefix = "", suffix 
   const bracket = measureBracket({}, { length: bracketLength, shape: "square", side: "bottom" });
   const bracketY = roundCoordinate(placed.axis[1] + TOTAL.gap);
   const totalY = roundCoordinate(bracketY + bracket.reach + TOTAL.labelGap);
-  const note = measureLines([NOTE.text], { measureText, style: TYPE_SCALE.small });
+  const note = measureLines([localize(NOTE.text)], { measureText, style: TYPE_SCALE.small });
   const contentBottom = Math.max(bodyHeight, totalY + totalBlock.height);
   const noteY = roundCoordinate(contentBottom + NOTE.gap);
   const width = Math.max(labelX + Math.max(...labels.map(({ width }) => width)), INK_GUTTER + note.width, totalCenter + shiftX + totalBlock.width / 2) + INK_GUTTER;

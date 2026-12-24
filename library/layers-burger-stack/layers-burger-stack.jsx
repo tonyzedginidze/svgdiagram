@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, contactShadow, cylinderFaces, evenAngles, evenCeil, floorCirclePoint, isometricProjection, mixHex,
   prismFaceFills, roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -167,7 +168,7 @@ function layerGeometry(kind, project, z) {
   return { outline: domeOutline(z), seeds: domeSeeds(project, z), summit: -(z + TOP_BUN.height), ...symmetric(domeRadius(level), z + level) };
 }
 
-export function layoutBurgerStack({ layers }, measureText, options) {
+export function layoutBurgerStack({ layers }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const badgeSize = BADGE_SIZES[LABEL.badge].badgeSize;
   const project = isometricProjection({ x: 0, y: 0, unitX: Math.SQRT1_2, unitY: Math.SQRT1_2 * VIEW.depth, unitZ: 1 });
@@ -212,7 +213,7 @@ export function layoutBurgerStack({ layers }, measureText, options) {
     };
   });
 
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: column * 2, measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: column * 2, measureText });
   const noteY = Math.max(...floorShadow.map(([, y]) => y)) + NOTE.gap;
   const sideWidth = (side) => Math.max(0, ...labels.filter((label) => label.side === side).map((label) => label.entry.width));
   const left = -column - badgeSize - LABEL.textGap - sideWidth(-1), right = column + badgeSize + LABEL.textGap + sideWidth(1);

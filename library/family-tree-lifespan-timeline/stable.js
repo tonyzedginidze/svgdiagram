@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, descendantTree, familyInstruction, familySchema, flattenTree, foundingUnion, presentationInstruction,
   presentationText, requireEveryPerson, requireObject, validFamily,
 } from "svgdiagram-ai/kit";
@@ -43,8 +44,8 @@ export function validate(value) {
   return { ...presentationText(value), ...family };
 }
 
-export function render({ title, subtext, ...family }, { measureText, options }) {
-  const layout = layoutLifespanTree(family, measureText, options);
+export function render({ title, subtext, ...family }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutLifespanTree(family, measureText, options, localize);
   return {
     body: React.createElement(LifespanTreeBody, { layout, options }),
     width: layout.width,

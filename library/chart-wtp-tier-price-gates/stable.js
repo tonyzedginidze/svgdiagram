@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   equalAmountSums,
@@ -117,8 +118,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutTierGates(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTierGates(parameters, measureText, options, localize);
   return {
     body: React.createElement(TierGatesBody, { layout, options }),
     width: layout.width,

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   ColorScale,
   LegendItem,
   SolidShadow,
@@ -42,11 +43,11 @@ const SQRT3 = Math.sqrt(3);
 // The width of floor, along u or v, whose projected band holds an upright block.
 const uprightReach = (block) => (block.width + block.height * SQRT3) / 2;
 
-export function layoutSkyline({ rows, columns, cells }, measureText, options) {
+export function layoutSkyline({ rows, columns, cells }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
   const values = cells.map((cell) => cell.value);
   const lowest = Math.min(...values), highest = Math.max(...values);
-  const format = amountFormatter(values);
+  const format = amountFormatter(values, undefined, localize.language);
   const name = (label) => wrapLines(label, { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.maxWidth, wordCap: Infinity, measureText });
   const rowNames = rows.map(name), columnNames = columns.map(name);
   const names = [...rowNames, ...columnNames];
@@ -67,7 +68,7 @@ export function layoutSkyline({ rows, columns, cells }, measureText, options) {
   const outline = [[bounds.uMin, bounds.vMin], [bounds.uMax, bounds.vMin], [bounds.uMax, bounds.vMax], [bounds.uMin, bounds.vMax]];
   const constant = lowest === highest;
   const scale = constant ? null : measureColorScale({ low: format(lowest), high: format(highest) }, { measureText });
-  const constantKey = constant ? measureLegendItem({ label: format(lowest), description: "All observed values" }, {
+  const constantKey = constant ? measureLegendItem({ label: format(lowest), description: localize("All observed values") }, {
     size: "sm", shape: "square", maxWidth: KEY.constantWidth, measureText, style: { title: TYPE_SCALE.smallStrong, description: TYPE_SCALE.small },
   }) : null;
   const key = scale ?? constantKey;

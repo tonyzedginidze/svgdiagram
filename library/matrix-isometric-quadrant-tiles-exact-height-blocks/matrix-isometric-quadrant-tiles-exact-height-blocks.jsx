@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   PlotAnnotation,
   plotAnnotationCorners,
   Axis,
@@ -79,9 +80,9 @@ const toUv = ([x, d]) => [(x + d) / 2, (d - x) / 2];
 const inside = ([u, v], [u0, v0, u1, v1]) => u >= u0 && u <= u1 && v >= v0 && v <= v1;
 const square = ([u, v], side) => [[u, v], [u + side, v], [u + side, v + side], [u, v + side]];
 
-export function layoutQuadrantBlocks({ xAxis, yAxis, quadrants, valueLabel, nodes, prefix, suffix }, measureText, options) {
+export function layoutQuadrantBlocks({ xAxis, yAxis, quadrants, valueLabel, nodes, prefix, suffix }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter(nodes.map((node) => node.value), { prefix, suffix });
+  const format = amountFormatter(nodes.map((node) => node.value), { prefix, suffix }, localize.language);
   const wrap = (text, textStyle) => wrapLines(text, { style: textStyle, maxWidth: LABEL.maxWidth * geometry.textScale, wordCap: Infinity, measureText });
   const items = nodes.map((node) => ({ ...node, name: wrap(node.label, style.description), amount: wrap(format(node.value), style.title) }));
   const half = evenCeil(Math.max(BLOCK.minHalfWidth, ...items.map((item) => (Math.max(item.name.width, item.amount.width) + BLOCK.labelInset) / 2)));
@@ -113,7 +114,7 @@ export function layoutQuadrantBlocks({ xAxis, yAxis, quadrants, valueLabel, node
   const axes = { x: measureMatrixAxis(xAxis, { minLength: axisLength, measureText }), y: measureMatrixAxis(yAxis, { minLength: axisLength, measureText }) };
   const thickness = plinthTop([axes.x, axes.y]);
   const base = thickness + TILE.height;
-  const keyText = wrapLines(`Block height: ${valueLabel}`, { style: style.description, maxWidth: LABEL.nameWidth * 3, wordCap: Infinity, measureText });
+  const keyText = wrapLines(localize("Block height: {0}", [valueLabel]), { style: style.description, maxWidth: LABEL.nameWidth * 3, wordCap: Infinity, measureText });
 
   const place = (project) => {
     const plinth = { at: [-PLINTH.margin, -PLINTH.margin, 0], size: [faceLength, faceLength, thickness] };

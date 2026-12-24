@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface, StyleCard, Divider, TextLines, TitleBlock, Callout, measureCallout, TYPE_SCALE,
   wrapLines, wrapTitleBlock, stackOffsets, evenCeil, useTheme, styleText, styleGeometry,
   itemColors, cardShadowReach, styleCardFill,
@@ -8,7 +9,7 @@ import {
 // Document columns, leader corridor and example-point spacing.
 const SHEET = Object.freeze({ width: 248, leader: 72, calloutWidth: 242, wordCap: 480, pointGap: 6 });
 
-export function layoutDocumentAnatomy({ subject, sections }, measureText, options) {
+export function layoutDocumentAnatomy({ subject, sections }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options);
   const { padding, gap, textScale } = treatment;
   const shadow = cardShadowReach(options);
@@ -37,7 +38,7 @@ export function layoutDocumentAnatomy({ subject, sections }, measureText, option
     return section;
   });
   const sheetHeight = y;
-  const note = wrapLines("Section sizes are schematic", { style: TYPE_SCALE.small, maxWidth: sheetWidth, measureText });
+  const note = wrapLines(localize("Section sizes are schematic"), { style: TYPE_SCALE.small, maxWidth: sheetWidth, measureText });
   const calloutX = sheetX + sheetWidth + SHEET.leader;
   const noteY = padding + sheetHeight + gap;
   return {

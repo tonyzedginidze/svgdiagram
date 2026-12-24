@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, STATUS_TONES, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, measureLines, mixHex,
   prismFaceFills, roundCoordinate, spreadLabels, styleGeometry, styleText, sumAmounts, useTheme, valueScale, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -160,23 +161,23 @@ function sceneExtent(scene) {
 }
 
 // How many periods remain until the minimum if the latest drop repeats, as displayed text.
-function forecastText({ observations, minimum, timeUnit }, format) {
+function forecastText({ observations, minimum, timeUnit }, format, localize) {
   const latest = observations.at(-1), previous = observations.at(-2);
-  if (latest.value <= minimum) return `Already ${latest.value === minimum ? "at" : "below"} this level in ${latest.label}`;
+  if (latest.value <= minimum) return localize(latest.value === minimum ? "Already at this level in {0}" : "Already below this level in {0}", [latest.label]);
   const drop = sumAmounts([previous.value, -latest.value]);
   const periods = sumAmounts([latest.value, -minimum]) / drop;
   const rounded = Math.round(periods * 10) / 10;
-  const count = Number.isInteger(periods) ? String(periods) : `about ${rounded}`;
-  return `Reached in ${count} ${timeUnit} if the ${format(drop)} drop from ${previous.label} to ${latest.label} repeats`;
+  const count = Number.isInteger(periods) ? String(periods) : localize("about {0}", [rounded]);
+  return localize("Reached in {0} {1} if the {2} drop from {3} to {4} repeats", [count, timeUnit, format(drop), previous.label, latest.label]);
 }
 
-export function layoutWellCutaway(parameters, measureText, options) {
+export function layoutWellCutaway(parameters, measureText, options, localize = englishLabels) {
   const { observations, minimum, minimumLabel, valueLabel, prefix, suffix } = parameters;
   const { padding } = styleGeometry(options);
   const values = observations.map((observation) => observation.value);
   const drops = observations.slice(1).map((observation, index) => sumAmounts([observations[index].value, -observation.value]));
   const scale = valueScale([0, ...values, minimum], { ticks: AXIS.ticks });
-  const format = amountFormatter([...values, minimum, ...drops, ...scale.ticks], { prefix, suffix });
+  const format = amountFormatter([...values, minimum, ...drops, ...scale.ticks], { prefix, suffix }, localize.language);
 
   const ticks = scale.ticks.map((value) => ({ value, text: measureLines([format(value)], { style: TYPE_SCALE.small, measureText }) }));
   const depth = Math.ceil(Math.max(SHAFT.depth, scale.minimumLength(ticks.map((tick) => tick.text.height), AXIS.labelGap)));
@@ -210,7 +211,7 @@ export function layoutWellCutaway(parameters, measureText, options) {
     return { kind: index === observations.length - 1 ? "current" : "mark", index, parts, anchor: project([INNER, 0, z]), height: Math.max(...parts.map((part) => part.text.height)) };
   });
   const minimumParts = [{ kind: "period", text: title(minimumLabel, TYPE_SCALE.bodyStrong) }, { kind: "value", text: title(format(minimum), TYPE_SCALE.body) }];
-  const forecast = wrapLines(forecastText(parameters, format), { style: TYPE_SCALE.small, maxWidth: LABEL.width, wordCap: Infinity, measureText });
+  const forecast = wrapLines(forecastText(parameters, format, localize), { style: TYPE_SCALE.small, maxWidth: LABEL.width, wordCap: Infinity, measureText });
   const minimumRow = {
     kind: "minimum", index: observations.length, parts: minimumParts, forecast, anchor: project([HALF_WIDTH, 0, geometry.minimum]),
     height: Math.max(...minimumParts.map((part) => part.text.height)) + LABEL.forecastGap + forecast.height,

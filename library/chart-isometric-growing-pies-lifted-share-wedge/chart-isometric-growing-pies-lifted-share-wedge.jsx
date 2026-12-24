@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Pill, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, contactShadow, diagonalFloorPoint, evenCeil, floorCirclePoint, isometricProjection,
   measurePill, mixHex, ringSectorFaces, roundCoordinate, styleGeometry, styleText, sumAmountProducts, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -33,13 +34,13 @@ function pieFloor(radius, span, along) {
   return { radius, span, center, wedgeCenter: floorCirclePoint(center, PIE.pull, PIE.bisector) };
 }
 
-export function layoutGrowingPies({ valueLabel, partLabel, prefix = "", unit = "", periods }, measureText, options) {
+export function layoutGrowingPies({ valueLabel, partLabel, prefix = "", unit = "", periods }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const largest = Math.max(...periods.map((period) => period.value));
   const parts = periods.map((period) => sumAmountProducts([[period.value, period.sharePercent, 0.01]]));
   const changes = parts.slice(1).map((part, index) => sumAmountProducts([[part], [-1, parts[index]]]));
-  const amount = amountFormatter([...periods.map((period) => period.value), ...parts, ...changes], { prefix, suffix: unit });
-  const share = amountFormatter(periods.map((period) => period.sharePercent), { suffix: "%" });
+  const amount = amountFormatter([...periods.map((period) => period.value), ...parts, ...changes], { prefix, suffix: unit }, localize.language);
+  const share = amountFormatter(periods.map((period) => period.sharePercent), { suffix: "%" }, localize.language);
 
   const texts = periods.map((period, index) => {
     const label = wrapLines(period.label, { style: style.title, maxWidth: LABEL.text, wordCap: Infinity, measureText });
@@ -84,7 +85,7 @@ export function layoutGrowingPies({ valueLabel, partLabel, prefix = "", unit = "
   });
 
   const right = padding + centers.at(-1) + halves.at(-1)[1];
-  const keyText = wrapEyebrow(`Pie area shows ${valueLabel} · wedge angle shows ${partLabel} share`, { maxWidth: right - padding, measureText });
+  const keyText = wrapEyebrow(localize("Pie area shows {0} · wedge angle shows {1} share", [valueLabel, partLabel]), { maxWidth: right - padding, measureText });
   const keyY = Math.max(...columns.map((column) => column.bottom)) + LABEL.keyGap;
   return {
     pies, columns, arrows,

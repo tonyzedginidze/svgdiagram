@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES,
   Badge,
   PlotAnnotation,
@@ -60,7 +61,7 @@ function pillBox({ cx, radius }, angle, text, baseY) {
   return { x, y, left, top, right, bottom };
 }
 
-export function layoutArcDiagram({ nodes, edges, valueLabel, prefix, suffix }, measureText, options) {
+export function layoutArcDiagram({ nodes, edges, valueLabel, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options), style = styleText(options);
   const position = new Map(nodes.map((node, index) => [node.id, index]));
   const links = edges.map((edge) => {
@@ -71,7 +72,7 @@ export function layoutArcDiagram({ nodes, edges, valueLabel, prefix, suffix }, m
     const own = links.filter((link) => link.a === index || link.b === index).map((link) => link.value);
     return own.length ? sumAmounts(own) : 0;
   });
-  const formatValue = amountFormatter([...links.map((link) => link.value), ...totals], { prefix, suffix });
+  const formatValue = amountFormatter([...links.map((link) => link.value), ...totals], { prefix, suffix }, localize.language);
   const maxTotal = Math.max(...totals), maxValue = Math.max(...links.map((link) => link.value));
   const widthFor = amount => valuePosition(amount, 0, maxTotal) * ARC.maxBar * textScale;
   const badgeSize = BADGE_SIZES[ARC.badge].badgeSize;
@@ -127,7 +128,7 @@ export function layoutArcDiagram({ nodes, edges, valueLabel, prefix, suffix }, m
   const left = Math.min(...centers.map((center, index) => center - columns[index] / 2), ...placed.map((box) => box.left));
   const right = Math.max(...centers.map((center, index) => center + columns[index] / 2), ...placed.map((box) => box.right));
   const top = Math.min(...bands.map((band) => -band.outer.radius), ...placed.map((box) => box.top));
-  const caption = wrapTitleBlock({ title: valueLabel, description: NOTE }, { maxWidth: ARC.captionWidth * textScale, wordCap: ARC.captionWidth * textScale, measureText, style });
+  const caption = wrapTitleBlock({ title: valueLabel, description: localize(NOTE) }, { maxWidth: ARC.captionWidth * textScale, wordCap: ARC.captionWidth * textScale, measureText, style });
   const dx = padding - left, dy = padding - top;
   const captionTop = roundCoordinate(dy + blocksBottom + gap * 1.5);
   const at = (x) => roundCoordinate(x + dx);

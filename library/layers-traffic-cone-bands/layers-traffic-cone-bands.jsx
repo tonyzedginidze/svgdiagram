@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, Marker, SolidShadow, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, mixHex, prismFaceFills, roundCoordinate, scopedId,
   seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -165,7 +166,7 @@ function buildPlinth(bottomRadius, baseY) {
   };
 }
 
-export function layoutTrafficCone({ layers }, measureText, options = {}) {
+export function layoutTrafficCone({ layers }, measureText, options = {}, localize = englishLabels) {
   const { padding, spacing, textScale } = styleGeometry(options);
   const style = styleText(options);
   const count = layers.length;
@@ -302,7 +303,7 @@ export function layoutTrafficCone({ layers }, measureText, options = {}) {
     });
   }).sort((first, second) => first.index - second.index);
 
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: Math.max(plinth.halfWidth * 2, 280), measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: Math.max(plinth.halfWidth * 2, 280), measureText });
   const noteY = roundCoordinate(plinth.shadowBottom + NOTE.gap);
 
   const columnWidth = (side) => Math.max(0, ...labels.filter((label) => label.side === side).map((label) => label.block.width));

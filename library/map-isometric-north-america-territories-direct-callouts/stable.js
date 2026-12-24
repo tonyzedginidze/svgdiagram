@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -49,8 +50,8 @@ export function validate(value) {
   return { ...presentationText(value), entries };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutTerritoryMap(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTerritoryMap(parameters, measureText, options, localize);
   return { body: React.createElement(TerritoryMapBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem, SOLID_FACE_RADIUS, STATUS_TONES, SolidShadow, StyleShape, Surface, TYPE_SCALE, TextFitError, TextLines, TwistShade, amountFormatter, anyBoxesOverlap,
   evenCeil, extrudedWalls, measureLegendItem, measureLines, mixHex, prismFaceFills, rampColors, roundCoordinate, styleGeometry, styleText, sumAmounts, useTheme,
   wrapLines,
@@ -97,15 +98,15 @@ function peelShape({ direction, s, width, lane, tip, head }) {
   return { outline, crease, flap: [[s, top], [right, bottom], [s, bottom]], corner: [s, bottom], cut: 0, shadow: [[s, top], [s, bottom], [s - FLAP_SHADOW.reach, bottom], [s - FLAP_SHADOW.reach, top + FLAP_SHADOW.reach]] };
 }
 
-export function layoutPeelBand({ sourceLabel, total, unit, upLabel, downLabel, remainingLabel, streams }, measureText, options) {
+export function layoutPeelBand({ sourceLabel, total, unit, upLabel, downLabel, remainingLabel, streams }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), titleStyle = styleText(options).title;
   const scale = BAND.height / total;
   const remaining = sumAmounts([total, ...streams.map((stream) => -stream.value)]);
-  const format = amountFormatter([total, ...streams.map((stream) => stream.value), remaining], { suffix: unit });
+  const format = amountFormatter([total, ...streams.map((stream) => stream.value), remaining], { suffix: unit }, localize.language);
 
   const sourceName = wrapLines(sourceLabel, { style: titleStyle, maxWidth: SOURCE.name, wordCap: Infinity, measureText });
   const sourceValue = measureLines([format(total)], { style: TYPE_SCALE.display, measureText });
-  const sourceNote = measureLines([SOURCE.note], { style: TYPE_SCALE.small, measureText });
+  const sourceNote = measureLines([localize(SOURCE.note)], { style: TYPE_SCALE.small, measureText });
   const sourceHeight = sourceName.height + SOURCE.lineGap + sourceValue.height + SOURCE.lineGap + sourceNote.height;
   if (sourceHeight > BAND.height - SOURCE.pad * 2) throw new TextFitError("The source name does not fit inside the band's start");
   const sourceWidth = Math.max(sourceName.width, sourceValue.width, sourceNote.width);

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { MultitoolBody, layoutMultitool } from "./framework-multitool-blades-adoption-angles.jsx";
@@ -47,8 +48,8 @@ export function validate(value) {
   return { ...presentationText(value), tools };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutMultitool(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutMultitool(parameters, measureText, options, localize);
   return { body: React.createElement(MultitoolBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

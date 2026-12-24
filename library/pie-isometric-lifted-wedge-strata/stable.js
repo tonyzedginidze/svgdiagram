@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, SEGMENT_LIMITS, STABLE_RESPONSE_PROPERTIES, equalAmountSums, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText, segmentsInstruction, segmentsSchema,
   sumAmounts, validSegments,
@@ -57,8 +58,8 @@ export function validate(input) {
   return { ...presentationText(input), ...content, breakdownOf, breakdown };
 }
 
-export function render(parameters, { measureText, options: chosen }) {
-  const layout = layoutLiftedWedge(parameters, measureText, chosen);
+export function render(parameters, { measureText, options: chosen, label: localize = englishLabels }) {
+  const layout = layoutLiftedWedge(parameters, measureText, chosen, localize);
   return { body: React.createElement(LiftedWedgeBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

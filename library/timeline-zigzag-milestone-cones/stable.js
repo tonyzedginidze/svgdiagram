@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalUnit,
@@ -98,8 +99,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions }) {
-  const layout = layoutZigzagMilestoneCones(parameters, measureText, renderOptions);
+export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions, label: localize = englishLabels }) {
+  const layout = layoutZigzagMilestoneCones(parameters, measureText, renderOptions, localize);
   return {
     body: React.createElement(ZigzagMilestoneConesBody, { layout, options: renderOptions }),
     width: layout.width,

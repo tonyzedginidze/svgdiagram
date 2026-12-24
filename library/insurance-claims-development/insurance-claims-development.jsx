@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TYPE_SCALE, amountFormatter, decimalIntegerGrid, evenCeil, measureLines, mixHex, rationalNumber, readableInk,
   styleText, useTheme,
 } from "svgdiagram-ai/kit";
@@ -11,7 +12,7 @@ export function observedClaimsRows(cohorts, observations) {
   }));
 }
 
-export function layoutClaimsDevelopment({ unit, cohorts, observations }, measureText, options) {
+export function layoutClaimsDevelopment({ unit, cohorts, observations }, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
   const records = observedClaimsRows(cohorts, observations);
   const amounts = records.flatMap(({ row }) => row.map(({ value }) => value));
@@ -26,9 +27,9 @@ export function layoutClaimsDevelopment({ unit, cohorts, observations }, measure
   const ratios = Array.from({ length: n - 1 }, (_, age) => grid.filter((row) => row.length > age + 1).reduce(
     ([next, current], row) => [next + row[age + 1], current + row[age]], [0n, 0n]
   ));
-  const format = amountFormatter(amounts);
+  const format = amountFormatter(amounts, undefined, localize.language);
   const rounded = (value) => format(Number(value.toPrecision(6)));
-  const withDollar = unit.startsWith("$") && amountFormatter(amounts, { prefix: "$", suffix: unit.slice(1) });
+  const withDollar = unit.startsWith("$") && amountFormatter(amounts, { prefix: "$", suffix: unit.slice(1) }, localize.language);
   let sumNumerator = 0n, sumDenominator = 1n;
   const developed = records.map(({ label, row }, i) => {
     const last = grid[i].at(-1);
@@ -50,17 +51,21 @@ export function layoutClaimsDevelopment({ unit, cohorts, observations }, measure
   const shownTotal = Number(totalValue.toPrecision(6));
   const total = line(withDollar ? withDollar(shownTotal) : format(shownTotal) + " " + unit, styleText(options).title);
   const factors = ratios.map(([next, current]) => line(rounded(rationalNumber(next, current)) + "×", TYPE_SCALE.small));
-  const step = Math.max(53, ...developed.flatMap(({ cells }) => cells.map(({ width }) => width + 12)), ...factors.map(({ width }) => width + 12));
+  const ages = Array.from({ length: n }, (_, i) => line(localize("Age {0}", [i + 1]), TYPE_SCALE.small));
+  const step = Math.max(53, ...ages.map(({ width }) => width + 10), ...developed.flatMap(({ cells }) => cells.map(({ width }) => width + 12)), ...factors.map(({ width }) => width + 12));
   const unitLabel = line(unit, TYPE_SCALE.small);
-  const left = Math.max(72, unitLabel.width + 9, ...developed.map(({ name }) => name.width + 9));
+  const origin = line(localize("Origin"));
+  const reserve = line(localize("Unpaid"));
+  const factor = line(localize("Link factor"), TYPE_SCALE.small);
+  const left = Math.max(72, origin.width + 9, factor.width + 9 - step + factors[0].width / 2, unitLabel.width + 9, ...developed.map(({ name }) => name.width + 9));
   const side = left + n * step + 18;
-  const width = evenCeil(side + Math.max(106, total.width + 4, ...developed.map(({ amount }) => amount.width + 4)));
-  const legend = line("Projected · calculated amounts and factors rounded", TYPE_SCALE.small);
+  const width = evenCeil(side + Math.max(106, reserve.width + 4, total.width + 4, ...developed.map(({ amount }) => amount.width + 4)));
+  const legend = line(localize("Projected · calculated amounts and factors rounded"), TYPE_SCALE.small);
   return {
     records: developed, factors, n, step, left, side, width: Math.max(width, legend.width + 22), height: evenCeil(152 + n * 33),
-    ages: Array.from({ length: n }, (_, i) => line("Age " + (i + 1), TYPE_SCALE.small)),
-    total, unitLabel, origin: line("Origin"), reserve: line("Unpaid"), factor: line("Link factor", TYPE_SCALE.small),
-    legend, sum: line("Estimated unpaid"),
+    ages,
+    total, unitLabel, origin, reserve, factor,
+    legend, sum: line(localize("Estimated unpaid")),
   };
 }
 

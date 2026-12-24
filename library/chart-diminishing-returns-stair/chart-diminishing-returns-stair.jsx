@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, Pill, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces,
   decimalIntegerGrid, evenCeil, isometricProjection, measureLegendItem, measurePill, mixHex, roundCoordinate,
   roundedPolygonPath, styleGeometry, styleText, sumAmountProducts, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
@@ -36,7 +37,7 @@ const box = (points) => {
   return { left: Math.min(...xs), right: Math.max(...xs), top: Math.min(...ys), bottom: Math.max(...ys) };
 };
 
-export function layoutDiminishingStair({ unit, spend, valueLabel, minimumReturn, values }, measureText, options) {
+export function layoutDiminishingStair({ unit, spend, valueLabel, minimumReturn, values }, measureText, options, localize = englishLabels) {
   const count = values.length;
   const previous = values.map((_, index) => (index ? values[index - 1] : 0));
   const gains = values.map((value, index) => sumAmounts([value, -previous[index]]));
@@ -46,9 +47,9 @@ export function layoutDiminishingStair({ unit, spend, valueLabel, minimumReturn,
   const lastClear = clears.lastIndexOf(true);
   const stopIndex = lastClear === count - 1 ? null : lastClear + 1;
   const spends = Array.from({ length: count + 1 }, (_, step) => sumAmountProducts([[step, spend]]));
-  const format = amountFormatter([...values, ...gains, ...spends]);
-  const withUnit = amountFormatter([spend, ...spends], { suffix: unit });
-  const threshold = `${amountFormatter([minimumReturn])(minimumReturn)}×`;
+  const format = amountFormatter([...values, ...gains, ...spends], undefined, localize.language);
+  const withUnit = amountFormatter([spend, ...spends], { suffix: unit }, localize.language);
+  const threshold = `${amountFormatter([minimumReturn], undefined, localize.language)(minimumReturn)}×`;
   const ceiling = Math.max(values[count - 1], ...needed);
   const z = (amount) => amount / ceiling;
 
@@ -63,28 +64,28 @@ export function layoutDiminishingStair({ unit, spend, valueLabel, minimumReturn,
   const unitY = evenCeil(Math.max(STAIR.minPitch, rowHeight + STAIR.rowGap));
   const unitX = Math.round(unitY * Math.sqrt(3));
   const ticks = spends.map((amount) => line(format(amount), TYPE_SCALE.small));
-  const axisCaption = line(`Added spend · ${unit}`, TYPE_SCALE.small);
+  const axisCaption = line(localize("Added spend · {0}", [unit]), TYPE_SCALE.small);
 
   const clearCount = clears.filter(Boolean).length;
   const summary = wrapTitleBlock({
-    eyebrow: "Stop point",
-    title: stopIndex === null ? "Not reached" : stopIndex === 0 ? "Before the first step" : `After ${withUnit(spends[stopIndex])}`,
-    description: `${clearCount} of ${count} steps return at least ${threshold}`,
+    eyebrow: localize("Stop point"),
+    title: stopIndex === null ? localize("Not reached") : stopIndex === 0 ? localize("Before the first step") : localize("After {0}", [withUnit(spends[stopIndex])]),
+    description: localize("{0} of {1} steps return at least {2}", [clearCount, count, threshold]),
   }, { measureText, style: styleText(options), maxWidth: SUMMARY.width });
   const legend = (label, shape) => measureLegendItem({ label }, {
     size: "sm", shape, maxWidth: SUMMARY.width - 30, measureText, style: { title: TYPE_SCALE.small },
   });
   const key = [
-    { kind: "clear", item: legend(`Return at least ${threshold}`, "square") },
-    { kind: "short", item: legend(`Return below ${threshold}`, "square") },
-    { kind: "carried", item: legend("Gained on earlier steps", "square") },
-    { kind: "hurdle", item: legend(`Rise needed for ${threshold}`, "line") },
+    { kind: "clear", item: legend(localize("Return at least {0}", [threshold]), "square") },
+    { kind: "short", item: legend(localize("Return below {0}", [threshold]), "square") },
+    { kind: "carried", item: legend(localize("Gained on earlier steps"), "square") },
+    { kind: "hurdle", item: legend(localize("Rise needed for {0}", [threshold]), "line") },
   ];
   const note = wrapLines([
-    `Riser labels: ${valueLabel} gained per ${withUnit(spend)} step and its return`,
-    ratios.every(({ exact }) => exact) ? null : "Returns rounded to 0.01×",
+    localize("Riser labels: {0} gained per {1} step and its return", [valueLabel, withUnit(spend)]),
+    ratios.every(({ exact }) => exact) ? null : localize("Returns rounded to 0.01×"),
   ].filter(Boolean).join(". "), { measureText, style: TYPE_SCALE.small, maxWidth: SUMMARY.width });
-  const pill = stopIndex === null ? null : measurePill("Stop here", { size: "sm", measureText });
+  const pill = stopIndex === null ? null : measurePill(localize("Stop here"), { size: "sm", measureText });
 
   function build(originX, originY) {
     const project = isometricProjection({ x: originX, y: originY, unitX, unitY, unitZ: STAIR.height });

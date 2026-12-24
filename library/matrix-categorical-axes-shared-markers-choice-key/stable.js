@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram-ai/kit";
 import { CategoricalMapBody, layoutCategoricalMap } from "./matrix-categorical-axes-shared-markers-choice-key.jsx";
 export const id = "matrix-categorical-axes-shared-markers-choice-key";
 const pattern = "^[^\\p{Cc}\\p{Cf}\\p{Zl}\\p{Zp}]+(?![\\s\\S])";
@@ -38,8 +38,8 @@ export function validate(value) {
   });
   return { ...presentationText(value), options, criteria, nodes };
 }
-export function render({ title, subtext, ...parameters }, { measureText, options = {} }) {
-  const layout = layoutCategoricalMap(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options = {}, label: localize = englishLabels }) {
+  const layout = layoutCategoricalMap(parameters, measureText, options, localize);
   return { body: React.createElement(CategoricalMapBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, responseSchema, systemInstruction, options, validate, render };

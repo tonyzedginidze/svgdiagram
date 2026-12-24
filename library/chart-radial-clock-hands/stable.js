@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   PILL,
   STABLE_RESPONSE_PROPERTIES,
@@ -108,8 +109,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutRadialClock(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRadialClock(chart, measureText, options, localize);
   return {
     body: React.createElement(RadialClockBody, { layout, options }),
     width: layout.width,

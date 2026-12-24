@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   NUMERIC_AXIS_SCHEMA,
   STABLE_RESPONSE_PROPERTIES,
@@ -95,8 +96,8 @@ export function validate(value) {
   return { ...presentationText(value), xAxis, yAxis, columns, rows, valueLabel, ...(unit !== undefined && { unit }), cells };
 }
 
-export function render({ title, subtext, ...surface }, { measureText, options }) {
-  const layout = layoutResponseSurface(surface, measureText, options);
+export function render({ title, subtext, ...surface }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutResponseSurface(surface, measureText, options, localize);
   return { body: React.createElement(ResponseSurfaceBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

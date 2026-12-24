@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Marker, Pill, STATUS_TONES, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE,
   accentTint, amountFormatter, cardShadowReach, evenCeil, gridCells, itemColors, measurePill, roundCoordinate,
   styleGeometry, styleText, sumAmounts, useTheme, valuePosition, wrapLines, wrapTitleBlock,
@@ -31,17 +32,17 @@ function wrapped(text, style, maxWidth, measureText) {
   return wrapLines(text, { style, maxWidth, wordCap, measureText });
 }
 
-function measureMetric(metric, categories, { measureText, style, treatment, badgeSize, hasIcons }) {
+function measureMetric(metric, categories, { measureText, style, treatment, badgeSize, hasIcons }, localize) {
   const change = changeOf(metric.values);
   const peak = Math.max(0, ...metric.values);
-  const format = amountFormatter([...metric.values, Math.abs(change)], { prefix: metric.prefix, suffix: metric.suffix });
+  const format = amountFormatter([...metric.values, Math.abs(change)], { prefix: metric.prefix, suffix: metric.suffix }, localize.language);
   const direction = change > 0 ? "up" : change < 0 ? "down" : "unchanged";
   const labelWidth = CARD.labelWidth * treatment.textScale;
   const labelCap = Math.max(labelWidth, ...metric.label.split(/\s+/).map(word => Math.ceil(measureText(word, style.title))));
   const label = wrapTitleBlock({ title: metric.label }, { style, maxWidth: labelWidth, wordCap: labelCap, measureText });
   const value = wrapped(format(metric.values.at(-1)), TYPE_SCALE.display, 10000, measureText);
   const pill = measurePill(`${change > 0 ? "+" : ""}${format(change)}`, { icon: CHANGE_ICONS[direction], measureText });
-  const caption = wrapped(`vs ${categories.at(-2)}`, TYPE_SCALE.small, 10000, measureText);
+  const caption = wrapped(localize("vs {0}", [categories.at(-2)]), TYPE_SCALE.small, 10000, measureText);
   const top = wrapped(format(peak), TYPE_SCALE.small, 10000, measureText);
   const zero = wrapped(format(0), TYPE_SCALE.small, 10000, measureText);
   const changeWidth = Math.max(pill.width, caption.width);
@@ -54,11 +55,11 @@ function measureMetric(metric, categories, { measureText, style, treatment, badg
   };
 }
 
-export function layoutTrendCards({ categories, metrics }, measureText, options) {
+export function layoutTrendCards({ categories, metrics }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), shadow = cardShadowReach(options);
   const hasIcons = metrics[0].icon !== undefined;
   const badgeSize = BADGE_SIZES[treatment.icon].badgeSize;
-  const measured = metrics.map(metric => measureMetric(metric, categories, { measureText, style, treatment, badgeSize, hasIcons }));
+  const measured = metrics.map(metric => measureMetric(metric, categories, { measureText, style, treatment, badgeSize, hasIcons }, localize));
   const periods = [categories[0], categories.at(-1)].map(category => wrapped(category, TYPE_SCALE.small, 10000, measureText));
   const scaleWidth = evenCeil(Math.max(...measured.map(card => card.scaleWidth)));
   const plotWidth = evenCeil(Math.max(SPARK.minWidth, periods[0].width + SPARK.periodGap + periods[1].width));
@@ -80,7 +81,7 @@ export function layoutTrendCards({ categories, metrics }, measureText, options) 
   const gridWidth = grid.columns * cardWidth + (grid.columns - 1) * treatment.gap;
   const gridHeight = grid.rows * cardHeight + (grid.rows - 1) * treatment.gap;
   const width = treatment.padding * 2 + gridWidth;
-  const note = wrapLines(NOTE, { style: TYPE_SCALE.small, maxWidth: gridWidth, measureText });
+  const note = wrapLines(localize(NOTE), { style: TYPE_SCALE.small, maxWidth: gridWidth, measureText });
   const noteY = treatment.padding + gridHeight + BODY.noteGap;
   const height = noteY + note.height + treatment.padding;
   const cards = measured.map((card, index) => {

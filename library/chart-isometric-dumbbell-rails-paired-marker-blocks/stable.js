@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   NUMERIC_AXIS_SCHEMA, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText, validNumericAxis,
@@ -41,8 +42,8 @@ export function validate(value) {
   return { ...presentationText(value), beforeLabel, afterLabel, axis: validNumericAxis(value.axis, "axis"), changes };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutDumbbellRails(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutDumbbellRails(parameters, measureText, options, localize);
   return { body: React.createElement(DumbbellRailsBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

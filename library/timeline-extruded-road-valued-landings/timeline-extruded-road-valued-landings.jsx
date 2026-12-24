@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, SOLID_FACE_RADIUS, StyleShape, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, markerExtent, measureLines, mixHex, prismFaceFills, roundCoordinate,
   styleGeometry, styleText, useTheme, valueScale, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -21,10 +22,10 @@ function project(origin, [u, v, z]) {
   return [roundCoordinate(origin.x + u + v * VIEW.shear), roundCoordinate(origin.y - z - v * VIEW.squash)];
 }
 
-export function layoutExtrudedRoad({ milestones, valueLabel, prefix, suffix }, measureText, options) {
+export function layoutExtrudedRoad({ milestones, valueLabel, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const values = milestones.map((milestone) => milestone.value);
-  const format = amountFormatter(values, { prefix, suffix });
+  const format = amountFormatter(values, { prefix, suffix }, localize.language);
   const valueTexts = values.map((value) => measureLines([format(value)], { style: TYPE_SCALE.smallStrong, measureText }));
   const texts = milestones.map((milestone) => {
     const date = wrapLines(milestone.date, { style: TYPE_SCALE.bodyStrong, maxWidth: COLUMN.width, wordCap: Infinity, measureText });
@@ -40,7 +41,7 @@ export function layoutExtrudedRoad({ milestones, valueLabel, prefix, suffix }, m
   if (ROAD.plotHeight / run >= VIEW.squash / VIEW.shear) throw new Error("A ramp this steep would turn its surface away from the viewer");
 
   const scale = valueScale(values, { ticks: ROAD.ticks });
-  const tickFormat = amountFormatter(scale.ticks, { prefix, suffix });
+  const tickFormat = amountFormatter(scale.ticks, { prefix, suffix }, localize.language);
   const ticks = scale.ticks.map((value) => ({ value, text: measureLines([tickFormat(value)], { style: TYPE_SCALE.small, measureText }), z: scale.position(value) * ROAD.plotHeight }));
   const axisWidth = Math.ceil(Math.max(...ticks.map((tick) => tick.text.width)));
 
@@ -80,7 +81,7 @@ export function layoutExtrudedRoad({ milestones, valueLabel, prefix, suffix }, m
   const gridLeft = padding + axisWidth + AXIS.gap / 2;
   const roadBottom = Math.max(...front.map(([, y]) => y), ...lines.map((line) => line.y + line.text.height / 2));
   const noteLabel = measureLines([valueLabel], { style: TYPE_SCALE.smallStrong, measureText });
-  const noteText = measureLines(["Landings evenly spaced: order only, not elapsed time"], { style: TYPE_SCALE.small, measureText });
+  const noteText = measureLines([localize("Landings evenly spaced: order only, not elapsed time")], { style: TYPE_SCALE.small, measureText });
   const noteY = roundCoordinate(roadBottom + AXIS.noteGap);
   const noteRight = gridLeft + noteLabel.width + AXIS.noteSpace + noteText.width;
   const right = Math.max(roadRight, noteRight, ...stops.map((stop) => stop.x + columnWidth / 2));

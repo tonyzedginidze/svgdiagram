@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, PlotAnnotation, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil,
   markerExtent, measureLines, mixHex, plotAnnotationCorners, readableInk, roundCoordinate, scopedId, seriesColors,
   styleGeometry, styleText, useTheme, valuePosition, valueScale, wrapLines,
@@ -106,12 +107,12 @@ function buildPeakGeometry({ cx, apexY, baselineY, halfWidth, profileIndex }) {
   };
 }
 
-export function layoutMountainRange({ bars, unit }, measureText, options) {
+export function layoutMountainRange({ bars, unit }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options);
   const style = styleText(options);
   const values = bars.map((bar) => bar.value);
   const scale = valueScale([0, ...values], { ticks: PLOT.tickCount });
-  const format = amountFormatter([...scale.ticks, ...values], unitOptions(unit));
+  const format = amountFormatter([...scale.ticks, ...values], unitOptions(unit), localize.language);
 
   const captionMaxWidth = Math.round(CAPTION.width * textScale);
   const captionWordCap = Math.round(CAPTION.wordCap * textScale);

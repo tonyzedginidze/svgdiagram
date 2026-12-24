@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredExactText, requiredNumber, requiredText, validPeriods,
 } from "svgdiagram-ai/kit";
@@ -73,8 +74,8 @@ export function validate(value) {
   return { ...presentationText(value), periods, countLabel, ...(focus !== undefined && { focus }), cohorts };
 }
 
-export function render({ title, subtext, ...terrain }, { measureText, options }) {
-  const layout = layoutRetentionTerrain(terrain, measureText, options);
+export function render({ title, subtext, ...terrain }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRetentionTerrain(terrain, measureText, options, localize);
   return { body: React.createElement(RetentionTerrainBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

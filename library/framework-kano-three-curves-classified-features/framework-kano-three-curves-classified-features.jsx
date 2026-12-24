@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Axis,
   Connector,
   LEGEND_ITEM_SIZES,
@@ -169,7 +170,7 @@ function placeFeatureLabels(features, { plot, cy, reach, curves }) {
   });
 }
 
-export function layoutKano({ features, xAxis, yAxis, kinds }, measureText, options) {
+export function layoutKano({ features, xAxis, yAxis, kinds }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options),
     style = styleText(options),
     { padding, gap, textScale } = treatment;
@@ -233,7 +234,7 @@ export function layoutKano({ features, xAxis, yAxis, kinds }, measureText, optio
     keyY = rowY + KEY.entryGap;
     return entry;
   });
-  const note = measureLines(["Schematic curves"], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize("Schematic curves")], { style: TYPE_SCALE.small, measureText });
   const noteX = keyLeft + keyEntries[0].legendItem.swatch.width + keyEntries[0].legendItem.swatch.gap;
   const keyRight = Math.max(...keyEntries.flatMap((e) => [keyLeft + e.legendItem.width, ...e.rows.map((row) => noteX + row.text.width)]), noteX + note.width);
   const noteY = Math.max(keyY, bottom - note.height);

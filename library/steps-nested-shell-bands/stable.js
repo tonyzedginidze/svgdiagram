@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredIcon, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -103,8 +104,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutNestedShellBands(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutNestedShellBands(parameters, measureText, options, localize);
   return {
     body: React.createElement(NestedShellBandsBody, { layout, options, hubIcon: parameters.hub.icon }),
     width: layout.width,

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, Surface, TYPE_SCALE, TextFitError, TextLines, amountFormatter, evenCeil, itemColors, legendColumns, measureLegendItem,
   measureLines, rampColors, roundCoordinate, shareTexts, sumAmounts, textOn, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -117,13 +118,13 @@ function referenceAmounts(largest, radiusOf) {
   return references;
 }
 
-export function layoutCirclePacking({ groups, parts, prefix, suffix }, measureText) {
+export function layoutCirclePacking({ groups, parts, prefix, suffix }, measureText, localize = englishLabels) {
   const values = parts.map((part) => part.value);
   const total = sumAmounts(values);
   const members = groups.map((group) => parts.map((part, index) => ({ ...part, index })).filter((part) => part.group === group.name).sort((a, b) => b.value - a.value || a.index - b.index));
   const groupTotals = members.map((list) => sumAmounts(list.map((part) => part.value)));
-  const format = amountFormatter([...values, ...groupTotals, total], { prefix, suffix });
-  const groupShares = shareTexts(groupTotals);
+  const format = amountFormatter([...values, ...groupTotals, total], { prefix, suffix }, localize.language);
+  const groupShares = shareTexts(groupTotals, localize.language);
   const radiusOf = (amount) => Math.sqrt(((amount / total) * PLOT.area) / Math.PI);
 
   const packs = members.map((list) => packCircles(list.map((part) => radiusOf(part.value) + GAP.part / 2)));
@@ -167,9 +168,9 @@ export function layoutCirclePacking({ groups, parts, prefix, suffix }, measureTe
     Object.assign(circle, { number });
   });
 
-  const totalHead = wrapEyebrow("Total", { maxWidth: KEY.width, measureText });
+  const totalHead = wrapEyebrow(localize("Total"), { maxWidth: KEY.width, measureText });
   const totalText = measureLines([format(total)], { style: TYPE_SCALE.title, measureText });
-  const areaHead = wrapEyebrow("Circle area is the amount", { maxWidth: KEY.width, measureText });
+  const areaHead = wrapEyebrow(localize("Circle area is the amount"), { maxWidth: KEY.width, measureText });
   const references = referenceAmounts(Math.max(...values), radiusOf).map((reference) => ({ ...reference, label: measureLines([format(reference.amount)], { style: TYPE_SCALE.small, measureText }) }));
   const referenceReach = references.length ? references[0].radius : 0;
   const referenceHeight = references.length ? Math.max(2 * referenceReach + references[0].label.height / 2, references[0].label.height) : 0;
@@ -177,9 +178,9 @@ export function layoutCirclePacking({ groups, parts, prefix, suffix }, measureTe
     circle,
     item: measureLegendItem({ label: `${index + 1}. ${circle.part.label}`, value: format(circle.part.value) }, { size: "sm", shape: "circle", maxWidth: KEY.width - 70, wordCap: KEY.wordCap - 70, measureText }),
   }));
-  const keyHead = entries.length ? wrapEyebrow("Keyed amounts", { maxWidth: KEY.width, measureText }) : null;
+  const keyHead = entries.length ? wrapEyebrow(localize("Keyed amounts"), { maxWidth: KEY.width, measureText }) : null;
   const columns = entries.length ? legendColumns(entries.map((entry) => entry.item)) : null;
-  const note = wrapLines("A ring only groups its circles; its area is not an amount, and position carries no meaning", { style: TYPE_SCALE.small, maxWidth: KEY.width, measureText });
+  const note = wrapLines(localize("A ring only groups its circles; its area is not an amount, and position carries no meaning"), { style: TYPE_SCALE.small, maxWidth: KEY.width, measureText });
   const entriesHeight = entries.length ? keyHead.height + KEY.headGap + sumAmounts(entries.map((entry) => entry.item.height)) + (entries.length - 1) * KEY.rowGap + KEY.blockGap : 0;
   const keyHeight = totalHead.height + totalText.height + KEY.blockGap + areaHead.height + KEY.headGap + referenceHeight + KEY.blockGap + entriesHeight + note.height;
 

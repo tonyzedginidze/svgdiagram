@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   CALLOUT,
   Callout,
   SolidShadow,
@@ -95,20 +96,20 @@ function measureLabel({ eyebrow, title, description }, { maxWidth, measureText, 
   return { text, width: text.width + CALLOUT.gap, height: text.height, lineY: first.style.lineSpacing / 2 };
 }
 
-export function layoutConeRing({ hub, satellites, measurement }, measureText, options) {
+export function layoutConeRing({ hub, satellites, measurement }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), text = styleText(options), scale = geometry.textScale;
   const style = { ...TITLE_BLOCK_STYLE, title: text.title, description: text.description };
   const values = satellites[0].value === undefined ? null : satellites.map((satellite) => satellite.value);
-  const format = values && amountFormatter([...values, sumAmounts(values)], { suffix: measurement.unit });
-  const rounded = values && shareTexts(values);
+  const format = values && amountFormatter([...values, sumAmounts(values)], { suffix: measurement.unit }, localize.language);
+  const rounded = values && shareTexts(values, localize.language);
   const labels = satellites.map((satellite, index) => measureLabel(
     { eyebrow: values ? `${format(values[index])} · ${rounded[index]}` : undefined, title: satellite.title, description: satellite.description },
     { maxWidth: LABEL.maxWidth * scale, measureText, style },
   ));
   const hubBlock = wrapTitleBlock(hub, { maxWidth: HUB.maxWidth * scale, wordCap: Infinity, measureText, style });
   const caption = values
-    ? wrapTitleBlock({ title: `${measurement.label} · ${format(sumAmounts(values))}`, description: SHARE_NOTE }, { maxWidth: CAPTION.maxWidth * scale, wordCap: CAPTION.maxWidth * scale, measureText, style: { ...style, title: TYPE_SCALE.smallStrong, description: TYPE_SCALE.small } })
-    : wrapTitleBlock({ title: EQUAL_NOTE }, { maxWidth: CAPTION.maxWidth * scale, wordCap: CAPTION.maxWidth * scale, measureText, style: { ...style, title: TYPE_SCALE.small } });
+    ? wrapTitleBlock({ title: `${measurement.label} · ${format(sumAmounts(values))}`, description: localize(SHARE_NOTE) }, { maxWidth: CAPTION.maxWidth * scale, wordCap: CAPTION.maxWidth * scale, measureText, style: { ...style, title: TYPE_SCALE.smallStrong, description: TYPE_SCALE.small } })
+    : wrapTitleBlock({ title: localize(EQUAL_NOTE) }, { maxWidth: CAPTION.maxWidth * scale, wordCap: CAPTION.maxWidth * scale, measureText, style: { ...style, title: TYPE_SCALE.small } });
   const angles = sectorAngles(values ? sharesOf(values) : satellites.map(() => 1 / satellites.length));
   const inner = RING.inner, outer = RING.inner + RING.thickness;
   const rim = floorCircle(outer);

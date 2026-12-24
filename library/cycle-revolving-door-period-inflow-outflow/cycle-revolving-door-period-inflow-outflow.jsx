@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextFitError, TextLines, amountFormatter, boxFaces, contactShadow, cylinderFaces, evenCeil, floorCirclePoint,
   isometricProjection, prismFaces, ringSectorFaces, roundCoordinate, scopedId, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -164,12 +165,12 @@ function buildCompartments(periods, markValue, cell) {
   });
 }
 
-export function layoutRevolvingDoor(parameters, measureText, options) {
+export function layoutRevolvingDoor(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const { periods, markValue, unit, inLabel, outLabel, totalLabel } = parameters;
   const nets = periods.map((period) => period.inCount - period.outCount);
   const total = nets.reduce((sum, net) => sum + net, 0);
-  const format = amountFormatter([markValue, ...periods.flatMap((period) => [period.inCount, period.outCount]), ...nets, total]);
+  const format = amountFormatter([markValue, ...periods.flatMap((period) => [period.inCount, period.outCount]), ...nets, total], undefined, localize.language);
   const signed = (value) => (value > 0 ? `+${format(value)}` : format(value));
   const swatches = tokenFaces();
   const swatchBoxes = Object.fromEntries(Object.entries(swatches).map(([kind, faces]) => {
@@ -236,7 +237,7 @@ export function layoutRevolvingDoor(parameters, measureText, options) {
   });
 
   const keyTop = Math.max(door.extent.maxY, ...labels.map((label) => label.bottom)) + KEY.gap;
-  const keyTexts = [["in", inLabel], ["out", outLabel], [null, `Per token, ${unit}: ${format(markValue)}`]].map(([kind, text]) => ({
+  const keyTexts = [["in", inLabel], ["out", outLabel], [null, localize("Per token, {0}: {1}", [unit, format(markValue)])]].map(([kind, text]) => ({
     kind, lines: wrapLines(text, { style: TYPE_SCALE.small, maxWidth: LABEL.wordCap * 2, wordCap: Infinity, measureText }),
   }));
   const keyWidth = keyTexts.reduce((sum, entry) => sum + (entry.kind ? swatchBoxes[entry.kind].width + KEY.swatchGap : 0) + entry.lines.width, 0) + KEY.itemGap * (keyTexts.length - 1);

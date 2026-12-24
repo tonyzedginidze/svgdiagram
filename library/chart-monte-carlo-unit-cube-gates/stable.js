@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -71,8 +72,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutMonteCarloCubeGates(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutMonteCarloCubeGates(parameters, measureText, options, localize);
   return { body: React.createElement(MonteCarloCubeGatesBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

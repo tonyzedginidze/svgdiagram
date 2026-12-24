@@ -6,15 +6,15 @@ import {
 
 // Shared column widths keep the attribute spine at the body's center.
 const COLUMN = Object.freeze({ labelMin: 80, labelMax: 132, labelWordCap: 300, valueMin: 150, valueMax: 220, valueWordCap: 380 });
-// The comparison badge is independent of the option icons.
-const SPINE = Object.freeze({ badge: "md" });
 
-export function layoutMirroredSpine({ sides, attributes }, measureText, options) {
+export function layoutMirroredSpine({ sides, attributes }, measureText, options, badgeLabel) {
   const treatment = styleGeometry(options);
   const text = styleText(options);
   const { padding, gap, textScale } = treatment;
   const iconSize = BADGE_SIZES[treatment.icon].badgeSize;
-  const badgeSize = BADGE_SIZES[SPINE.badge].badgeSize;
+  // Two full-width characters need the larger badge. Keep the compact size for the Latin abbreviation.
+  const badge = measureBadgeLabel(badgeLabel, { size: badgeLabel === "VS" ? "md" : "lg", measureText });
+  const badgeSize = BADGE_SIZES[badge.size].badgeSize;
   const names = sides.map((side) => wrapLines(side.name, { measureText, style: text.title,
     maxWidth: COLUMN.valueMax - iconSize - gap, wordCap: COLUMN.valueWordCap * textScale }));
   const labels = attributes.map((attribute) => wrapLines(attribute.name, { measureText, style: text.title,
@@ -35,7 +35,7 @@ export function layoutMirroredSpine({ sides, attributes }, measureText, options)
   return {
     width, height: rowsTop + attributes.length * rowHeight + (attributes.length - 1) * gap,
     treatment, chipWidth, chipHeight, cellWidth, rightX, spineX, headerHeight, rowHeight, iconSize, badgeSize,
-    badge: measureBadgeLabel("VS", { size: SPINE.badge, measureText }),
+    badge,
     names,
     rows: attributes.map((_, index) => ({
       top: rowsTop + index * (rowHeight + gap),
@@ -85,7 +85,7 @@ export function MirroredSpineBody({ sides, layout, options }) {
       y1={index ? rows[index - 1].center + chipHeight / 2 : (headerHeight + badgeSize) / 2}
       y2={row.center - chipHeight / 2} lineWidth={treatment.lineWidth} dash={treatment.dash} />)}
     {sides.map((side, index) => <Header key={index} side={side} index={index} layout={layout} color={accents[index]} />)}
-    <Badge label={layout.badge} size={SPINE.badge} x={spineX - badgeSize / 2} y={(headerHeight - badgeSize) / 2} />
+    <Badge label={layout.badge} size={layout.badge.size} x={spineX - badgeSize / 2} y={(headerHeight - badgeSize) / 2} />
     {rows.map((row, index) => <Row key={index} row={row} layout={layout} accents={accents} />)}
   </g>;
 }

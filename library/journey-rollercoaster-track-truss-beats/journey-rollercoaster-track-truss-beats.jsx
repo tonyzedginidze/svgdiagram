@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, Pill, SOLID_FACE_RADIUS, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, evenCeil, extrusionFaces, markerExtent,
   measureLines, measurePill, mixHex, monotoneTangents, offsetBand, prismFaceFills, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, valueScale, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -124,9 +125,9 @@ function boxOutline(points) {
   return { left: Math.min(...points.map(([x]) => x)), right: Math.max(...points.map(([x]) => x)), top: Math.min(...points.map(([, y]) => y)), bottom: Math.max(...points.map(([, y]) => y)) };
 }
 
-export function layoutRollercoaster({ stages, scoreMax, valueLabel, currentMarker }, measureText, options) {
+export function layoutRollercoaster({ stages, scoreMax, valueLabel, currentMarker }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter([...stages.map((stage) => stage.value), scoreMax]);
+  const format = amountFormatter([...stages.map((stage) => stage.value), scoreMax], undefined, localize.language);
   const currentIndex = stages.findIndex((stage) => stage.title === currentMarker.currentStage);
   const markerPill = measurePill(currentMarker.currentLabel, { measureText });
   const texts = stages.map((stage) => ({
@@ -194,7 +195,7 @@ export function layoutRollercoaster({ stages, scoreMax, valueLabel, currentMarke
 
   const groundBottom = Math.max(...ground.sides.flatMap((side) => side.points.map(([, y]) => y)));
   const noteLabel = measureLines([valueLabel], { style: TYPE_SCALE.smallStrong, measureText });
-  const noteText = measureLines([`Scale 0 to ${format(scoreMax)}. Stages evenly spaced: order only, not elapsed time`], { style: TYPE_SCALE.small, measureText });
+  const noteText = measureLines([localize("Scale 0 to {0}. Stages evenly spaced: order only, not elapsed time", [format(scoreMax)])], { style: TYPE_SCALE.small, measureText });
   const note = { label: noteLabel, text: noteText, x: rulerX, y: roundCoordinate(groundBottom + NOTE.gap), textX: roundCoordinate(rulerX + noteLabel.width + NOTE.space) };
 
   const extent = boxOutline([

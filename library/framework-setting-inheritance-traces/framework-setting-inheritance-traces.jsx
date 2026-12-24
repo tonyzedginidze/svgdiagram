@@ -1,12 +1,13 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, evenCeil, mixHex, readableInk, roundedPolygonPath, seriesColors, styleText,
   useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const REG = Object.freeze({ row: 60, depth: 17, pad: 11, gap: 48, minWidth: 142, radius: 3 });
 
-export function layoutSettingInheritanceTraces({ nodes, settings, overrides }, measureText, options) {
+export function layoutSettingInheritanceTraces({ nodes, settings, overrides }, measureText, options, localize = englishLabels) {
   const root = nodes.find(({ parent }) => parent === undefined);
   const values = new Map(nodes.map(({ id }) => [id, new Map(overrides.filter(({ scopeId }) => scopeId === id).map(({ settingId, value }) => [settingId, value]))]));
   const labels = new Map(nodes.map(({ id, label }) => [id, label]));
@@ -22,7 +23,7 @@ export function layoutSettingInheritanceTraces({ nodes, settings, overrides }, m
       id: node.id, parent: node.parent, depth, title: fit(node.label, TYPE_SCALE.smallStrong),
       values: effective.map(({ value, source, kind }) => ({
         value, source, kind, text: fit(value, TYPE_SCALE.smallStrong),
-        origin: fit(kind === "default" ? "Root default" : kind === "local" ? "Local override" : "From " + labels.get(source)),
+        origin: fit(kind === "default" ? localize("Root default") : kind === "local" ? localize("Local override") : localize("From {0}", [labels.get(source)])),
       })),
     });
     nodes.filter(({ parent }) => parent === node.id).forEach((child) => walk(child, effective, depth + 1));
@@ -30,9 +31,9 @@ export function layoutSettingInheritanceTraces({ nodes, settings, overrides }, m
   walk(root, [], 0);
   const resolving = rows.filter(({ values }) => values.some(({ kind, source }) => kind === "inherited" && source !== root.id)).length;
   const summary = wrapTitleBlock({
-    eyebrow: "Scopes inheriting an override",
-    title: resolving + " of " + (rows.length - 1) + " downstream scopes",
-    description: overrides.length + (overrides.length === 1 ? " explicit override · " : " explicit overrides · ") + settings.length + " settings",
+    eyebrow: localize("Scopes inheriting an override"),
+    title: localize("{0} of {1} downstream scopes", [resolving, rows.length - 1]),
+    description: localize("{0} settings", [localize(overrides.length === 1 ? "{0} explicit override · " : "{0} explicit overrides · ", [overrides.length]) + settings.length]),
   }, { measureText, style: styleText(options), maxWidth: 450, wordCap: 483 });
   const top = summary.height + 57;
   const rowHeight = Math.max(REG.row, ...rows.flatMap(({ values }) => values.map(({ text, origin }) => text.height + origin.height + 23)));
@@ -52,11 +53,11 @@ export function layoutSettingInheritanceTraces({ nodes, settings, overrides }, m
     return [{ column, setting, from: index.get(parent).y, to: y, depth }];
   }));
   const tail = top + rows.length * rowHeight;
-  const note = fit("Tracks show inherited values · a stopped track marks a local replacement", TYPE_SCALE.small, 650);
+  const note = fit(localize("Tracks show inherited values · a stopped track marks a local replacement"), TYPE_SCALE.small, 650);
   const right = Math.max(x - REG.gap + REG.pad, summary.width + 2 * REG.pad);
   return {
     width: evenCeil(right), height: evenCeil(tail + 36 + note.height), summary, rows: positioned, index, columns, links, note,
-    top, tail, rowHeight, scopeLabelX, scopeHeading: fit("Scope", TYPE_SCALE.smallStrong), right, resolving,
+    top, tail, rowHeight, scopeLabelX, scopeHeading: fit(localize("Scope"), TYPE_SCALE.smallStrong), right, resolving,
   };
 }
 

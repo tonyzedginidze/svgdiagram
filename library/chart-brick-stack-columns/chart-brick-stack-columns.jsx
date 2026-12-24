@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, boxFaces, contactShadow, evenCeil, measureLines, mixHex, roundCoordinate, scopedId, seriesColors,
   styleGeometry, styleText, textOn, unionParts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -59,7 +60,7 @@ function brickPrototype() {
   };
 }
 
-export function layoutBrickColumns({ bars, unit }, measureText, options) {
+export function layoutBrickColumns({ bars, unit }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const brick = brickPrototype();
   const textWidth = brick.width + COLUMN.gap - LABEL.inset;
@@ -79,7 +80,7 @@ export function layoutBrickColumns({ bars, unit }, measureText, options) {
     return { ...column, x, labelY, descriptionY: roundCoordinate(labelY + column.label.height + LABEL.descriptionGap), right: x + Math.max(brick.width, column.label.width, column.description.width) };
   });
 
-  const keyText = measureLines([`One brick is ${unit}`], { style: TYPE_SCALE.small, measureText });
+  const keyText = measureLines([localize("One brick is {0}", [unit])], { style: TYPE_SCALE.small, measureText });
   const keyBrickHeight = -brick.top * KEY.scale, keyRow = Math.max(keyBrickHeight, keyText.height);
   const keyTop = floor + shadowBelow + KEY.gap;
   const key = {

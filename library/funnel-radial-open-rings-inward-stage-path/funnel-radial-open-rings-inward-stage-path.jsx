@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, visibleParts, TextFitError, StyleShape, TextLines, TYPE_SCALE, styleText, pointOnCircle, rampColors, styleGeometry, useTheme, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, visibleParts, TextFitError, StyleShape, TextLines, TYPE_SCALE, styleText, pointOnCircle, rampColors, styleGeometry, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 const RINGS = Object.freeze({ inset: 12, gap: 9, minBand: 60, textInset: 12, textWidth: 164, centerWidth: 126, openStart: 270, openEnd: 450, segments: 64 });
 const TREATMENT = styleGeometry({ cardFill: "solid", borderWeight: "none", shadow: "none", spacing: "compact", typography: "balanced" });
@@ -9,7 +9,7 @@ function ringPoints(center, inner, outer) {
   return [...angles.map(angle => pointOnCircle({ cx: center, cy: center, radius: outer, angle })), ...angles.reverse().map(angle => pointOnCircle({ cx: center, cy: center, radius: inner, angle }))];
 }
 
-export function layoutFunnel({ stages }, measureText, options = {}) {
+export function layoutFunnel({ stages }, measureText, options = {}, localize = englishLabels) {
   const measured = stages.map((stage, index) => {
     const width = index === stages.length - 1 ? RINGS.centerWidth : RINGS.textWidth;
     const title = wrapLines(stage.title, { style: styleText(options).title, maxWidth: width, wordCap: Infinity, measureText });
@@ -33,7 +33,7 @@ export function layoutFunnel({ stages }, measureText, options = {}) {
     const caption = [[center-band.width/2-4,top-4],[center+band.width/2+4,top-4],[center+band.width/2+4,bottom+4],[center-band.width/2-4,bottom+4]];
     if (visibleParts(caption,[ringPoints(center,band.inner,band.outer)]).length) throw new TextFitError("A complete funnel caption must fit its inward ring band");
   }
-  const note = wrapLines("Read outside to center", { style: TYPE_SCALE.small, maxWidth: 200, wordCap: Infinity, measureText });
+  const note = wrapLines(localize("Read outside to center"), { style: TYPE_SCALE.small, maxWidth: 200, wordCap: Infinity, measureText });
   const noteY = center + coreRadius + 20;
   return { width: center * 2, height: noteY + note.height + 12, center, coreRadius, core: last, bands: bands.map(band => ({ ...band, points: ringPoints(center, band.inner, band.outer), textY: center - band.inner - band.height - RINGS.textInset })), note, noteY };
 }

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, decimalIntegerGrid, evenCeil, mixHex, readableInk, scopedId,
   seriesColors, styleText, sumAmountProducts, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -11,37 +12,37 @@ function areaCut(width, height, sharedWidth, sharedHeight) {
   return `M0 ${-height}H${width}V0H${sharedWidth}V${-sharedHeight}H0Z`;
 }
 
-function productAmount(terms, format, signed = false) {
+function productAmount(terms, format, signed = false, localize) {
   const value = sumAmountProducts(terms);
   const { values: [represented, ...unitPrices], exponent } = decimalIntegerGrid([value, ...terms.map(([, price]) => price)]);
   const exact = terms.reduce((sum, [quantity], index) => sum + BigInt(quantity) * unitPrices[index], 0n);
   const direction = exact > 0n ? 1 : exact < 0n ? -1 : 0;
   const sign = direction < 0 ? "-" : signed && direction > 0 ? "+" : "";
   if (!value && direction) return { text: sign + (exact < 0n ? -exact : exact) + "e" + exponent, direction };
-  return { text: (represented === exact ? "" : "About ") + sign + format(Math.abs(value)), direction };
+  return { text: localize(represented === exact ? "{0}" : "About {0}", [sign]) + format(Math.abs(value)), direction };
 }
 
-export function layoutInvoiceVarianceAreaCuts({ unit, priceUnit, lineItems }, measureText, options) {
+export function layoutInvoiceVarianceAreaCuts({ unit, priceUnit, lineItems }, measureText, options, localize = englishLabels) {
   const prices = lineItems.flatMap(({ quotedUnitPrice, billedUnitPrice }) => [quotedUnitPrice, billedUnitPrice]);
   const units = lineItems.flatMap(({ quotedQuantity, billedQuantity }) => [quotedQuantity, billedQuantity]);
-  const amount = amountFormatter([...prices, ...units]);
+  const amount = amountFormatter([...prices, ...units], undefined, localize.language);
   const fit = (value, style = TYPE_SCALE.small, maxWidth = 147) => wrapLines(value, { measureText, style, maxWidth, wordCap: Math.max(maxWidth, 355) });
   const fitAmount = (text) => fit(text, TYPE_SCALE.smallStrong, VIEW.ledgerAmountWidth);
-  const total = productAmount(lineItems.flatMap((item) => [[item.billedQuantity, item.billedUnitPrice], [-item.quotedQuantity, item.quotedUnitPrice]]), amount, true);
+  const total = productAmount(lineItems.flatMap((item) => [[item.billedQuantity, item.billedUnitPrice], [-item.quotedQuantity, item.quotedUnitPrice]]), amount, true, localize);
   const summary = wrapTitleBlock({
-    eyebrow: "Billed minus quoted", title: total.text + " " + priceUnit,
-    description: "Width shows quantity · height shows unit price · area shows line amount",
+    eyebrow: localize("Billed minus quoted"), title: total.text + " " + priceUnit,
+    description: localize("Width shows quantity · height shows unit price · area shows line amount"),
   }, { measureText, style: styleText(options), maxWidth: 461, wordCap: 590 });
   const largestX = Math.max(...units), largestY = Math.max(...prices);
   const x = (quantity) => quantity / largestX * VIEW.span;
   const y = (price) => price / largestY * VIEW.height;
   const prepared = lineItems.map(({ label, quotedQuantity, quotedUnitPrice, billedQuantity, billedUnitPrice }) => {
-    const quoted = productAmount([[quotedQuantity, quotedUnitPrice]], amount);
-    const billed = productAmount([[billedQuantity, billedUnitPrice]], amount);
+    const quoted = productAmount([[quotedQuantity, quotedUnitPrice]], amount, undefined, localize);
+    const billed = productAmount([[billedQuantity, billedUnitPrice]], amount, undefined, localize);
     const sharedQuantity = Math.min(quotedQuantity, billedQuantity);
     const sharedPrice = Math.min(quotedUnitPrice, billedUnitPrice);
     const sharedWidth = x(sharedQuantity), sharedHeight = y(sharedPrice);
-    const difference = productAmount([[billedQuantity, billedUnitPrice], [-quotedQuantity, quotedUnitPrice]], amount, true);
+    const difference = productAmount([[billedQuantity, billedUnitPrice], [-quotedQuantity, quotedUnitPrice]], amount, true, localize);
     const measured = (quantity, price) => fit(amount(quantity) + " × " + amount(price));
     return {
       label: fit(label, TYPE_SCALE.bodyStrong), sharedWidth, sharedHeight, difference: difference.direction,
@@ -50,9 +51,9 @@ export function layoutInvoiceVarianceAreaCuts({ unit, priceUnit, lineItems }, me
       net: fitAmount(difference.text),
     };
   });
-  const key = ["Quoted only", "Shared amount", "Billed only"].map((label) => fit(label, TYPE_SCALE.smallStrong));
-  const meta = fit("Quantities in " + unit + " · amounts in " + priceUnit, TYPE_SCALE.small, 617);
-  const tag = ["Quoted", "Billed", "Net"].map((text) => fit(text));
+  const key = [localize("Quoted only"), localize("Shared amount"), localize("Billed only")].map((label) => fit(label, TYPE_SCALE.smallStrong));
+  const meta = fit(localize("Quantities in {0} · amounts in {1}", [unit, priceUnit]), TYPE_SCALE.small, 617);
+  const tag = [localize("Quoted"), localize("Billed"), localize("Net")].map((text) => fit(text));
   const tagWidth = Math.max(...tag.map(({ width }) => width));
   const detailWidth = Math.max(VIEW.span, ...prepared.map(({ label, quoted, billed, net }) =>
     Math.max(label.width, Math.max(quoted.amount.width, billed.amount.width, net.width) + Math.max(quoted.calc.width, billed.calc.width) + tagWidth + 24)));

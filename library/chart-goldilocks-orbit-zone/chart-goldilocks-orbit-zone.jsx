@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Bracket, Connector, STATUS_TONES, Surface, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, evenCeil, itemColors, measureBracket,
   mixHex, paletteColor, placePointLabels, pointOnCircle, roundCoordinate, scopedId, sectorPath, spreadLabels, useTheme, valueScale, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -43,10 +44,10 @@ function placePlanets(options, radii, { scale, inner, span }) {
 const planetsClear = (planets) => planets.every((planet, index) => planets.slice(index + 1).every((other) =>
   Math.hypot(planet.x - other.x, planet.y - other.y) >= planet.radius + other.radius + PLANET.gap));
 
-export function layoutGoldilocks({ xAxis, valueLabel, prefix, suffix, zone, belowLabel, aboveLabel, options }, measureText) {
+export function layoutGoldilocks({ xAxis, valueLabel, prefix, suffix, zone, belowLabel, aboveLabel, options }, measureText, localize = englishLabels) {
   const xs = options.map((option) => option.x);
   const scale = valueScale([...xs, zone.start, zone.end], { ticks: ORBIT.ticks });
-  const tickText = amountFormatter(scale.ticks);
+  const tickText = amountFormatter(scale.ticks, undefined, localize.language);
   const tickLabels = scale.ticks.map((value) => wrapLines(tickText(value), { style: TYPE_SCALE.small, maxWidth: 120, measureText }));
   const inner = SUN.radius + PLANET.maxRadius + ORBIT.innerGap;
   const radii = planetRadii(options.map((option) => option.value));
@@ -62,8 +63,8 @@ export function layoutGoldilocks({ xAxis, valueLabel, prefix, suffix, zone, belo
   const outer = roundCoordinate(inner + span + PLANET.maxRadius + ORBIT.rim);
   const zoneStart = roundCoordinate(radiusOf(zone.start)), zoneEnd = roundCoordinate(radiusOf(zone.end));
 
-  const xFormat = amountFormatter([...xs, zone.start, zone.end], { suffix: xAxis.unit });
-  const valueFormat = amountFormatter(options.map((option) => option.value), { prefix, suffix });
+  const xFormat = amountFormatter([...xs, zone.start, zone.end], { suffix: xAxis.unit }, localize.language);
+  const valueFormat = amountFormatter(options.map((option) => option.value), { prefix, suffix }, localize.language);
   const cards = planets.map((planet) => {
     const name = wrapLines(planet.option.name, { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.maxWidth, wordCap: 180, measureText });
     const detail = wrapLines(`${xFormat(planet.option.x)} · ${valueFormat(planet.option.value)}`, { style: TYPE_SCALE.small, maxWidth: LABEL.maxWidth, wordCap: 200, measureText });
@@ -92,7 +93,7 @@ export function layoutGoldilocks({ xAxis, valueLabel, prefix, suffix, zone, belo
     { key: "above", from: -outer, to: -zoneEnd, color: paletteColor("cyan"), lines: [wrapLines(aboveLabel, { style: TYPE_SCALE.smallStrong, maxWidth: REGION.maxWidth, wordCap: 210, measureText })] },
     { key: "zone", from: -zoneEnd, to: -zoneStart, color: STATUS_TONES.positive, lines: [
       wrapLines(zone.label, { style: TYPE_SCALE.smallStrong, maxWidth: REGION.maxWidth, wordCap: 210, measureText }),
-      wrapLines(`${xFormat(zone.start)} to ${xFormat(zone.end)}`, { style: TYPE_SCALE.small, maxWidth: REGION.maxWidth, wordCap: 200, measureText }),
+      wrapLines(localize("{0} to {1}", [xFormat(zone.start), xFormat(zone.end)]), { style: TYPE_SCALE.small, maxWidth: REGION.maxWidth, wordCap: 200, measureText }),
     ] },
     { key: "below", from: -zoneStart, to: -SUN.radius, color: paletteColor("amber"), lines: [wrapLines(belowLabel, { style: TYPE_SCALE.smallStrong, maxWidth: REGION.maxWidth, wordCap: 210, measureText })] },
   ];
@@ -106,7 +107,7 @@ export function layoutGoldilocks({ xAxis, valueLabel, prefix, suffix, zone, belo
   const regions = regionBrackets.map((region, index) => ({ ...region, labelX: roundCoordinate(lefts[index] + region.width / 2), labelY: labelTop, center: roundCoordinate((region.from + region.to) / 2) }));
 
   const footer = Math.max(labelTop + Math.max(...regions.map((region) => region.height)), axis.y + axisTitle.height);
-  const note = wrapLines(`Orbit: ${xAxis.label} · Planet area: ${valueLabel}`, { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, measureText });
+  const note = wrapLines(localize("Orbit: {0} · Planet area: {1}", [xAxis.label, valueLabel]), { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, measureText });
   const noteY = footer + NOTE.gap;
 
   const left = Math.min(-outer, ...placed.map((planet) => planet.card.x), ...regions.map((region) => region.labelX - region.width / 2), -note.width / 2);

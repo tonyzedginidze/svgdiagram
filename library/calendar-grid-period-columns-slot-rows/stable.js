@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireIndex, requireList, requireObject, requiredText,
 } from "svgdiagram-ai/kit";
 import { CalendarBody, layoutCalendar } from "./calendar-grid-period-columns-slot-rows.jsx";
@@ -75,8 +76,8 @@ export function validate(value) {
   return { ...presentationText(value), periods, slots, events };
 }
 
-export function render({ title, subtext, ...schedule }, { measureText, options }) {
-  const layout = layoutCalendar(schedule, measureText, options);
+export function render({ title, subtext, ...schedule }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCalendar(schedule, measureText, options, localize);
   return { body: React.createElement(CalendarBody, { layout }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

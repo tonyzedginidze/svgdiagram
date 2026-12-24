@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, StyleShape, StyleSolid, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, boxFaces, evenCeil, extrusionFaces, markerExtent,
   mixHex, paletteColor, roundCoordinate, styleGeometry, styleText, useTheme, valueScale, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -90,9 +91,9 @@ function periodLabelStep(widths, pitch) {
   return widths.length;
 }
 
-export function layoutSeismograph({ categories, values, valueLabel, events, prefix, suffix }, measureText, options) {
+export function layoutSeismograph({ categories, values, valueLabel, events, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter(values, { prefix, suffix });
+  const format = amountFormatter(values, { prefix, suffix }, localize.language);
   const scale = valueScale([0, ...values], { ticks: 3 });
   const tickTexts = scale.ticks.map((tick) => wrapLines(format(tick), { style: TYPE_SCALE.small, maxWidth: 80, measureText }));
   const amplitude = Math.ceil(Math.max(TRACE.amplitude, scale.minimumLength(tickTexts.map((text) => text.height), TRACE.tickGap)));
@@ -120,7 +121,7 @@ export function layoutSeismograph({ categories, values, valueLabel, events, pref
   } while (!placed);
 
   const eyebrow = wrapEyebrow(valueLabel, { maxWidth: (plotRight - plotLeft) / 2, wordCap: Infinity, measureText });
-  const note = wrapLines(NOTE, { style: TYPE_SCALE.small, maxWidth: length - 2 * PAPER.inset - eyebrow.width - EVENT.gap, measureText });
+  const note = wrapLines(localize(NOTE), { style: TYPE_SCALE.small, maxWidth: length - 2 * PAPER.inset - eyebrow.width - EVENT.gap, measureText });
   const header = Math.max(eyebrow.height, note.height);
   const rows = Math.max(...placed.map((label) => label.row)) + 1;
   const rowHeight = Math.max(...eventTexts.map((text) => text.height));

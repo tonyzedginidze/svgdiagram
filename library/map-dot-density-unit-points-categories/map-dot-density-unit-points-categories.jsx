@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   KEY_VALUE, KEY_VALUE_STYLE, KeyValue, LegendItem, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, geographicMap, insidePolygon, legendColumns, measureKeyValue, measureLegendItem,
   measureLines, mixHex, roundCoordinate, seededRandom, seriesColors, styleGeometry, sumAmounts, useTheme, wordFitWidth, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -99,7 +100,7 @@ function dotPath(points) {
   return points.map(([x, y]) => `M${roundCoordinate(x - r)} ${roundCoordinate(y)}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0`).join("");
 }
 
-export function layoutDotDensity({ unit, unitValue, series, nodes }, measureText, options) {
+export function layoutDotDensity({ unit, unitValue, series, nodes }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), pad = geometry.padding;
   const nodeOf = new Map(nodes.map((node) => [node.id, node]));
   const seriesPoints = series.map(() => []);
@@ -114,7 +115,7 @@ export function layoutDotDensity({ unit, unitValue, series, nodes }, measureText
 
   const totals = nodes.map((node) => sumAmounts(node.values));
   const seriesTotals = series.map((_, index) => sumAmounts(nodes.map((node) => node.values[index])));
-  const format = amountFormatter([unitValue, ...totals, ...seriesTotals]);
+  const format = amountFormatter([unitValue, ...totals, ...seriesTotals], undefined, localize.language);
   const sideX = pad + MAP.width + SIDE.gap;
 
   let y = pad;
@@ -123,7 +124,7 @@ export function layoutDotDensity({ unit, unitValue, series, nodes }, measureText
   y += unitText.height + SIDE.headingGap + 2;
   const legendItems = series.map((entry, index) => measureLegendItem({ label: entry.name, value: format(seriesTotals[index]) }, { size: "sm", shape: "circle", maxWidth: SIDE.width - 70, wordCap: Infinity, measureText }));
   const missing = states.some((state) => !state.valued);
-  const unvaluedItem = missing ? measureLegendItem({ label: "No value supplied" }, { size: "sm", maxWidth: SIDE.width, measureText }) : null;
+  const unvaluedItem = missing ? measureLegendItem({ label: localize("No value supplied") }, { size: "sm", maxWidth: SIDE.width, measureText }) : null;
   const columns = legendColumns(legendItems);
   const legend = legendItems.map((legendItem) => {
     const row = { legendItem, x: sideX, y };
@@ -132,20 +133,20 @@ export function layoutDotDensity({ unit, unitValue, series, nodes }, measureText
   });
   const unvalued = unvaluedItem ? { legendItem: unvaluedItem, x: sideX, y } : null;
   if (unvaluedItem) y += unvaluedItem.height + SIDE.rowGap;
-  const note = wrapLines("Dots are spread evenly inside each state, not placed at addresses.", { style: NOTE_STYLE, maxWidth: SIDE.width, measureText });
+  const note = wrapLines(localize("Dots are spread evenly inside each state, not placed at addresses."), { style: NOTE_STYLE, maxWidth: SIDE.width, measureText });
   const noteBlock = { textLines: note, x: sideX, y: y + 2 };
   y += 2 + note.height + SIDE.blockGap;
 
   const ranked = nodes.map((node, index) => ({ node, total: totals[index], index })).sort((first, second) => second.total - first.total || first.index - second.index).slice(0, 5);
   const nameOf = new Map(MAP_GEOMETRY.features.map((feature) => [feature.id, feature.name]));
-  const rankEntries = ranked.map(({ node, total }) => ({ label: nameOf.get(node.id), value: format(total) }));
+  const rankEntries = ranked.map(({ node, total }) => ({ label: localize(nameOf.get(node.id)), value: format(total) }));
   const leaderReserve = KEY_VALUE.minLeader + 2 * KEY_VALUE.leaderGap;
   const rankWidths = rankEntries.map(({ label, value }) =>
     wordFitWidth(label, KEY_VALUE_STYLE.label, { maxWidth: KEY_VALUE.minLabel, wordCap: Infinity, measureText }) +
     leaderReserve + measureText(value, KEY_VALUE_STYLE.value),
   );
   const sideWidth = Math.ceil(Math.max(SIDE.width, columns.width, ...rankWidths));
-  const heading = wrapEyebrow(`Most ${unit}`, { maxWidth: SIDE.width, measureText });
+  const heading = wrapEyebrow(localize("Most {0}", [unit]), { maxWidth: SIDE.width, measureText });
   const rankHeading = { textLines: heading, x: sideX, y };
   y += heading.height + SIDE.headingGap;
   const rankRows = rankEntries.map((entry) => {

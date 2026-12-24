@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   Marker,
@@ -100,7 +101,7 @@ function zoneHeight(zones, scale) {
 export function layoutPriceLadder(
   { valueLabel, prefix, suffix, groups, entries, zones = [], highlight },
   measureText,
-  options,
+  options, localize = englishLabels,
 ) {
   const treatment = styleGeometry(options),
     style = styleText(options),
@@ -109,8 +110,8 @@ export function layoutPriceLadder(
   const prices = entries.map((entry) => entry.price),
     bounds = zones.flatMap((zone) => [zone.start, zone.end]),
     scale = valueScale([...prices, ...bounds], { ticks: PLOT.ticks }),
-    format = amountFormatter([...prices, ...bounds], { prefix, suffix }),
-    tickFormat = amountFormatter(scale.ticks, { prefix, suffix });
+    format = amountFormatter([...prices, ...bounds], { prefix, suffix }, localize.language),
+    tickFormat = amountFormatter(scale.ticks, { prefix, suffix }, localize.language);
   const ticks = scale.ticks.map((value) =>
     measureLines([tickFormat(value)], { style: TYPE_SCALE.small, measureText }),
   );

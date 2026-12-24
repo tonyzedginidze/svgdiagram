@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   NUMERIC_AXIS_SCHEMA,
   STABLE_RESPONSE_PROPERTIES,
@@ -84,8 +85,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutMarginalScatter(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutMarginalScatter(chart, measureText, options, localize);
   return { body: React.createElement(MarginalScatterBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

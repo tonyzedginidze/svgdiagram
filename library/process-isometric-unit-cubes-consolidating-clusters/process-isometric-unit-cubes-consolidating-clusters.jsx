@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil, isometricPaintOrder,
   isometricProjection, roundCoordinate, scopedId, styleGeometry, styleText, unionParts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -88,10 +89,10 @@ function measureStage(stage, unit, format, style, measureText) {
   };
 }
 
-export function layoutConsolidatingClusters(parameters, measureText, options) {
+export function layoutConsolidatingClusters(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const { unit, stages } = parameters;
-  const format = amountFormatter(stages.map((stage) => stage.count));
+  const format = amountFormatter(stages.map((stage) => stage.count), undefined, localize.language);
   const clusters = stages.map((stage, index) => buildCluster(stage.count, gapAt(index, stages.length, stage.count)));
   const texts = stages.map((stage) => measureStage(stage, unit, format, style, measureText));
   const reach = ENVELOPE.edge * VIEW.unitX, column = Math.max(LABEL.width, ...texts.map((text) => text.width));
@@ -113,7 +114,7 @@ export function layoutConsolidatingClusters(parameters, measureText, options) {
 
   const textBottom = labelTop + Math.max(...texts.map((text) => text.height));
   const right = Math.max(...solids.map((cluster) => cluster.extent.maxX), ...labels.map((label) => label.center + column / 2));
-  const note = wrapLines(`Each cube is one of the ${unit} counted. Gaps between cubes are schematic and close stage by stage.`, {
+  const note = wrapLines(localize("Each cube is one of the {0} counted. Gaps between cubes are schematic and close stage by stage.", [unit]), {
     style: TYPE_SCALE.small, maxWidth: right - padding, wordCap: Infinity, measureText,
   });
   const noteTop = textBottom + NOTE.gap;

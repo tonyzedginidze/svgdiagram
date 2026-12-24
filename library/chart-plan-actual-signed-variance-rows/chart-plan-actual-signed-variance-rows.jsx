@@ -1,16 +1,16 @@
 import React from "react";
-import { Connector, Marker, Surface, TextFitError, TextLines, TYPE_SCALE, accentTint, amountFormatter, evenCeil, markerExtent, measureLines, roundCoordinate, styleGeometry, styleText, sumAmounts, useTheme, valueScale, wrapEyebrow, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, Marker, Surface, TextFitError, TextLines, TYPE_SCALE, accentTint, amountFormatter, evenCeil, markerExtent, measureLines, roundCoordinate, styleGeometry, styleText, sumAmounts, useTheme, valueScale, wrapEyebrow, wrapLines } from "svgdiagram-ai/kit";
 
 // The source ledger stays beside one common signed-difference plot; a measured end label remains outside each bar.
 const VARIANCE = Object.freeze({ labelWidth: 144, amountWidth: 120, columnGap: 22, plotGap: 32, minimumPlotWidth: 320, rowHeight: 64, headerGap: 18, tickGap: 18, endpointGap: 10, barHeight: 12, marker: "sm", wordCap: 400 });
 
-export function layoutVarianceRows({ itemLabel, targetLabel, valueLabel, metrics, unit }, measureText, options) {
+export function layoutVarianceRows({ itemLabel, targetLabel, valueLabel, metrics, unit }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options), style = styleText(options);
   const amounts = metrics.flatMap(metric => [metric.target, metric.value]);
   const differences = metrics.map(metric => sumAmounts([metric.value, -metric.target]));
-  const sourceFormat = amountFormatter(amounts);
+  const sourceFormat = amountFormatter(amounts, undefined, localize.language);
   const scale = valueScale([0, ...differences], { ticks: 5 });
-  const differenceFormat = amountFormatter([...differences, ...scale.ticks]);
+  const differenceFormat = amountFormatter([...differences, ...scale.ticks], undefined, localize.language);
   const signed = amount => `${amount > 0 ? "+" : ""}${differenceFormat(amount)}`;
   const amountWidth = VARIANCE.amountWidth * textScale, wordCap = VARIANCE.wordCap * textScale;
   const headers = [itemLabel, targetLabel, valueLabel].map(label => wrapEyebrow(label, { maxWidth: VARIANCE.labelWidth * textScale, measureText }));

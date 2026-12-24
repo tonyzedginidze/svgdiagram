@@ -1,12 +1,13 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, styleText,
   readableInk, useTheme, valuePosition,
 } from "svgdiagram-ai/kit";
 
-export function layoutUniformPriceBook({ unit, quantity, bids: original }, measureText, options) {
+export function layoutUniformPriceBook({ unit, quantity, bids: original }, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([text], { measureText, style });
-  const format = amountFormatter(original.map(({ price }) => price));
+  const format = amountFormatter(original.map(({ price }) => price), undefined, localize.language);
   let cumulative = 0;
   const bids = [...original].sort((a, b) => b.price - a.price).map((bid) => {
     const start = cumulative;
@@ -20,9 +21,9 @@ export function layoutUniformPriceBook({ unit, quantity, bids: original }, measu
   });
   const clearing = bids.find(({ end }) => end >= quantity).price;
   const range = [bids.at(-1).price, bids[0].price].map((price) => line(format(price)));
-  const pricing = line("Clears at " + format(clearing) + " " + unit, styleText(options).title);
-  const book = line("Bid book");
-  const limitHeading = line("Limit price", TYPE_SCALE.small), filled = line("Filled / bid", TYPE_SCALE.small);
+  const pricing = line(localize("Clears at {0} {1}", [format(clearing), unit]), styleText(options).title);
+  const book = line(localize("Bid book"));
+  const limitHeading = line(localize("Limit price"), TYPE_SCALE.small), filled = line(localize("Filled / bid"), TYPE_SCALE.small);
   const left = Math.max(42, ...range.map(({ width }) => width + 12));
   const right = left + 277, register = right + 31;
   const nameWidth = Math.max(book.width, ...bids.map(({ name }) => name.width));
@@ -33,8 +34,8 @@ export function layoutUniformPriceBook({ unit, quantity, bids: original }, measu
   return {
     bids, clearing, offered: quantity, cumulative, width, height: evenCeil(Math.max(242, rowsY + 10 + bids.length * 24)),
     left, right, register, limitX, headerY, rowsY, range, pricing, limitHeading, filled,
-    supply: line(format(quantity) + " offered", TYPE_SCALE.small), quantity: line("Cumulative units bid", TYPE_SCALE.small),
-    book, price: line(unit + " per unit"),
+    supply: line(localize("{0} offered", [format(quantity)]), TYPE_SCALE.small), quantity: line(localize("Cumulative units bid"), TYPE_SCALE.small),
+    book, price: line(localize("{0} per unit", [unit])),
   };
 }
 

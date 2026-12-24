@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList,
   requiredExactText, requiredText,
 } from "svgdiagram-ai/kit";
@@ -85,8 +86,8 @@ export function validate(value) {
   return { ...presentationText(value), segments, kinds, edges };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutBowlingAlley(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBowlingAlley(parameters, measureText, options, localize);
   return { body: React.createElement(BowlingAlleyBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

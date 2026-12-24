@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireList, requireObject,
   requiredText,
 } from "svgdiagram-ai/kit";
@@ -108,15 +109,15 @@ export function validate(value) {
 
 // Each value becomes the bar and the text at its end: a score fills its share of the scale's top; a level fills that
 // many of the scale's equal steps, so it reads as a rank rather than a measured ratio.
-function barFor(value, { scale, scoreMax, levelNames = LEVEL_NAMES }) {
+function barFor(value, { scale, scoreMax, levelNames }, localize) {
   if (scale === "scores") return { share: Number(value) / scoreMax, label: `${value}/${scoreMax}` };
   const level = LEVELS.indexOf(value);
-  return { steps: { filled: level + 1, count: LEVELS.length }, label: levelNames[level] };
+  return { steps: { filled: level + 1, count: LEVELS.length }, label: levelNames?.[level] ?? localize(LEVEL_NAMES[level]) };
 }
 
-export function render(parameters, { measureText, options }) {
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
   const { title, subtext, options: names, attributes } = parameters;
-  const rows = attributes.map((attribute) => ({ name: attribute.name, bars: attribute.values.map((value) => barFor(value, parameters)) }));
+  const rows = attributes.map((attribute) => ({ name: attribute.name, bars: attribute.values.map((value) => barFor(value, parameters, localize)) }));
   const layout = layoutAttributeBars({ names, rows }, measureText, options);
   return {
     body: React.createElement(AttributeBarsBody, { rows, layout, options }),

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { ThermometerBody, layoutThermometer, thermometerScale } from "./gauge-thermometer-goal-level-milestone-callouts.jsx";
@@ -67,8 +68,8 @@ export function validate(value) {
   return { ...presentationText(value), ...fields, valueLabel, value: amount, targetLabel, target, ...(milestones !== undefined ? { milestones } : {}) };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutThermometer(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutThermometer(parameters, measureText, localize);
   return {
     body: React.createElement(ThermometerBody, { layout, options }),
     width: layout.width,

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   StyleShape, SOLID_FACE_RADIUS, Surface, TYPE_SCALE, TextFitError, TextLines, evenCeil, extrudedWalls, intersectParts, itemColors, measureLines, prismFaceFills,
   rampColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -98,7 +99,7 @@ function boxCorners(box) {
   return [[box.left, box.top], [box.right, box.top], [box.right, box.bottom], [box.left, box.bottom]];
 }
 
-export function layoutNestedRacetrackLoops({ loops, center }, measureText, options) {
+export function layoutNestedRacetrackLoops({ loops, center }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), coreStyle = styleText(options).title;
   const count = loops.length, pitch = BAND.width + BAND.gap;
   const wallRise = -WALL.offset[1];
@@ -144,7 +145,7 @@ export function layoutNestedRacetrackLoops({ loops, center }, measureText, optio
 
   const noteRight = tabStart - NOTE.gap;
   const noteBoxes = notes.map((note, index) => ({ left: noteRight - note.width, right: noteRight, top: radii[index] - note.height / 2, bottom: radii[index] + note.height / 2 }));
-  const caption = wrapLines(CAPTION.text, { style: CAPTION.style, maxWidth: NOTE.width, wordCap: Infinity, measureText });
+  const caption = wrapLines(localize(CAPTION.text), { style: CAPTION.style, maxWidth: NOTE.width, wordCap: Infinity, measureText });
   const captionBottom = innerRadius - BAND.width / 2 - wallRise - CAPTION.gap;
   const captionBox = { left: noteRight - caption.width, right: noteRight, top: captionBottom - caption.height, bottom: captionBottom };
 

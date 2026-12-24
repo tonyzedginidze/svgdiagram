@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, boxFaces, calendarDate, calendarDay, evenCeil, mixHex,
   roundedRectPath, seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -8,8 +9,6 @@ const GRID=Object.freeze({width:81, height:65, row:80, fold:9, pad:12, depth:5})
 const DAYS=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
 const LAST_DAY = calendarDay("9999-12-31", "maximum date");
 export const workingWeekday = (day) => ((day + 3) % 7 + 7) % 7 + 1;
-const dates=new Intl.DateTimeFormat("en",{month:"short",day:"numeric",timeZone:"UTC"});
-const display=(day)=>dates.format(new Date(calendarDate(day)+"T00:00:00Z"));
 
 export function countWorkdays(first, target, working, closures) {
   const counted=new Map();
@@ -22,7 +21,7 @@ export function countWorkdays(first, target, working, closures) {
   return { counted, due:day };
 }
 
-export function layoutWorkingDayCountdownCalendar({receivedDate,workingDaysDue,calendars,closures},measureText,options) {
+export function layoutWorkingDayCountdownCalendar({receivedDate,workingDaysDue,calendars,closures},measureText,options, localize = englishLabels) {
   const received=calendarDay(receivedDate,"receivedDate");
   const list=calendars.map((calendar,index)=>{
     const blocked=new Map(closures.filter(({group})=>group===calendar.name).map(({date,label})=>[calendarDay(date,"date"),label]));
@@ -33,12 +32,14 @@ export function layoutWorkingDayCountdownCalendar({receivedDate,workingDaysDue,c
   const lastClosure=Math.max(closing,...list.flatMap(({blocked})=>[...blocked.keys()]));
   const equality=list[0].due===list[1].due;
   const farther=Math.abs(list[0].due-list[1].due);
-  const shownDate=(day)=>display(day)+(receivedDate.slice(0,4)===calendarDate(lastClosure).slice(0,4)?"":" "+calendarDate(day).slice(0,4));
+  const sameYear = receivedDate.slice(0, 4) === calendarDate(lastClosure).slice(0, 4);
+  const dates = new Intl.DateTimeFormat(localize.language ?? "en", { year: localize.language && !sameYear ? "numeric" : undefined, month: "short", day: "numeric", timeZone: "UTC" });
+  const shownDate = day => dates.format(new Date(calendarDate(day))) + (sameYear || localize.language ? "" : " " + calendarDate(day).slice(0, 4));
   const summary=wrapTitleBlock({
-    eyebrow:"Computed working-day deadline", title:equality?"Same due date":farther+(farther===1?" calendar day apart":" calendar days apart"),
-    description:workingDaysDue+" working days after "+shownDate(received)+" · skips each calendar’s closures",
+    eyebrow:localize("Computed working-day deadline"), title:equality?localize("Same due date"):localize(farther===1 ? "{0} calendar day apart" : "{0} calendar days apart", [farther]),
+    description:localize("{0} working days after {1} · skips each calendar’s closures", [workingDaysDue, shownDate(received)]),
   },{measureText,style:styleText(options),maxWidth:505,wordCap:544});
-  const datesHead=list.map(({name,due})=>({name:fit(name,TYPE_SCALE.smallStrong),due:fit("Due "+shownDate(due))}));
+  const datesHead=list.map(({name,due})=>({name:fit(name,TYPE_SCALE.smallStrong),due:fit(localize("Due {0}", [shownDate(due)]))}));
   const first=received-workingWeekday(received)+1;
   const final=Math.min(LAST_DAY,lastClosure+7-workingWeekday(lastClosure));
   const top=summary.height+95;
@@ -59,14 +60,15 @@ export function layoutWorkingDayCountdownCalendar({receivedDate,workingDaysDue,c
     cells.push({day,col,week,x,y,date,rows,active,received:day===received});
   }
   const closureKey=closures.map(({date,group,label})=>fit(shownDate(calendarDay(date,"date"))+" · "+group+" · "+label,TYPE_SCALE.small,610));
-  const weeks=cells.filter(({col})=>col===0).map(({day,y})=>({y,label:fit(display(day),TYPE_SCALE.smallStrong)}));
+  const weekDates = new Intl.DateTimeFormat(localize.language ?? "en", { month: "short", day: "numeric", timeZone: "UTC" });
+  const weeks=cells.filter(({col})=>col===0).map(({day,y})=>({y,label:fit(weekDates.format(new Date(calendarDate(day))),TYPE_SCALE.smallStrong)}));
   const footer=top+weeks.length*GRID.row+4;
-  const note=fit("Dates before receipt and after the later deadline are dimmed · × marks a supplied closure",TYPE_SCALE.small,640);
+  const note=fit(localize("Dates before receipt and after the later deadline are dimmed · × marks a supplied closure"),TYPE_SCALE.small,640);
   return {
     width:evenCeil(Math.max(left+span+GRID.pad+8,summary.width+26)),
     height:evenCeil(footer+note.height+29+closureKey.reduce((sum,line)=>sum+line.height+4,0)),
-    summary,top,left,span,headers:DAYS.map((name)=>fit(name,TYPE_SCALE.smallStrong)),datesHead,cells,weeks,footer,note,closureKey,
-    receivedLabel:fit("Received",TYPE_SCALE.smallStrong),dueDates:list.map(({due})=>due),
+    summary,top,left,span,headers:DAYS.map((name)=>fit(localize(name),TYPE_SCALE.smallStrong)),datesHead,cells,weeks,footer,note,closureKey,
+    receivedLabel:fit(localize("Received"),TYPE_SCALE.smallStrong),dueDates:list.map(({due})=>due),
   };
 }
 

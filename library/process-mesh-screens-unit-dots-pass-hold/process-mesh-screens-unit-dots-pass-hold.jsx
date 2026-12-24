@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, evenCeil, extrusionFaces, mixHex, roundCoordinate, scopedId, styleGeometry,
   styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -75,10 +76,10 @@ function arrowRing(shaftStart, shaftEnd) {
   ];
 }
 
-function measureTexts({ unit, markValue, startCount, outcomeLabel, stages }, measureText, options) {
+function measureTexts({ unit, markValue, startCount, outcomeLabel, stages }, measureText, options, localize) {
   const style = styleText(options);
   const counts = [startCount, ...stages.map((stage) => stage.value)];
-  const format = amountFormatter([...counts, markValue]);
+  const format = amountFormatter([...counts, markValue], undefined, localize.language);
   const wrap = (text, lineStyle) => wrapLines(text, { style: lineStyle, maxWidth: LABEL.width, wordCap: Infinity, measureText });
   const block = (lines) => {
     const height = lines.reduce((sum, line, index) => sum + line.height + (index ? LABEL.rowGap : 0), 0);
@@ -87,11 +88,11 @@ function measureTexts({ unit, markValue, startCount, outcomeLabel, stages }, mea
   const swatchWidth = 2 * LABEL.swatch + LABEL.swatchGap;
   const screens = stages.map((stage, index) => {
     const title = wrap(stage.title, style.title);
-    const passed = wrap(`${format(stage.value)} passed`, TYPE_SCALE.small), held = wrap(`${format(counts[index] - stage.value)} held back`, TYPE_SCALE.small);
+    const passed = wrap(localize("{0} passed", [format(stage.value)]), TYPE_SCALE.small), held = wrap(localize("{0} held back", [format(counts[index] - stage.value)]), TYPE_SCALE.small);
     const counted = block([passed, held]);
     return { title, passed, held, countsWidth: counted.width + swatchWidth, height: title.height + LABEL.lineGap + counted.height, width: Math.ceil(Math.max(title.width, counted.width + swatchWidth)) };
   });
-  const start = block([wrap(`${format(startCount)} ${unit}`, style.title), wrap(`Each dot = ${format(markValue)} of the ${unit}`, TYPE_SCALE.small)]);
+  const start = block([wrap(`${format(startCount)} ${unit}`, style.title), wrap(localize("Each dot = {0} of the {1}", [format(markValue), unit]), TYPE_SCALE.small)]);
   const outcome = block([wrap(`${format(counts.at(-1))} ${unit}`, style.title), wrap(outcomeLabel, TYPE_SCALE.small)]);
   return { counts: counts.map((count) => count / markValue), screens, start, outcome, swatchWidth };
 }
@@ -161,9 +162,9 @@ function drawnPoints(drawn) {
   ];
 }
 
-export function layoutMeshScreens(parameters, measureText, options) {
+export function layoutMeshScreens(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
-  const texts = measureTexts(parameters, measureText, options);
+  const texts = measureTexts(parameters, measureText, options, localize);
   const flow = placeFlow(texts);
   const extent = (points) => ({
     minX: Math.min(...points.map(([x]) => x)), maxX: Math.max(...points.map(([x]) => x)),

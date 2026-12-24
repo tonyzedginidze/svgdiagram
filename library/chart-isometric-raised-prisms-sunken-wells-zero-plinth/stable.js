@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalUnit,
@@ -70,8 +71,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, better, ...chart }, { measureText, options }) {
-  const layout = layoutSignedPrisms(chart, measureText, options);
+export function render({ title, subtext, better, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSignedPrisms(chart, measureText, options, localize);
   return { body: React.createElement(SignedPrismsBody, { layout, better, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

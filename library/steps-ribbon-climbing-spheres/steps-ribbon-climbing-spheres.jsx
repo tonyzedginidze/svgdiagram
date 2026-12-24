@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LINE_WIDTHS, Marker, SolidShadow, StableIcon, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, intersectParts,
   markerExtent, measureLines, mixHex, offsetBand, pathLength, pointAlongPath, readableInk, roundCoordinate, scopedId, seriesColors, smoothPath, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -111,10 +112,10 @@ function measureCaption(step, index, format, measureText) {
   return { parts: placed, width: Math.max(...parts.map((part) => part.block.width)), height: top };
 }
 
-export function layoutRibbonClimbingSpheres({ steps, unit, valueLabel }, measureText) {
+export function layoutRibbonClimbingSpheres({ steps, unit, valueLabel }, measureText, localize = englishLabels) {
   const count = steps.length, scaled = steps[0].value !== undefined, radius = SPHERE.radius;
   const values = scaled ? steps.map((step) => step.value) : undefined;
-  const format = scaled ? amountFormatter(values, { suffix: unit }) : undefined;
+  const format = scaled ? amountFormatter(values, { suffix: unit }, localize.language) : undefined;
   const largest = scaled ? Math.max(...values) : undefined;
   const heights = steps.map((step, index) => (scaled ? (RISE.max * step.value) / largest : (RISE.max * index) / (count - 1)));
   const captions = steps.map((step, index) => measureCaption(step, index, format, measureText));
@@ -184,7 +185,7 @@ export function layoutRibbonClimbingSpheres({ steps, unit, valueLabel }, measure
     throw new Error(`Step ${index + 1}'s caption finds no clear place beside its sphere`);
   });
 
-  const noteLines = scaled ? [[valueLabel, TYPE_SCALE.smallStrong], [NOTE.scaled, TYPE_SCALE.small]] : [[NOTE.schematic, TYPE_SCALE.small]];
+  const noteLines = scaled ? [[valueLabel, TYPE_SCALE.smallStrong], [localize(NOTE.scaled), TYPE_SCALE.small]] : [[localize(NOTE.schematic), TYPE_SCALE.small]];
   const noteBlocks = noteLines.map(([text, style]) => wrapLines(text, { style, maxWidth: NOTE.width, wordCap: Infinity, measureText }));
   const noteSize = { width: Math.max(...noteBlocks.map((block) => block.width)), height: noteBlocks.reduce((sum, block) => sum + block.height, 0) };
   const drawn = boundsOf([...obstacles.flatMap((item) => item.polygon), ...taken.flatMap(boxPolygon)]);

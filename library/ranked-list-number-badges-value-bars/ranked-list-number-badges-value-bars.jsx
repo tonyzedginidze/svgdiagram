@@ -1,11 +1,11 @@
 import React from "react";
-import { Badge, Connector, Surface, TextLines, amountFormatter, badgeDimensions, evenCeil, itemColors, measureBadgeLabel, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, Badge, Connector, Surface, TextLines, amountFormatter, badgeDimensions, evenCeil, itemColors, measureBadgeLabel, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 const ROW = Object.freeze({ rankSize: "lg", barHeight: 16, plotWidth: 300, labelWidth: 240, wordCap: 560, valueGap: 10 });
-export function layoutRankedList({ entries, prefix, suffix }, measureText, options) {
+export function layoutRankedList({ entries, prefix, suffix }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), hasValues = entries[0].value !== undefined, hasIcons = entries[0].icon !== undefined;
   const rankSize = badgeDimensions(ROW.rankSize).badgeSize, iconSize = hasIcons ? badgeDimensions(treatment.icon).badgeSize : 0;
   const labels = entries.map(entry => wrapLines(entry.label, { style: style.title, maxWidth: ROW.labelWidth * treatment.textScale, wordCap: ROW.wordCap, measureText }));
-  const format = hasValues ? amountFormatter(entries.map(entry => entry.value), { prefix, suffix }) : undefined;
+  const format = hasValues ? amountFormatter(entries.map(entry => entry.value), { prefix, suffix }, localize.language) : undefined;
   const values = hasValues ? entries.map(entry => measureLines([format(entry.value)], { style: style.title, measureText })) : [];
   const ranks = entries.map(entry => measureBadgeLabel(String(entry.rank), { size: ROW.rankSize, measureText }));
   const iconX = treatment.padding + rankSize + treatment.gap, labelX = hasIcons ? iconX + iconSize + treatment.gap : iconX;
@@ -14,7 +14,7 @@ export function layoutRankedList({ entries, prefix, suffix }, measureText, optio
   const rowHeight = Math.max(rankSize, iconSize, ...labels.map(label => label.height), ...values.map(value => value.height));
   const rows = entries.map((entry, index) => { const length = peak ? entry.value / peak * ROW.plotWidth : 0; return { rank: ranks[index], rankValue: entry.rank, icon: entry.icon, label: labels[index], value: values[index], amount: entry.value, length, valueX: baseline + length + ROW.valueGap, center: treatment.padding + rowHeight / 2 + index * (rowHeight + treatment.gap) }; });
   const bottom = treatment.padding + entries.length * (rowHeight + treatment.gap) - treatment.gap;
-  const context = hasValues ? measureLines([peak ? "Common zero · lengths scaled to largest value" : "All values are zero · no bars"], { style: style.description, measureText }) : undefined;
+  const context = hasValues ? measureLines([peak ? localize("Common zero · lengths scaled to largest value") : localize("All values are zero · no bars")], { style: style.description, measureText }) : undefined;
   const zero = hasValues ? measureLines(["0"], { style: style.description, measureText }) : undefined;
   const zeroY = bottom + treatment.gap / 2, contextY = zeroY + (zero?.height || 0) + treatment.gap / 2;
   const right = hasValues ? Math.max(...rows.map(row => row.valueX + row.value.width), treatment.padding + context.width) : baseline - treatment.gap;

@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram-ai/kit";
 import { ClaimPyramidBody, layoutClaimPyramid } from "./pyramid-claim-keyed-reason-support-bands.jsx";
 
 export const id = "pyramid-claim-keyed-reason-support-bands";
@@ -38,8 +38,8 @@ export function validate(value) {
   }
   return { ...presentationText(value), subject, groups, nodes };
 }
-export function render({ title, subtext, subject, groups, nodes }, { measureText, options }) {
-  const layout = layoutClaimPyramid(subject, groups, nodes, measureText, options);
+export function render({ title, subtext, subject, groups, nodes }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutClaimPyramid(subject, groups, nodes, measureText, options, localize);
   return { body: React.createElement(ClaimPyramidBody, { layout, groups, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

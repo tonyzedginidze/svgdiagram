@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   AmountLabel,
   Connector,
   FONT_WEIGHTS,
@@ -81,7 +82,7 @@ function buildConePath(cx, lidCy, apexY, rx, ry) {
   ].join(" ");
 }
 
-export function layoutZigzagMilestoneCones(parameters, measureText, options = {}) {
+export function layoutZigzagMilestoneCones(parameters, measureText, options = {}, localize = englishLabels) {
   const { milestones, unit } = parameters;
   const count = milestones.length;
   const geom = styleGeometry(options);
@@ -97,7 +98,7 @@ export function layoutZigzagMilestoneCones(parameters, measureText, options = {}
 
   const hasValues = milestones[0].value !== undefined;
   const maxVal = hasValues ? Math.max(...milestones.map((m) => m.value)) : 1;
-  const fmt = hasValues ? amountFormatter(milestones.map((m) => m.value)) : null;
+  const fmt = hasValues ? amountFormatter(milestones.map((m) => m.value), undefined, localize.language) : null;
   const amountLabels = milestones.map(milestone => {
     if (!hasValues) return null;
     return measureAmountLabel(unit ? `${fmt(milestone.value)} ${unit}` : fmt(milestone.value), measureText);

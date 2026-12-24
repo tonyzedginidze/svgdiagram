@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -86,8 +87,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutBarbell(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBarbell(parameters, measureText, options, localize);
   return { body: React.createElement(BarbellBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

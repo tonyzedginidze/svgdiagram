@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, arcPath, evenCeil, mixHex, pointOnCircle,
   scopedId, sectorPath, seriesColors, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -19,16 +20,16 @@ function cutaway(cx,cy,radius,core) {
   return {cx,cy,radius,core,material,contours,wall};
 }
 
-export function layoutWoundRollStock({unit,coreRadius,thickness,before,after},measureText,options) {
-  const fmt=amountFormatter([before,after,coreRadius,thickness]);
+export function layoutWoundRollStock({unit,coreRadius,thickness,before,after},measureText,options, localize = englishLabels) {
+  const fmt=amountFormatter([before,after,coreRadius,thickness], undefined, localize.language);
   const show=(value)=>fmt(value)+" "+unit;
   const fit=(text,style=TYPE_SCALE.small,maxWidth=300)=>wrapLines(text,{measureText,style,maxWidth,wordCap:maxWidth+20});
   const stock=(from,to)=>Math.PI*sumAmounts([from,-to])*(from+to)/thickness;
   const estimate=(value)=>show(Number(value.toPrecision(5)));
   const used=stock(before,after);
   const summary=wrapTitleBlock({
-    eyebrow:"Roll stock",title:"Estimated length used  "+estimate(used),
-    description:"Core radius "+show(coreRadius)+" · material thickness "+show(thickness),
+    eyebrow:localize("Roll stock"),title:localize("Estimated length used  {0}", [estimate(used)]),
+    description:localize("Core radius {0} · material thickness {1}", [show(coreRadius), show(thickness)]),
   },{measureText,style:styleText(options),maxWidth:650,wordCap:676});
   const scale=view.radius/before,core=coreRadius*scale;
   const cy=summary.height+185;
@@ -37,15 +38,15 @@ export function layoutWoundRollStock({unit,coreRadius,thickness,before,after},me
     const radius=outer===before?view.radius:outer*scale;
     const form=cutaway(cx,cy,radius,core);
     const usedRing=i && radius<view.radius ? sectorPath({cx,cy,inner:radius,outer:view.radius,start:0,end:360}) : null;
-    const reading=fit("Outer radius  "+show(outer),TYPE_SCALE.smallStrong);
+    const reading=fit(localize("Outer radius  {0}", [show(outer)]),TYPE_SCALE.smallStrong);
     return {
       ...form,usedRing,reading,
-      title:fit(i?"After":"Before",TYPE_SCALE.bodyStrong),
-      length:fit("Estimated stock  "+estimate(stock(outer,coreRadius)),TYPE_SCALE.bodyStrong),
+      title:fit(i?localize("After"):localize("Before"),TYPE_SCALE.bodyStrong),
+      length:fit(localize("Estimated stock  {0}", [estimate(stock(outer,coreRadius))]),TYPE_SCALE.bodyStrong),
     };
   });
-  const note=fit("Front radius is to scale · hatch marks stock used · depth and winding grooves are schematic",TYPE_SCALE.small,654);
-  const outer=fit("Before outline",TYPE_SCALE.small);
+  const note=fit(localize("Front radius is to scale · hatch marks stock used · depth and winding grooves are schematic"),TYPE_SCALE.small,654);
+  const outer=fit(localize("Before outline"),TYPE_SCALE.small);
   const noteY=cy+view.radius+Math.max(61,...rolls.map(({length})=>length.height+34));
   const width=evenCeil(Math.max(view.spacing*2+view.left,rolls[1].cx+view.radius+13+outer.width+view.left,Math.max(summary.width,note.width)+2*view.left));
   return {summary,rolls,cy,note,outer,noteY,used,remaining:stock(after,coreRadius),width,height:evenCeil(noteY+note.height+22)};

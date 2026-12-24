@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, calendarDay, contactShadow, contrastRatio, evenCeil, extrusionFaces, itemColors, measureBadgeLabel,
   mixHex, offsetBand, prismFaceFills, roundCoordinate, styleGeometry, styleText, textOn, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -60,7 +61,9 @@ const poleRing = ([u, v]) => Array.from({ length: POLE.sides }, (_, index) => {
 const flagLeft = (u) => u + POLE.radius / 2;
 
 // A supplied YYYY-MM-DD date shown as month and year; the exact day still places the pole.
-const monthYear = (date) => `${MONTHS[Number(date.slice(5, 7)) - 1]} ${date.slice(0, 4)}`;
+const monthYear = (date, localize) => localize.language
+  ? new Intl.DateTimeFormat(localize.language, { month: "short", year: "numeric", timeZone: "UTC" }).format(new Date(date))
+  : `${MONTHS[Number(date.slice(5, 7)) - 1]} ${date.slice(0, 4)}`;
 
 const flagFootprint = ([u, v]) => {
   const left = flagLeft(u), half = FLAG.depth / 2;
@@ -90,7 +93,7 @@ function sceneAt(x, y, centerline, fractions) {
   return { road, lane, poles, bounds };
 }
 
-export function layoutGroundSpiral({ milestones }, measureText, options) {
+export function layoutGroundSpiral({ milestones }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const days = milestones.map(({ date }, index) => calendarDay(date, `milestones[${index}].date`));
   const fractions = days.map((day) => (day - days[0]) / (days.at(-1) - days[0]));
@@ -98,7 +101,7 @@ export function layoutGroundSpiral({ milestones }, measureText, options) {
   const badgeSize = BADGE_SIZES[LABEL.badge].badgeSize;
   const texts = milestones.map((milestone, index) => {
     const parts = [
-      wrapLines(monthYear(milestone.date), { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.width, wordCap: Infinity, measureText }),
+      wrapLines(monthYear(milestone.date, localize), { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.width, wordCap: Infinity, measureText }),
       wrapLines(milestone.title, { style: style.title, maxWidth: LABEL.width, wordCap: Infinity, measureText }),
       wrapLines(milestone.description, { style: TYPE_SCALE.small, maxWidth: LABEL.width, wordCap: Infinity, measureText }),
     ];

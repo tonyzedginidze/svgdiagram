@@ -1,16 +1,16 @@
 import React from "react";
-import { Connector, NumericAxis, Surface, TextFitError, TextLines, TYPE_SCALE, amountFormatter, evenCeil, itemColors, measureLines, measureNumericAxis, rampColors, rationalNumber, roundCoordinate, styleGeometry, styleText, sumAmounts, textOn, useTheme, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, NumericAxis, Surface, TextFitError, TextLines, TYPE_SCALE, amountFormatter, evenCeil, itemColors, measureLines, measureNumericAxis, rampColors, rationalNumber, roundCoordinate, styleGeometry, styleText, sumAmounts, textOn, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 const SCALE = Object.freeze({ nameWidth: 104, gap: 18, plotWidth: 500, totalWidth: 50, legendGap: 18, legendKeyGap: 6, legendGlyph: 10, glyphGap: 4, legendItemGap: 12, roleGap: 16, barHeight: 34, ledgerGap: 14, axisGap: 20, footerGap: 12, wordCap: 230 });
 
-export function layoutDivergingScale({ categories, series, unit }, measureText, options) {
+export function layoutDivergingScale({ categories, series, unit }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options), style = styleText(options), rowGap = gap + 6;
   const rows = categories.map((name, index) => ({ name, index, values: series.map(entry => entry.values[index]), total: sumAmounts(series.map(entry => entry.values[index])) }));
-  const format = amountFormatter(rows.flatMap(row => [...row.values, row.total]));
+  const format = amountFormatter(rows.flatMap(row => [...row.values, row.total]), undefined, localize.language);
   const block = (text, style = TYPE_SCALE.small) => measureLines([text], { style, measureText });
   const legend = series.map((entry, index) => ({ ...entry, index, key: String.fromCharCode(65 + index), keyBlock: block(String.fromCharCode(65 + index), TYPE_SCALE.smallStrong), nameBlock: wrapLines(entry.name, { maxWidth: 84, wordCap: SCALE.wordCap, style: TYPE_SCALE.smallStrong, measureText }) }));
-  const numeric = measureNumericAxis([-100,100], { measureText, options, length: SCALE.plotWidth });
-  numeric.ticks = numeric.ticks.map(tick => ({ ...tick, text: block(tick.value === 0 ? "0" : `${Math.abs(tick.value)}%`) }));
+  const numeric = measureNumericAxis([-100,100], { language: localize.language, measureText, options, length: SCALE.plotWidth });
+  numeric.ticks = numeric.ticks.map(tick => ({ ...tick, text: block(tick.value === 0 ? "0" : localize.decimal(`${Math.abs(tick.value)}%`)) }));
   numeric.length = evenCeil(Math.max(numeric.length, numeric.scale.minimumLength(numeric.ticks.map(tick => tick.text.width), SCALE.gap), ...legend.map(entry => (SCALE.legendGlyph + SCALE.glyphGap + entry.keyBlock.width + SCALE.legendKeyGap + entry.nameBlock.width + SCALE.legendItemGap) * 5)));
   numeric.height = Math.max(...numeric.ticks.map(tick => tick.text.height)) + 8;
   numeric.reach = Math.max(...numeric.ticks.map(tick => tick.text.width)) / 2;
@@ -19,7 +19,7 @@ export function layoutDivergingScale({ categories, series, unit }, measureText, 
     row.counts = row.values.map((count, index) => block(`${legend[index].key} ${format(count)}`));
     row.totalBlock = block(format(row.total), TYPE_SCALE.bodyStrong);
   });
-  const countHeading = block("Exact counts"), totalHeading = block("Total", TYPE_SCALE.smallStrong);
+  const countHeading = block(localize("Exact counts")), totalHeading = block(localize("Total"), TYPE_SCALE.smallStrong);
   const nameWidth = evenCeil(Math.max(SCALE.nameWidth, countHeading.width, ...rows.map(row => row.nameBlock.width)));
   const totalWidth = evenCeil(Math.max(SCALE.totalWidth, totalHeading.width, ...rows.map(row => row.totalBlock.width)));
   numeric.length = evenCeil(Math.max(numeric.length, ...rows.flatMap(row => row.counts.map(count => count.width + SCALE.gap)).map(width => width * 5)));
@@ -28,12 +28,12 @@ export function layoutDivergingScale({ categories, series, unit }, measureText, 
   legend.forEach((entry, index) => { entry.center = plotX + (index + 0.5) * numeric.length / 5; entry.x = entry.center - (SCALE.legendGlyph + SCALE.glyphGap + entry.keyBlock.width + SCALE.legendKeyGap + entry.nameBlock.width) / 2; });
   const legendHeight = Math.max(...legend.map(entry => Math.max(entry.keyBlock.height, entry.nameBlock.height)));
   const roleY = padding + legendHeight + SCALE.legendGap;
-  const lower = block("Lower on the scale", TYPE_SCALE.smallStrong), higher = block("Higher on the scale", TYPE_SCALE.smallStrong);
+  const lower = block(localize("Lower on the scale"), TYPE_SCALE.smallStrong), higher = block(localize("Higher on the scale"), TYPE_SCALE.smallStrong);
   const rowTop = roleY + Math.max(lower.height, higher.height) + SCALE.roleGap;
   const countHeight = Math.max(...rows.flatMap(row => row.counts.map(count => count.height)));
   const headHeight = row => Math.max(SCALE.barHeight, row.nameBlock.height);
   const rowHeight = evenCeil(Math.max(...rows.map(row => headHeight(row) + SCALE.ledgerGap + Math.max(countHeight, countHeading.height))));
-  const empty = block("No supplied counts", TYPE_SCALE.smallStrong);
+  const empty = block(localize("No supplied counts"), TYPE_SCALE.smallStrong);
   const project = share => roundCoordinate(plotX + numeric.scale.position(share) * numeric.length);
   const zeroX = project(0);
   rows.forEach((row, index) => {
@@ -51,7 +51,7 @@ export function layoutDivergingScale({ categories, series, unit }, measureText, 
       const share = rationalNumber(numerator * 100n, denominator);
       return { prefix, numerator, denominator, share, x: project(share), field: `categories[${index}] source prefix ${at}` };
     });
-    const represented = [...boundaries, { numerator: -denominator, x: project(-100), field: "lower ruler end" }, { numerator: 0n, x: zeroX, field: "neutral center" }, { numerator: denominator, x: project(100), field: "higher ruler end" }];
+    const represented = [...boundaries, { numerator: -denominator, x: project(-100), field: "lower ruler end" }, { numerator: 0n, x: zeroX, field: localize("neutral center") }, { numerator: denominator, x: project(100), field: "higher ruler end" }];
     represented.forEach((first, at) => represented.slice(at + 1).forEach(second => {
       if (first.numerator !== second.numerator && first.x === second.x) throw new TextFitError(`${first.field} (${first.numerator}/${denominator}) and ${second.field} (${second.numerator}/${denominator}) collapse at ${first.x}; counts [${row.values.join(", ")}], total ${row.total}, share domain [-100, 100]`);
     }));
@@ -60,7 +60,7 @@ export function layoutDivergingScale({ categories, series, unit }, measureText, 
   });
   const rowBottom = rows.at(-1).top + rowHeight;
   const axisY = rowBottom + SCALE.axisGap;
-  const semantics = block("Share of each row total · neutral centered");
+  const semantics = block(localize("Share of each row total · neutral centered"));
   const unitBlock = measureLines(unit.split("\n"), { style: TYPE_SCALE.small, measureText });
   const footerY = axisY + numeric.height + SCALE.footerGap;
   return { padding, width: evenCeil(Math.max(totalX + totalWidth, plotX + numeric.length / 2 + semantics.width / 2, totalX + unitBlock.width) + padding), height: evenCeil(footerY + Math.max(semantics.height, unitBlock.height) + padding), rows, legend, numeric, plotX, totalX, totalWidth, roleY, lower, higher, rowTop, rowBottom, axisY, footerY, semantics, unitBlock, totalHeading, countHeading, empty, zeroX };

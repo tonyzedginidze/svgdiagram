@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Pill, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, contactShadow, cylinderFaces, diagonalFloorPoint, evenCeil, extrusionFaces,
   floorCirclePoint, isometricProjection, measurePill, mixHex, paletteColor, prismFaceFills, unionParts, SOLID_FACE_RADIUS, ringSectorFaces, ringSectorPaintOrder, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -158,9 +159,9 @@ function sceneExtent(geometry, plan) {
   return { minX: Math.min(...points.map(([x]) => x)), maxX: Math.max(...points.map(([x]) => x)), minY: Math.min(...points.map(([, y]) => y)), maxY: Math.max(...points.map(([, y]) => y)) };
 }
 
-export function layoutSandcastle({ valueLabel, referenceLine, components }, measureText, options) {
+export function layoutSandcastle({ valueLabel, referenceLine, components }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter([...components.map((component) => component.standingPercent), referenceLine.value], { suffix: "%" });
+  const format = amountFormatter([...components.map((component) => component.standingPercent), referenceLine.value], { suffix: "%" }, localize.language);
   let broken = 0;
   const towers = components.map((component, index) => {
     const share = component.standingPercent / 100, lost = 1 - share, height = share * TOWER.full;
@@ -194,7 +195,7 @@ export function layoutSandcastle({ valueLabel, referenceLine, components }, meas
   const geometry = scene(isometricProjection({ x: padding - draft.minX, y: padding - draft.minY, ...VIEW }), plan);
   const extent = sceneExtent(geometry, plan);
   const key = wrapLines(
-    `Height: ${valueLabel} (dashed = 100%) · Sand fan: what has eroded · Below ${referenceLine.label}: broken crown · Order as listed`,
+    localize("Height: {0} (dashed = 100%) · Sand fan: what has eroded · Below {1}: broken crown · Order as listed", [valueLabel, referenceLine.label]),
     { style: TYPE_SCALE.small, maxWidth: extent.maxX - extent.minX, measureText },
   );
   return {

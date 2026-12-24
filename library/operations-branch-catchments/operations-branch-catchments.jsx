@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, Connector, Marker, TextLines, TYPE_SCALE, amountFormatter, badgeDimensions, evenCeil, markerExtent, measureBadgeLabel,
   measureLines, mixHex, placePointLabels, roundCoordinate, seriesColors, styleText, useTheme, valuePosition, voronoiCells,
 } from "svgdiagram-ai/kit";
@@ -10,7 +11,7 @@ const BADGE_SIZE = badgeDimensions("xs").badgeSize;
 const REACH = BADGE_SIZE / 2;
 const OVERLAP_REACH = markerExtent("sm", "double");
 
-export function layoutBranchCatchments({ width: extent, nodes, locations }, measureText, options) {
+export function layoutBranchCatchments({ width: extent, nodes, locations }, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([text], { measureText, style });
   const axis = { start: 0, end: extent };
   const { cells } = voronoiCells({ nodes: nodes.map(({ id, x, y }) => ({ id, x, y })), xAxis: axis, yAxis: axis });
@@ -18,13 +19,13 @@ export function layoutBranchCatchments({ width: extent, nodes, locations }, meas
   const y = (value) => roundCoordinate(VIEW.top + VIEW.size * (1 - valuePosition(value, 0, extent)));
   const totals = nodes.map(() => 0);
   const indexes = assignBranchIndexes(nodes, locations);
-  const scale = amountFormatter([extent, ...locations.map(({ count }) => count)]);
+  const scale = amountFormatter([extent, ...locations.map(({ count }) => count)], undefined, localize.language);
   const byPosition = new Map();
   locations.forEach(({ label, x: px, y: py, count }, index) => {
     totals[indexes[index]] += count;
     const point = { x: x(px), y: y(py) };
     const key = point.x + "," + point.y;
-    const tooltip = `${label} · ${scale(count)} weekly stops`;
+    const tooltip = localize("{0} · {1} weekly stops", [label, scale(count)]);
     const existing = byPosition.get(key);
     if (existing) existing.tooltips.push(tooltip);
     else byPosition.set(key, { ...point, key, tooltips: [tooltip] });
@@ -32,9 +33,9 @@ export function layoutBranchCatchments({ width: extent, nodes, locations }, meas
   const points = [...byPosition.values()].map((point) => ({ ...point, reach: point.tooltips.length > 1 ? OVERLAP_REACH : 3.8 }));
   const barsMax = Math.max(...totals);
   const canvasBottom = VIEW.top + VIEW.size;
-  const names = line("Weekly workload", styleText(options).title);
+  const names = line(localize("Weekly workload"), styleText(options).title);
   const rows = nodes.map(({ id, label }, index) => ({
-    id, name: line(label), volume: line(`${scale(totals[index])} stops`), count: totals[index],
+    id, name: line(label), volume: line(localize("{0} stops", [scale(totals[index])])), count: totals[index],
     fraction: valuePosition(totals[index], 0, barsMax),
     badge: measureBadgeLabel(String.fromCharCode(65 + index), { size: "xs", measureText }),
     y: 18 + names.height + index * 38,
@@ -57,11 +58,11 @@ export function layoutBranchCatchments({ width: extent, nodes, locations }, meas
     return [id, { label, leader: { first: [x + dx * reach, y + dy * reach], last: [center[0] - dx * REACH, center[1] - dy * REACH] } }];
   }));
   const plotted = markers.map((site) => ({ ...site, offset: offsetById.get(site.id) }));
-  const stopKey = line("Service location", TYPE_SCALE.small);
-  const overlapKey = points.some(({ tooltips }) => tooltips.length > 1) && line("Locations sharing one marker", TYPE_SCALE.small);
-  const distance = line(`${scale(extent / 4)} km`, TYPE_SCALE.small);
+  const stopKey = line(localize("Service location"), TYPE_SCALE.small);
+  const overlapKey = points.some(({ tooltips }) => tooltips.length > 1) && line(localize("Locations sharing one marker"), TYPE_SCALE.small);
+  const distance = line(localize("{0} km", [scale(extent / 4)]), TYPE_SCALE.small);
   const stops = totals.reduce((sum, count) => sum + count, 0);
-  const summary = line(`${scale(stops)} stops across ${locations.length} ${locations.length === 1 ? "location" : "locations"}`, TYPE_SCALE.small);
+  const summary = line(localize(locations.length === 1 ? "{0} stops across {1} location" : "{0} stops across {1} locations", [scale(stops), locations.length]), TYPE_SCALE.small);
   const nameX = VIEW.ledger + BADGE_SIZE + 9;
   const valueX = Math.max(
     nameX + Math.max(...rows.map(({ name }) => name.width)) + Math.max(...rows.map(({ volume }) => volume.width)) + 18,
@@ -79,7 +80,7 @@ export function layoutBranchCatchments({ width: extent, nodes, locations }, meas
   };
 }
 
-export function BranchCatchmentsBody({ layout }) {
+export function BranchCatchmentsBody({ layout, localize = englishLabels }) {
   const theme = useTheme(), { colors } = theme;
   const { rows, cells, points, plotted, names, summary, nameX, valueX, balance, x, y, canvasBottom, stopX, stopY, distance, scaleTextX, stopKey, overlapKey, overlapY } = layout;
   const inks = seriesColors(rows.length, { theme, palette: colors.palette });
@@ -91,7 +92,7 @@ export function BranchCatchmentsBody({ layout }) {
     <rect x={VIEW.left} y={VIEW.top} width={VIEW.size} height={VIEW.size} fill="none" stroke={colors.edge} />
     {points.map(({ key, x, y, tooltips }) => tooltips.length > 1
       ? <g key={key}>
-        <title>{`${tooltips.length} locations\n${tooltips.join("\n")}`}</title>
+        <title>{localize("{0} locations\n{1}", [tooltips.length, tooltips.join("\n")])}</title>
         <Marker x={x} y={y} size="sm" kind="double" color={colors.strong} finish="flat" depth="flat" />
       </g>
       : <circle key={key} cx={x} cy={y} r={3.3} fill={colors.surface} stroke={colors.strong} strokeWidth={1.1}>

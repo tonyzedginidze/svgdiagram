@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   Marker,
   KeyValue,
@@ -127,17 +128,17 @@ function placeCards(stems, cards, left, right, axisY) {
   return null;
 }
 
-export function layoutValueStems({ events, valueLabel, prefix, suffix, totalLabel }, measureText, options) {
+export function layoutValueStems({ events, valueLabel, prefix, suffix, totalLabel }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), scale = treatment.textScale, { padding, gap } = treatment;
   const values = events.map(({ value }) => value);
   const total = totalLabel === undefined ? undefined : sumAmounts(values);
-  const formatValue = amountFormatter(total === undefined ? values : [...values, total], { prefix, suffix });
+  const formatValue = amountFormatter(total === undefined ? values : [...values, total], { prefix, suffix }, localize.language);
   const peak = Math.max(...values);
   // Gridlines stop at the tallest stem, which sets the plot's height; an all-zero chart keeps the scale's own ticks.
   const scaleValues = valueScale([0, ...values, peak === 0 ? 1 : 0], { ticks: PLOT.ticks });
   const tickValues = peak > 0 ? scaleValues.ticks.filter((tick) => tick <= peak) : scaleValues.ticks;
   const position = (value) => (peak > 0 ? valuePosition(value, 0, peak) : scaleValues.position(value));
-  const formatTick = amountFormatter(tickValues, { prefix, suffix });
+  const formatTick = amountFormatter(tickValues, { prefix, suffix }, localize.language);
   const tickTexts = tickValues.map((tick) => measureLines([formatTick(tick)], { style: TYPE_SCALE.small, measureText }));
   const cards = events.map((event) => measureCard(event, formatValue, style, measureText, scale));
   const days = events.map(({ date }, index) => calendarDay(date, `events[${index}].date`));

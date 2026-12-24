@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   StyleShape,
   Surface,
   TYPE_SCALE,
@@ -54,9 +55,9 @@ const box = ({ left, top, right, bottom }, grow = 0) => [[left - grow, top - gro
 const boxesOverlap = (a, b) => a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom;
 const halfCosine = (from, to) => Array.from({ length: RIBBON.samples + 1 }, (_, index) => from + ((to - from) * index) / RIBBON.samples);
 
-export function layoutWrappedArrow({ milestones, prefix, suffix }, measureText, options) {
+export function layoutWrappedArrow({ milestones, prefix, suffix }, measureText, options, localize = englishLabels) {
   const style = styleText(options), geometry = styleGeometry(options), scale = geometry.textScale;
-  const format = amountFormatter(milestones.map((milestone) => milestone.value), { prefix, suffix });
+  const format = amountFormatter(milestones.map((milestone) => milestone.value), { prefix, suffix }, localize.language);
   const values = milestones.map((milestone) => measureLines([format(milestone.value)], { style: style.title, measureText }));
   const highest = Math.max(...milestones.map((milestone) => milestone.value));
   const radii = milestones.map((milestone) => roundCoordinate(valuePosition(milestone.value, 0, highest) * RIBBON.maxRadius));
@@ -127,7 +128,7 @@ export function layoutWrappedArrow({ milestones, prefix, suffix }, measureText, 
   const shaft = [[shaftStart, -SHAFT.radius], [headBase, -SHAFT.radius], [headBase, SHAFT.radius], [shaftStart, SHAFT.radius]];
   const head = [[headBase - 1, -SHAFT.headRadius], [headBase + SHAFT.headLength, 0], [headBase - 1, SHAFT.headRadius]];
 
-  const note = wrapLines("Each turn rises from the shaft's center line as far as its value, on one scale", { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, wordCap: Infinity, measureText });
+  const note = wrapLines(localize("Each turn rises from the shaft's center line as far as its value, on one scale"), { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, wordCap: Infinity, measureText });
   const points = [...fronts.flat(), ...backs.flat(), ...shaft, ...head, ...boxes.flatMap((labelBox) => box(labelBox))];
   const minX = Math.min(...points.map(([x]) => x)), maxX = Math.max(...points.map(([x]) => x));
   const minY = Math.min(...points.map(([, y]) => y)), drawingBottom = Math.max(...points.map(([, y]) => y));

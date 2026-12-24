@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText } from "svgdiagram-ai/kit";
 import { VarianceRowsBody, layoutVarianceRows } from "./chart-plan-actual-signed-variance-rows.jsx";
 
 export const id = "chart-plan-actual-signed-variance-rows";
@@ -36,8 +36,8 @@ export function validate(value) {
   return { ...presentationText(value), itemLabel, targetLabel, valueLabel, unit, metrics };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutVarianceRows(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutVarianceRows(parameters, measureText, options, localize);
   return { body: React.createElement(VarianceRowsBody, { layout, options }), width: layout.width, height: layout.height, text: { title: parameters.title, subtext: parameters.subtext } };
 }
 

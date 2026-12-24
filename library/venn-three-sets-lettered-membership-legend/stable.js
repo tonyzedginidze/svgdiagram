@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredText } from "svgdiagram-ai/kit";
 import { SetMembershipBody, layoutSetMembership } from "./venn-three-sets-lettered-membership-legend.jsx";
 
 export const id = "venn-three-sets-lettered-membership-legend";
@@ -46,8 +46,8 @@ export function validate(value) {
   if (new Set(nodes.map(node => node.id)).size !== nodes.length) throw new TypeError("Item keys must be distinct");
   return { ...presentationText(value), itemLabel: requiredText(value.itemLabel, "itemLabel", { max: 28 }), sets, nodes };
 }
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutSetMembership(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSetMembership(parameters, measureText, options, localize);
   return { body: React.createElement(SetMembershipBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, responseSchema, systemInstruction, options, validate, render };

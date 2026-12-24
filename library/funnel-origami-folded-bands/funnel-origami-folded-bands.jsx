@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SOLID_FACE_RADIUS, StableIcon, StyleShape, Surface, TYPE_SCALE, TextLines, amountFormatter, countShareText, evenCeil, interiorLabelPoint, itemColors,
   mixHex, rampColors, roundCoordinate, styleGeometry, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -63,12 +64,12 @@ function foldedBand({ start, foot, height, end, floor, shift, depth }) {
   };
 }
 
-export function layoutOrigamiFunnel({ stages, countLabel, rateLabel }, measureText, options, label) {
+export function layoutOrigamiFunnel({ stages, countLabel, rateLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
-  const counts = stages.map((stage) => stage.count), format = amountFormatter(counts);
+  const counts = stages.map((stage) => stage.count), format = amountFormatter(counts, undefined, localize.language);
   const texts = stages.map((stage, index) => {
     const title = wrapLines(stage.title, { style: TYPE_SCALE.bodyStrong, maxWidth: STRIP.titleWidth, measureText });
-    const rate = index ? wrapLines(countShareText(stage.count, stages[index - 1].count), { style: TYPE_SCALE.small, maxWidth: STRIP.titleWidth, measureText }) : undefined;
+    const rate = index ? wrapLines(countShareText(stage.count, stages[index - 1].count, localize.language), { style: TYPE_SCALE.small, maxWidth: STRIP.titleWidth, measureText }) : undefined;
     const count = wrapLines(format(stage.count), { style: TYPE_SCALE.title, maxWidth: STRIP.titleWidth, measureText });
     const height = title.height + (rate ? STRIP.rateGap + rate.height : 0);
     return { title, rate, count, height };
@@ -93,7 +94,7 @@ export function layoutOrigamiFunnel({ stages, countLabel, rateLabel }, measureTe
     const text = wrapLines(row.text, { style: TYPE_SCALE.small, maxWidth: KEY.textWidth, measureText });
     return { ...row, label: text, height: Math.max(row.token.height, text.height) };
   });
-  const note = wrapLines(label(KEY.note), { style: TYPE_SCALE.small, maxWidth: KEY.textWidth, measureText });
+  const note = wrapLines(localize(KEY.note), { style: TYPE_SCALE.small, maxWidth: KEY.textWidth, measureText });
   const keyWidth = KEY.pad * 2 + tokenWidth + KEY.tokenGap + Math.max(note.width, ...keyRows.map((row) => row.label.width));
   const keyHeight = KEY.pad * 2 + keyRows.reduce((sum, row) => sum + row.height + KEY.rowGap, 0) + note.height;
   const foot = Math.max(ENTRY.length, keyWidth + KEY.clearance - KEY.gap / FOLD.rise);

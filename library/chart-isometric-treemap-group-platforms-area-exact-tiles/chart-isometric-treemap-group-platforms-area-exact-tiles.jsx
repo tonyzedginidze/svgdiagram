@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   LegendItem,
   SolidShadow,
@@ -135,23 +136,23 @@ function hangLabels(labels) {
   return placed;
 }
 
-export function layoutTreemapPlatforms({ groups, tiles, prefix, suffix }, measureText, options) {
+export function layoutTreemapPlatforms({ groups, tiles, prefix, suffix }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), { padding, gap, textScale } = geometry;
   const style = { label: styleText(options).title, value: TYPE_SCALE.small };
   const values = tiles.map((tile) => tile.value);
   const groupTotals = groups.map((group) => sumAmounts(tiles.filter((tile) => tile.group === group.name).map((tile) => tile.value)));
   const total = sumAmounts(values);
-  const format = amountFormatter([...values, ...groupTotals, total], { prefix, suffix });
+  const format = amountFormatter([...values, ...groupTotals, total], { prefix, suffix }, localize.language);
   const percentages = suffix === "%";
   const positive = tiles.map((tile, index) => ({ ...tile, index })).filter((tile) => tile.value > 0);
   const tileShares = sharesOf(positive.map((tile) => tile.value));
-  const tileShareTexts = percentages ? [] : shareTexts(positive.map((tile) => tile.value));
+  const tileShareTexts = percentages ? [] : shareTexts(positive.map((tile) => tile.value), localize.language);
   const shareOf = new Map(positive.map((tile, i) => [tile.index, { share: tileShares[i], text: tileShareTexts[i] }]));
   const drawnGroups = groups.map((group, index) => ({
     ...group, index, total: groupTotals[index], totalText: format(groupTotals[index]),
     tiles: positive.filter((tile) => tile.group === group.name && shareOf.get(tile.index).share > 0),
   })).map((group) => ({ ...group, share: group.tiles.reduce((sum, tile) => sum + shareOf.get(tile.index).share, 0) }));
-  const groupShareTexts = percentages ? [] : shareTexts(groupTotals);
+  const groupShareTexts = percentages ? [] : shareTexts(groupTotals, localize.language);
   const placed = drawnGroups.filter((group) => group.share > 0);
 
   const length = PLOT.length * textScale, depth = PLOT.depth * textScale, gutter = PLOT.gutter * textScale;
@@ -193,10 +194,10 @@ export function layoutTreemapPlatforms({ groups, tiles, prefix, suffix }, measur
   const zeros = tiles.filter((tile) => tile.value === 0).map((tile) => ({ kind: "zero", tile, group: groupOf(tile) }));
   const entries = [...keyed, ...emptyGroups, ...undrawn, ...zeros].map((entry) => {
     const legend = entry.kind === "group"
-      ? { label: entry.group.name, value: entry.group.totalText, secondary: percentages ? undefined : "0%" }
+      ? { label: entry.group.name, value: entry.group.totalText, secondary: percentages ? undefined : localize.decimal("0%") }
       : entry.kind === "tile"
         ? { label: entry.cell.number ? `${entry.cell.number}. ${entry.cell.tile.label}` : entry.cell.tile.label, value: format(entry.cell.tile.value), secondary: entry.cell.share }
-        : { label: entry.tile.label, value: format(0), secondary: "Not drawn" };
+        : { label: entry.tile.label, value: format(0), secondary: localize("Not drawn") };
     return { ...entry, item: measureLegendItem(legend, { size: "sm", maxWidth: KEY.labelWidth * textScale, wordCap: Infinity, measureText }) };
   });
 
@@ -232,11 +233,11 @@ export function layoutTreemapPlatforms({ groups, tiles, prefix, suffix }, measur
   const upperEdge = Math.min(...solidPoints.map(([x, y]) => y - x * SLOPE));
 
   const note = wrapLines(percentages
-    ? "Tile top area is proportional to each percentage of the whole; block height carries no data"
-    : `Tile top area is proportional to amount and block height carries no data; shares are rounded, total ${format(total)}`, {
+    ? localize("Tile top area is proportional to each percentage of the whole; block height carries no data")
+    : localize("Tile top area is proportional to amount and block height carries no data; shares are rounded, total {0}", [format(total)]), {
     style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth * textScale, measureText,
   });
-  const keyCaption = entries.length ? wrapEyebrow("Keyed amounts", { maxWidth: KEY.labelWidth * textScale, measureText }) : null;
+  const keyCaption = entries.length ? wrapEyebrow(localize("Keyed amounts"), { maxWidth: KEY.labelWidth * textScale, measureText }) : null;
   const columns = entries.length ? legendColumns(entries.map((entry) => entry.item)) : null;
   const keyWidth = entries.length ? Math.max(columns.width, keyCaption.width) : 0;
   const keyHeight = entries.length ? keyCaption.height + gap / 2 + entries.reduce((sum, entry) => sum + entry.item.height + KEY.rowGap, 0) - KEY.rowGap : 0;

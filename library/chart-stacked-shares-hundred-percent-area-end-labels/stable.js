@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   DESIGN_STYLE_OPTIONS,
   presentationText,
@@ -60,8 +61,8 @@ export function validate(value) {
   return { ...presentationText(value), ...content, ...(unit !== undefined && { unit }), ...(highlight && { highlight }) };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutShareArea(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutShareArea(parameters, measureText, options, localize);
   return {
     body: React.createElement(ShareAreaBody, { layout }),
     width: layout.width,

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { ApprovalAuthoritySweepsBody, layoutApprovalAuthoritySweeps } from "./framework-approval-authority-sweeps.jsx";
@@ -59,8 +60,8 @@ export function validate(input) {
   return {...presentationText(input),unit,maximum,roles};
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutApprovalAuthoritySweeps(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutApprovalAuthoritySweeps(parameters, measureText, options, localize);
   return { body: React.createElement(ApprovalAuthoritySweepsBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

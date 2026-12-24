@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -106,8 +107,8 @@ export function validate(v) {
   return { ...presentationText(v), subjectLabel, peerLabel, metrics };
 }
 
-export function render({ title, subtext, ...v }, { measureText, options }) {
-  const layout = layoutBenchmark(v, measureText, options);
+export function render({ title, subtext, ...v }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBenchmark(v, measureText, options, localize);
   return {
     body: React.createElement(BenchmarkBody, { layout, options }),
     width: layout.width,

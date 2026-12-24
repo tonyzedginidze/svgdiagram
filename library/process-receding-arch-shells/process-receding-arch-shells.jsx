@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   CALLOUT,
   Connector,
   Marker,
@@ -68,7 +69,7 @@ const NOTE = Object.freeze({ gap: 12, uniform: "Equal arch depths are schematic"
 // Room around the body for rounded face corners and marker rings.
 const MARGIN = styleGeometry({ spacing: "compact" }).padding;
 
-const scaledNote = (unit) => `Arch depth drawn to scale in ${unit}`;
+const scaledNote = (unit, localize) => localize("Arch depth drawn to scale in {0}", [unit]);
 
 // Sample angles from `from` to `to` (radians, either direction), every half-turn step plus both ends.
 function sweep(from, to) {
@@ -105,7 +106,7 @@ function settle(place, direction, { solids, placed }) {
   throw new Error("A stage label found no clear place beside the arch path");
 }
 
-export function layoutArchPath(parameters, measureText, options) {
+export function layoutArchPath(parameters, measureText, options, localize = englishLabels) {
   const text = styleText(options),
     geometry = styleGeometry(options),
     capScale = Math.max(1, text.title.size / TYPE_SCALE.title.size),
@@ -178,7 +179,7 @@ export function layoutArchPath(parameters, measureText, options) {
   const solids = [road.top, road.left, road.right, arrow.top, ...arrow.sides.map((side) => side.points), ...arches.flatMap((arch) => [arch.faces.top, ...arch.faces.sides.map((side) => side.points)])];
   const placed = [];
 
-  const noteLines = wrapLines(timing ? scaledNote(timing.unit) : NOTE.uniform, { style: TYPE_SCALE.small, maxWidth: halfWidth * 2, measureText });
+  const noteLines = wrapLines(timing ? scaledNote(timing.unit, localize) : localize(NOTE.uniform), { style: TYPE_SCALE.small, maxWidth: halfWidth * 2, measureText });
   const noteLeft = project([-halfWidth, pathFront, -PATH.thickness]), noteBelow = project([halfWidth, pathFront, -PATH.thickness]);
   const note = { textLines: noteLines, x: noteLeft[0], y: roundCoordinate(noteBelow[1] + PATH.contactSpread * 2 + NOTE.gap) };
   const noteBox = { left: note.x, top: note.y, right: note.x + noteLines.width, bottom: note.y + noteLines.height };

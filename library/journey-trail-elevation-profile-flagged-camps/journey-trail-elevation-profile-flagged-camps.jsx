@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   monotoneTangents,
   Connector,
   Marker,
@@ -72,16 +73,16 @@ const samplesBetween = (from, to, step) => {
 
 const polyline = (points) => `M${points.map(([x, y]) => point(x, y)).join(" L")}`;
 
-function layoutProfile({ valueLabel, start, unit, stages, position, prefix, suffix }, measureText, options, spaceForLabels) {
+function layoutProfile({ valueLabel, start, unit, stages, position, prefix, suffix }, measureText, options, spaceForLabels, localize) {
   const { padding, gap, textScale } = styleGeometry(options),
     style = styleText(options);
   const line = (text, textStyle) => measureLines([text], { style: textStyle, measureText });
   const values = [start, ...stages.map((stage) => stage.value)];
-  const format = amountFormatter(values, { prefix, suffix });
+  const format = amountFormatter(values, { prefix, suffix }, localize.language);
   const scale = valueScale([0, ...values], { ticks: 5 });
-  const formatTick = amountFormatter(scale.ticks, { prefix, suffix });
+  const formatTick = amountFormatter(scale.ticks, { prefix, suffix }, localize.language);
   const tickLabels = scale.ticks.map((value) => line(formatTick(value), TYPE_SCALE.small));
-  const formatDuration = amountFormatter(stages.map((stage) => stage.duration), { suffix: unit });
+  const formatDuration = amountFormatter(stages.map((stage) => stage.duration), { suffix: unit }, localize.language);
 
   const axisName = wrapLines(valueLabel, { style: style.title, maxWidth: 360 * textScale, wordCap: Infinity, measureText });
   const durations = stages.map((stage) => line(formatDuration(stage.duration), TYPE_SCALE.small));
@@ -95,7 +96,7 @@ function layoutProfile({ valueLabel, start, unit, stages, position, prefix, suff
   });
   const startLabel = { value: line(format(start), style.description) };
   Object.assign(startLabel, { width: startLabel.value.width, height: startLabel.value.height });
-  const currentLabel = position === undefined ? undefined : { name: line(CURRENT_LABEL, TYPE_SCALE.smallStrong) };
+  const currentLabel = position === undefined ? undefined : { name: line(localize(CURRENT_LABEL), TYPE_SCALE.smallStrong) };
   if (currentLabel) Object.assign(currentLabel, { width: currentLabel.name.width, height: currentLabel.name.height });
 
   const pitch = Math.max(
@@ -225,12 +226,12 @@ function Pin({ x, y, color, core }) {
   );
 }
 
-export function layoutTrailProfile(parameters, measureText, options) {
+export function layoutTrailProfile(parameters, measureText, options, localize = englishLabels) {
   try {
-    return layoutProfile(parameters, measureText, options, false);
+    return layoutProfile(parameters, measureText, options, false, localize);
   } catch (error) {
     if (!(error instanceof TextFitError)) throw error;
-    return layoutProfile(parameters, measureText, options, true);
+    return layoutProfile(parameters, measureText, options, true, localize);
   }
 }
 

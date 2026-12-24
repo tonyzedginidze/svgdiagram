@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TYPE_SCALE, evenCeil, measureLines, mixHex, readableInk, seriesColors, styleText, textOn, useTheme,
 } from "svgdiagram-ai/kit";
 
@@ -7,7 +8,7 @@ const LEFT = 24;
 const CELL_HEIGHT = 22;
 const PORT_PITCH = 30;
 
-export function layoutContainerDischargeBay({ stacks, tiersHigh, ports, containers }, measureText, options) {
+export function layoutContainerDischargeBay({ stacks, tiersHigh, ports, containers }, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
   const portOrder = new Map(ports.map(({ label }, index) => [label, index]));
   const boxes = containers.map((container) => {
@@ -27,18 +28,18 @@ export function layoutContainerDischargeBay({ stacks, tiersHigh, ports, containe
   const cell = Math.max(24, Math.min(42, 250 / stacks));
   const gridWidth = stacks * cell;
   const hull = Math.max(126, gridWidth);
-  const key = line("Later port over earlier cargo", TYPE_SCALE.small);
-  const empty = boxes.length ? null : line("No allocated cargo", TYPE_SCALE.small);
+  const key = line(localize("Later port over earlier cargo"), TYPE_SCALE.small);
+  const empty = boxes.length ? null : line(localize("No allocated cargo"), TYPE_SCALE.small);
   const register = Math.ceil(LEFT + Math.max(hull + 40, key.width + 34, (empty?.width ?? 0) + 30));
   const nameX = register + 24;
-  const totalLabel = line("Boxes", TYPE_SCALE.small);
-  const obstructionLabel = line("Obstructing", TYPE_SCALE.small);
+  const totalLabel = line(localize("Boxes"), TYPE_SCALE.small);
+  const obstructionLabel = line(localize("Obstructing"), TYPE_SCALE.small);
   const loadedX = nameX + Math.max(...portRows.map(({ name }) => name.width)) + 19;
   const obstructingX = loadedX + Math.max(totalLabel.width, ...portRows.map(({ count }) => count.width)) + 14;
   const base = tiersHigh * CELL_HEIGHT + 39;
   const conflictCount = boxes.filter(({ obstructs }) => obstructs).length;
-  const conflict = line(`${conflictCount} obstructing ${conflictCount === 1 ? "box" : "boxes"}`);
-  const order = line("Discharge order", styleText(options).title);
+  const conflict = line(localize(conflictCount === 1 ? "{0} obstructing box" : "{0} obstructing boxes", [conflictCount]));
+  const order = line(localize("Discharge order"), styleText(options).title);
   const headerY = 13 + order.height;
   const portY = headerY + 23;
   const summaryY = portY + portRows.length * PORT_PITCH + 4;

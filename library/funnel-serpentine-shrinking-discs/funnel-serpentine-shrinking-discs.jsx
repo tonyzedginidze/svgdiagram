@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem, Pill, SolidShadow, Surface, TextFitError, TextLines, amountFormatter, boxesOverlap, countShareText, evenCeil, extrudedWalls, intersectParts,
   measureLegendItem, measureLines, measurePill, mixHex, offsetBand, prismFaceFills, rampColors, roundCoordinate, scopedId, styleGeometry, styleText, textOn,
   useTheme, wordFitWidth, wrapLines,
@@ -67,10 +68,10 @@ function ribbonCenterline(discs) {
 
 const boxCorners = ({ left, top, right, bottom }, pad) => [[left - pad, top - pad], [right + pad, top - pad], [right + pad, bottom + pad], [left - pad, bottom + pad]];
 
-export function layoutSerpentineDiscs({ valueLabel, dropLabel, stages }, measureText, options) {
+export function layoutSerpentineDiscs({ valueLabel, dropLabel, stages }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), titleStyle = styleText(options).title;
   const values = stages.map((stage) => stage.value);
-  const format = amountFormatter(values);
+  const format = amountFormatter(values, undefined, localize.language);
   const valueTexts = values.map((value) => measureLines([format(value)], { style: titleStyle, measureText }));
   const shares = values.map((value) => Math.sqrt(value / values[0]));
   const needed = valueTexts.map((text, index) => (Math.hypot(text.width / 2, text.height / 2) + DISC.valuePad) / shares[index]);
@@ -100,7 +101,7 @@ export function layoutSerpentineDiscs({ valueLabel, dropLabel, stages }, measure
     const wordCap = Math.max(maxWidth, wordFitWidth(stage.label, titleStyle, { maxWidth, wordCap: Infinity, measureText }));
     const label = wrapLines(stage.label, { style: titleStyle, maxWidth, wordCap, measureText });
     const lost = index ? values[index - 1] - values[index] : undefined;
-    const pill = index ? measurePill(countShareText(lost, values[index - 1]), { size: "sm", icon: lost ? DROP_ICONS.drop : DROP_ICONS.none, measureText }) : null;
+    const pill = index ? measurePill(countShareText(lost, values[index - 1], localize.language), { size: "sm", icon: lost ? DROP_ICONS.drop : DROP_ICONS.none, measureText }) : null;
     const width = Math.max(label.width, pill?.width ?? 0), height = label.height + (pill ? LABEL.pillGap + pill.height : 0);
     // Below a disc the ribbon passes over, above one it passes under: the side its own wrap leaves open.
     const direction = disc.over ? 1 : -1;

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Pill, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, evenCeil, measurePill, mixHex, paletteColor,
   readableInk, roundCoordinate, styleGeometry, styleText, sumAmounts, useTheme, valueScale, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -136,12 +137,12 @@ function metronomeAt(origin, item, shared) {
   };
 }
 
-export function layoutMetronomes({ metronomes, unit, targetLabel }, measureText, options) {
+export function layoutMetronomes({ metronomes, unit, targetLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const amounts = metronomes.flatMap((item) => [item.value, ...(item.target === undefined ? [] : [item.target])]);
   const scale = valueScale([0, ...amounts], { ticks: SCALE.ticks });
   const differences = metronomes.map((item) => (item.target === undefined ? undefined : sumAmounts([item.value, -item.target])));
-  const format = amountFormatter([...amounts, ...scale.ticks, ...differences.filter((value) => value !== undefined).map(Math.abs)]);
+  const format = amountFormatter([...amounts, ...scale.ticks, ...differences.filter((value) => value !== undefined).map(Math.abs)], undefined, localize.language);
   const tickLabels = scale.ticks.map((tick) => wrapLines(format(tick), { style: TYPE_SCALE.small, maxWidth: NAMEPLATE.text, wordCap: Infinity, measureText }));
   const texts = metronomes.map((item) => {
     const name = wrapLines(item.label, { style: style.title, maxWidth: NAMEPLATE.text, wordCap: Infinity, measureText });

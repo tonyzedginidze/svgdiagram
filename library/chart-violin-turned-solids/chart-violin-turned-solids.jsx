@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   Surface,
   TextLines,
@@ -90,15 +91,15 @@ function surfaceBand(cx, sections, from, to) {
 // The front half of a section's ring, left to right through its lowest point.
 const frontArc = (cx, y, r) => `M${point(cx - r, y)} A${roundCoordinate(r)} ${roundCoordinate(SOLID.tilt * r)} 0 0 0 ${point(cx + r, y)}`;
 
-export function layoutViolinTurnedSolids({ valueLabel, unit, groups }, measureText, options) {
+export function layoutViolinTurnedSolids({ valueLabel, unit, groups }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options);
   const style = styleText(options);
   const radius = SOLID.radius * textScale;
   const models = groups.map((group) => densityModel(group.values));
   const all = groups.flatMap((group) => group.values);
   const scale = valueScale(all, { ticks: 5 });
-  const formatTick = amountFormatter(scale.ticks);
-  const formatValue = amountFormatter([...all, ...models.map((model) => model.median)], { suffix: unit });
+  const formatTick = amountFormatter(scale.ticks, undefined, localize.language);
+  const formatValue = amountFormatter([...all, ...models.map((model) => model.median)], { suffix: unit }, localize.language);
 
   const tickLabels = scale.ticks.map((value) => measureLines([formatTick(value)], { style: TYPE_SCALE.small, measureText }));
   const tickWidth = Math.max(...tickLabels.map((block) => block.width));
@@ -114,7 +115,7 @@ export function layoutViolinTurnedSolids({ valueLabel, unit, groups }, measureTe
   const peaks = profiles.map((profile) => Math.max(...profile.map((sample) => sample.density)));
 
   const captions = groups.map((group, k) => wrapTitleBlock(
-    { title: group.name, description: `Median ${formatValue(models[k].median)} · ${models[k].n} observations` },
+    { title: group.name, description: localize("Median {0} · {1} observations", [formatValue(models[k].median), models[k].n]) },
     { maxWidth: CAPTION.maxWidth * textScale, wordCap: 360, measureText, style },
   ));
 
@@ -174,7 +175,7 @@ export function layoutViolinTurnedSolids({ valueLabel, unit, groups }, measureTe
   const captionHeight = Math.max(...captions.map((block) => block.height));
   const width = plotRight + padding;
   const note = wrapLines(
-    "Width is the Gaussian kernel density of each group's observations (Silverman bandwidth), scaled to its own densest value, and each solid ends at its lowest and highest observation · Darker sleeve: middle half, first to third quartile · White ring: median · Dots: every observation, equal values side by side",
+    localize("Width is the Gaussian kernel density of each group's observations (Silverman bandwidth), scaled to its own densest value, and each solid ends at its lowest and highest observation · Darker sleeve: middle half, first to third quartile · White ring: median · Dots: every observation, equal values side by side"),
     { style: TYPE_SCALE.small, maxWidth: (width - 2 * padding) * 0.9, measureText },
   );
   const noteTop = captionTop + captionHeight + gap;

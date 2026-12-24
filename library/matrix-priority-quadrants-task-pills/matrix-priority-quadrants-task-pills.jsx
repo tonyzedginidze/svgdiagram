@@ -1,10 +1,10 @@
 import React from "react";
-import { BADGE_SIZES, PILL_SIZES, Badge, Pill, StyleCard, Surface, TextLines, evenCeil, flowRows, itemColors, measurePill, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram-ai/kit";
+import { englishLabels, BADGE_SIZES, PILL_SIZES, Badge, Pill, StyleCard, Surface, TextLines, evenCeil, flowRows, itemColors, measurePill, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram-ai/kit";
 
 export const QUADRANT_POSITIONS = Object.freeze(["top-left", "top-right", "bottom-left", "bottom-right"]);
 const MATRIX = Object.freeze({ contentWidth: 260, headingWidth: 170, rowLabelWidth: 132, wordCap: 440, pillGap: 8 });
 
-export function layoutPriorityMatrix({ columns, rows, quadrants, tasks }, measureText, options) {
+export function layoutPriorityMatrix({ columns, rows, quadrants, tasks }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options);
   const shadow = cardShadowReach(options);
   const iconSize = BADGE_SIZES[treatment.icon].badgeSize;
@@ -12,7 +12,7 @@ export function layoutPriorityMatrix({ columns, rows, quadrants, tasks }, measur
   const wrap = (text, maxWidth, textStyle = style.title) => wrapLines(text, { style: textStyle, maxWidth, wordCap: MATRIX.wordCap * treatment.textScale, measureText });
   const measured = quadrants.map(quadrant => {
     const members = tasks.filter(task => task.quadrant === quadrant.position);
-    return { quadrant, members, title: wrap(quadrant.title, MATRIX.headingWidth), count: measurePill(String(members.length), { measureText }), pills: members.map(task => measurePill(task.title, { measureText })), empty: members.length ? undefined : wrap("No tasks", MATRIX.contentWidth, style.description) };
+    return { quadrant, members, title: wrap(quadrant.title, MATRIX.headingWidth), count: measurePill(String(members.length), { measureText }), pills: members.map(task => measurePill(task.title, { measureText })), empty: members.length ? undefined : wrap(localize("No tasks"), MATRIX.contentWidth, style.description) };
   });
   const contentWidth = evenCeil(Math.max(MATRIX.contentWidth, ...measured.map(card => iconSize + gap + card.title.width + gap + card.count.width), ...measured.flatMap(card => card.pills.map(pill => pill.width))));
   const cardWidth = contentWidth + treatment.padding * 2 + shadow;

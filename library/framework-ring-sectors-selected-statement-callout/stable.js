@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram-ai/kit";
 import { RingChoiceBody, layoutRingChoice } from "./framework-ring-sectors-selected-statement-callout.jsx";
 
 export const id = "framework-ring-sectors-selected-statement-callout";
@@ -49,8 +49,8 @@ export function validate(value) {
   const selectedLabel = display(value.selectedLabel, "selectedLabel", responseSchema.properties.selectedLabel);
   return { ...presentationText(value), subject, options: choices, selectedId, selectedLabel };
 }
-export function render({ title, subtext, ...parameters }, { measureText, options = {} }) {
-  const layout = layoutRingChoice(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options = {}, label: localize = englishLabels }) {
+  const layout = layoutRingChoice(parameters, measureText, options, localize);
   return { body: React.createElement(RingChoiceBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, responseSchema, systemInstruction, options, validate, render };

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, PlotAnnotation, StyleSolid, Surface, TYPE_SCALE, TextLines, evenCeil, extrusionFaces, measureLegendItem, measureLines,
   mixHex, plotAnnotationCorners, prismFaceFills, roundCoordinate, shareTexts, spreadLabels, styleGeometry, styleText, sumAmounts, useTheme,
   wrapLines,
@@ -24,11 +25,11 @@ const samePoint = (a, b) => a[0] === b[0] && a[1] === b[1];
 
 // Groups in ascending order of their amount per member (ties keep the supplied order), with cumulative population and
 // amount shares at each group's right edge.
-function lorenzGroups(groups) {
+function lorenzGroups(groups, localize) {
   const sorted = groups.map((group, index) => ({ ...group, index }))
     .sort((a, b) => a.value / a.count - b.value / b.count || a.index - b.index);
   const countTotal = sumAmounts(sorted.map((group) => group.count)), valueTotal = sumAmounts(sorted.map((group) => group.value));
-  const countShares = shareTexts(sorted.map((group) => group.count)), valueShares = shareTexts(sorted.map((group) => group.value));
+  const countShares = shareTexts(sorted.map((group) => group.count), localize.language), valueShares = shareTexts(sorted.map((group) => group.value), localize.language);
   return sorted.map((group, order) => {
     const before = sorted.slice(0, order), through = sorted.slice(0, order + 1);
     return {
@@ -72,23 +73,23 @@ function lensRings(steps) {
   return rings;
 }
 
-export function layoutLorenzSteps({ groups, countLabel, valueLabel }, measureText, options) {
+export function layoutLorenzSteps({ groups, countLabel, valueLabel }, measureText, options, localize = englishLabels) {
   const style = styleText(options);
-  const steps = lorenzGroups(groups);
+  const steps = lorenzGroups(groups, localize);
   const gini = giniCoefficient(steps), top = steps.at(-1);
 
   const numbers = steps.map((step) => measureLines([String(step.order + 1)], { style: TYPE_SCALE.smallStrong, measureText }));
-  const tickTexts = TICKS.map((tick) => measureLines([`${Math.round(tick * 100)}%`], { style: TYPE_SCALE.small, measureText }));
-  const xTitle = wrapLines(`Cumulative % of ${countLabel}`, { style: TYPE_SCALE.smallStrong, maxWidth: 300, measureText });
-  const yTitle = wrapLines(`Cumulative % of ${valueLabel}`, { style: TYPE_SCALE.smallStrong, maxWidth: 300, measureText });
+  const tickTexts = TICKS.map((tick) => measureLines([localize.decimal(`${Math.round(tick * 100)}%`)], { style: TYPE_SCALE.small, measureText }));
+  const xTitle = wrapLines(localize("Cumulative % of {0}", [countLabel]), { style: TYPE_SCALE.smallStrong, maxWidth: 300, measureText });
+  const yTitle = wrapLines(localize("Cumulative % of {0}", [valueLabel]), { style: TYPE_SCALE.smallStrong, maxWidth: 300, measureText });
 
   const headline = {
-    eyebrow: measureLines(["GINI COEFFICIENT"], { style: TYPE_SCALE.eyebrow, measureText }),
-    value: measureLines([giniText(gini)], { style: TYPE_SCALE.display, measureText }),
-    basis: wrapLines("Twice the lens area, rounded", { style: TYPE_SCALE.small, maxWidth: HEADLINE.width, wordCap: Infinity, measureText }),
-    top: wrapLines(`Top ${top.countShare} of ${countLabel} hold ${top.valueShare} of ${valueLabel}`, { style: TYPE_SCALE.bodyStrong, maxWidth: HEADLINE.width, wordCap: Infinity, measureText }),
-    equality: measureLegendItem({ label: "Equal shares" }, { shape: "line", size: "sm", maxWidth: HEADLINE.width, wordCap: Infinity, measureText }),
-    lens: measureLegendItem({ label: "Inequality lens" }, { shape: "square", size: "sm", maxWidth: HEADLINE.width, wordCap: Infinity, measureText }),
+    eyebrow: measureLines([localize("GINI COEFFICIENT")], { style: TYPE_SCALE.eyebrow, measureText }),
+    value: measureLines([localize.decimal(giniText(gini))], { style: TYPE_SCALE.display, measureText }),
+    basis: wrapLines(localize("Twice the lens area, rounded"), { style: TYPE_SCALE.small, maxWidth: HEADLINE.width, wordCap: Infinity, measureText }),
+    top: wrapLines(localize("Top {0} of {1} hold {2} of {3}", [top.countShare, countLabel, top.valueShare, valueLabel]), { style: TYPE_SCALE.bodyStrong, maxWidth: HEADLINE.width, wordCap: Infinity, measureText }),
+    equality: measureLegendItem({ label: localize("Equal shares") }, { shape: "line", size: "sm", maxWidth: HEADLINE.width, wordCap: Infinity, measureText }),
+    lens: measureLegendItem({ label: localize("Inequality lens") }, { shape: "square", size: "sm", maxWidth: HEADLINE.width, wordCap: Infinity, measureText }),
   };
   const headlineParts = [headline.eyebrow, headline.value, headline.basis, headline.top, headline.equality, headline.lens];
   const headlineHeight = headline.eyebrow.height + headline.value.height + headline.basis.height + HEADLINE.gap + headline.top.height + HEADLINE.gap
@@ -99,7 +100,7 @@ export function layoutLorenzSteps({ groups, countLabel, valueLabel }, measureTex
   const size = evenCeil(Math.max(PLOT.minimum, 2 * HEADLINE.inset + headlineWidth + headlineHeight + lensReach + HEADLINE.clearance));
 
   const labels = steps.map((step) => wrapLines(step.label, { style: style.description, maxWidth: KEY.label, wordCap: Infinity, measureText }));
-  const headers = [countLabel, valueLabel].map((label) => wrapLines(`% of ${label}`, { style: TYPE_SCALE.smallStrong, maxWidth: KEY.header, wordCap: Infinity, measureText }));
+  const headers = [countLabel, valueLabel].map((label) => wrapLines(localize("% of {0}", [label]), { style: TYPE_SCALE.smallStrong, maxWidth: KEY.header, wordCap: Infinity, measureText }));
   const countTexts = steps.map((step) => measureLines([step.countShare], { style: TYPE_SCALE.body, measureText }));
   const valueTexts = steps.map((step) => measureLines([step.valueShare], { style: TYPE_SCALE.bodyStrong, measureText }));
   const numberWidth = Math.ceil(Math.max(...numbers.map((number) => number.width)));
@@ -107,7 +108,7 @@ export function layoutLorenzSteps({ groups, countLabel, valueLabel }, measureTex
   const countWidth = Math.ceil(Math.max(headers[0].width, ...countTexts.map((text) => text.width)));
   const valueWidth = Math.ceil(Math.max(headers[1].width, ...valueTexts.map((text) => text.width)));
   const keyWidth = numberWidth + KEY.column + labelWidth + KEY.column + countWidth + KEY.column + valueWidth;
-  const note = wrapLines(`Groups sorted from lowest to highest average ${valueLabel}. Shares rounded to 0.1%.`, {
+  const note = wrapLines(localize("Groups sorted from lowest to highest average {0}. Shares rounded to 0.1%.", [valueLabel]), {
     style: TYPE_SCALE.small, maxWidth: Math.max(keyWidth, KEY.note), measureText,
   });
 

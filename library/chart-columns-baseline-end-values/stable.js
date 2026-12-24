@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredText, optionalUnit } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredText, optionalUnit } from "svgdiagram-ai/kit";
 import { ColumnChartBody, layoutColumnChart } from "./chart-columns-baseline-end-values.jsx";
 
 export const id = "chart-columns-baseline-end-values";
@@ -42,8 +42,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), bars };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutColumnChart(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutColumnChart(chart, measureText, options, localize);
   return { body: React.createElement(ColumnChartBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

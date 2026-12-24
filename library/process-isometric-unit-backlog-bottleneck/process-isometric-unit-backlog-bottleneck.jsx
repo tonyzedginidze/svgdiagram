@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil, extrusionFaces,
   isometricPaintOrder, roundCoordinate, scopedId, shadowFootprint, styleGeometry, styleText, unionParts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -144,10 +145,10 @@ function spreadAcross(labels) {
   });
 }
 
-export function layoutUnitBacklogBottleneck(parameters, measureText, options) {
+export function layoutUnitBacklogBottleneck(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const { unit, timeUnit, markValue, backlog, constraint, passed } = parameters;
-  const format = amountFormatter([backlog.count, constraint.capacity, passed.count, markValue]);
+  const format = amountFormatter([backlog.count, constraint.capacity, passed.count, markValue], undefined, localize.language);
   const scene = buildScene(parameters);
   const texts = [
     { key: "backlog", title: backlog.label, number: format(backlog.count), unit },
@@ -160,8 +161,8 @@ export function layoutUnitBacklogBottleneck(parameters, measureText, options) {
   const partial = [backlog.count, passed.count].some((count) => count % markValue !== 0);
   const keyTexts = [
     `= ${format(markValue)} ${unit}`,
-    ...(partial ? [`Shorter cube = part of ${format(markValue)}`] : []),
-    `Throat width = capacity per ${timeUnit}`,
+    ...(partial ? [localize("Shorter cube = part of {0}", [format(markValue)])] : []),
+    localize("Throat width = capacity per {0}", [timeUnit]),
   ].map((text) => wrapLines(text, { style: keyStyle, maxWidth: 400, wordCap: Infinity, measureText }));
   const swatchProject = viewProjection(0, 0);
   const swatch = extentOf(facePoints(cubeFaces(swatchProject, cubeBox(0, 0, 0, 1))));

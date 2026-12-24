@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Surface, TYPE_SCALE, TextLines, accentTint, amountFormatter, measureLines, roundCoordinate, styleGeometry,
   styleText, useTheme, valueScale, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -14,17 +15,17 @@ const ROW = Object.freeze({ height: 44, box: 22, cap: 10, median: 30, medianWidt
 const KEY = Object.freeze({ parts: [0.12, 0.32, 0.5, 0.68, 0.88], leader: 12, gap: 3 });
 const KEY_LABELS = Object.freeze(["Lowest", "Lower quarter", "Middle", "Upper quarter", "Highest"]);
 
-export function layoutBoxPlot({ valueLabel, groups, prefix, suffix }, measureText, options) {
+export function layoutBoxPlot({ valueLabel, groups, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options);
   const style = styleText(options);
   const amounts = groups.flatMap((group) => [group.start, group.lowerQuartile, group.median, group.upperQuartile, group.end]);
   const scale = valueScale(amounts, { ticks: SCALE.ticks });
-  const tickFormat = amountFormatter(scale.ticks);
-  const format = amountFormatter(amounts, { prefix, suffix });
+  const tickFormat = amountFormatter(scale.ticks, undefined, localize.language);
+  const format = amountFormatter(amounts, { prefix, suffix }, localize.language);
   const ticks = scale.ticks.map((value) => ({ value, text: measureLines([tickFormat(value)], { style: TYPE_SCALE.small, measureText }) }));
   const names = groups.map((group) => wrapLines(group.name, { style: style.title, maxWidth: NAME.width * textScale, wordCap: NAME.wordCap * textScale, measureText }));
   const medians = groups.map((group) => measureLines([format(group.median)], { style: TYPE_SCALE.bodyStrong, measureText }));
-  const keyLabels = KEY_LABELS.map((label) => measureLines([label], { style: TYPE_SCALE.small, measureText }));
+  const keyLabels = KEY_LABELS.map((label) => measureLines([localize(label)], { style: TYPE_SCALE.small, measureText }));
   const nameWidth = Math.ceil(Math.max(...names.map((name) => name.width)));
   const scaleLeft = padding + nameWidth + gap;
   const keySpan = keyLabels.reduce((sum, label) => sum + label.width + gap, 0) / (KEY.parts.at(-1) - KEY.parts[0]);

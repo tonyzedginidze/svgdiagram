@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, BADGE_SIZES, Connector, Pill, STATUS_TONES, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextFitError, TextLines, accentShade, accentTint, boxFaces,
   evenCeil, extrusionFaces, measureBadgeLabel, measureLines, measurePill, mixHex, prismFaceFills, roundCoordinate, scopedId, styleGeometry, styleText,
   textOn, useTheme, wrapLines,
@@ -67,7 +68,7 @@ function centeredOnFace(points, block) {
   return { x: roundCoordinate(cx), y: roundCoordinate((top + bottom - block.height) / 2) };
 }
 
-export function layoutAdventDoors({ doors, todayDoor }, measureText, options) {
+export function layoutAdventDoors({ doors, todayDoor }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const count = doors.length, columns = GRID.find(([most]) => count <= most)[1], rows = Math.ceil(count / columns);
   const reach = leafReach();
@@ -83,10 +84,10 @@ export function layoutAdventDoors({ doors, todayDoor }, measureText, options) {
     toGo: count - todayDoor,
   };
   const pills = [
-    { key: "opened", tone: "accent", pill: measurePill(`${tally.opened} opened`, { dot: true, measureText }) },
-    { key: "late", tone: "negative", pill: measurePill(`${tally.late} late`, { dot: true, measureText }) },
-    { key: "today", tone: "today", pill: measurePill(`Today ${todayDoor}`, { dot: true, measureText }) },
-    { key: "toGo", tone: "neutral", pill: measurePill(`${tally.toGo} to go`, { dot: true, measureText }) },
+    { key: "opened", tone: "accent", pill: measurePill(localize("{0} opened", [tally.opened]), { dot: true, measureText }) },
+    { key: "late", tone: "negative", pill: measurePill(localize("{0} late", [tally.late]), { dot: true, measureText }) },
+    { key: "today", tone: "today", pill: measurePill(localize("Today {0}", [todayDoor]), { dot: true, measureText }) },
+    { key: "toGo", tone: "neutral", pill: measurePill(localize("{0} to go", [tally.toGo]), { dot: true, measureText }) },
   ];
   const pillsWidth = pills.reduce((sum, { pill }) => sum + pill.width, 0) + BAND.gap * (pills.length - 1);
   const bandHeight = Math.max(...pills.map(({ pill }) => pill.height)) + BAND.padding * 2;

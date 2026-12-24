@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredText,
 } from "svgdiagram-ai/kit";
@@ -74,8 +75,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutCantileverBridge(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCantileverBridge(parameters, measureText, options, localize);
   return { body: React.createElement(CantileverBridgeBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, anyBoxesOverlap, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { PlatformLoadCenterBody, layoutPlatformLoadCenter } from "./plan-platform-load-center.jsx";
@@ -99,8 +100,8 @@ export function validate(input) {
   return { ...presentationText(input), platformLength, platformDepth, positionUnit, unit, appliedLoads };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutPlatformLoadCenter(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPlatformLoadCenter(parameters, measureText, options, localize);
   return { body: React.createElement(PlatformLoadCenterBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

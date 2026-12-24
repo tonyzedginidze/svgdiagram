@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText, validPeriods,
 } from "svgdiagram-ai/kit";
 import { CohortTriangleBody, layoutCohortTriangle } from "./heatmap-cohort-triangle-retention-shares.jsx";
@@ -77,8 +78,8 @@ export function validate(value) {
   return { ...presentationText(value), periods, ...(countLabel !== undefined && { countLabel }), ...(averageLabel !== undefined && { averageLabel }), cohorts };
 }
 
-export function render({ title, subtext, ...triangle }, { measureText, options }) {
-  const layout = layoutCohortTriangle(triangle, measureText, options);
+export function render({ title, subtext, ...triangle }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCohortTriangle(triangle, measureText, options, localize);
   return { body: React.createElement(CohortTriangleBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

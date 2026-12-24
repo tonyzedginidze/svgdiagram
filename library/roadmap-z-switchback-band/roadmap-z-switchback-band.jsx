@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Pill, SOLID_FACE_RADIUS, SolidShadow, StyleShape, Surface, TYPE_SCALE, TextFitError, TextLines, TitleBlock, boxesOverlap, evenCeil, insidePolygon,
   intersectParts, measurePill, mixHex, prismFaceFills, roundCoordinate, seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -206,7 +207,7 @@ function placeLabels(studs, blocks, polygons) {
   return placed.sort((a, b) => a.index - b.index);
 }
 
-function layoutRoad({ milestones }, measureText, options, focal) {
+function layoutRoad({ milestones }, measureText, options, focal, localize) {
   const road = centerline();
   const seams = milestones.map((_, index) => ((index + 1) * road.length) / (milestones.length + 1));
   const samples = sampleDistances(road, seams).map((distance) => {
@@ -252,7 +253,7 @@ function layoutRoad({ milestones }, measureText, options, focal) {
   if (!labels) return null;
 
   const content = boundsOf([...contact, ...segments.flatMap((segment) => [...segment.top, ...segment.walls.flatMap((wall) => wall.points)]), ...labels.flatMap((label) => boxPolygon(label.box))]);
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
   const noteBox = { left: content.left, top: content.bottom + NOTE.gap, right: content.left + note.width, bottom: content.bottom + NOTE.gap + note.height };
   const all = { ...content, right: Math.max(content.right, noteBox.right), bottom: noteBox.bottom };
   const geometry = styleGeometry(options), pad = geometry.padding;
@@ -288,10 +289,10 @@ function layoutRoad({ milestones }, measureText, options, focal) {
   };
 }
 
-export function layoutZSwitchbackBand(parameters, measureText, options) {
+export function layoutZSwitchbackBand(parameters, measureText, options, localize = englishLabels) {
   // Keep the text size fixed and give dense milestone layouts more room between bands and studs.
   for (const scale of [1, 1.15, 1.3, 1.5, 1.75, 2]) {
-    const layout = layoutRoad(parameters, measureText, options, CAMERA.focal * scale);
+    const layout = layoutRoad(parameters, measureText, options, CAMERA.focal * scale, localize);
     if (layout) return layout;
   }
   throw new TextFitError("The road leaves no clear room for its milestone labels; shorten the milestone descriptions");

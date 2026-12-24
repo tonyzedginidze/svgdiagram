@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, PlotAnnotation, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, castShadow, contactShadow, equalAmountSums, evenCeil,
   isometricPaintOrder, measureLines, mixHex, plotAnnotationCorners, roundCoordinate, roundedPolygonPath, shadowFootprint, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -49,10 +50,10 @@ function averageText(budget, count, format, decimals) {
 
 const decimalsOf = (value) => (String(value).split(".")[1] ?? "").length;
 
-export function layoutSpreadThinSlabs({ prefix, suffix, budget, referenceLine, options: choices }, measureText, options) {
+export function layoutSpreadThinSlabs({ prefix, suffix, budget, referenceLine, options: choices }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const allValues = choices.flatMap((choice) => choice.values);
-  const format = amountFormatter([budget, referenceLine.value, ...allValues], { prefix, suffix });
+  const format = amountFormatter([budget, referenceLine.value, ...allValues], { prefix, suffix }, localize.language);
   const decimals = Math.max(...[budget, ...allValues].map(decimalsOf)) + 2;
   const scale = SLAB.height / Math.max(referenceLine.value, ...allValues);
   const minimum = referenceLine.value * scale;
@@ -63,7 +64,7 @@ export function layoutSpreadThinSlabs({ prefix, suffix, budget, referenceLine, o
   const headers = choices.map((choice) => {
     const below = choice.values.filter((value) => value < referenceLine.value).length;
     const name = wrapLines(choice.name, { style: style.title, maxWidth: APRON.text, wordCap: Infinity, measureText });
-    const average = measureLines([`avg ${averageText(budget, choice.values.length, format, decimals)} across ${choice.values.length}`], { style: TYPE_SCALE.small, measureText });
+    const average = measureLines([localize("avg {0} across {1}", [averageText(budget, choice.values.length, format, decimals), choice.values.length])], { style: TYPE_SCALE.small, measureText });
     const split = wrapLines(`${choice.values.length - below} ${referenceLine.aboveLabel} · ${below} ${referenceLine.belowLabel}`, { style: TYPE_SCALE.small, maxWidth: APRON.text, wordCap: Infinity, measureText });
     return { name, average, split, below, width: Math.max(name.width, average.width, split.width), height: name.height + APRON.gap + average.height + APRON.gap + split.height };
   });
@@ -129,7 +130,7 @@ export function layoutSpreadThinSlabs({ prefix, suffix, budget, referenceLine, o
   const keyTile = (base, height) => boxFaces(origin, [0, 0, base], [KEY.tile, KEY.tile, height]);
   const tileExtent = extent([...Object.values(keyTile(0, KEY.height)).flat(), ...Object.values(keyTile(KEY.ghostBase, KEY.height - KEY.ghostBase)).flat()]);
   const minimumText = measureLines([`${referenceLine.label}: ${format(referenceLine.value)}`], { style: TYPE_SCALE.smallStrong, measureText });
-  const volumeText = measureLines([`Each option spreads ${format(budget)} · thickness is the amount`], { style: TYPE_SCALE.small, measureText });
+  const volumeText = measureLines([localize("Each option spreads {0} · thickness is the amount", [format(budget)])], { style: TYPE_SCALE.small, measureText });
   const tileWidth = tileExtent.maxX - tileExtent.minX, tileHeight = tileExtent.maxY - tileExtent.minY;
   const keyHeight = Math.max(tileHeight, minimumText.height, volumeText.height);
   const keyMiddle = padding + keyHeight / 2;

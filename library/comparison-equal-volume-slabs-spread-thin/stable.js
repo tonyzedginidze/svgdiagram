@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, equalAmountSums, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -86,8 +87,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), budget, referenceLine, options: spreads };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutSpreadThinSlabs(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSpreadThinSlabs(parameters, measureText, options, localize);
   return { body: React.createElement(SpreadThinSlabsBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

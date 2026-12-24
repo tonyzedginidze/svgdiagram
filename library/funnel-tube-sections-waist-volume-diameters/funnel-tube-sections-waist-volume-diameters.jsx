@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleShape, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, itemColors, mixHex, prismFaceFills, roundCoordinate, styleGeometry, styleText,
   sumAmounts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -56,11 +57,11 @@ function stack(blocks) {
   return { blocks, width: Math.ceil(Math.max(...blocks.map((block) => block.width))), height: blocks.reduce((sum, block) => sum + block.height, 0) + LABEL.lineGap * (blocks.length - 1) };
 }
 
-export function layoutTubeSections({ stages, prefix, suffix }, measureText, options) {
+export function layoutTubeSections({ stages, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const values = stages.map((stage) => stage.value);
   const changes = values.slice(1).map((value, index) => sumAmounts([value, -values[index]]));
-  const format = amountFormatter([...values, ...changes], { prefix, suffix });
+  const format = amountFormatter([...values, ...changes], { prefix, suffix }, localize.language);
   const scale = TUBE.diameter / 2 / Math.max(...values);
   const radii = values.map((value) => value * scale);
   const stageTexts = stages.map((stage) => stack([
@@ -72,12 +73,12 @@ export function layoutTubeSections({ stages, prefix, suffix }, measureText, opti
   const changeWidth = pitch - LABEL.spread;
   const changeTexts = changes.map((change) => stack([
     wrapLines(change > 0 ? `+${format(change)}` : format(change), { style: TYPE_SCALE.bodyStrong, maxWidth: changeWidth, measureText }),
-    wrapLines(change > 0 ? "joined" : "left", { style: TYPE_SCALE.small, maxWidth: changeWidth, measureText }),
+    wrapLines(change > 0 ? localize("joined") : localize("left"), { style: TYPE_SCALE.small, maxWidth: changeWidth, measureText }),
   ]));
   const starts = radii.map((_, index) => index * pitch);
   const end = starts.at(-1) + length, headRadius = radii.at(-1) + HEAD.lip;
   const tubeWidth = end + HEAD.length + VIEW.depth * radii[0];
-  const note = wrapLines("Section diameters drawn to scale with each stage's volume · changes are net differences between neighbouring stages", {
+  const note = wrapLines(localize("Section diameters drawn to scale with each stage's volume · changes are net differences between neighbouring stages"), {
     style: TYPE_SCALE.small, maxWidth: Math.min(LABEL.noteWidth, tubeWidth - LABEL.gap), measureText,
   });
   const widest = Math.max(...radii);

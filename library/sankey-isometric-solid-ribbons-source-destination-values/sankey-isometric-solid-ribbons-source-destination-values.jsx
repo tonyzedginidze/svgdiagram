@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   StyleSolid,
   TextFitError,
@@ -50,7 +51,7 @@ function ribbonFaces(project, upper, thickness) {
   };
 }
 
-export function layoutSolidSankey(parameters, measureText, options) {
+export function layoutSolidSankey(parameters, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
   const total = sumAmounts(parameters.edges.map(edge => edge.value));
   const sumFor = (name, reference) => {
@@ -59,7 +60,7 @@ export function layoutSolidSankey(parameters, measureText, options) {
   };
   const sources = parameters.sources.map(name => ({ name, value: sumFor(name, "from") }));
   const destinations = parameters.destinations.map(name => ({ name, value: sumFor(name, "to") }));
-  const format = amountFormatter([...parameters.edges.map(edge => edge.value), ...sources.map(node => node.value), ...destinations.map(node => node.value)]);
+  const format = amountFormatter([...parameters.edges.map(edge => edge.value), ...sources.map(node => node.value), ...destinations.map(node => node.value)], undefined, localize.language);
   for (const node of [...sources, ...destinations]) {
     node.block = wrapTitleBlock({ title: node.name, description: format(node.value) }, { style: { title: textStyle.title, description: TYPE_SCALE.body, gap: 4 }, maxWidth: FLOW.endpointWidth, wordCap: Infinity, measureText });
     node.height = node.value / total * FLOW.height;

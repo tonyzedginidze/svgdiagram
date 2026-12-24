@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   Marker,
   Pill,
@@ -85,9 +86,9 @@ function anchorPoint(tiers, index, extent) {
   return { point: onCircle(tier.radius, RIGHT, tier.z + tier.height / 2), face: { tier: index, part: "left" } };
 }
 
-export function layoutStackedTiers({ layers, valueLabel, prefix, suffix }, measureText, options) {
+export function layoutStackedTiers({ layers, valueLabel, prefix, suffix }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options), scale = geometry.textScale;
-  const format = amountFormatter(layers.map((layer) => layer.value), { prefix, suffix });
+  const format = amountFormatter(layers.map((layer) => layer.value), { prefix, suffix }, localize.language);
   const amountStyle = { ...TYPE_SCALE.display, size: style.title.size * AMOUNT.scale, lineSpacing: style.title.lineSpacing * AMOUNT.scale };
   const outer = layers[0].value, height = evenCeil(TIER.height * scale);
   const tiers = layers.map((layer, index) => ({ radius: TIER.radius * scale * Math.sqrt(layer.value / outer), z: index * height, height }));
@@ -96,7 +97,7 @@ export function layoutStackedTiers({ layers, valueLabel, prefix, suffix }, measu
   const origin = isometricProjection({ x: 0, y: 0, ...UNIT });
   const halfWidth = tiers[0].radius * Math.SQRT2;
   const eyebrow = wrapEyebrow(valueLabel, { maxWidth: halfWidth * 2, measureText });
-  const note = wrapLines(NOTE, { maxWidth: halfWidth * 2, measureText, style: TYPE_SCALE.small });
+  const note = wrapLines(localize(NOTE), { maxWidth: halfWidth * 2, measureText, style: TYPE_SCALE.small });
 
   const textWidth = Math.max(LABEL.width * scale, ...layers.map((layer) => Math.max(measurePill(layer.label, { measureText }).width, measureLines([format(layer.value)], { style: amountStyle, measureText }).width)));
   const labels = layers.map((layer) => {

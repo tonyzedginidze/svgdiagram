@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   amountFormatter,
   boxFaces,
   contactShadow,
@@ -61,9 +62,9 @@ function stripEdge(polygons, [x0, x1], pick) {
 }
 const faceList = (faces) => [faces.top, faces.left, faces.right];
 
-export function layoutMirroredLyingBars({ beforeLabel, afterLabel, changes, prefix, suffix }, measureText, options) {
+export function layoutMirroredLyingBars({ beforeLabel, afterLabel, changes, prefix, suffix }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter(changes.flatMap((change) => [change.before, change.after]), { prefix, suffix });
+  const format = amountFormatter(changes.flatMap((change) => [change.before, change.after]), { prefix, suffix }, localize.language);
   const wrap = (text, textStyle) => wrapLines(text, { style: textStyle, maxWidth: LABEL.maxWidth * geometry.textScale, wordCap: Infinity, measureText });
   const names = changes.map((change) => wrap(change.aspect, style.description));
   const values = changes.map((change) => [wrap(format(change.before), style.title), wrap(format(change.after), style.title)]);

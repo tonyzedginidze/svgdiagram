@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, evenCeil, mixHex, readableInk, scopedId,
   seriesColors, styleGeometry, styleText, sumAmounts, useTheme, valueScale, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -7,7 +8,7 @@ import {
 const VIEW=Object.freeze({length:497,width:25,row:171,plotLeft:23,ledge:37,sideGap:36,sideWidth:239});
 const ids="ABCDE";
 
-export function layoutServiceRouteEffortProfiles({routes,sections,timeUnit},measureText,options) {
+export function layoutServiceRouteEffortProfiles({routes,sections,timeUnit},measureText,options, localize = englishLabels) {
   const profiles=routes.map(({name})=>{
     const parts=sections.filter(({group})=>group===name);
     const elapsed=sumAmounts(parts.map(({duration})=>duration));
@@ -15,12 +16,12 @@ export function layoutServiceRouteEffortProfiles({routes,sections,timeUnit},meas
     const waiting=parts.filter(({kind})=>kind==="waiting").map(({duration})=>duration);
     return {name,parts,elapsed,active:sumAmounts(active),waiting:sumAmounts(waiting)};
   });
-  const fmt=amountFormatter(profiles.map(({elapsed})=>elapsed));
+  const fmt=amountFormatter(profiles.map(({elapsed})=>elapsed), undefined, localize.language);
   const show=(value)=>fmt(Number(value.toPrecision(11)));
   const fit=(text,style=TYPE_SCALE.small,maxWidth=187)=>wrapLines(text,{measureText,style,maxWidth,wordCap:maxWidth+28});
   const summary=wrapTitleBlock({
-    eyebrow:"Total time by route",title:show(profiles[0].elapsed)+" vs "+show(profiles[1].elapsed)+" "+timeUnit,
-    description:show(profiles[0].active)+" vs "+show(profiles[1].active)+" "+timeUnit+" of customer activity",
+    eyebrow:localize("Total time by route"),title:localize("{0} vs {1} {2}", [show(profiles[0].elapsed), show(profiles[1].elapsed), timeUnit]),
+    description:localize("{0} vs {1} {2} of customer activity", [show(profiles[0].active), show(profiles[1].active), timeUnit]),
   },{measureText,style:styleText(options),maxWidth:459,wordCap:497});
   const scale=valueScale([0,Math.max(...profiles.map(({elapsed})=>elapsed))],{ticks:6});
   const tickLabels=scale.ticks.map((tick)=>fit(show(tick)));
@@ -47,15 +48,15 @@ export function layoutServiceRouteEffortProfiles({routes,sections,timeUnit},meas
       return row;
     });
     const block= {
-      name:fit(name,TYPE_SCALE.bodyStrong),total:fit(show(elapsed)+" "+timeUnit+" total",TYPE_SCALE.smallStrong),
-      active:fit(show(active)+" active · "+show(waiting)+" waiting"),
+      name:fit(name,TYPE_SCALE.bodyStrong),total:fit(localize("{0} {1} total", [show(elapsed), timeUnit]),TYPE_SCALE.smallStrong),
+      active:fit(localize("{0} active · {1} waiting", [show(active), show(waiting)])),
       segments,ledger,floor,series,base,top,end:x(elapsed),
     };
     top=Math.max(top+VIEW.row,rowY+17);
     return block;
   });
-  const axis=fit("Elapsed time ("+timeUnit+")",TYPE_SCALE.smallStrong);
-  const note=fit("Segment length follows duration · raised sections are active · hatched sections are waiting",TYPE_SCALE.small,675);
+  const axis=fit(localize("Elapsed time ({0})", [timeUnit]),TYPE_SCALE.smallStrong);
+  const note=fit(localize("Segment length follows duration · raised sections are active · hatched sections are waiting"),TYPE_SCALE.small,675);
   const right=x(scale.max), side=right+VIEW.sideGap;
   const last=sheets.at(-1);
   const foot=Math.max(top,last.base+86)+26;

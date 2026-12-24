@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   LINE_WIDTHS,
   Surface,
@@ -111,7 +112,7 @@ function layoutKey(items, maxWidth) {
   return rows;
 }
 
-export function layoutMirroredAgePyramid(parameters, measureText) {
+export function layoutMirroredAgePyramid(parameters, measureText, localize = englishLabels) {
   const { leftLabel, rightLabel, beforeLabel, afterLabel, unit, levels } = parameters;
   const sideLabels = { left: leftLabel, right: rightLabel };
   const totals = Object.fromEntries(SIDES.map((side) => [side, {
@@ -128,7 +129,7 @@ export function layoutMirroredAgePyramid(parameters, measureText) {
     ...SIDES.map((side) => sumAmounts([totals[side].after, -totals[side].before])),
     sumAmounts([overall.after, -overall.before]),
   ];
-  const format = amountFormatter([...values, ...changes, ...SIDES.flatMap((side) => [totals[side].before, totals[side].after]), overall.before, overall.after]);
+  const format = amountFormatter([...values, ...changes, ...SIDES.flatMap((side) => [totals[side].before, totals[side].after]), overall.before, overall.after], undefined, localize.language);
 
   const scale = valueScale([0, ...values], { ticks: PLOT.ticks });
   const tickBlocks = scale.ticks.map((tick) => textBlock(format(tick), TYPE_SCALE.small, measureText));
@@ -156,7 +157,7 @@ export function layoutMirroredAgePyramid(parameters, measureText) {
   const totalRun = summaryRun(overall, { beforeLabel, format, measureText });
   const unitBlock = wrapLines(unit, { style: TYPE_SCALE.small, maxWidth: 140, wordCap: 200, measureText });
   let inner = evenCeil(Math.max(SPINE.minInner, total.width, totalRun.width, unitBlock.width, ...rows.map((row) => row.label.width)));
-  const eyebrow = wrapEyebrow(`Total ${afterLabel}`, { maxWidth: inner, wordCap: inner + 64, measureText });
+  const eyebrow = wrapEyebrow(localize("Total {0}", [afterLabel]), { maxWidth: inner, wordCap: inner + 64, measureText });
   inner = evenCeil(Math.max(inner, eyebrow.width));
   const spineWidth = inner + SPINE.padX * 2;
   const calloutHeight = eyebrow.height + SPINE.calloutGap + total.height + SPINE.calloutGap + TYPE_SCALE.small.lineSpacing;
@@ -171,7 +172,7 @@ export function layoutMirroredAgePyramid(parameters, measureText) {
 
   const contentWidth = wing * 2 + spineWidth;
   const keyItems = KEY_KINDS.map((kind) => {
-    const text = { current: afterLabel, earlier: beforeLabel, above: `Above ${beforeLabel}`, below: `Below ${beforeLabel}` }[kind];
+    const text = { current: afterLabel, earlier: beforeLabel, above: localize("Above {0}", [beforeLabel]), below: localize("Below {0}", [beforeLabel]) }[kind];
     const block = textBlock(text, TYPE_SCALE.small, measureText);
     return { kind, block, width: evenCeil(KEY.swatchWidth * 2 + KEY.pairGap + KEY.textGap + block.width) };
   });

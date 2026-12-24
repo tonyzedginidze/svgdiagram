@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Pill, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, contactShadow, evenCeil, extrusionFaces, intersectParts, measurePill, mixHex, offsetBand, paletteColor,
   prismFaceFills, roundCoordinate, seededRandom, styleGeometry, textOn, contrastRatio, useTheme, wordFitWidth, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -100,7 +101,7 @@ function polygonOn(points) {
   });
 }
 
-export function layoutRoadPotholes({ stages, frictions }, measureText, options) {
+export function layoutRoadPotholes({ stages, frictions }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const boards = stages.map((stage) => {
     const text = wrapLines(stage.name, { style: TYPE_SCALE.smallStrong, maxWidth: SIGN.text, wordCap: Infinity, measureText });
@@ -127,12 +128,12 @@ export function layoutRoadPotholes({ stages, frictions }, measureText, options) 
     const offset = ROAD.width * HOLE.lane;
     const center = [u + frame.normal[0] * offset, frame.v + frame.normal[1] * offset];
     const hole = holeShape(center, frame, Math.sqrt(friction.lossPercent / largest), 7919 * (index + 1));
-    const pill = measurePill(friction.kind === "fixed" ? `Fixed · was ${friction.lossPercent}%` : `${friction.lossPercent}% drop off`, { size: "sm", measureText });
+    const pill = measurePill(friction.kind === "fixed" ? localize("Fixed · was {0}%", [friction.lossPercent]) : localize("{0}% drop off", [friction.lossPercent]), { size: "sm", measureText });
     const label = wrapLines(friction.label, { style: TYPE_SCALE.small, maxWidth: textWidth, measureText });
     return { friction, stageIndex, u, hole, patch: friction.kind === "fixed" ? patchShape(center, frame, hole.area) : null, pill, label };
   });
   const open = marks.filter((mark) => !mark.patch);
-  const note = wrapLines("Hole and patch areas are proportional to each point's drop-off; a patch shows the drop-off before its fix. Stage spacing shows order only.", { style: TYPE_SCALE.small, maxWidth: Math.min(NOTE.width, length), measureText });
+  const note = wrapLines(localize("Hole and patch areas are proportional to each point's drop-off; a patch shows the drop-off before its fix. Stage spacing shows order only."), { style: TYPE_SCALE.small, maxWidth: Math.min(NOTE.width, length), measureText });
 
   const sceneAt = (origin) => {
     const project = ([u, v, z]) => [roundCoordinate(origin.x + u), roundCoordinate(origin.y + v * VIEW.squash - z)];

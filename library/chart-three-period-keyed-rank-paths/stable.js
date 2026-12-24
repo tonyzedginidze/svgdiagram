@@ -1,5 +1,5 @@
 import React from "react";
-import { PLOT_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, PLOT_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText } from "svgdiagram-ai/kit";
 import { RankPathsBody, layoutRankPaths } from "./chart-three-period-keyed-rank-paths.jsx";
 
 export const id = "chart-three-period-keyed-rank-paths";
@@ -40,8 +40,8 @@ export function validate(value) {
   return { ...presentationText(value), periods, series };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutRankPaths(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRankPaths(parameters, measureText, options, localize);
   return { body: React.createElement(RankPathsBody, { layout, options }), width: layout.width, height: layout.height, text: { title: parameters.title, subtext: parameters.subtext } };
 }
 

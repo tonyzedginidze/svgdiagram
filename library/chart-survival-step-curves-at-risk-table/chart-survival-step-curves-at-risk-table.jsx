@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   Marker,
@@ -41,7 +42,7 @@ const MEDIAN = Object.freeze({ marker: "sm", lineWidth: 1.5, chip: "sm", gap: 4 
 // Curve-end labels right of the plot: leader run, gap between stacked labels and under the name, and name width limits.
 const END_LABEL = Object.freeze({ leader: 26, gap: 8, valueGap: 1, maxWidth: 140, wordCap: 240 });
 
-const percentText = (fraction) => `${(Math.round(fraction * 1000) / 10).toFixed(1)}%`;
+const percentText = (fraction, localize) => localize.decimal(`${(Math.round(fraction * 1000) / 10).toFixed(1)}%`);
 
 // Greenwood's variance on the complementary log-log scale; a curve still at 100% has no spread, one at 0% none left.
 function confidenceBand(survival, variance) {
@@ -95,23 +96,23 @@ function orthogonalPoints(points) {
   });
 }
 
-export function layoutSurvival({ timeUnit, valueLabel, countLabel, atRiskTimes, groups, observations }, measureText, options) {
+export function layoutSurvival({ timeUnit, valueLabel, countLabel, atRiskTimes, groups, observations }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options),
     style = styleText(options),
     { padding, gap, textScale } = treatment;
   const curves = groups.map((group) => survivalCurve(group, observations.filter((row) => row.group === group.name), atRiskTimes));
-  const timeFormat = amountFormatter([...atRiskTimes, ...observations.map((row) => row.time)]),
-    countFormat = amountFormatter(groups.map((group) => group.count));
+  const timeFormat = amountFormatter([...atRiskTimes, ...observations.map((row) => row.time)], undefined, localize.language),
+    countFormat = amountFormatter(groups.map((group) => group.count), undefined, localize.language);
   const measure = (text) => measureLines([text], { style: style.description, measureText });
   const span = atRiskTimes.at(-1);
 
-  const survivalTicks = SURVIVAL_TICKS.map((percent) => ({ percent, text: measure(`${percent}%`) }));
+  const survivalTicks = SURVIVAL_TICKS.map((percent) => ({ percent, text: measure(localize.decimal(`${percent}%`)) }));
   const timeLabels = atRiskTimes.map((time) => measure(timeFormat(time)));
   const cells = curves.map((curve) => curve.atRiskCounts.map((count) => measure(countFormat(count))));
   const eyebrow = (text) => wrapEyebrow(text, { maxWidth: 200 * textScale, measureText });
   const [unitHeading, countHeading, valueHeading] = [timeUnit, countLabel, valueLabel].map(eyebrow);
   const rowNames = curves.map((curve) => wrapLines(curve.name, { style: style.description, maxWidth: 160 * textScale, wordCap: 240 * textScale, measureText }));
-  const keyItems = ["95% confidence band", "Censored"].map((label) => measure(label));
+  const keyItems = [localize("95% confidence band"), localize("Censored")].map((label) => measure(label));
   const keyWidth = keyItems.reduce((sum, item) => sum + KEY.swatchWidth + KEY.gap + item.width, 0) + KEY.itemGap * (keyItems.length - 1);
 
   const columnWidths = atRiskTimes.map((_, index) => Math.max(timeLabels[index].width, ...cells.map((row) => row[index].width)));
@@ -169,7 +170,7 @@ export function layoutSurvival({ timeUnit, valueLabel, countLabel, atRiskTimes, 
   const placedChips = [];
   const medians = curves.flatMap((curve, index) => {
     if (curve.median === undefined) return [];
-    const pill = measurePill(`Median ${timeFormat(curve.median)}`, { size: MEDIAN.chip, measureText });
+    const pill = measurePill(localize("Median {0}", [timeFormat(curve.median)]), { size: MEDIAN.chip, measureText });
     const x = xAt(curve.median);
     const chipX = roundCoordinate(Math.min(Math.max(x - pill.width / 2, left + MEDIAN.gap), panelRight - MEDIAN.gap - pill.width));
     let chipY = bottom - MEDIAN.gap - pill.height;
@@ -183,7 +184,7 @@ export function layoutSurvival({ timeUnit, valueLabel, countLabel, atRiskTimes, 
 
   const endLabels = curves.map((curve) => {
     const name = wrapLines(curve.name, { style: style.title, maxWidth: END_LABEL.maxWidth * textScale, wordCap: END_LABEL.wordCap * textScale, measureText });
-    const value = measure(percentText(curve.final));
+    const value = measure(percentText(curve.final, localize));
     return { name, value, width: Math.max(name.width, value.width), height: name.height + END_LABEL.valueGap + value.height };
   });
   const labelX = panelRight + END_LABEL.leader;

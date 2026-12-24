@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   amountFormatter,
   Connector,
   contactShadow,
@@ -78,9 +79,9 @@ function steepestRise(series, highest) {
 const floorPoint = ([station, back]) => [station / 2, -station / 2 - back];
 const pageFloor = ([x, y]) => [x / UNIT.unitX + y / UNIT.unitY, -y / UNIT.unitY];
 
-export function layoutAreaRibbons({ categories, series, prefix, suffix }, measureText, options) {
+export function layoutAreaRibbons({ categories, series, prefix, suffix }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options), scale = geometry.textScale;
-  const format = amountFormatter(series.flatMap((entry) => entry.values), { prefix, suffix });
+  const format = amountFormatter(series.flatMap((entry) => entry.values), { prefix, suffix }, localize.language);
   const periods = categories.map((label) => wrapLines(label, { style: style.description, maxWidth: PERIOD.maxWidth * scale, wordCap: Infinity, measureText }));
   const ends = series.map((entry) => {
     const wrap = (text, textStyle) => wrapLines(text, { style: textStyle, maxWidth: END.maxWidth * scale, wordCap: Infinity, measureText });

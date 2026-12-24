@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   StableIcon,
   LINE_WIDTHS,
@@ -66,7 +67,7 @@ const QUAD_SIGNS = Object.freeze([
   { sx: 1, sy: 1 },
 ]);
 
-export function layoutPerspectiveBurstBlocks(parameters, measureText, options = {}) {
+export function layoutPerspectiveBurstBlocks(parameters, measureText, options = {}, localize = englishLabels) {
   const { quadrants, prefix, suffix } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -78,7 +79,7 @@ export function layoutPerspectiveBurstBlocks(parameters, measureText, options = 
 
   const maxValue = hasValues ? Math.max(...quadrants.map((q) => q.value)) : 1;
   const formatValue = hasValues
-    ? amountFormatter(quadrants.map((q) => q.value), { prefix: prefix ?? "", suffix: suffix ?? "" })
+    ? amountFormatter(quadrants.map((q) => q.value), { prefix: prefix ?? "", suffix: suffix ?? "" }, localize.language)
     : null;
 
   // 1. Measure the 4 corner detail cards at a shared uniform width and height.
@@ -133,7 +134,7 @@ export function layoutPerspectiveBurstBlocks(parameters, measureText, options = 
   const bodyH = Math.max(maxBurstReach * 2, cardsStackH);
   const cy = evenCeil(BURST.topPad + bodyH / 2);
 
-  const noteText = hasValues ? "Front face area proportional to value" : "Schematic shape";
+  const noteText = hasValues ? localize("Front face area proportional to value") : localize("Schematic shape");
   const noteBlock = measureLines([noteText], { style: TYPE_SCALE.small, measureText });
   const contentBottom = evenCeil(cy + bodyH / 2);
   const noteTop = evenCeil(contentBottom + BURST.noteGap);

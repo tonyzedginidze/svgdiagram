@@ -1,12 +1,13 @@
 import React from "react";
 import {
+  englishLabels,
   TextLines, TYPE_SCALE, amountFormatter, decimalIntegerGrid, measureLines, mixHex, rationalNumber, readableInk,
   styleText, useTheme, valuePosition,
 } from "svgdiagram-ai/kit";
 
 const fields = ({ netIncome, revenue, averageAssets, averageEquity }) => [netIncome, revenue, averageAssets, averageEquity];
 
-export function layoutDupontFactorBridge({ periods }, measureText, options) {
+export function layoutDupontFactorBridge({ periods }, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
   const [a,b]=periods;
   const { values: [netA, revA, assetsA, equityA, netB, revB, assetsB, equityB] } = decimalIntegerGrid([...fields(a), ...fields(b)]);
@@ -19,26 +20,26 @@ export function layoutDupontFactorBridge({ periods }, measureText, options) {
     [100n * netB, equityB],
   ];
   const values=stages.map(([numerator, denominator])=>rationalNumber(numerator,denominator));
-  const format=amountFormatter(values);
+  const format=amountFormatter(values, undefined, localize.language);
   const fmt=(value)=>format(Number(value.toPrecision(4)));
-  const factor=(v,i)=>fmt(v*(i===0?100:1))+(i===0?"%":"×");
-  const names=["Net margin","Asset turnover","Equity multiplier"],numer=["Net income","Revenue","Avg. assets"],denom=["Revenue","Avg. assets","Avg. equity"];
+  const factor=(v,i)=>fmt(v*(i===0?100:1))+(i===0?localize.percent:"×");
+  const names=[localize("Net margin"),localize("Asset turnover"),localize("Equity multiplier")],numer=[localize("Net income"),localize("Revenue"),localize("Avg. assets")],denom=[localize("Revenue"),localize("Avg. assets"),localize("Avg. equity")];
   const factorsInfo=names.map((n,i)=>{
     const [from, fromDenominator]=stages[i];
     const [to, toDenominator]=stages[i+1];
     const effect=rationalNumber(to*fromDenominator-from*toDenominator,toDenominator*fromDenominator);
-    return {title:line(n),numer:line(numer[i],TYPE_SCALE.small),denom:line(denom[i],TYPE_SCALE.small),before:line(factor(before[i],i)),after:line(factor(after[i],i)),effect:line((effect>0?"+":"")+fmt(effect)+" pp"),effectValue:effect};
+    return {title:line(n),numer:line(numer[i],TYPE_SCALE.small),denom:line(denom[i],TYPE_SCALE.small),before:line(factor(before[i],i)),after:line(factor(after[i],i)),effect:line(localize("{0} pp", [(effect>0?"+":"")+fmt(effect)])),effectValue:effect};
   });
-  const rowNames=[a.label,b.label,"ROE effect"].map(s=>line(s));
-  const endpoints=[line(a.label+"  ·  "+fmt(values[0])+"%"),line(b.label+"  ·  "+fmt(values[3])+"%")];
-  const roe=line("Return on equity",styleText(options).title);
-  const notes=line("Values rounded to four significant digits",TYPE_SCALE.small);
+  const rowNames=[a.label,b.label,localize("ROE effect")].map(s=>line(s));
+  const endpoints=[line(a.label+"  ·  "+fmt(values[0])+localize.percent),line(b.label+"  ·  "+fmt(values[3])+localize.percent)];
+  const roe=line(localize("Return on equity"),styleText(options).title);
+  const notes=line(localize("Values rounded to four significant digits"),TYPE_SCALE.small);
   const gutter=Math.max(89,...rowNames.map(r=>r.width+18));
   const step=Math.max(116,(endpoints[0].width+endpoints[1].width+20)/3,
-    ...factorsInfo.flatMap(f=>[f.before.width+18,f.after.width+18,f.effect.width+18]));
+    ...factorsInfo.flatMap(f=>[f.title,f.numer,f.denom,f.before,f.after,f.effect].map(label=>label.width+14)));
   const headerGap=Math.max(0,roe.height-17);
   return {values,factorsInfo,rowNames,gutter,step,width:gutter+3*step+13,height:303+headerGap,
-    endpoints,roe,notes,headerGap,formula:line("Definition",TYPE_SCALE.small)};
+    endpoints,roe,notes,headerGap,formula:line(localize("Definition"),TYPE_SCALE.small)};
 }
 
 export function DupontFactorBridgeBody({ layout }) {

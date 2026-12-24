@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, contrastRatio, countShareText, evenCeil,
   layoutBeeswarm, markerExtent, mixHex, readableInk, roundCoordinate, sampleQuantile, seriesColors, styleText, useTheme, valueScale, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -7,10 +8,10 @@ import {
 const GRAPHIC_CONTRAST = 3;
 const AXIS = Object.freeze({ span: 518, inset: 16, laneMin: 116, bracket: 22, margin: 13, gap: 16 });
 
-export function layoutPairedBeeswarm({ label, unit, groups, samples, referenceLine }, measureText, options) {
+export function layoutPairedBeeswarm({ label, unit, groups, samples, referenceLine }, measureText, options, localize = englishLabels) {
   const valueSet = samples.map(({ value }) => value);
   const scale = valueScale([...valueSet, referenceLine.value], { ticks: 6 });
-  const format = amountFormatter([...scale.ticks, ...valueSet, referenceLine.value]);
+  const format = amountFormatter([...scale.ticks, ...valueSet, referenceLine.value], undefined, localize.language);
   const line = (text, style = TYPE_SCALE.small, maxWidth = 172) => wrapLines(text, { measureText, style, maxWidth, wordCap: Math.max(maxWidth, 360) });
   const table = groups.map(({ label: name }) => {
     const values = samples.filter(({ group }) => group === name).map(({ value }) => value).sort((a, b) => a - b);
@@ -20,15 +21,15 @@ export function layoutPairedBeeswarm({ label, unit, groups, samples, referenceLi
     return {
       values, center, q1: sampleQuantile(values, 0.25), q3: sampleQuantile(values, 0.75),
       title: wrapTitleBlock({
-        eyebrow: name, title: countShareText(met, values.length) + " met target",
-        description: met + " of " + values.length + " · median " + (center === median ? "" : "about ") + format(median),
+        eyebrow: name, title: localize("{0} met target", [countShareText(met, values.length, localize.language)]),
+        description: localize(center === median ? "{0} of {1} · median {2}" : "{0} of {1} · median about {2}", [met, values.length, format(median)]),
       }, { measureText, style: styleText(options), maxWidth: 176, wordCap: 360 }),
     };
   });
   const tickTexts = scale.ticks.map((value) => line(format(value)));
   const mark = markerExtent("sm");
-  const middle = line("Middle half · notch marks median", TYPE_SCALE.small, 230);
-  const key = line("Target includes observations on the line", TYPE_SCALE.small, 250);
+  const middle = line(localize("Middle half · notch marks median"), TYPE_SCALE.small, 230);
+  const key = line(localize("Target includes observations on the line"), TYPE_SCALE.small, 250);
   const span = evenCeil(Math.max(AXIS.span, middle.width + key.width + AXIS.gap, scale.minimumLength(tickTexts.map(({ width }) => width), 10)));
   const axisLeft = evenCeil(Math.max(...table.map(({ title }) => title.width)) + AXIS.gap * 2 + tickTexts[0].width / 2);
   const axisRight = axisLeft + span;

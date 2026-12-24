@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, mixHex,
   roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -285,7 +286,7 @@ function buildRingGeometry(ring) {
   return { pieces, hubPath: buildPlusHubPath(ring), maxHalfWidth, ringTop, ringBottom };
 }
 
-export function layoutCircularPlus({ center, quadrants }, measureText, options = {}) {
+export function layoutCircularPlus({ center, quadrants }, measureText, options = {}, localize = englishLabels) {
   const { padding, spacing, textScale } = styleGeometry(options);
   const style = styleText(options);
   const hubWidth = (RING.armReach - HUB.gap - HUB.textPaddingX) * 2;
@@ -343,7 +344,7 @@ export function layoutCircularPlus({ center, quadrants }, measureText, options =
 
   const shadowCy = roundCoordinate(ring.ringBottom + SHADOW.gap);
   const shadowBottom = shadowCy + SHADOW.outerRy;
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: Math.max(ring.maxHalfWidth * 2, 260), measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: Math.max(ring.maxHalfWidth * 2, 260), measureText });
   const noteY = roundCoordinate(shadowBottom + NOTE.gap);
 
   const columnWidth = (side) => Math.max(0, ...labels.filter((label) => label.side === side).map((label) => label.block.width));

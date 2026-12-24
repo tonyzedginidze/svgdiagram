@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, contactShadow, cylinderFaces, diagonalFloorPoint, evenCeil, extrusionFaces,
   floorCirclePoint, isometricProjection, measureLines, mixHex, offsetBand, prismFaceFills, prismFaces, roundCoordinate, styleGeometry, styleText, sumAmounts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -50,11 +51,11 @@ function cascade({ total, buckets, remainingLabel }) {
   return [...capped, { label: remainingLabel, capacity: total, reaching: remaining, received: remaining, passed: 0, residual: true }];
 }
 
-function tierStatus(tier) {
-  if (tier.residual) return { text: tier.received > 0 ? "Takes what remains" : "Nothing remains", ends: false };
-  if (tier.received === 0) return { text: "Nothing reaches it", ends: false };
-  if (tier.passed > 0) return { text: "Full, overflows", ends: false };
-  return { text: tier.received === tier.capacity ? "Full, flow ends here" : "Flow ends here", ends: true };
+function tierStatus(tier, localize) {
+  if (tier.residual) return { text: tier.received > 0 ? localize("Takes what remains") : localize("Nothing remains"), ends: false };
+  if (tier.received === 0) return { text: localize("Nothing reaches it"), ends: false };
+  if (tier.passed > 0) return { text: localize("Full, overflows"), ends: false };
+  return { text: tier.received === tier.capacity ? localize("Full, flow ends here") : localize("Flow ends here"), ends: true };
 }
 
 // Inner dimensions of a bucket whose volume is its capacity on the shared scale: similar frustums, so the linear
@@ -149,16 +150,16 @@ const scenePoints = (built) => [
   ...built.spout.top, ...built.spout.sides.flatMap((side) => side.points),
 ];
 
-export function layoutCascadingBuckets({ sourceLabel, total, unit, buckets, remainingLabel }, measureText, options) {
+export function layoutCascadingBuckets({ sourceLabel, total, unit, buckets, remainingLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const flow = cascade({ total, buckets, remainingLabel });
   const largest = Math.max(total, ...buckets.map((bucket) => bucket.capacity));
-  const format = amountFormatter([total, ...flow.flatMap((tier) => [tier.capacity, tier.received])]);
+  const format = amountFormatter([total, ...flow.flatMap((tier) => [tier.capacity, tier.received])], undefined, localize.language);
 
   const blocks = flow.map((tier) => {
-    const status = tierStatus(tier);
+    const status = tierStatus(tier, localize);
     const title = wrapLines(tier.label, { style: style.title, maxWidth: LABEL.width, wordCap: Infinity, measureText });
-    const amount = measureLines([tier.residual ? format(tier.received) : `${format(tier.received)} of ${format(tier.capacity)}`], { style: TYPE_SCALE.bodyStrong, measureText });
+    const amount = measureLines([tier.residual ? format(tier.received) : localize("{0} of {1}", [format(tier.received), format(tier.capacity)])], { style: TYPE_SCALE.bodyStrong, measureText });
     const note = measureLines([status.text], { style: TYPE_SCALE.small, measureText });
     return {
       title, amount, note, ends: status.ends,
@@ -189,7 +190,7 @@ export function layoutCascadingBuckets({ sourceLabel, total, unit, buckets, rema
   const card = {
     title: wrapLines(sourceLabel, { style: style.title, maxWidth: SOURCE.width, wordCap: Infinity, measureText }),
     amount: measureLines([format(total)], { style: TYPE_SCALE.bodyStrong, measureText }),
-    note: measureLines([`In ${unit} · volumes to scale`], { style: TYPE_SCALE.small, measureText }),
+    note: measureLines([localize("In {0} · volumes to scale", [unit])], { style: TYPE_SCALE.small, measureText }),
   };
   card.width = evenCeil(Math.max(card.title.width, card.amount.width, card.note.width) + 2 * SOURCE.padX);
   card.height = evenCeil(card.title.height + LABEL.lineGap + card.amount.height + LABEL.lineGap + card.note.height + 2 * SOURCE.padY);

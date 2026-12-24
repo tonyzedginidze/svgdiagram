@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { TimeOfUseEnergyClocksBody, layoutTimeOfUseEnergyClocks } from "./cycle-time-of-use-energy-clocks.jsx";
@@ -119,8 +120,8 @@ export function validate(input) {
   return {...presentationText(input),beforeLabel,afterLabel,priceUnit,tariffPeriods,loadIntervals};
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutTimeOfUseEnergyClocks(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTimeOfUseEnergyClocks(parameters, measureText, options, localize);
   return { body: React.createElement(TimeOfUseEnergyClocksBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

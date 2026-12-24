@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber,
   requiredText,
 } from "svgdiagram-ai/kit";
@@ -65,8 +66,8 @@ export function validate(value) {
   return { ...presentationText(value), valueLabel: requiredText(value.valueLabel, "valueLabel", { max: LIMITS.valueLabel }), referenceLine, boats };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutHarborTide(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutHarborTide(parameters, measureText, options, localize);
   return { body: React.createElement(HarborTideBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

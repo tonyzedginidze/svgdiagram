@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Callout, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, contactShadow, cylinderFaces, evenAngles, evenCeil, floorCirclePoint,
   isometricProjection, measureCallout, mixHex, roundCoordinate, seriesColors, shareTexts, sharesOf, spreadLabels, styleGeometry, styleText,
   sumAmounts, useTheme, wrapLines,
@@ -43,10 +44,10 @@ function liquidLevel(share) {
   return share >= 1 ? top : bottom + (Math.cbrt(from + share * (to - from)) - innerRadius(bottom)) / slope;
 }
 
-export function layoutLatteGlass({ segments, prefix = "", suffix = "" }, measureText, options = {}) {
+export function layoutLatteGlass({ segments, prefix = "", suffix = "" }, measureText, options = {}, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const values = segments.map(({ value }) => value), total = sumAmounts(values);
-  const format = amountFormatter([...values, total], { prefix, suffix }), shares = shareTexts(values);
+  const format = amountFormatter([...values, total], { prefix, suffix }, localize.language), shares = shareTexts(values, localize.language);
   const project = isometricProjection({ x: 0, y: 0, unitX: Math.SQRT1_2, unitY: Math.SQRT1_2 * VIEW.tilt, unitZ: 1 });
   const stand = SAUCER.height;
 
@@ -98,8 +99,8 @@ export function layoutLatteGlass({ segments, prefix = "", suffix = "" }, measure
   const tops = spreadLabels(layers.map((layer, index) => ({ center: layer.anchor[1] - callouts[index].lineY + callouts[index].height / 2, height: callouts[index].height })), { top: solid.top, gap: LABEL.between });
   const labels = layers.map((layer, index) => ({ index, callout: callouts[index], x: column, y: tops[index], anchor: layer.anchor }));
 
-  const exactness = "Each layer holds its exact share of the volume";
-  const note = wrapLines(suffix === "%" ? exactness : `Total ${format(total)} · ${exactness.toLowerCase()}`, {
+  const exactness = localize("Each layer holds its exact share of the volume");
+  const note = wrapLines(suffix === "%" ? exactness : localize("Total {0} · {1}", [format(total), exactness.toLowerCase()]), {
     measureText, style: TYPE_SCALE.small, maxWidth: NOTE.width,
   });
   const noteY = roundCoordinate(solid.bottom + NOTE.gap);

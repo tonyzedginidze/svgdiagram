@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, PILL, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, PILL, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText } from "svgdiagram-ai/kit";
 import { CylinderJumpsBody, changeFormatter, changeText, layoutCylinderJumps } from "./chart-cylinder-bounce-jumps.jsx";
 
 export const id = "chart-cylinder-bounce-jumps";
@@ -58,8 +58,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), bars };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutCylinderJumps(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCylinderJumps(chart, measureText, options, localize);
   return { body: React.createElement(CylinderJumpsBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

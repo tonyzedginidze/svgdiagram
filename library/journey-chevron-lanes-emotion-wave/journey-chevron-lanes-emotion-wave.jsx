@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BULLET_GEOMETRY,
   Badge,
   Bullet,
@@ -85,7 +86,7 @@ function emotionWavePath(x1, y1, x2, y2) {
   return `M${roundCoordinate(x1)} ${roundCoordinate(y1)}C${mx} ${roundCoordinate(y1)} ${mx} ${roundCoordinate(y2)} ${roundCoordinate(x2)} ${roundCoordinate(y2)}`;
 }
 
-export function layoutJourneyChevronWave(parameters, measureText, options = {}) {
+export function layoutJourneyChevronWave(parameters, measureText, options = {}, localize = englishLabels) {
   const { stages, touchpoints } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -156,8 +157,8 @@ export function layoutJourneyChevronWave(parameters, measureText, options = {}) 
 
     const feelingSpec = stage.feeling ? FEELINGS[stage.feeling] : null;
     const feelingCaption = feelingSpec
-      ? measureLines([feelingSpec.label], { style: { ...TYPE_SCALE.small, size: 10.5, lineSpacing: 13 }, measureText })
-      : measureLines(["Not recorded"], { style: { ...TYPE_SCALE.small, size: 10.5, lineSpacing: 13 }, measureText });
+      ? measureLines([localize(feelingSpec.label)], { style: { ...TYPE_SCALE.small, size: 10.5, lineSpacing: 13 }, measureText })
+      : measureLines([localize("Not recorded")], { style: { ...TYPE_SCALE.small, size: 10.5, lineSpacing: 13 }, measureText });
 
     return {
       index,
@@ -256,10 +257,10 @@ export function layoutJourneyChevronWave(parameters, measureText, options = {}) 
 
   // 6. Measure left lane header blocks.
   const laneTextMaxW = MATRIX.laneHeaderWidth - 20;
-  const emotionHeading = wrapLines("Emotional journey", { style: laneHeadingStyle, maxWidth: laneTextMaxW, measureText });
-  const emotionSub = wrapLines("Ordinal levels", { style: { ...TYPE_SCALE.small, size: 10.5, lineSpacing: 13 }, maxWidth: laneTextMaxW, measureText });
-  const touchpointHeading = wrapLines("Key touchpoints", { style: laneHeadingStyle, maxWidth: laneTextMaxW, measureText });
-  const oppHeading = wrapLines("Opportunities", { style: laneHeadingStyle, maxWidth: laneTextMaxW, measureText });
+  const emotionHeading = wrapLines(localize("Emotional journey"), { style: laneHeadingStyle, maxWidth: laneTextMaxW, measureText });
+  const emotionSub = wrapLines(localize("Ordinal levels"), { style: { ...TYPE_SCALE.small, size: 10.5, lineSpacing: 13 }, maxWidth: laneTextMaxW, measureText });
+  const touchpointHeading = wrapLines(localize("Key touchpoints"), { style: laneHeadingStyle, maxWidth: laneTextMaxW, measureText });
+  const oppHeading = wrapLines(localize("Opportunities"), { style: laneHeadingStyle, maxWidth: laneTextMaxW, measureText });
 
   return {
     width,

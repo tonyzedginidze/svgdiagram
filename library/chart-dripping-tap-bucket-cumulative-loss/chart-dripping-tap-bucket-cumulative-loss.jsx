@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, STATUS_TONES, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, contactShadow, evenCeil, extrusionFaces,
   measureLines, mixHex, prismFaceFills, rampColors, roundCoordinate, spreadLabels, styleGeometry, sumAmounts, useTheme, valuePosition, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -116,20 +117,20 @@ function sceneExtent(scene) {
 }
 
 // How many periods remain until the bucket is full if the latest loss repeats, as displayed text.
-function forecastText({ observations, timeUnit }, room, format) {
+function forecastText({ observations, timeUnit }, room, format, localize) {
   const latest = observations.at(-1);
   const periods = room / latest.value;
-  const count = Number.isInteger(periods) ? String(periods) : `about ${Math.round(periods * 10) / 10}`;
-  return `Full in ${count} ${timeUnit} if the ${format(latest.value)} lost in ${latest.label} repeats`;
+  const count = Number.isInteger(periods) ? String(periods) : localize("about {0}", [Math.round(periods * 10) / 10]);
+  return localize("Full in {0} {1} if the {2} lost in {3} repeats", [count, timeUnit, format(latest.value), latest.label]);
 }
 
-export function layoutDrippingBucket(parameters, measureText, options) {
+export function layoutDrippingBucket(parameters, measureText, options, localize = englishLabels) {
   const { observations, capacity, capacityLabel, valueLabel, prefix, suffix } = parameters;
   const { padding } = styleGeometry(options);
   const values = observations.map((observation) => observation.value);
   const totals = values.map((_, index) => sumAmounts(values.slice(0, index + 1)));
   const room = sumAmounts([capacity, -totals.at(-1)]);
-  const format = amountFormatter([...values, ...totals, capacity, room], { prefix, suffix });
+  const format = amountFormatter([...values, ...totals, capacity, room], { prefix, suffix }, localize.language);
   const levels = totals.map((total) => roundCoordinate(valuePosition(total, 0, capacity) * BUCKET.depth));
 
   const heading = wrapLines(valueLabel, { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.width, measureText });
@@ -150,7 +151,7 @@ export function layoutDrippingBucket(parameters, measureText, options) {
     ],
     anchor: project([innerRadius(levels[index]), 0, levels[index]]),
   }));
-  const forecast = wrapLines(forecastText(parameters, room, format), { style: TYPE_SCALE.small, maxWidth: LABEL.width, measureText });
+  const forecast = wrapLines(forecastText(parameters, room, format, localize), { style: TYPE_SCALE.small, maxWidth: LABEL.width, measureText });
   const capacityRow = {
     kind: "capacity", index: observations.length, forecast, anchor: project([RIM_OUTER, 0, BUCKET.depth]),
     parts: [{ kind: "period", text: title(capacityLabel, TYPE_SCALE.bodyStrong) }, { kind: "total", text: title(format(capacity), TYPE_SCALE.body) }],

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, TYPE_SCALE, TextLines, accentTint, descendantTree, evenCeil, flattenTree, foundingUnion, itemColors, lifespanText, markerDimensions, measureLines,
   roundCoordinate, scopedId, styleGeometry, useTheme, valueScale, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -17,7 +18,7 @@ const OPEN_END = Object.freeze({ fade: 40 });
 // The birth link: how far it stops short of its bars.
 const BIRTH = Object.freeze({ clearance: 2, knot: "sm" });
 
-export function layoutLifespanTree(family, measureText, options) {
+export function layoutLifespanTree(family, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options);
   const root = descendantTree(family, foundingUnion(family));
   const households = flattenTree(root);
@@ -29,7 +30,7 @@ export function layoutLifespanTree(family, measureText, options) {
       const row = {
         person, household, depth: household.depth, partner: household.depth > 0 && at > 0,
         name: measureLines([person.name], { style: household.depth > 0 && at > 0 ? TYPE_SCALE.body : TYPE_SCALE.bodyStrong, measureText }),
-        lifespan: measureLines([person.aliveThrough !== undefined ? [`${person.start}–${person.aliveThrough}*`, lifespanText({ vitalStatus: person.vitalStatus })].filter(Boolean).join(" · ") : lifespanText(person)], { style: TYPE_SCALE.small, measureText }),
+        lifespan: measureLines([person.aliveThrough !== undefined ? [`${person.start}–${person.aliveThrough}*`, lifespanText({ vitalStatus: person.vitalStatus }, undefined, localize)].filter(Boolean).join(" · ") : lifespanText(person, undefined, localize)], { style: TYPE_SCALE.small, measureText }),
         top: cursor,
       };
       cursor += ROW.pitch;
@@ -63,7 +64,7 @@ export function layoutLifespanTree(family, measureText, options) {
   const couples = households.filter((household) => household.rows.length === 2).map((household) => ({
     key: household.people[0].id, x: plotLeft - GUTTER.width / 2, y1: household.rows[0].barY + ROW.bar / 2, y2: household.rows[1].barY + ROW.bar / 2,
   }));
-  const note = wrapLines('A dot marks a birth with no later year supplied. A faded bar and * mark the last confirmed year alive.', { style: TYPE_SCALE.small, maxWidth: YEARS.length, measureText });
+  const note = wrapLines(localize("A dot marks a birth with no later year supplied. A faded bar and * mark the last confirmed year alive."), { style: TYPE_SCALE.small, maxWidth: YEARS.length, measureText });
   const noteY = rows.at(-1).top + ROW.pitch + 12;
   const height = noteY + note.height;
   return {

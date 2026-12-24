@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, contrastRatio, evenCeil, layoutVoronoiTreemap,
   mixHex, pointOnCircle, readableInk, roundCoordinate, roundedPolygonPath, seriesColors, shareTexts, styleText, sumAmounts,
   textOn, useTheme, wrapLines, wrapTitleBlock,
@@ -9,11 +10,11 @@ const FIELD = Object.freeze({ radius: 188, maxRadius: 272, edge: 14, separation:
 const GRAPHIC_CONTRAST = 3;
 const LEDGER = Object.freeze({ nameWidth: 172, amountWidth: 135, gutter: 18, groupGap: 12, rowGap: 4 });
 
-export function layoutInvestmentPortfolio({ unit, groups, allocations }, measureText, options) {
+export function layoutInvestmentPortfolio({ unit, groups, allocations }, measureText, options, localize = englishLabels) {
   const values = allocations.map(({ value }) => value);
   const total = sumAmounts(values);
-  const format = amountFormatter([...values, total]);
-  const shares = shareTexts(values);
+  const format = amountFormatter([...values, total], undefined, localize.language);
+  const shares = shareTexts(values, localize.language);
   const text = (value, style, maxWidth) => wrapLines(value, { measureText, style, maxWidth, wordCap: 450 });
   const rows = allocations.map(({ label, group, value }, i) => {
     const key = String.fromCharCode(65 + i);
@@ -35,7 +36,7 @@ export function layoutInvestmentPortfolio({ unit, groups, allocations }, measure
     };
   });
   const summary = wrapTitleBlock({
-    eyebrow: "Portfolio total", title: format(total) + " " + unit, description: "Cell area approximates share · percentages rounded",
+    eyebrow: localize("Portfolio total"), title: format(total) + " " + unit, description: localize("Cell area approximates share · percentages rounded"),
   }, { measureText, style: styleText(options), maxWidth: 300, wordCap: 590 });
   const chartTop = summary.height + 22;
   const centerX = FIELD.radius + FIELD.edge;

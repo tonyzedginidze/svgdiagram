@@ -1,12 +1,12 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, StyleCard, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, BADGE_SIZES, Badge, Connector, StyleCard, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // Each track is one continuous ribbon whose point feeds a routed channel into the shared convergence card.
 const WORK = Object.freeze({ stepWidth: 164, wordCap: 280, headingWidth: 360, channelWidth: 122, targetWidth: 176, point: 28, rowGap: 42, divider: 3, entryShares: [0.25, 0.75] });
 // Straight run between the channel's bend and the card, so the arrowhead clears the rounded corner.
 const ENTRY = Object.freeze({ run: 36 });
 
-export function layoutConvergingTracks(tracks, steps, subject, edges, measureText, options) {
+export function layoutConvergingTracks(tracks, steps, subject, edges, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), { padding, gap, textScale } = treatment;
   const reach = cardShadowReach(options);
   const badgeSize = BADGE_SIZES[treatment.icon].badgeSize;
@@ -18,7 +18,7 @@ export function layoutConvergingTracks(tracks, steps, subject, edges, measureTex
       contribution: wrapLines(edges[index].label, { maxWidth: WORK.channelWidth, wordCap: WORK.wordCap, style: TYPE_SCALE.smallStrong, measureText }),
     };
   });
-  const target = wrapTitleBlock({ ...subject, eyebrow: "Both tracks feed" }, { maxWidth: WORK.targetWidth * textScale, wordCap: WORK.wordCap * textScale, measureText, style });
+  const target = wrapTitleBlock({ ...subject, eyebrow: localize("Both tracks feed") }, { maxWidth: WORK.targetWidth * textScale, wordCap: WORK.wordCap * textScale, measureText, style });
   const stepInner = evenCeil(Math.max(WORK.stepWidth * textScale, ...rows.flatMap(row => row.steps.map(step => step.width))));
   const stepWidth = stepInner + padding * 2 + gap;
   const stepHeight = evenCeil(Math.max(...rows.flatMap(row => row.steps.map(step => step.height))) + padding * 2);

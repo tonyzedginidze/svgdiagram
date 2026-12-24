@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, Connector, Icon, LINE_WIDTHS, TYPE_SCALE, TextFitError, TextLines, badgeDimensions,
   evenCeil, interiorLabelPoint, mixHex, rampColors, roundCoordinate, scopedId, seriesColors,
   styleText, textOn, useTheme, wrapEyebrow, wrapLines,
@@ -125,11 +126,11 @@ function buildPetal(cx, cy, index, count, ringInset) {
   };
 }
 
-export function layoutTwistedPetal({ center, stages }, measureText, options = {}) {
+export function layoutTwistedPetal({ center, stages }, measureText, options = {}, localize = englishLabels) {
   const textStyle = styleText(options);
   const badgeBox = badgeDimensions(GRID.badgeSize).badgeSize;
 
-  const centerEyebrow = wrapEyebrow(`${stages.length}-step cycle`, { maxWidth: RING.hubRadius * 1.7, measureText });
+  const centerEyebrow = wrapEyebrow(localize("{0}-step cycle", [stages.length]), { maxWidth: RING.hubRadius * 1.7, measureText });
   const centerTitle = wrapLines(center, {
     style: TYPE_SCALE.smallStrong,
     maxWidth: RING.hubRadius * 1.65,

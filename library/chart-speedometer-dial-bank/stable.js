@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -85,8 +86,8 @@ export function validate(value) {
   return { ...presentationText(value), metrics, ...(focus !== undefined && { focus }), ...(targetLabel !== undefined && { targetLabel }) };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutDialBank(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutDialBank(parameters, measureText, options, localize);
   return {
     body: React.createElement(DialBankBody, { layout, options }),
     width: layout.width,

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, calendarDay, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredText,
 } from "svgdiagram-ai/kit";
@@ -64,8 +65,8 @@ export function validate(value) {
   return { ...presentationText(value), milestones };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutGroundSpiral(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutGroundSpiral(parameters, measureText, options, localize);
   return { body: React.createElement(GroundSpiralBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, calendarDay, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { CandlestickOpeningGapVolumeBody, layoutCandlestickOpeningGapVolume } from "./chart-candlestick-opening-gap-volume.jsx";
@@ -91,8 +92,8 @@ export function validate(input) {
   return { ...presentationText(input), unit, priceUnit, observations };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutCandlestickOpeningGapVolume(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCandlestickOpeningGapVolume(parameters, measureText, options, localize);
   return { body: React.createElement(CandlestickOpeningGapVolumeBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

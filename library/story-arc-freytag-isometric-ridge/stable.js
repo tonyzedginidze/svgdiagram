@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requiredText,
 } from "svgdiagram-ai/kit";
@@ -57,8 +58,8 @@ export function validate(value) {
   return { ...presentationText(value), stages };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutFreytagRidge(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutFreytagRidge(parameters, measureText, options, localize);
   return {
     body: React.createElement(FreytagRidgeBody, { layout, options }),
     width: layout.width,

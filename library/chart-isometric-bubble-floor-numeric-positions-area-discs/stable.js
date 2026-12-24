@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   NUMERIC_AXIS_SCHEMA,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
@@ -90,8 +91,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutBubbleFloor(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBubbleFloor(parameters, measureText, options, localize);
   return {
     body: React.createElement(BubbleFloorBody, { layout, options }),
     width: layout.width,

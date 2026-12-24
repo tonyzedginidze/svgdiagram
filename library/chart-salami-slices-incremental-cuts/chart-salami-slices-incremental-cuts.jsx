@@ -1,7 +1,8 @@
 import React from "react";
 import {
+  englishLabels,
   Bracket, SolidShadow, StyleSolid, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil, extrusionFaces,
-  STATUS_TONES, measureBracket, mixHex, roundCoordinate, scopedId, seededRandom, shareTexts, shadowFootprint, styleGeometry, styleText, sumAmounts, unionParts,
+  STATUS_TONES, measureBracket, measureLines, mixHex, roundCoordinate, scopedId, seededRandom, shareTexts, shadowFootprint, styleGeometry, styleText, sumAmounts, unionParts,
   uprightFaceTransform, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -20,7 +21,7 @@ const KNIFE = Object.freeze({ dir: [0.8, 0.6], clear: 8, blade: 190, half: 17, h
 // The board's thickness, and its margin around the log, slices, knife and shadows on every side.
 const BOARD = Object.freeze({ thickness: 26, margin: 24, textPad: 14 });
 // Slice labels are at most width wide, spread apart; labels stand gap above the solids; the bracket sits bracketGap above
-// them; the log's label is at most logWidth wide, the bracket's bracketWidth and each board caption boardWidth; lineGap separates the lines of one label.
+// them; the log's label is at most logWidth wide, the bracket's bracketWidth and the supplied board title boardWidth; lineGap separates the lines of one label.
 const LABEL = Object.freeze({ width: 96, spread: 16, gap: 18, bracketGap: 10, logWidth: 150, lineGap: 2, bracketWidth: 420, boardWidth: 560 });
 
 // How far the casing darkens from the meat's color toward the theme's ink.
@@ -90,12 +91,12 @@ const stackText = (blocks) => ({
   height: blocks.reduce((sum, block) => sum + block.height, 0) + LABEL.lineGap * (blocks.length - 1),
 });
 
-export function layoutSalamiSlices({ wholeLabel, total, remainingLabel, totalLabel, segments, prefix, suffix }, measureText, options) {
+export function layoutSalamiSlices({ wholeLabel, total, remainingLabel, totalLabel, segments, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const values = segments.map((segment) => segment.value);
   const cut = sumAmounts(values), remaining = sumAmounts([total, -cut]);
-  const format = amountFormatter([total, cut, remaining, ...values], { prefix, suffix });
-  const shares = shareTexts([...values, remaining]), cutShare = shareTexts([cut, remaining])[0];
+  const format = amountFormatter([total, cut, remaining, ...values], { prefix, suffix }, localize.language);
+  const shares = shareTexts([...values, remaining], localize.language), cutShare = shareTexts([cut, remaining], localize.language)[0];
   const scale = LOG.whole / total, logLength = remaining * scale, thicknesses = values.map((value) => value * scale);
 
   const sliceTexts = segments.map((segment, index) => stackText([
@@ -109,8 +110,8 @@ export function layoutSalamiSlices({ wholeLabel, total, remainingLabel, totalLab
     wrapLines(shares.at(-1), { style: TYPE_SCALE.small, maxWidth: LABEL.logWidth, wordCap: Infinity, measureText }),
   ]);
   const bracketText = wrapLines(`${totalLabel}: ${format(cut)} · ${cutShare}`, { style: TYPE_SCALE.bodyStrong, maxWidth: LABEL.bracketWidth, wordCap: Infinity, measureText });
-  const wholeText = wrapLines(`${wholeLabel}: ${format(total)} at the start`, { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.boardWidth, measureText });
-  const noteText = wrapLines("Log and slices to scale · equal gaps show order · shares of the whole, rounded", { style: TYPE_SCALE.small, maxWidth: LABEL.boardWidth, measureText });
+  const wholeText = wrapLines(localize("{0}: {1} at the start", [wholeLabel, format(total)]), { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.boardWidth, measureText });
+  const noteText = measureLines([localize("Log and slices to scale · equal gaps show order · shares of the whole, rounded")], { style: TYPE_SCALE.small, measureText });
   if (Math.max(wholeText.height, noteText.height) > BOARD.thickness) throw new TextFitError("The board's front edge holds one line of text");
 
   const pitch = Math.max(Math.max(...sliceTexts.map((text) => text.width)) + LABEL.spread, Math.max(...thicknesses) + SLICE.minGap);

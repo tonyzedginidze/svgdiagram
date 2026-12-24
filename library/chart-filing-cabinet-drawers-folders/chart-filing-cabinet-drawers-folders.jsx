@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil, mixHex, paletteColor, prismFaceFills,
   roundCoordinate, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -73,7 +74,7 @@ function drawerAt(base, count) {
   };
 }
 
-export function layoutFilingCabinet({ drawers, unit, markValue }, measureText, options) {
+export function layoutFilingCabinet({ drawers, unit, markValue }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const wrap = (text, textStyle, maxWidth = LABEL.width) => wrapLines(text, { style: textStyle, maxWidth, wordCap: LABEL.wordCap, measureText });
   const { width, depth, slot, plinth, lip } = CABINET;
@@ -84,7 +85,7 @@ export function layoutFilingCabinet({ drawers, unit, markValue }, measureText, o
   const placed = drawers.map((drawer, index) => ({ ...drawer, ...drawerAt(plinth + (drawers.length - 1 - index) * slot, drawer.value / markValue) }));
   const solidPoints = [...Object.values(body).flat(), ...shadows.cast, ...shadows.contact, ...placed.flatMap((drawer) => [...Object.values(drawer.plate).flat(), ...(drawer.floor ? Object.values(drawer.floor).flat() : [])])];
   const solids = extentOf(solidPoints);
-  const format = amountFormatter([markValue, ...drawers.map((drawer) => drawer.value)]);
+  const format = amountFormatter([markValue, ...drawers.map((drawer) => drawer.value)], undefined, localize.language);
   const labels = placed.map((drawer) => {
     const parts = [{ lines: wrap(drawer.label, TYPE_SCALE.bodyStrong), tone: "strong" }, { lines: wrap(`${format(drawer.value)} ${unit}`, TYPE_SCALE.small), tone: "muted" }];
     return { anchor: drawer.anchor, parts, height: parts[0].lines.height + LABEL.lineGap + parts[1].lines.height, width: Math.ceil(Math.max(...parts.map((part) => part.lines.width))) };
@@ -97,7 +98,7 @@ export function layoutFilingCabinet({ drawers, unit, markValue }, measureText, o
     label.parts[1].y = label.top + label.parts[0].lines.height + LABEL.lineGap;
     label.leader = { from: [label.anchor[0] - LABEL.clearance, label.anchor[1]], to: [columnRight + LABEL.clearance / 2, roundCoordinate(label.top + label.parts[0].lines.height / 2)] };
   });
-  const key = { lines: wrap(`1 folder = ${format(markValue)} ${unit}`, TYPE_SCALE.small), y: Math.ceil(solids.maxY + LABEL.keyGap) };
+  const key = { lines: wrap(localize("1 folder = {0} {1}", [format(markValue), unit]), TYPE_SCALE.small), y: Math.ceil(solids.maxY + LABEL.keyGap) };
   const keyLeft = Math.round((solids.minX + solids.maxX) / 2 - (LABEL.swatch[0] + LABEL.swatchGap + key.lines.width) / 2);
   key.swatch = [keyLeft, roundCoordinate(key.y + (TYPE_SCALE.small.lineSpacing - LABEL.swatch[1]) / 2)];
   key.x = keyLeft + LABEL.swatch[0] + LABEL.swatchGap;

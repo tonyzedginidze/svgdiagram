@@ -1,10 +1,11 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, useTheme, TextLines, TYPE_SCALE, decimalIntegerGrid, measureLines, mixHex, readableInk,
 } from "svgdiagram-ai/kit";
 
 
-export function measure({ unit, nodes: activities, edges }, measureText) {
+export function measure({ unit, nodes: activities, edges }, measureText, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
   const { values: durations, exponent } = decimalIntegerGrid(activities.map(({ duration }) => duration));
   const format = new Intl.NumberFormat("en-US", { maximumFractionDigits: Math.max(0, -exponent) });
@@ -69,8 +70,8 @@ export function measure({ unit, nodes: activities, edges }, measureText) {
   }));
   return {
     nodes, byId, edges, skipRoutes, w, h, width: Math.max(400, layerX + w + 2), height: netHeight + plotTop + 58,
-    summary: line("Project duration    " + fmt(end) + " " + unit), legend: line("Critical path"),
-    key: line("Top: early start / finish     ·     Bottom: late start / finish", TYPE_SCALE.small),
+    summary: line(localize("Project duration    {0} {1}", [fmt(end), unit])), legend: line(localize("Critical path")),
+    key: line(localize("Top: early start / finish     ·     Bottom: late start / finish"), TYPE_SCALE.small),
   };
 }
 

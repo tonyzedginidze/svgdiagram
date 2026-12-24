@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, STATUS_TONES, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextFitError, TextLines, evenCeil, extrusionFaces, mixHex, prismFaceFills,
   roundCoordinate, spreadLabels, styleGeometry, styleText, textOn, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -60,7 +61,7 @@ function boundsOf(points) {
 }
 const facePoints = (faces) => [faces.top, ...(faces.holes ?? []), ...faces.sides.map((side) => side.points)].flat();
 
-export function layoutVaultDoor({ controls, placedLabel, missingLabel }, measureText, options) {
+export function layoutVaultDoor({ controls, placedLabel, missingLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const badgeSize = BADGE_SIZES[LABEL.badge].badgeSize;
   const project = ([a, b, h]) => [roundCoordinate(a + VIEW.x * h), roundCoordinate(-b + VIEW.y * h)];
@@ -124,7 +125,7 @@ export function layoutVaultDoor({ controls, placedLabel, missingLabel }, measure
 
   const placed = controls.filter((control) => control.placed).length;
   const entries = [
-    { placed: true, text: wrapLines(`${placedLabel} ${placed} of ${count}`, { style: TYPE_SCALE.smallStrong, maxWidth: NAMEPLATE.maxText, measureText }) },
+    { placed: true, text: wrapLines(localize("{0} {1} of {2}", [placedLabel, placed, count]), { style: TYPE_SCALE.smallStrong, maxWidth: NAMEPLATE.maxText, measureText }) },
     { placed: false, text: wrapLines(`${missingLabel} ${count - placed}`, { style: TYPE_SCALE.smallStrong, maxWidth: NAMEPLATE.maxText, measureText }) },
   ];
   const entryWidth = (entry) => badgeSize + NAMEPLATE.badgeGap + entry.text.width;

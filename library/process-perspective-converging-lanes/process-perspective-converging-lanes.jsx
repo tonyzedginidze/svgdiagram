@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   StableIcon,
   LINE_WIDTHS,
@@ -95,7 +96,7 @@ function inputPanelPath(x, y, w, h, roundTopLeft, roundBottomLeft, r) {
   return parts.join("");
 }
 
-export function layoutPerspectiveConvergingLanes(parameters, measureText, options = {}) {
+export function layoutPerspectiveConvergingLanes(parameters, measureText, options = {}, localize = englishLabels) {
   const { inputs, process, note, outcome, prefix, suffix } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -110,7 +111,7 @@ export function layoutPerspectiveConvergingLanes(parameters, measureText, option
 
   const totalValue = hasValues ? sumAmounts(inputs.map((i) => i.value)) : count;
   const formatValue = hasValues
-    ? amountFormatter([...inputs.map((i) => i.value), totalValue], { prefix: prefix ?? "", suffix: suffix ?? "" })
+    ? amountFormatter([...inputs.map((i) => i.value), totalValue], { prefix: prefix ?? "", suffix: suffix ?? "" }, localize.language)
     : null;
 
   // 1. Measure left input panels at a shared uniform width and height.
@@ -189,7 +190,7 @@ export function layoutPerspectiveConvergingLanes(parameters, measureText, option
   const shaftTop = roundCoordinate(cy - halfShaft);
   const shaftBot = roundCoordinate(cy + halfShaft);
 
-  const noteText = hasValues ? "Arrow stripe widths proportional to value" : "Schematic shape";
+  const noteText = hasValues ? localize("Arrow stripe widths proportional to value") : localize("Schematic shape");
   const footerNote = measureLines([noteText], { style: TYPE_SCALE.small, measureText });
   const contentBottom = evenCeil(cy + botReach);
   const footerTop = evenCeil(contentBottom + LANE.noteGap);

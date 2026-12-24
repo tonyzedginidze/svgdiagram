@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Bracket, Connector, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, decimalIntegerGrid, evenCeil, extrudedWalls,
   extrusionFaces, measureBracket, mixHex, offsetBand, roundCoordinate, scopedId, styleGeometry, styleText, sumAmounts, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -43,9 +44,9 @@ export function checkMatchCounts({ capacity, unitValue, values }) {
 }
 
 // Periods the remaining matches last at the latest period's burn, in tenths, marked ~ when rounded.
-function runwayText(remaining, latest, timeUnit) {
+function runwayText(remaining, latest, timeUnit, localize) {
   const tenths = Math.round((remaining * 10) / latest), exact = (remaining * 10) % latest === 0;
-  return `${exact ? "" : "~"}${tenths % 10 === 0 ? tenths / 10 : (tenths / 10).toFixed(1)} ${PERIOD_WORDS[timeUnit]}`;
+  return `${exact ? "" : "~"}${tenths % 10 === 0 ? tenths / 10 : localize.decimal((tenths / 10).toFixed(1))} ${localize(PERIOD_WORDS[timeUnit])}`;
 }
 
 const textBlock = (lines) => ({
@@ -65,13 +66,13 @@ const boundsOf = (points) => ({
 });
 const facePoints = (faces) => [...faces.top, ...(faces.sides ?? [faces.left, faces.right]).flatMap((side) => side.points ?? side)];
 
-export function layoutMatchbox(parameters, measureText, options) {
+export function layoutMatchbox(parameters, measureText, options, localize = englishLabels) {
   const { capacity, unitValue, periods, values, timeUnit, prefix = "", suffix = "" } = parameters;
   const { padding } = styleGeometry(options), style = styleText(options);
   const { total, counts, remaining } = checkMatchCounts(parameters);
   const burnedCount = total - remaining;
   const spentAmount = sumAmounts(values), leftAmount = sumAmounts([capacity, ...values.map((value) => -value)]);
-  const amount = amountFormatter([capacity, unitValue, ...values, spentAmount, leftAmount], { prefix, suffix });
+  const amount = amountFormatter([capacity, unitValue, ...values, spentAmount, leftAmount], { prefix, suffix }, localize.language);
   const wrap = (text, type) => wrapLines(text, { style: type, maxWidth: LABEL.text, wordCap: Infinity, measureText });
   const eyebrow = (text) => wrapEyebrow(text, { maxWidth: LABEL.text, wordCap: Infinity, measureText });
 
@@ -79,7 +80,7 @@ export function layoutMatchbox(parameters, measureText, options) {
   const keyText = textBlock([wrap(`= ${amount(unitValue)}`, TYPE_SCALE.smallStrong)]);
   const leftText = textBlock([eyebrow(parameters.remainingLabel), wrap(amount(leftAmount), TYPE_SCALE.bodyStrong)]);
   const runway = textBlock([
-    eyebrow(parameters.depletionLabel), wrap(runwayText(remaining, counts.at(-1), timeUnit), style.title),
+    eyebrow(parameters.depletionLabel), wrap(runwayText(remaining, counts.at(-1), timeUnit, localize), style.title),
     wrap(`${amount(leftAmount)} / ${amount(values.at(-1))} (${periods.at(-1)})`, TYPE_SCALE.small),
   ]);
   const periodTexts = periods.map((period, index) => textBlock([wrap(period, TYPE_SCALE.smallStrong), wrap(amount(values[index]), TYPE_SCALE.small)]));

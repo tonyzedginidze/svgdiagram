@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, contactShadow, cylinderFaces, evenCeil, isometricProjection, itemColors, legendColumns,
   measureLegendItem, mixHex, prismFaceFills, roundCoordinate, scopedId, shareTexts, styleGeometry, styleText, sumAmounts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -168,13 +169,13 @@ const extent = (points) => ({
   minY: Math.min(...points.map(([, y]) => y)), maxY: Math.max(...points.map(([, y]) => y)),
 });
 
-export function layoutHourglassRow({ prefix, suffix, valueLabel, remainingLabel, hourglasses }, measureText, options) {
+export function layoutHourglassRow({ prefix, suffix, valueLabel, remainingLabel, hourglasses }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const sand = hourglasses.map((item) => ({ ...hourglassSand(item.capacity, item.value), value: item.value }));
-  const format = amountFormatter(hourglasses.flatMap((item, index) => [item.capacity, item.value, sand[index].remaining]), { prefix, suffix });
+  const format = amountFormatter(hourglasses.flatMap((item, index) => [item.capacity, item.value, sand[index].remaining]), { prefix, suffix }, localize.language);
 
   const texts = hourglasses.map((item, index) => {
-    const [remainingShare, valueShare] = shareTexts([sand[index].remaining, item.value]);
+    const [remainingShare, valueShare] = shareTexts([sand[index].remaining, item.value], localize.language);
     const legend = (label, amount, share) => measureLegendItem({ label, value: format(amount), secondary: share }, { size: "sm", shape: "circle", maxWidth: LABEL.maxWidth, wordCap: Infinity, measureText });
     return {
       name: wrapLines(item.label, { style: style.title, maxWidth: LABEL.maxWidth, wordCap: Infinity, measureText }),
@@ -212,7 +213,7 @@ export function layoutHourglassRow({ prefix, suffix, valueLabel, remainingLabel,
     };
   });
   const rowWidth = hourglasses.length * pitch - LABEL.gap;
-  const note = wrapLines("Each glass holds its own total · sand volumes drawn to scale", { style: TYPE_SCALE.small, maxWidth: Math.max(rowWidth, 240), measureText });
+  const note = wrapLines(localize("Each glass holds its own total · sand volumes drawn to scale"), { style: TYPE_SCALE.small, maxWidth: Math.max(rowWidth, 240), measureText });
   const noteY = roundCoordinate(Math.max(...items.map((item) => item.bottom)) + LABEL.note);
   return {
     width: evenCeil(padding * 2 + Math.max(rowWidth, note.width)),

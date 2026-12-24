@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredIcon, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -88,8 +89,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutRibbonClimbingSpheres(parameters, measureText);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRibbonClimbingSpheres(parameters, measureText, localize);
   return {
     body: React.createElement(RibbonClimbingSpheresBody, { layout, options }),
     width: layout.width,

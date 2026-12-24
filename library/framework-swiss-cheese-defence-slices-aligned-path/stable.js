@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredText,
 } from "svgdiagram-ai/kit";
 import { CheeseBody, layoutCheese } from "./framework-swiss-cheese-defence-slices-aligned-path.jsx";
@@ -47,8 +48,8 @@ export function validate(value) {
   return { ...presentationText(value), threat: requiredText(value.threat, "threat", { max: LIMITS.end }), loss: requiredText(value.loss, "loss", { max: LIMITS.end }), layers };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutCheese(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCheese(parameters, measureText, localize);
   return {
     body: React.createElement(CheeseBody, { layout, options }),
     width: layout.width,

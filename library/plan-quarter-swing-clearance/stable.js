@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, boxesOverlap, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { QuarterSwingClearanceBody, layoutQuarterSwingClearance } from "./plan-quarter-swing-clearance.jsx";
@@ -150,8 +151,8 @@ export function validate(input) {
   return { ...presentationText(input), unit, roomWidth, roomDepth, swingLength, beforeLabel, afterLabel, obstacles, placements };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutQuarterSwingClearance(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutQuarterSwingClearance(parameters, measureText, options, localize);
   return { body: React.createElement(QuarterSwingClearanceBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

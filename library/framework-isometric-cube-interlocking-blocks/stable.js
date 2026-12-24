@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredIcon, requiredText,
 } from "svgdiagram-ai/kit";
 import { CubeBlocksBody, layoutCubeBlocks } from "./framework-isometric-cube-interlocking-blocks.jsx";
@@ -50,8 +51,8 @@ export function validate(value) {
   return { ...presentationText(value), components };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutCubeBlocks(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCubeBlocks(parameters, measureText, options, localize);
   return { body: React.createElement(CubeBlocksBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

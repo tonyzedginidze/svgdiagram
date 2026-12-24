@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { measure, Body } from "./procurement-supplier-concentration.jsx";
@@ -38,8 +39,8 @@ export function validate(input) {
   if(groups.size<2||groups.size>6||new Set(rows.map(r=>JSON.stringify([r.category,r.supplier]))).size!==rows.length) throw new TypeError("provide two to six categories and unique category/supplier amounts");
   return { ...presentationText(input), unit, rows };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = measure(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = measure(parameters, measureText, options, localize);
   return { body: React.createElement(Body, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

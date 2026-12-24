@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalUnit,
@@ -113,8 +114,8 @@ export function validate(v) {
   return out;
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions }) {
-  const layout = layoutSpiralFanPetals(parameters, measureText, renderOptions);
+export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions, label: localize = englishLabels }) {
+  const layout = layoutSpiralFanPetals(parameters, measureText, renderOptions, localize);
   return {
     body: React.createElement(SpiralFanPetalsBody, { layout, options: renderOptions }),
     width: layout.width,

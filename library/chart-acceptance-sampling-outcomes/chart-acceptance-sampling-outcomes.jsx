@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, Marker, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil,
   markerExtent, measureLegendItem, mixHex, roundCoordinate, styleText, useTheme, valueScale, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -16,28 +17,28 @@ function masses(size, probability) {
   });
 }
 
-function percent(probability) {
+function percent(probability, localize) {
   const value = Number((100 * probability).toFixed(1));
-  if (probability > 0 && value === 0) return "<0.1%";
-  if (value === 100) return ">99.9%";
-  return value.toFixed(1) + "%";
+  if (probability > 0 && value === 0) return localize.decimal("<0.1%");
+  if (value === 100) return localize.decimal(">99.9%");
+  return localize.decimal(value.toFixed(1) + "%");
 }
 
-export function layoutAcceptanceSampling({ sampleSize, acceptanceNumber, defectPercentages }, measureText, options) {
+export function layoutAcceptanceSampling({ sampleSize, acceptanceNumber, defectPercentages }, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.small, maxWidth = 142) => wrapLines(text, { measureText, style, maxWidth, wordCap: maxWidth + 35 });
   const rule = wrapTitleBlock({
-    eyebrow: "Inspection rule",
-    title: "Sample " + sampleSize + " units",
-    description: acceptanceNumber ? "Accept at most " + acceptanceNumber + (acceptanceNumber === 1 ? " defect" : " defects") : "Accept only zero defects",
+    eyebrow: localize("Inspection rule"),
+    title: localize("Sample {0} units", [sampleSize]),
+    description: acceptanceNumber ? localize(acceptanceNumber === 1 ? "Accept at most {0} defect" : "Accept at most {0} defects", [acceptanceNumber]) : localize("Accept only zero defects"),
   }, { measureText, style: styleText(options), maxWidth: 208, wordCap: 249 });
-  const curveHeader = line("Probability the batch passes", TYPE_SCALE.bodyStrong, 218);
-  const binsHeader = line("Defect count in the sample", TYPE_SCALE.bodyStrong, 240);
-  const foot = line("True defect rate", TYPE_SCALE.smallStrong);
-  const keys = ["Passes", "Fails"].map((label) => measureLegendItem({ label }, { measureText, size: "sm", maxWidth: 85, style: { title: TYPE_SCALE.small } }));
+  const curveHeader = line(localize("Probability the batch passes"), TYPE_SCALE.bodyStrong, 218);
+  const binsHeader = line(localize("Defect count in the sample"), TYPE_SCALE.bodyStrong, 240);
+  const foot = line(localize("True defect rate"), TYPE_SCALE.smallStrong);
+  const keys = [localize("Passes"), localize("Fails")].map((label) => measureLegendItem({ label }, { measureText, size: "sm", maxWidth: 85, style: { title: TYPE_SCALE.small } }));
   const legendWidth = keys.reduce((sum, key) => sum + key.width, 0) + LEGEND_GAP;
-  const yTicks = [0, 25, 50, 75, 100].map((value) => ({ text: line(value + "%"), portion: value / 100 }));
+  const yTicks = [0, 25, 50, 75, 100].map((value) => ({ text: line(localize.decimal(value + "%")), portion: value / 100 }));
   const xScale = valueScale([0, Math.min(50, defectPercentages.at(-1) * 1.23)], { ticks: 5 });
-  const fmt = amountFormatter([...defectPercentages, ...xScale.ticks], { suffix: "%" });
+  const fmt = amountFormatter([...defectPercentages, ...xScale.ticks], { suffix: "%" }, localize.language);
   const xTicks = xScale.ticks.map((value) => line(fmt(value)));
   const markGap = 2 * markerExtent(MARKER_SIZE) + 3;
   const separateMarkers = Math.max(...defectPercentages.slice(1).map((rate, i) =>
@@ -57,7 +58,7 @@ export function layoutAcceptanceSampling({ sampleSize, acceptanceNumber, defectP
     const others = dist.slice(barCeiling).reduce((total, value) => total + value, 0);
     const bins = [...dist.slice(0, barCeiling), others];
     return {
-      index, rate: line(fmt(rate) + " defect rate", TYPE_SCALE.smallStrong), accept: line(percent(accept) + " pass"),
+      index, rate: line(localize("{0} defect rate", [fmt(rate)]), TYPE_SCALE.smallStrong), accept: line(localize("{0} pass", [percent(accept, localize)])),
       x: x(rate), y: y(accept), bins,
     };
   });
@@ -73,7 +74,7 @@ export function layoutAcceptanceSampling({ sampleSize, acceptanceNumber, defectP
   const densitySpan = PLOT.bin * (barCeiling + 1);
   const binLabels = Array.from({ length: barCeiling + 1 }, (_, i) => line(String(i) + (i === barCeiling && i < sampleSize ? "+" : "")));
   const laneLabelWidth = Math.max(...profiles.flatMap(({ rate, accept }) => [rate.width, accept.width]));
-  const histFooter = line("Same probability scale in every strip", TYPE_SCALE.small, 218);
+  const histFooter = line(localize("Same probability scale in every strip"), TYPE_SCALE.small, 218);
   const panelWidth = Math.max(densitySpan + laneLabelWidth + 18, binsHeader.width, histFooter.width);
   const laneContentHeight = Math.max(PLOT.lane, ...profiles.map(({ rate, accept }) => rate.height + accept.height + 14));
   const laneHeight = laneContentHeight + PLOT.lanesGap;

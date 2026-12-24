@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -73,8 +74,8 @@ export function validate(input) {
   return { ...presentationText(input), threshold, positiveLabel, negativeLabel, observations };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutClassificationThresholdTradeoff(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutClassificationThresholdTradeoff(parameters, measureText, options, localize);
   return { body: React.createElement(ClassificationThresholdTradeoffBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

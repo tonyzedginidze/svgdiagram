@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Divider, MARKER_SIZES, Marker, Pill, STATUS_TONES, StyleCard, TextLines, TitleBlock, TYPE_SCALE,
   amountFormatter, evenCeil, itemColors, measurePill, roundCoordinate, styleGeometry, styleText, sumAmounts, useTheme,
   valuePosition, wrapEyebrow, wrapLines, wrapTitleBlock,
@@ -31,11 +32,11 @@ function targetMet(value, target, better) {
   return better === "higher" ? value >= target : value <= target;
 }
 
-function measureRow(metric, { measureText, text, maxWidth }) {
+function measureRow(metric, { measureText, text, maxWidth }, localize) {
   const change = changeOf(metric.values);
   const low = Math.min(...metric.values), high = Math.max(...metric.values);
   const current = metric.values.at(-1);
-  const format = amountFormatter([...metric.values, Math.abs(change), ...(metric.target === undefined ? [] : [metric.target])], { prefix: metric.prefix, suffix: metric.suffix });
+  const format = amountFormatter([...metric.values, Math.abs(change), ...(metric.target === undefined ? [] : [metric.target])], { prefix: metric.prefix, suffix: metric.suffix }, localize.language);
   const direction = change > 0 ? "up" : change < 0 ? "down" : "unchanged";
   const item = wrapTitleBlock({ title: metric.label, description: metric.description }, { style: text, maxWidth, wordCap: Infinity, measureText });
   const value = plain(format(current), TYPE_SCALE.title, measureText);
@@ -56,7 +57,7 @@ function sparkPoints(values, low, high, plotWidth) {
   }));
 }
 
-export function layoutSparklineTable({ itemLabel, valueLabel, changeLabel, targetLabel, categories, metrics }, measureText, options) {
+export function layoutSparklineTable({ itemLabel, valueLabel, changeLabel, targetLabel, categories, metrics }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), text = styleText(options);
   const { padding, gap } = treatment;
   const hasIcons = metrics[0].icon !== undefined;
@@ -68,7 +69,7 @@ export function layoutSparklineTable({ itemLabel, valueLabel, changeLabel, targe
   };
   const span = `${categories[0]} – ${categories.at(-1)}`;
   const headers = { item: header(itemLabel), trend: header(span), value: header(valueLabel), change: header(changeLabel), ...(hasTargets && { target: header(targetLabel) }) };
-  const rows = metrics.map((metric) => measureRow(metric, { measureText, text, maxWidth: COLUMN.itemMax * treatment.textScale }));
+  const rows = metrics.map((metric) => measureRow(metric, { measureText, text, maxWidth: COLUMN.itemMax * treatment.textScale }, localize));
   const scaleWidth = Math.max(...rows.flatMap((row) => [row.highLabel.width, row.lowLabel?.width ?? 0]));
   const plotWidth = evenCeil(Math.max(SPARK.minWidth, headers.trend.width - SPARK.scaleGap - scaleWidth));
   const lead = hasIcons ? iconSize + gap : 0;

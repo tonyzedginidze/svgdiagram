@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, decimalIntegerGrid, evenCeil, mixHex, readableInk, scopedId,
   seriesColors, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -12,20 +13,20 @@ function within(waypoint,site) {
   return (x-cx)**2n+(y-cy)**2n<=r**2n;
 }
 
-export function layoutFacilityReachOverlap({unit,width,depth,sites,waypoints},measureText,options) {
+export function layoutFacilityReachOverlap({unit,width,depth,sites,waypoints},measureText,options, localize = englishLabels) {
   const fit=(text,style=TYPE_SCALE.small,maxWidth=180)=>wrapLines(text,{measureText,style,maxWidth,wordCap:Math.max(maxWidth+24,Math.ceil(measureText(text,style)))});
-  const fmt=amountFormatter([width,depth,...sites.map(({reachRadius})=>reachRadius)]);
+  const fmt=amountFormatter([width,depth,...sites.map(({reachRadius})=>reachRadius)], undefined, localize.language);
   const coverage=waypoints.map((point)=>sites.flatMap((site,i)=>within(point,site)?[i]:[]));
   const multiple=coverage.filter(({length})=>length===2).length;
   const uncovered=coverage.filter(({length})=>length===0).length;
   const total=waypoints.length;
   const title=wrapTitleBlock({
-    eyebrow:"Facility reach",title:total?(total-uncovered)+" of "+total+" marked locations in reach":"Reach at two stations",
-    description:total?multiple+" in both areas · "+uncovered+" outside the supplied limits":"No checkpoints were supplied",
+    eyebrow:localize("Facility reach"),title:total?localize("{0} of {1} marked locations in reach", [total-uncovered, total]):localize("Reach at two stations"),
+    description:total?localize("{0} in both areas · {1} outside the supplied limits", [multiple, uncovered]):localize("No checkpoints were supplied"),
   },{measureText,style:styleText(options),maxWidth:620,wordCap:649});
   const scale=Math.min(530/width,338/depth);
   const w=width*scale,h=depth*scale;
-  const axes={width:fit("Width  "+fmt(width)+" "+unit,TYPE_SCALE.smallStrong),depth:fit("Depth  "+fmt(depth)+" "+unit,TYPE_SCALE.smallStrong)};
+  const axes={width:fit(localize("Width  {0} {1}", [fmt(width), unit]),TYPE_SCALE.smallStrong),depth:fit(localize("Depth  {0} {1}", [fmt(depth), unit]),TYPE_SCALE.smallStrong)};
   const top=title.height+76,left=evenCeil(Math.max(pad,pad+(axes.width.width-w)/2));
   const side=evenCeil(Math.max(left+w+54,left+axes.depth.width+24));
   const x=(value)=>left+value*scale;
@@ -35,7 +36,7 @@ export function layoutFacilityReachOverlap({unit,width,depth,sites,waypoints},me
   const coordinate=(px,py)=>fit(`${fmt(px)}, ${fmt(py)} ${unit}`);
   let siteY=top+5;
   const anchors=sites.map(({name,reachRadius,x:cx,y:cy},i)=>{
-    const label=fit(name,TYPE_SCALE.bodyStrong),detail=fit(fmt(reachRadius)+" "+unit+" radius");
+    const label=fit(name,TYPE_SCALE.bodyStrong),detail=fit(localize("{0} {1} radius", [fmt(reachRadius), unit]));
     const close=dense(cx,cy);
     const position=close?coordinate(cx,cy):null;
     const anchor={x:x(cx),y:y(cy),radius:reachRadius*scale,name:label,detail,tag:fit(i?"B":"A",TYPE_SCALE.smallStrong),siteY,close,position};
@@ -50,18 +51,18 @@ export function layoutFacilityReachOverlap({unit,width,depth,sites,waypoints},me
     const position=close?coordinate(px,py):null;
     const result={
       x:x(px),y:y(py),name:fit(name,TYPE_SCALE.bodyStrong),groups,listY,close,position,
-      status:fit(groups.length===2?"Both stations":groups.length?"Station "+(groups[0]?"B":"A"):"Outside reach"),
+      status:fit(groups.length===2?localize("Both stations"):groups.length?localize("Station {0}", [groups[0]?"B":"A"]):localize("Outside reach")),
       tag:fit(String(i+1),TYPE_SCALE.smallStrong),
     };
     listY+=result.name.height+result.status.height+(position?.height??0)+12;
     return result;
   });
   const hasDense=[...anchors,...locations].some(({close})=>close);
-  const note=fit(`The hatched lens is shared · boundary points are included${hasDense?" · close marks use the coordinate key":""}`,TYPE_SCALE.small,712);
+  const note=fit(localize("The hatched lens is shared · boundary points are included{0}", [hasDense?localize(" · close marks use the coordinate key"):""]),TYPE_SCALE.small,712);
   const bottom=Math.max(top+h+68,listY+12);
   return {
     title,anchors,locations,top,left,w,h,side,note,bottom,coverage,axes,checkpointY,
-    areaLabel:total?fit("REACH CHECKPOINTS",TYPE_SCALE.smallStrong):null,
+    areaLabel:total?fit(localize("REACH CHECKPOINTS"),TYPE_SCALE.smallStrong):null,
     width:evenCeil(Math.max(side+223,note.width+2*pad,title.width+2*pad,
       ...anchors.map(({name,detail,position})=>side+23+Math.max(name.width,detail.width,position?.width??0)+pad),
       ...locations.map(({name,status,position})=>side+23+Math.max(name.width,status.width,position?.width??0)+pad))),

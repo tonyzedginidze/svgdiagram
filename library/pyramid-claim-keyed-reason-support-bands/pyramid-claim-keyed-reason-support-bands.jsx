@@ -1,16 +1,16 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, StyleShape, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, measureBadgeLabel, styleGeometry, styleText, useTheme, wrapEyebrow, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, BADGE_SIZES, Badge, Connector, StyleShape, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, measureBadgeLabel, styleGeometry, styleText, useTheme, wrapEyebrow, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // Three tapered bands share one axis; each reason owns one column through the middle and base bands.
 const BAND = Object.freeze({ textWidth: 166, claimWidth: 254, wordCap: 320, claimWordCap: 420, slope: 32, badge: "sm", badgeGap: 8, headerGap: 10, supportGap: 12 });
 
-export function layoutClaimPyramid(subject, groups, nodes, measureText, options) {
+export function layoutClaimPyramid(subject, groups, nodes, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), shadow = cardShadowReach(options);
   const { padding, gap, textScale } = treatment;
   const badgeSize = BADGE_SIZES[BAND.badge].badgeSize;
-  const claim = wrapTitleBlock({ ...subject, eyebrow: "Claim" }, { maxWidth: BAND.claimWidth * textScale, wordCap: BAND.claimWordCap * textScale, measureText, style });
-  const reasonHeading = wrapEyebrow("Reasons", { maxWidth: 300, measureText });
-  const supportHeading = wrapEyebrow("Support", { maxWidth: 300, measureText });
+  const claim = wrapTitleBlock({ ...subject, eyebrow: localize("Claim") }, { maxWidth: BAND.claimWidth * textScale, wordCap: BAND.claimWordCap * textScale, measureText, style });
+  const reasonHeading = wrapEyebrow(localize("Reasons"), { maxWidth: 300, measureText });
+  const supportHeading = wrapEyebrow(localize("Support"), { maxWidth: 300, measureText });
   const reasonStyle = { title: style.title, description: TYPE_SCALE.small, gap: 4 };
   const supportStyle = { title: TYPE_SCALE.bodyStrong, description: TYPE_SCALE.small, gap: 4 };
   const textWidth = BAND.textWidth * textScale, wordCap = BAND.wordCap * textScale;

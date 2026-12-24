@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields,
   requireList, requiredText,
 } from "svgdiagram-ai/kit";
@@ -46,8 +47,8 @@ export function validate(input) {
   return { ...presentationText(input), layers };
 }
 
-export function render(parameters, { measureText, options: chosen }) {
-  const layout = layoutCoverageTower(parameters, measureText, chosen);
+export function render(parameters, { measureText, options: chosen, label: localize = englishLabels }) {
+  const layout = layoutCoverageTower(parameters, measureText, chosen, localize);
   return {
     body: React.createElement(CoverageTowerBody, { layout, options: chosen }),
     width: layout.width, height: layout.height, text: presentationText(parameters),

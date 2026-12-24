@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, decimalIntegerGrid, evenCeil, isometricProjection,
   mixHex, readableInk, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, sumAmountProducts, useTheme, valueScale, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -24,19 +25,19 @@ function computeParcelMass(parcel, divisor) {
   };
 }
 
-export function layoutParcelBilledMass({ dimensionUnit, massUnit, volumeDivisor, parcels }, measureText, options) {
+export function layoutParcelBilledMass({ dimensionUnit, massUnit, volumeDivisor, parcels }, measureText, options, localize = englishLabels) {
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 150) => wrapLines(text, {
     measureText, style, maxWidth, wordCap: Math.max(maxWidth + 26, Math.ceil(measureText(text, style))),
   });
   const samples = parcels.map((parcel) => ({ ...parcel, ...computeParcelMass(parcel, volumeDivisor) }));
-  const format = amountFormatter([volumeDivisor, ...samples.map(({ actualMass }) => actualMass)]);
+  const format = amountFormatter([volumeDivisor, ...samples.map(({ actualMass }) => actualMass)], undefined, localize.language);
   const measureMass = (mass) => `${format(mass)} ${massUnit}`;
   const scale = valueScale([0, ...samples.flatMap(({ actualMass, dimensional }) => [actualMass, dimensional])], { ticks: 6 });
   const tickLabels = scale.ticks.map((value) => fit(format(value)));
   const span = evenCeil(Math.max(350, scale.minimumLength(tickLabels.map(({ width }) => width), 14)));
   const title = wrapTitleBlock({
-    eyebrow: "Parcel billing basis", title: "Use the higher mass before rounding",
-    description: `Exterior volume divided by ${format(volumeDivisor)} cubic ${dimensionUnit} per ${massUnit}`,
+    eyebrow: localize("Parcel billing basis"), title: localize("Use the higher mass before rounding"),
+    description: localize("Exterior volume divided by {0} cubic {1} per {2}", [format(volumeDivisor), dimensionUnit, massUnit]),
   }, { measureText, style: styleText(options), maxWidth: 621, wordCap: 659 });
   const xFactor = Math.sqrt(3) / 2, yFactor = 0.5;
   const dimScale = Math.min(...parcels.map(({ length, width, height }) =>
@@ -44,8 +45,8 @@ export function layoutParcelBilledMass({ dimensionUnit, massUnit, volumeDivisor,
   const labels = samples.map(({ name, length, width, height, actualMass, rounded, displayed, basis }) => {
     const actualText = measureMass(actualMass);
     const dimensionalText = `${rounded ? "~" : ""}${measureMass(displayed)}`;
-    const billing = basis === "equal" ? `Equal readings  ${actualText}`
-      : `Billing basis  ${basis === "actual" ? actualText : dimensionalText}`;
+    const billing = basis === "equal" ? localize("Equal readings  {0}", [actualText])
+      : localize("Billing basis  {0}", [basis === "actual" ? actualText : dimensionalText]);
     return {
       label: fit(name, TYPE_SCALE.bodyStrong),
       dimensions: fit(`${[length, width, height].map(format).join(" × ")} ${dimensionUnit}`),
@@ -76,17 +77,17 @@ export function layoutParcelBilledMass({ dimensionUnit, massUnit, volumeDivisor,
   });
   const right = x(scale.max), bottom = top + rows.length * rowHeight;
   const tickHeight = Math.max(...tickLabels.map(({ height }) => height));
-  const axis = fit(`Mass (${massUnit})`, TYPE_SCALE.smallStrong);
+  const axis = fit(localize("Mass ({0})", [massUnit]), TYPE_SCALE.smallStrong);
   const axisY = bottom + 13 + tickHeight;
   const noteY = axisY + axis.height + 7;
-  const note = fit(`Box edges share a scale · shaded spans show gaps between readings${samples.some(({ rounded }) => rounded) ? " · ~ indicates a rounded mass" : ""}`, TYPE_SCALE.small, 685);
+  const note = fit(localize("Box edges share a scale · shaded spans show gaps between readings{0}", [samples.some(({ rounded }) => rounded) ? localize(" · ~ indicates a rounded mass") : ""]), TYPE_SCALE.small, 685);
   const rightPadding = Math.max(82, tickLabels.at(-1).width / 2 + PAD, ...rows.flatMap(({ a, d }) => [a.width + 14, d.width + 14]));
   return {
     title, left, right, rows, top, bottom, note, noteY, axis, axisY, actualOffset, dimOffset,
     width: evenCeil(Math.max(right + rightPadding, PAD + title.width, PAD + note.width + 2)),
     height: evenCeil(noteY + note.height + 8),
     ticks: scale.ticks.map((value, i) => ({ x: x(value), label: tickLabels[i] })),
-    actualLabel: fit("Actual", TYPE_SCALE.smallStrong), dimLabel: fit("Dimensional", TYPE_SCALE.smallStrong),
+    actualLabel: fit(localize("Actual"), TYPE_SCALE.smallStrong), dimLabel: fit(localize("Dimensional"), TYPE_SCALE.smallStrong),
   };
 }
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { ConveyorBody, layoutConveyor } from "./process-conveyor-belt-stage-signs-unit-boxes.jsx";
@@ -49,8 +50,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(unit !== undefined && { unit }), stages };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutConveyor(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutConveyor(parameters, measureText, localize);
   return {
     body: React.createElement(ConveyorBody, { layout, options }),
     width: layout.width,

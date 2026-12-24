@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, boxFaces, castShadow, contactShadow, evenCeil, extrusionFaces, isometricProjection, mixHex,
   paletteColor, roundCoordinate, seededRandom, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -83,7 +84,7 @@ function pileBlocks(count) {
   }).sort((a, b) => a.depth - b.depth);
 }
 
-export function layoutJengaTower({ layers, removedLabel, atRiskLabel }, measureText, options) {
+export function layoutJengaTower({ layers, removedLabel, atRiskLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const wrap = (text, textStyle, maxWidth = LABEL.width) => wrapLines(text, { style: textStyle, maxWidth, wordCap: LABEL.wordCap, measureText });
   const blocks = layers.flatMap((layer, level) => layer.blocks.map((block, slot) => towerBlock(level, slot, block)));
@@ -126,7 +127,7 @@ export function layoutJengaTower({ layers, removedLabel, atRiskLabel }, measureT
 
   const pileExtent = pile.length ? extentOf(pile.flatMap((block) => [...block.contact, ...block.faces.top])) : null;
   const caption = pile.length ? {
-    count: wrap(`${removedCount} of ${layers.length * 3} pulled`, style.title),
+    count: wrap(localize("{0} of {1} pulled", [removedCount, layers.length * 3]), style.title),
     label: wrap(removedLabel, TYPE_SCALE.small),
     x: roundCoordinate((pileExtent.minX + pileExtent.maxX) / 2),
     y: Math.ceil(pileExtent.maxY + LABEL.captionGap),

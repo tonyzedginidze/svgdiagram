@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   presentationText,
   presentationInstruction,
@@ -82,8 +83,8 @@ export function validate(v) {
   );
   return { ...presentationText(v), milestones };
 }
-export function render({ title, subtext, ...v }, { measureText, options }) {
-  const layout = layoutDateTimeline(v, measureText, options);
+export function render({ title, subtext, ...v }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutDateTimeline(v, measureText, options, localize);
   return {
     body: React.createElement(DateTimelineBody, { layout, options }),
     width: layout.width,

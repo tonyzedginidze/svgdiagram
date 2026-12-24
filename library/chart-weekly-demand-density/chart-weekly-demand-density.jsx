@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, densityContours, evenCeil,
   mixHex, readableInk, roundCoordinate, scopedId, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -7,21 +8,21 @@ import {
 const FIELD = Object.freeze({ width: 510, pitch: 35, hours: 24, band: 4, hist: 54, margin: 12, gap: 18 });
 const DAY = 1440;
 
-export function layoutWeeklyDemand({ measureLabel, weekdays, observations }, measureText, options) {
-  const format = amountFormatter(observations.map(({ count }) => count));
+export function layoutWeeklyDemand({ measureLabel, weekdays, observations }, measureText, options, localize = englishLabels) {
+  const format = amountFormatter(observations.map(({ count }) => count), undefined, localize.language);
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 186) => wrapLines(text, { measureText, style, maxWidth, wordCap: Math.max(maxWidth, 355) });
   const sums = weekdays.map((_, index) => observations
     .filter(({ weekdayIndex }) => weekdayIndex === index).reduce((sum, point) => sum + point.count, 0));
   const total = sums.reduce((sum, amount) => sum + amount, 0);
   const summary = wrapTitleBlock({
-    eyebrow: "Recorded weekly total", title: format(total), description: measureLabel,
+    eyebrow: localize("Recorded weekly total"), title: format(total), description: measureLabel,
   }, { measureText, style: styleText(options), maxWidth: 205, wordCap: 380 });
   const names = weekdays.map((name) => fit(name, TYPE_SCALE.smallStrong));
   const counts = sums.map((count) => fit(format(count), TYPE_SCALE.smallStrong));
-  const hourLabel = fit("Local hour", TYPE_SCALE.smallStrong);
-  const weekLabel = fit("Day total", TYPE_SCALE.smallStrong);
-  const bandLabel = fit("Total by 4-hour band", TYPE_SCALE.smallStrong);
-  const note = fit("Contours show smoothed concentration · each dot marks an observed time", TYPE_SCALE.small, 460);
+  const hourLabel = fit(localize("Local hour"), TYPE_SCALE.smallStrong);
+  const weekLabel = fit(localize("Day total"), TYPE_SCALE.smallStrong);
+  const bandLabel = fit(localize("Total by 4-hour band"), TYPE_SCALE.smallStrong);
+  const note = fit(localize("Contours show smoothed concentration · each dot marks an observed time"), TYPE_SCALE.small, 460);
   const step = Math.max(FIELD.pitch, ...names.map(({ height }) => height + 12));
   const height = weekdays.length * step;
   const bins = Array.from({ length: FIELD.hours / FIELD.band }, (_, i) => {

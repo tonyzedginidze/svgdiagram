@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   Divider,
   LINE_WIDTHS,
@@ -57,7 +58,7 @@ const CARD = Object.freeze({
   padXOuter: 8,
 });
 
-export function layoutHierarchicalDonutBreakdown(parameters, measureText, options = {}) {
+export function layoutHierarchicalDonutBreakdown(parameters, measureText, options = {}, localize = englishLabels) {
   const { totalLabel, unit, groups, segments } = parameters;
   const count = groups.length;
   const geom = styleGeometry(options);
@@ -81,9 +82,9 @@ export function layoutHierarchicalDonutBreakdown(parameters, measureText, option
   const groupTotals = groups.map((g) => sumAmounts(byGroup.get(g.name).map((s) => s.value)));
   const grandTotal = sumAmounts(segments.map(segment => segment.value));
   const groupShares = sharesOf(groupTotals);
-  const groupShareTexts = shareTexts(groupTotals);
+  const groupShareTexts = shareTexts(groupTotals, localize.language);
   const allValues = [grandTotal, ...groupTotals, ...segments.map((s) => s.value)];
-  const fmt = amountFormatter(allValues);
+  const fmt = amountFormatter(allValues, undefined, localize.language);
 
   // 2. Column width and horizontal layout.
   const masterTotal = measureLines([fmt(grandTotal)], { style: TYPE_SCALE.title, measureText });

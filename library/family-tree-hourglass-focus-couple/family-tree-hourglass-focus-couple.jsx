@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Avatar, BADGE_SIZES, Connector, Marker, Surface, TitleBlock, accentTint, ancestorTree, descendantTree, evenCeil, flattenTree, lifespanText, markerDimensions,
   measureAvatar, spreadTree, stackOffsets, styleGeometry, styleText, useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -35,7 +36,7 @@ function descendantUnits(household, generation) {
   return { people: household.people, generation, target: household.people[0].id, children: household.children.map((child) => descendantUnits(child, generation + 1)) };
 }
 
-export function layoutHourglass(family, measureText, options) {
+export function layoutHourglass(family, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), textStyle = styleText(options);
   const focusUnion = family.unions[0];
   const above = focusUnion.parents.map((id) => ancestorUnits(ancestorTree(family, id), -1));
@@ -46,7 +47,7 @@ export function layoutHourglass(family, measureText, options) {
     const size = AVATAR_BY_DISTANCE[Math.abs(unit.generation)];
     unit.size = BADGE_SIZES[size].badgeSize;
     unit.columns = unit.people.map((person) => {
-      const lifespan = lifespanText(person);
+      const lifespan = lifespanText(person, undefined, localize);
       const block = wrapTitleBlock({ title: person.name, ...(lifespan && { description: lifespan }) }, { maxWidth: CAPTION.maxWidth * treatment.textScale, wordCap: CAPTION.wordCap, measureText, style: textStyle });
       return { person, block, avatar: measureAvatar({ name: person.name }, { size, measureText }), width: evenCeil(Math.max(unit.size, block.width)) };
     });

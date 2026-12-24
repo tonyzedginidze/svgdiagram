@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface, TextLines, TYPE_SCALE, evenCeil, mixHex, roundCoordinate, roundedPolygonPath, scopedId, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -21,7 +22,7 @@ const FLAG_ICON_WIDTH = FLAG.end - FLAG.tip;
 
 const scoreText = (score) => String(score);
 
-export function layoutMixer({ rows, valueLabel, targetLabel }, measureText) {
+export function layoutMixer({ rows, valueLabel, targetLabel }, measureText, localize = englishLabels) {
   const wrap = (text, style, maxWidth = CHANNEL.textWidth, wordCap = Infinity) => wrapLines(text, { style, maxWidth, wordCap, measureText });
   const names = rows.map((row) => wrap(row.label, TYPE_SCALE.title));
   const highs = rows.map((row) => wrap(row.high, TYPE_SCALE.small));
@@ -70,7 +71,7 @@ export function layoutMixer({ rows, valueLabel, targetLabel }, measureText) {
   const keyTop = stripBottom + KEY.top;
   const valueKey = wrap(valueLabel, TYPE_SCALE.small, KEY.maxWidth, KEY.maxWidth);
   const targetKey = wrap(targetLabel, TYPE_SCALE.small, KEY.maxWidth, KEY.maxWidth);
-  const note = wrap(`Every channel runs ${SCALE.min} to ${SCALE.max}. The lit slot is the gap.`, TYPE_SCALE.small, KEY.noteWidth, KEY.noteWidth);
+  const note = wrap(localize("Every channel runs {0} to {1}. The lit slot is the gap.", [SCALE.min, SCALE.max]), TYPE_SCALE.small, KEY.noteWidth, KEY.noteWidth);
   const keyHeight = Math.max(valueKey.height, targetKey.height, note.height, CAP.height * KEY.capScale);
   const keyCenter = keyTop + KEY.top + keyHeight / 2;
   const capKeyWidth = CAP.width * KEY.capScale, flagKeyWidth = FLAG_ICON_WIDTH * KEY.flagScale;

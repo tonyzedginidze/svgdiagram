@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   TitleBlock, TextLines, TYPE_SCALE, measureLines, mixHex, readableInk, sectorPath, styleText, useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
@@ -37,11 +38,12 @@ function sectionRadius({ anchor: [x, y], polygon, sector }, { width, height }) {
   return Math.max(edgeRadius([0, 0], unitRay(start)), edgeRadius(unitRay(end), [0, 0]), arcRadius);
 }
 
-export function measure({ beforeLabel, afterLabel, blocks }, measureText, options) {
+export function measure({ beforeLabel, afterLabel, blocks }, measureText, options, localize = englishLabels) {
   const style = styleText(options);
   const supplied = Object.fromEntries(blocks.map(({ block, description }) => [block, description]));
   const sections = SECTIONS.map((section) => {
-    const { key, title } = section;
+    const { key } = section;
+    const title = localize(section.title);
     const description = supplied[key];
     const wordCap = Math.ceil(Math.max(95, measureText(description, style.description), measureText(title, style.title)));
     const text = wrapTitleBlock({ title, description }, { measureText, style, maxWidth: 95, wordCap });

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Pill, STATUS_TONES, StyleSolid, TextLines, boxFaces, contrastRatio, cylinderFaces, evenCeil, measurePill, mixHex, paletteColor, pointOnCircle, roundCoordinate,
   scopedId, styleGeometry, styleText, textOn, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -26,7 +27,7 @@ const CLOCK = Object.freeze({ radius: 32, thickness: 8, stem: 12, stemWidth: 8, 
 const FLAP_PAINT = Object.freeze({ tile: 0.2, upper: 0.28, pin: 0.5, shade: 0.5, highlight: 0.14, tone: 0.3, toneUpper: 0.16 });
 
 const characters = (text) => Array.from(text);
-const statusText = (entry) => (entry.status === "delayed" ? `${STATUS_WORDS.delayed} ${entry.delay}` : STATUS_WORDS[entry.status]);
+const statusText = (entry, localize) => (entry.status === "delayed" ? `${localize(STATUS_WORDS.delayed)} ${entry.delay}` : localize(STATUS_WORDS[entry.status]));
 
 function boundsOf(points) {
   return {
@@ -35,7 +36,7 @@ function boundsOf(points) {
   };
 }
 
-function measureBoard({ entries, dateLabel, itemLabel, ownerLabel, statusLabel }, measureText, options) {
+function measureBoard({ entries, dateLabel, itemLabel, ownerLabel, statusLabel }, measureText, options, localize) {
   const glyph = styleText(options).title;
   const glyphs = new Map();
   const lineOf = (text) => {
@@ -48,7 +49,7 @@ function measureBoard({ entries, dateLabel, itemLabel, ownerLabel, statusLabel }
   entries.forEach((entry) => charColumns.forEach(({ field }) => characters(entry[field]).filter((char) => char.trim()).forEach(lineOf)));
   const tileWidth = evenCeil(Math.max(...[...glyphs.values()].map((line) => line.width)) + 2 * TILE.padX);
   const tileHeight = evenCeil(glyph.lineSpacing + 2 * TILE.padY);
-  const statuses = entries.map((entry) => wrapLines(statusText(entry), { style: glyph, maxWidth: Number.MAX_SAFE_INTEGER, measureText }));
+  const statuses = entries.map((entry) => wrapLines(statusText(entry, localize), { style: glyph, maxWidth: Number.MAX_SAFE_INTEGER, measureText }));
   const flapWidth = evenCeil(Math.max(...statuses.map((line) => line.width)) + 2 * FLAP.padX);
   const columns = [
     ...charColumns.map((column) => ({ ...column, kind: "chars", tilesWidth: column.count * tileWidth + (column.count - 1) * TILE.gap })),
@@ -152,9 +153,9 @@ function placedPoints(board) {
   ];
 }
 
-export function layoutDepartureBoard(parameters, measureText, options) {
+export function layoutDepartureBoard(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
-  const measured = measureBoard(parameters, measureText, options);
+  const measured = measureBoard(parameters, measureText, options, localize);
   const probe = boundsOf(placedPoints(placeBoard(parameters, measured, measureText, 0, padding)));
   const board = placeBoard(parameters, measured, measureText, padding - probe.minY, padding);
   const drawn = boundsOf(placedPoints(board));

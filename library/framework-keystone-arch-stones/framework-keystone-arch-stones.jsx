@@ -80,8 +80,20 @@ function seatInStone(block, { start, end }, inner, outer) {
 
 export function layoutKeystoneArch({ roof, hub, left, right }, measureText) {
   const count = left.components.length, span = 180 / (count * 2 + 1);
-  const inner = ARCH.innerRadius, outer = inner + ARCH.thickness;
   const wrap = (text, style, maxWidth, wordCap) => wrapLines(text, { style, maxWidth, wordCap, measureText });
+
+  const keystone = { start: count * span, end: (count + 1) * span };
+  const hubTitle = wrap(hub.title, TYPE_SCALE.bodyStrong, LABEL.stoneWidth, LABEL.stoneWordCap);
+  // A wider central word needs a larger radius at the same wedge angle. Keep the stone thickness.
+  let inner = ARCH.innerRadius;
+  let hubSeat = seatInStone(hubTitle, keystone, inner, inner + ARCH.thickness);
+  if (!hubSeat) {
+    const halfWidth = hubTitle.width / 2 + LABEL.inset;
+    inner = evenCeil(halfWidth / Math.tan(radians(span / 2)) + hubTitle.height / 2 + LABEL.inset);
+    hubSeat = seatInStone(hubTitle, keystone, inner, inner + ARCH.thickness);
+    if (!hubSeat) throw new TextFitError(`"${hub.title}" does not fit on the keystone; shorten it to one or two short words`);
+  }
+  const outer = inner + ARCH.thickness;
 
   const pierWidth = ARCH.thickness + PIER.outer + PIER.inner, pierTextWidth = pierWidth - PIER.padding * 2;
   const pierTexts = [left, right].map(({ foundation }) => ({
@@ -102,7 +114,7 @@ export function layoutKeystoneArch({ roof, hub, left, right }, measureText) {
     ...right.components.map(({ title }, index) => ({ title, side: 1, start: index * span, end: (index + 1) * span })),
     ...left.components.map(({ title }, index) => ({ title, side: -1, start: 180 - (index + 1) * span, end: 180 - index * span })),
   ];
-  const keystone = { start: count * span, end: (count + 1) * span };
+
 
   const texts = [], leaders = [];
   const centered = (block, x, middleY, tone) => texts.push({ block, x, top: middleY + block.height / 2, anchor: "middle", tone });
@@ -125,9 +137,6 @@ export function layoutKeystoneArch({ roof, hub, left, right }, measureText) {
     const length = Math.hypot(anchor[0] - from[0], anchor[1] - from[1]), stop = MARKER_SIZES.sm.discRadius / length;
     leaders.push({ from, anchor, to: [anchor[0] + (from[0] - anchor[0]) * stop, anchor[1] + (from[1] - anchor[1]) * stop] });
   }
-  const hubTitle = wrap(hub.title, TYPE_SCALE.bodyStrong, LABEL.stoneWidth, LABEL.stoneWordCap);
-  const hubSeat = seatInStone(hubTitle, keystone, inner, outer);
-  if (!hubSeat) throw new TextFitError(`"${hub.title}" does not fit on the keystone; shorten it to one or two short words`);
   centered(hubTitle, hubSeat[0], hubSeat[1], "keystone");
   centered(deckTitle, 0, (deck.bottom + deck.top) / 2, "strong");
   piers.forEach((pier, index) => {

@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireAllOrNone, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireAllOrNone, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { PrismColumnsBody, groupRuns, layoutPrismColumns } from "./chart-isometric-prism-columns-exact-heights.jsx";
 
 export const id = "chart-isometric-prism-columns-exact-heights";
@@ -60,8 +60,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), bars };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutPrismColumns(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPrismColumns(chart, measureText, options, localize);
   return { body: React.createElement(PrismColumnsBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

@@ -1,18 +1,18 @@
 import React from "react";
-import { Connector, Marker, StyleCard, StyleShape, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, Marker, StyleCard, StyleShape, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // The taper expresses qualitative stage order; inset seams occupy the exact adjacent boundaries.
 const FUNNEL = Object.freeze({ axis: 170, topRadius: 154, bottomRadius: 116, labelWidth: 202, objectiveX: 384, objectiveWidth: 278, stageHeight: 74, seamX: 36, questionWidth: 254, requirementGap: 66, leaderGap: 10, arrowStart: 52, arrowEnd: 16, objectiveClearance: 42, noteWidth: 620 });
 const WORD_CAP = Object.freeze({ title: 280, question: 330, objective: 380 });
 
-export function layoutCheckpointFunnel(stages, edges, measureText, options) {
+export function layoutCheckpointFunnel(stages, edges, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), { padding, gap, textScale } = treatment;
   const titles = stages.map(stage => wrapTitleBlock({ title: stage.title }, { maxWidth: FUNNEL.labelWidth * textScale, wordCap: WORD_CAP.title * textScale, measureText, style }));
   const objectives = stages.map(stage => wrapLines(stage.description, { maxWidth: FUNNEL.objectiveWidth, wordCap: WORD_CAP.objective, style: TYPE_SCALE.body, measureText }));
-  const questions = edges.map(edge => wrapTitleBlock({ eyebrow: "Question", title: edge.label }, { maxWidth: FUNNEL.questionWidth * textScale, wordCap: WORD_CAP.question * textScale, measureText, style }));
-  const requirements = edges.map(edge => wrapTitleBlock({ eyebrow: "Requirement to advance", title: edge.description }, { maxWidth: FUNNEL.objectiveWidth, wordCap: WORD_CAP.objective, style: { title: TYPE_SCALE.body }, measureText }));
-  const headers = ["Stage", "Objective"].map(label => wrapEyebrow(label, { maxWidth: FUNNEL.objectiveWidth, measureText }));
-  const note = wrapLines("Schematic shape; requirements shown, not completion.", { maxWidth: FUNNEL.noteWidth, style: TYPE_SCALE.small, measureText });
+  const questions = edges.map(edge => wrapTitleBlock({ eyebrow: localize("Question"), title: edge.label }, { maxWidth: FUNNEL.questionWidth * textScale, wordCap: WORD_CAP.question * textScale, measureText, style }));
+  const requirements = edges.map(edge => wrapTitleBlock({ eyebrow: localize("Requirement to advance"), title: edge.description }, { maxWidth: FUNNEL.objectiveWidth, wordCap: WORD_CAP.objective, style: { title: TYPE_SCALE.body }, measureText }));
+  const headers = [localize("Stage"), localize("Objective")].map(label => wrapEyebrow(label, { maxWidth: FUNNEL.objectiveWidth, measureText }));
+  const note = wrapLines(localize("Schematic shape; requirements shown, not completion."), { maxWidth: FUNNEL.noteWidth, style: TYPE_SCALE.small, measureText });
   const reach = cardShadowReach(options);
   const radius = evenCeil(Math.max(FUNNEL.bottomRadius, ...titles.map(block => block.width / 2 + padding)));
   const topRadius = radius + FUNNEL.topRadius - FUNNEL.bottomRadius;

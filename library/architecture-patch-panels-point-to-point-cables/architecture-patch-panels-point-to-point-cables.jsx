@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, SolidShadow, StyleCard, StyleSolid, TYPE_SCALE, TextLines, boxFaces, cardShadowReach, contactShadow, evenCeil, measureBadgeLabel, mixHex,
   roundCoordinate, roundedRectPath, seriesColors, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -48,7 +49,7 @@ function measureSide(side, counts, measureText, style) {
   return { ports, textWidth, innerWidth: Math.max(baseWidth, Math.ceil(heading.width)), heading };
 }
 
-export function layoutPatchPanels({ left, right, edges }, measureText, options) {
+export function layoutPatchPanels({ left, right, edges }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const badgeSize = BADGE_SIZES[LABEL.badge].badgeSize;
   const cables = edges.map((edge, index) => ({ index, left: left.nodes.indexOf(edge.from), right: right.nodes.indexOf(edge.to) }));
@@ -122,8 +123,8 @@ export function layoutPatchPanels({ left, right, edges }, measureText, options) 
   const { panels, wired, extent } = build(obliqueProjection(padding - draft.minX, padding - draft.minY));
 
   const crossings = cableCrossings(cables);
-  const headline = wrapLines(`${edges.length} ${edges.length === 1 ? "link" : "links"} · ${crossings} ${crossings === 1 ? "crossing" : "crossings"}`, { style: style.title, maxWidth: NOTE.width, measureText });
-  const detail = wrapLines("The number on each port counts its links. Crossings are counted with the ports in the order listed.", { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
+  const headline = wrapLines(localize(edges.length === 1 ? crossings === 1 ? "{0} link · {1} crossing" : "{0} link · {1} crossings" : crossings === 1 ? "{0} links · {1} crossing" : "{0} links · {1} crossings", [edges.length, crossings]), { style: style.title, maxWidth: NOTE.width, measureText });
+  const detail = wrapLines(localize("The number on each port counts its links. Crossings are counted with the ports in the order listed."), { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
   const shadowReach = cardShadowReach(options);
   const noteWidth = evenCeil(Math.max(headline.width, detail.width) + NOTE.inset * 2 + shadowReach);
   const noteHeight = evenCeil(headline.height + NOTE.lineGap + detail.height + NOTE.inset * 2 + shadowReach);

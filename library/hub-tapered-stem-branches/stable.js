@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, NODE_ICON_INSTRUCTION, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireAllOrNone,
   requireDistinctText, requireKnownFields, requireList, requireObject, requiredIcon, requiredNumber, requiredText, sharesOf,
 } from "svgdiagram-ai/kit";
@@ -105,8 +106,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutTaperedStemBranches(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTaperedStemBranches(parameters, measureText, options, localize);
   return {
     body: React.createElement(TaperedStemBranchesBody, { layout, options, hubIcon: parameters.hub.icon, icons: parameters.branches.map((branch) => branch.icon) }),
     width: layout.width,

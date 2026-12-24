@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   FONT_WEIGHTS,
   Pill,
   Surface,
@@ -172,7 +173,7 @@ function filterVisibleTicks(ticks, scaleMax, labelHeight, format, measureText) {
   return kept.sort((a, b) => a.radius - b.radius);
 }
 
-export function layoutRadialClock({ metrics, unit, maximum }, measureText, options = {}) {
+export function layoutRadialClock({ metrics, unit, maximum }, measureText, options = {}, localize = englishLabels) {
   const geometry = styleGeometry(options);
   const textStyle = styleText(options);
   const count = metrics.length;
@@ -180,7 +181,7 @@ export function layoutRadialClock({ metrics, unit, maximum }, measureText, optio
   const { scaleMax, ticks } = resolveScale(metrics, maximum);
   const format = amountFormatter(
     [...metrics.map((metric) => metric.value), ...ticks],
-    { suffix: unit || "" },
+    { suffix: unit || "" }, localize.language,
   );
 
   // Measure rim value pills and find a rim offset where all sector pills clear each other and the bezel.

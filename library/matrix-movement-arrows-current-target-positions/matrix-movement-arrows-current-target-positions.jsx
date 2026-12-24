@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   Marker,
@@ -73,7 +74,7 @@ function shortenedArrow(from, to, label) {
   };
 }
 
-export function layoutMovementMatrix(params, measureText, options) {
+export function layoutMovementMatrix(params, measureText, options, localize = englishLabels) {
   const { xAxis, yAxis, xSplit, ySplit, quadrants, currentLabel, targetLabel, nodes } = params;
   const treatment = styleGeometry(options),
     style = styleText(options),
@@ -82,8 +83,8 @@ export function layoutMovementMatrix(params, measureText, options) {
     allY = nodes.flatMap((n) => (n.destination ? [n.y, n.destination.y] : [n.y]));
   const xs = valueScale([...allX, xSplit], { ticks: 5 }),
     ys = valueScale([...allY, ySplit], { ticks: 5 });
-  const xf = amountFormatter(xs.ticks),
-    yf = amountFormatter(ys.ticks);
+  const xf = amountFormatter(xs.ticks, undefined, localize.language),
+    yf = amountFormatter(ys.ticks, undefined, localize.language);
   const tickText = (text) => measureLines([text], { style: style.description, measureText });
   const xt = xs.ticks.map((v) => tickText(xf(v))),
     yt = ys.ticks.map((v) => tickText(yf(v)));

@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, calendarDay, calendarMonths, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, calendarDay, calendarMonths, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText } from "svgdiagram-ai/kit";
 import { CalendarHeatmapBody, layoutCalendarHeatmap } from "./heatmap-calendar-month-week-columns.jsx";
 
 export const id="heatmap-calendar-month-week-columns";
@@ -16,5 +16,5 @@ export function validate(value){
   requireList(value.entries,"entries",{min:0,max:42,noun:"dated observations"});const entries=value.entries.map((entry,i)=>{const field=`entries[${i}]`;requireKnownFields(entry,field,entryProperties);const date=requiredExactText(entry.date,`${field}.date`,{min:10,max:10}),day=calendarDay(date,`${field}.date`);if(day<first||day>last)throw new TypeError(`${field}.date must fall inside the supplied range`);if(!Object.hasOwn(entry,"value"))throw new TypeError(`${field}.value must be an observed count or explicit null`);return{date,value:entry.value===null?null:requiredNumber(entry.value,`${field}.value`,{min:0,max:1000000000,integer:true})}});if(new Set(entries.map(entry=>entry.date)).size!==entries.length)throw new TypeError("Each actual date may occur once");
   return{...presentationText(value),start,end,weekdays,months,entries,countLabel:requiredText(value.countLabel,"countLabel",{max:36}),unknownLabel:requiredText(value.unknownLabel,"unknownLabel",{max:24}),footnote:requiredText(value.footnote,"footnote",{max:110})};
 }
-export function render({title,subtext,...parameters},{measureText,options}){const layout=layoutCalendarHeatmap(parameters,measureText,options);return{body:React.createElement(CalendarHeatmapBody,{layout,options}),width:layout.width,height:layout.height,text:{title,subtext}};}
+export function render({title,subtext,...parameters},{measureText,options, label: localize = englishLabels}){const layout=layoutCalendarHeatmap(parameters,measureText,options, localize);return{body:React.createElement(CalendarHeatmapBody,{layout,options}),width:layout.width,height:layout.height,text:{title,subtext}};}
 export default{id,responseSchema,options,systemInstruction,validate,render};

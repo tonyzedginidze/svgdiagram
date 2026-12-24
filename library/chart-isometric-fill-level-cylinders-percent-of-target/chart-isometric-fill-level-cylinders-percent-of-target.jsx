@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   amountFormatter,
   castShadow,
   contactShadow,
@@ -42,12 +43,12 @@ const FLOOR = Object.freeze({ margin: { back: 0.35, front: 1, side: 0.45 }, labe
 const LABEL = Object.freeze({ maxWidth: 108 });
 
 // The share of the target reached, in whole percent, never shown as met when short of it or as nothing when above zero.
-function percentText(share) {
+function percentText(share, localize) {
   const percent = Math.round(share * 100);
-  if (share > 0 && percent === 0) return "<1%";
-  if (share < 1 && percent >= 100) return ">99%";
-  if (share > 1 && percent <= 100) return ">100%";
-  return `${percent}%`;
+  if (share > 0 && percent === 0) return localize.decimal("<1%");
+  if (share < 1 && percent >= 100) return localize.decimal(">99%");
+  if (share > 1 && percent <= 100) return localize.decimal(">100%");
+  return localize.decimal(`${percent}%`);
 }
 
 function circleFootprint([u, v], radius) {
@@ -67,15 +68,15 @@ function cylinderParts(share, targetHeight) {
   ].filter((part) => part.height > 0);
 }
 
-export function layoutFillCylinders({ targetLabel, metrics }, measureText, options) {
+export function layoutFillCylinders({ targetLabel, metrics }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
   const measure = (text, textStyle) => measureLines([text], { style: textStyle, measureText });
   const items = metrics.map((metric) => {
-    const format = amountFormatter([metric.value, metric.target], { prefix: metric.prefix, suffix: metric.suffix });
+    const format = amountFormatter([metric.value, metric.target], { prefix: metric.prefix, suffix: metric.suffix }, localize.language);
     const share = metric.value / metric.target;
     return {
       share,
-      percent: measure(percentText(share), style.title),
+      percent: measure(percentText(share, localize), style.title),
       actual: measure(format(metric.value), TYPE_SCALE.small),
       label: wrapLines(metric.label, { style: TYPE_SCALE.bodyStrong, maxWidth: LABEL.maxWidth * geometry.textScale, wordCap: Infinity, measureText }),
       target: measure(`${targetLabel} ${format(metric.target)}`, TYPE_SCALE.small),

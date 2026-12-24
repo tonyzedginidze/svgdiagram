@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   equalAmountSums,
@@ -127,8 +128,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutStationFlows(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutStationFlows(parameters, measureText, options, localize);
   return { body: React.createElement(StationFlowsBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

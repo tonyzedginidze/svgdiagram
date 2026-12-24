@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   PlotAnnotation,
   SolidShadow,
@@ -50,7 +51,7 @@ const SOLID_TREATMENT = Object.freeze({
   cardShape: "square",
 });
 
-export function layoutIsometricSchedule(parameters, measureText, options) {
+export function layoutIsometricSchedule(parameters, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
   const periods = parameters.periods.map((period) => wrapLines(period, {
     style: TYPE_SCALE.smallStrong,
@@ -62,7 +63,7 @@ export function layoutIsometricSchedule(parameters, measureText, options) {
     title: initiative.title,
     description: initiative.start === initiative.end
       ? initiative.start
-      : `${initiative.start} to ${initiative.end}`,
+      : localize("{0} to {1}", [initiative.start, initiative.end]),
   }, {
     maxWidth: SCHEDULE.labelWidth,
     wordCap: Infinity,

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { UnitBacklogBottleneckBody, layoutUnitBacklogBottleneck } from "./process-isometric-unit-backlog-bottleneck.jsx";
@@ -76,8 +77,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutUnitBacklogBottleneck(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutUnitBacklogBottleneck(parameters, measureText, options, localize);
   return { body: React.createElement(UnitBacklogBottleneckBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

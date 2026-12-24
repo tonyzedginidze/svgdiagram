@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Avatar, BADGE_SIZES, accentTint, Badge, Connector, Marker, Surface, TitleBlock, descendantTree, evenCeil, flattenTree, foundingUnion, itemColors, lifespanText,
   markerDimensions, measureAvatar, measureBadgeLabel, spreadTree, stackOffsets, styleGeometry, styleText, useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -19,7 +20,7 @@ const BAND = Object.freeze({ padX: 14, padY: 14, numeral: "sm" });
 const LINK = Object.freeze({ clearance: 6, radius: 10 });
 const NUMERALS = Object.freeze(["I", "II", "III", "IV"]);
 
-export function layoutCoupleTree(family, measureText, options) {
+export function layoutCoupleTree(family, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), textStyle = styleText(options);
   const root = descendantTree(family, foundingUnion(family));
   const entries = flattenTree(root);
@@ -27,7 +28,7 @@ export function layoutCoupleTree(family, measureText, options) {
   const captionGap = treatment.gap / 2;
   for (const entry of entries) {
     entry.columns = entry.people.map((person) => {
-      const lifespan = lifespanText(person);
+      const lifespan = lifespanText(person, undefined, localize);
       const block = wrapTitleBlock({ title: person.name, ...(lifespan && { description: lifespan }) }, { maxWidth: CAPTION.maxWidth * treatment.textScale, wordCap: CAPTION.wordCap, measureText, style: textStyle });
       return { person, block, avatar: measureAvatar({ name: person.name }, { size: avatarSize, measureText }), width: evenCeil(Math.max(size, block.width)) };
     });

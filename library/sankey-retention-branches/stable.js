@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { measure, Body } from "./sankey-retention-branches.jsx";
@@ -39,8 +40,8 @@ export function validate(value) {
   if (stages.reduce((sum, stage) => sum + stage.count, 0) >= count) throw new TypeError("stages: named exits must leave a positive retained count");
   return { ...presentationText(value), unit, count, remainingLabel, stages };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = measure(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = measure(parameters, measureText, options, localize);
   return { body: React.createElement(Body, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

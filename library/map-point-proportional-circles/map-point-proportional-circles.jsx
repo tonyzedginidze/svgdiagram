@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, PlotAnnotation, Surface, TYPE_SCALE, TextLines, TitleBlock, amountFormatter, evenCeil, featureBounds, geographicMap, measureLines, mixHex,
   placePointLabels, plotAnnotationCorners, roundCoordinate, scopedId, styleGeometry, useTheme, wrapEyebrow, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -16,11 +17,11 @@ const LABEL = Object.freeze({ maxWidth: 112, wordCap: Infinity, gap: 5, leader: 
 // The size key: the room above it, under its heading, between a circle and its amount, and between two entries.
 const KEY = Object.freeze({ gap: 12, headingGap: 8, textGap: 8, itemGap: 24 });
 
-export function layoutPointMap({ valueLabel, unit, nodes }, measureText, options) {
+export function layoutPointMap({ valueLabel, unit, nodes }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), pad = geometry.padding;
   const map = geographicMap({ width: MAP.width });
   const land = map.features.filter((feature) => feature.id !== MAP.omitted), frame = featureBounds(land);
-  const format = amountFormatter(nodes.map((node) => node.value), { suffix: unit });
+  const format = amountFormatter(nodes.map((node) => node.value), { suffix: unit }, localize.language);
   const largest = Math.max(...nodes.map((node) => node.value));
   const radiusOf = (value) => (value > 0 ? roundCoordinate(CIRCLE.maxRadius * Math.sqrt(value / largest)) : 0);
 
@@ -51,7 +52,7 @@ export function layoutPointMap({ valueLabel, unit, nodes }, measureText, options
   const drawn = [...new Set(nodes.map((node) => node.value).filter((value) => value > 0))].sort((first, second) => second - first);
   const samples = drawn.length > 1 ? [drawn[0], drawn.at(-1)] : drawn;
   const heading = wrapEyebrow(valueLabel, { maxWidth: 260, measureText });
-  const note = measureLines(["Circle area is proportional to the value"], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize("Circle area is proportional to the value")], { style: TYPE_SCALE.small, measureText });
   const keyTop = roundCoordinate(bottom + dy + KEY.gap), keyRadius = samples.length ? radiusOf(samples[0]) : 0;
   const circlesTop = keyTop + heading.height + KEY.headingGap, baseline = circlesTop + keyRadius * 2;
   let keyX = pad;

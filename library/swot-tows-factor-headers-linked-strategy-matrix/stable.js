@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, SWOT_LABEL_MAX, SWOT_PARTS,
   presentationInstruction, presentationText, requireObject, requireList,
   requiredText, requireDistinctText, requireChoice,
@@ -13,7 +14,7 @@ const referenceSchema = { type: "string", minLength: 1, maxLength: LIMITS.id };
 export const systemInstruction = `Show supplied SWOT factors and proposed TOWS strategies in fixed strength/opportunity, weakness/opportunity, strength/threat and weakness/threat intersections. Use for strategic planning that keeps each possible action traceable to its source factors.
 Give 4–8 factors, with 1–2 per strengths, weaknesses, opportunities and threats. Each has a distinct exact id of 1–12 characters, group naming its supplied classification, and label of 1–56 characters. Strengths and weaknesses are internal; opportunities and threats are external. Preserve source classification and within-group order.
 Give 0–6 strategies, at most two in any intersection. Each from is an exact internal factor id, to an exact external factor id, and description of 1–112 characters describes one proposed action. Preserve strategy order within each intersection. A factor may support several distinct actions, but each action references one exact internal/external pair. Never invent a strategy to fill an unknown intersection or silently swap references. Keep supplied actions; only develop possible actions when the request explicitly asks for proposals. Do not invent evidence, guarantees, quantities, percentages, measurements, dates, people or commitments. Identify hypothetical examples visibly and distinguish proposals from factual observations.
-Optional groups translates factor headers: exactly four objects, each with one distinct group naming a SWOT classification and a distinct label of 1–20 characters. Omit groups for English headers; never use translated text as the classification or a factor reference. ${presentationInstruction("that names the subject")}`;
+Optional groups translates factor headers: exactly four objects, each with one distinct group naming a SWOT classification and a distinct label of 1–20 characters. Omit groups for the built-in headers in the diagram language; never use translated text as the classification or a factor reference. ${presentationInstruction("that names the subject")}`;
 export const responseSchema = {
   type: "object",
   properties: {
@@ -86,8 +87,8 @@ export function validate(value) {
   return { ...presentationText(value), factors, strategies, ...(groups !== undefined && { groups }) };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutTowsMatrix(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTowsMatrix(parameters, measureText, options, localize);
   return { body: React.createElement(TowsMatrixBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

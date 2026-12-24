@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   PLOT_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalUnit,
@@ -86,8 +87,8 @@ export function validate(v) {
   };
 }
 
-export function render({ title, subtext, ...v }, { measureText, options }) {
-  const layout = layoutHemicycle(v, measureText, options);
+export function render({ title, subtext, ...v }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutHemicycle(v, measureText, options, localize);
   return {
     body: React.createElement(HemicycleBody, { layout, options }),
     width: layout.width,

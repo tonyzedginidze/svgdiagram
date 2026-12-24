@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireKnownFields, requireObject, requiredNumber,
   requiredText, seriesSchema, validSeries,
 } from "svgdiagram-ai/kit";
@@ -58,8 +59,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), unitValue, categories, series, referenceLine };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutMaturityWall(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutMaturityWall(parameters, measureText, options, localize);
   return { body: React.createElement(MaturityWallBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

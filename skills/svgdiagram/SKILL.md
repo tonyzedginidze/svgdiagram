@@ -1,18 +1,18 @@
 ---
 name: svgdiagram
-description: Draws publication-grade SVG diagrams locally by filling one of 1,073 designed templates with JSON content. Use when the user asks for a diagram, chart, flowchart, timeline, roadmap, process graphic, architecture or system diagram, org chart, tree, mind map, comparison, table, matrix, SWOT, funnel, cycle, pyramid, Venn diagram, customer journey, KPI cards, or infographic for a README, document, or slide. Runs 100% locally with zero network access and no API key.
+description: Draws publication-grade SVG diagrams locally by filling one of 1,073 designed templates with JSON content. Use when the user asks for a diagram, chart, flowchart, timeline, roadmap, process graphic, architecture or system diagram, org chart, tree, mind map, comparison, table, matrix, SWOT, funnel, cycle, pyramid, Venn diagram, customer journey, KPI cards, or infographic for a README, document, or slide. Runs locally without network access or an API key after installation.
 license: AGPL-3.0-only (generated SVG outputs are unrestricted)
 compatibility: Node.js 22+ or Bun recommended. Works offline after installation.
 ---
 
 # SVG Diagram (Local)
 
-You pick a designed template and write its content as JSON; `svgdiagram` renders a clean, font-embedded SVG locally on disk. Never hand-write raw SVG when a template fits. Everything runs locally with no network access, no account, and no API key. Generated SVG files belong to the user with no attribution or copyleft restrictions.
+Choose a template and write its content as JSON. The installed `svgdiagram-ai` CLI renders a font-embedded SVG locally on disk. Search, inspection and rendering work offline without an account or API key. This local skill does not upload the diagram or create a web edit link. Never hand-write raw SVG when a template fits. Generated SVG files belong to the user with no attribution or copyleft restrictions.
 
-Use the project's local `svgdiagram-ai` CLI. Version 0.2.0 adds multilingual examples and CJK text. If needed, install that release in your working directory before running the commands below.
+Use the project's local `svgdiagram-ai` CLI. Version 0.3.0 includes all 1,073 examples in seven languages and supports CJK text. If needed, install that release in your working directory before running the commands below.
 
 ```bash
-npm install https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.2.0/svgdiagram-ai-0.2.0.tgz
+npm install https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz
 npx svgdiagram-ai <command>
 ```
 
@@ -49,8 +49,8 @@ Search by the shape of the content, not its topic. A request about "our hiring p
 | Places | `map` |
 
 - Results are returned best match first, 25 at a time. Short plain phrases work best ("pros and cons", "customer journey", "steps in a process"); add a form word (`vertical`, `cards`, `isometric`) to boost those layouts.
-- `--category` limits the search to one category, or lists that category when given alone. `--offset 25` shows the next 25.
-- With no arguments, `search` lists 25 dependable starter layouts covering every major diagram family.
+- `--category` limits the search to one category, or lists that category when given alone.
+- Run `search` without filters to browse all templates, featured layouts first. Keep the same language and filters and use `--offset 25`, `--offset 50` and so on to continue.
 - Read each `usageNote` to pick a fit: plain layouts for docs and READMEs, isometric or illustrative ones for slides and talks.
 
 ## 2. Inspect schema and example
@@ -59,7 +59,7 @@ Search by the shape of the content, not its topic. A request about "our hiring p
 npx svgdiagram-ai design architecture-layered-bands-logo-service-cards
 ```
 
-`design` returns `parameterSchema` (JSON Schema), `guidance` (writing instructions), `design.options` (layout/style options), and `example` (valid working content to model yours on). Pick the layout whose required fields and item limits (`minItems`, `maxItems`) fit the user's content without padding or dropping facts.
+`design` returns `parameterSchema` (JSON Schema), `guidance` (writing instructions for the agent in English), `design.options` (layout/style options), and `example` (editable sample content in the requested language). Pick the layout whose required fields and item limits (`minItems`, `maxItems`) fit the user's content without padding or dropping facts.
 
 Use only exact IDs returned by `search`. Never guess or abbreviate an ID.
 
@@ -71,7 +71,7 @@ Write one JSON object matching `parameterSchema` and `guidance`:
 - Stay within every `maxLength`, `minItems`, and `maxItems`. Tighten wording rather than overflowing.
 - Use the user's real facts. Do not invent numbers, dates, names, or filler items.
 - Preserve the requested language, proper names and punctuation. Labels can mix Latin text, Simplified Chinese and Japanese. Use icons for symbols and emoji. Report unsupported glyphs instead of silently changing the text.
-- Search in Chinese, Japanese, English, German, Spanish, French or Portuguese. Pass the same `--language` tag (`zh-Hans`, `ja`, `de`, `es`, `fr`, `pt-BR` or `en`) to `search`, `design` and `render`. This selects translated examples where available, built-in annotations and regional glyphs. Use `ja` for Japanese written entirely in kanji. Keep JSON keys, graph IDs and enum values unchanged.
+- Search in Chinese, Japanese, English, German, Spanish, French or Portuguese. Pass the same `--language` tag (`zh-Hans`, `ja`, `de`, `es`, `fr`, `pt-BR` or `en`) to `search`, `design` and `render`. This selects translated examples for all 1,073 templates, built-in annotations and regional glyphs. Use `ja` for Japanese written entirely in kanji. Keep JSON keys, graph IDs and enum values unchanged.
 - For icon fields, look up exact IDs with `npx svgdiagram-ai icons <word>` (one plain word, such as `database` or `github`). Never invent an icon ID. Use a brand logo only for that brand.
 
 ## 4. Render to SVG

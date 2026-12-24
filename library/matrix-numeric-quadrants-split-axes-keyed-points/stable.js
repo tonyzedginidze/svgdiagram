@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   presentationText,
   presentationInstruction,
@@ -132,8 +133,8 @@ export function validate(v) {
     nodes,
   };
 }
-export function render({ title, subtext, ...v }, { measureText, options }) {
-  const layout = layoutNumericQuadrants(v, measureText, options);
+export function render({ title, subtext, ...v }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutNumericQuadrants(v, measureText, options, localize);
   return {
     body: React.createElement(NumericQuadrantsBody, { layout, options }),
     width: layout.width,

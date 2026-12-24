@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredText,
 } from "svgdiagram-ai/kit";
 import { JIGSAW_COUNTS, JigsawBody, layoutJigsaw } from "./framework-jigsaw-placed-missing-pieces.jsx";
@@ -52,8 +53,8 @@ export function validate(value) {
   return { ...presentationText(value), placedLabel, missingLabel, components };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutJigsaw(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutJigsaw(parameters, measureText, localize);
   return {
     body: React.createElement(JigsawBody, { layout, options }),
     width: layout.width,

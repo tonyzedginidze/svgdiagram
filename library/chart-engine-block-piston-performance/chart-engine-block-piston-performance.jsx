@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   STATUS_TONES,
   SolidShadow,
@@ -97,9 +98,9 @@ function rodRings(a, pin) {
   return [outline[0][0], circle([a, bigEnd], ROD.bigEndBore, ROD.sides)];
 }
 
-export function layoutEngineBlock({ valueLabel, targetLabel, referenceLine, bars }, measureText, options) {
+export function layoutEngineBlock({ valueLabel, targetLabel, referenceLine, bars }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter([0, 100, STROKE.maximum, referenceLine.value, ...bars.map((bar) => bar.value)], { suffix: "%" });
+  const format = amountFormatter([0, 100, STROKE.maximum, referenceLine.value, ...bars.map((bar) => bar.value)], { suffix: "%" }, localize.language);
   const maxWidth = LABEL.maxWidth * geometry.textScale;
   const columns = bars.map((bar) => ({
     name: wrapLines(bar.label, { style: TYPE_SCALE.bodyStrong, maxWidth, wordCap: Infinity, measureText }),

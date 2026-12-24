@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   DESIGN_STYLE_OPTIONS,
   presentationText,
@@ -46,8 +47,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutMarimekko(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutMarimekko(parameters, measureText, options, localize);
   return {
     body: React.createElement(MarimekkoBody, { layout }),
     width: layout.width,

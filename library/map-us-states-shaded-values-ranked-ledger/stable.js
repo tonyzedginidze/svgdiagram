@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, GEOGRAPHIC_FEATURES, LOCATED_VALUE_PROPERTIES, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields,
   requireList, requiredExactText, requiredNumber, validLocatedValueLabels,
 } from "svgdiagram-ai/kit";
@@ -47,8 +48,8 @@ export function validate(value) {
   return { ...presentationText(value), ...validLocatedValueLabels(value), nodes };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutStateValues(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutStateValues(parameters, measureText, options, localize);
   return {
     body: React.createElement(StateValuesBody, { layout, options }),
     width: layout.width,

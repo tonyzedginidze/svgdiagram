@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface, TYPE_SCALE, TextLines, amountFormatter, centeredBaseline, evenCeil, measureLines, mixHex, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, sumAmounts,
   useTheme, wordFitWidth, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -78,10 +79,10 @@ function flowCentered(widths, { maxWidth, gap }) {
   return rows;
 }
 
-export function layoutMarbleJars({ unit, capacity, markValue, series, groups }, measureText, options) {
+export function layoutMarbleJars({ unit, capacity, markValue, series, groups }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const totals = groups.map((group) => sumAmounts(group.values));
-  const format = amountFormatter([capacity, markValue, ...totals, ...groups.flatMap((group) => group.values)]);
+  const format = amountFormatter([capacity, markValue, ...totals, ...groups.flatMap((group) => group.values)], undefined, localize.language);
   const marbles = capacity / markValue;
   const pack = packing(marbles);
   const inner = pack.across * pack.diameter;
@@ -95,7 +96,7 @@ export function layoutMarbleJars({ unit, capacity, markValue, series, groups }, 
 
   const widthFor = (text, textStyle) => wordFitWidth(text, textStyle, { maxWidth: COLUMN.width, wordCap: Infinity, measureText });
   const line = (text, textStyle) => measureLines([text], { style: textStyle, measureText });
-  const capacityText = `of ${format(capacity)} ${unit}`;
+  const capacityText = localize("of {0} {1}", [format(capacity), unit]);
   const countWidths = totals.map((total) => line(format(total), TYPE_SCALE.bodyStrong).width + TEXT.countGap);
   const captionWidths = groups.flatMap(({ name, description }) => [widthFor(name, style.title), description ? widthFor(description, TYPE_SCALE.small) : 0]);
   const capacityWord = wordFitWidth(capacityText, TYPE_SCALE.small, { maxWidth: 1, wordCap: Infinity, measureText });
@@ -147,7 +148,7 @@ export function layoutMarbleJars({ unit, capacity, markValue, series, groups }, 
     top: keyTop + rowIndex * (TYPE_SCALE.smallStrong.lineSpacing + KEY.rowGap),
   })));
   const noteTop = keyTop + keyRows.length * (TYPE_SCALE.smallStrong.lineSpacing + KEY.rowGap);
-  const note = wrapLines(`Each marble = ${format(markValue)} of the ${format(capacity)} ${unit} a jar holds`, { style: TYPE_SCALE.small, maxWidth: contentWidth, measureText });
+  const note = wrapLines(localize("Each marble = {0} of the {1} {2} a jar holds", [format(markValue), format(capacity), unit]), { style: TYPE_SCALE.small, maxWidth: contentWidth, measureText });
 
   return {
     width: evenCeil(contentWidth + padding * 2),

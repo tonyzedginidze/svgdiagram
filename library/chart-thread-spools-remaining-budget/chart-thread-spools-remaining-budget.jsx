@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DASHES, LegendItem, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, contactShadow, cylinderFaces, evenCeil, floorCirclePoint,
   isometricProjection, itemColors, legendColumns, measureLegendItem, mixHex, paletteColor, prismFaceFills, readableInk, roundCoordinate, scopedId, smoothPath,
   styleGeometry, styleText, useTheme, wrapLines,
@@ -64,11 +65,11 @@ function spoolGeometry(centerX, floorY, capacityRadius, radius) {
   };
 }
 
-export function layoutThreadSpools({ prefix, suffix, valueLabel, capacityLabel, spools }, measureText, options) {
+export function layoutThreadSpools({ prefix, suffix, valueLabel, capacityLabel, spools }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const largest = Math.max(...spools.map(({ capacity }) => capacity));
   const radii = spools.map(({ capacity, value }) => ({ capacity: threadRadius(capacity, largest), value: threadRadius(value, largest) }));
-  const format = amountFormatter(spools.flatMap(({ capacity, value }) => [capacity, value]), { prefix, suffix });
+  const format = amountFormatter(spools.flatMap(({ capacity, value }) => [capacity, value]), { prefix, suffix }, localize.language);
   const texts = spools.map(({ label, capacity, value }) => ({
       name: wrapLines(label, { style: style.title, maxWidth: LABEL.maxWidth, wordCap: Infinity, measureText }),
       legends: [
@@ -94,7 +95,7 @@ export function layoutThreadSpools({ prefix, suffix, valueLabel, capacityLabel, 
     return { ...item, nameY, legendX: roundCoordinate(item.centerX - columns.width / 2), rows, bottom: rows.at(-1).y + rows.at(-1).legend.height };
   });
   const rowWidth = spools.length * pitch - LABEL.gap;
-  const note = wrapLines("Wound thread area to scale on one shared scale · dashed ring marks the original amount", { style: TYPE_SCALE.small, maxWidth: Math.max(rowWidth, 240), measureText });
+  const note = wrapLines(localize("Wound thread area to scale on one shared scale · dashed ring marks the original amount"), { style: TYPE_SCALE.small, maxWidth: Math.max(rowWidth, 240), measureText });
   const noteY = roundCoordinate(Math.max(...placed.map((item) => item.bottom)) + LABEL.note);
   const contentWidth = Math.max(rowWidth, note.width);
   return {

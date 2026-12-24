@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalText,
@@ -97,8 +98,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), cells };
 }
 
-export function render({ title, subtext, ...map }, { measureText, options }) {
-  const layout = layoutTileMap(map, measureText, options);
+export function render({ title, subtext, ...map }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTileMap(map, measureText, options, localize);
   return { body: React.createElement(TileMapBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

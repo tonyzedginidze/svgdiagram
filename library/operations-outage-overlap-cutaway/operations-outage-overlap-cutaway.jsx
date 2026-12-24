@@ -1,17 +1,18 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Surface, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil,
   mixHex, readableInk, roundCoordinate, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const PLOT = Object.freeze({ span: 538, padding: 12, rowHeight: 34, bar: 18, tier: 19, labelGap: 22 });
 
-export function layoutOutageOverlap({ duration, services, outages }, measureText, options) {
-  const format = amountFormatter([duration]);
+export function layoutOutageOverlap({ duration, services, outages }, measureText, options, localize = englishLabels) {
+  const format = amountFormatter([duration], undefined, localize.language);
   const label = (text, style = TYPE_SCALE.small) => wrapLines(text, { measureText, style, maxWidth: 140, wordCap: Math.max(174, Math.ceil(measureText(text, style))) });
   const lanes = services.map(({ label: name }) => ({ name: label(name, TYPE_SCALE.bodyStrong), outages: outages.filter(({ serviceId }) => serviceId === name) }));
-  const profileTitle = label("Concurrent outages", TYPE_SCALE.bodyStrong);
-  const tickTitle = label("Elapsed minutes", TYPE_SCALE.smallStrong);
+  const profileTitle = label(localize("Concurrent outages"), TYPE_SCALE.bodyStrong);
+  const tickTitle = label(localize("Elapsed minutes"), TYPE_SCALE.smallStrong);
   const span = Math.max(PLOT.span, tickTitle.width + 340);
   const startX = PLOT.padding + Math.max(profileTitle.width, tickTitle.width, ...lanes.map(({ name }) => name.width)) + PLOT.labelGap;
   const endX = startX + span;
@@ -28,8 +29,8 @@ export function layoutOutageOverlap({ duration, services, outages }, measureText
     x: x(minute), text: label(format(minute)),
   }));
   const summary = [
-    { title: format(affected) + " min", eyebrow: "Any service down", description: "Time counted once" },
-    { title: format(overlap) + " min", eyebrow: "Concurrent downtime", description: "Two or more services down" },
+    { title: localize("{0} min", [format(affected)]), eyebrow: localize("Any service down"), description: localize("Time counted once") },
+    { title: localize("{0} min", [format(overlap)]), eyebrow: localize("Concurrent downtime"), description: localize("Two or more services down") },
   ].map((block) => wrapTitleBlock(block, { measureText, style: styleText(options), maxWidth: 205, wordCap: 280 }));
   const summaryHeight = Math.max(...summary.map(({ height }) => height));
   const laneStart = summaryHeight + 33;

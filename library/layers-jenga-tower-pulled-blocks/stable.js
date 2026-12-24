@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredText,
 } from "svgdiagram-ai/kit";
@@ -98,9 +99,9 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
   const layers = parameters.layers.map(({ label }) => ({ label, blocks: parameters.blocks.filter((block) => block.layer === label) }));
-  const layout = layoutJengaTower({ ...parameters, layers }, measureText, options);
+  const layout = layoutJengaTower({ ...parameters, layers }, measureText, options, localize);
   return { body: React.createElement(JengaTowerBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

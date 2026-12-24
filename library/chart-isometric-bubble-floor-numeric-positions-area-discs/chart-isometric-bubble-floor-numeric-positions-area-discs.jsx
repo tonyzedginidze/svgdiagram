@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   CALLOUT,
   Callout,
   Connector,
@@ -79,7 +80,7 @@ const polygonArea = points => {
   return Math.abs(Number(`${twice}e${exponent * 2}`)) / 2;
 };
 
-export function layoutBubbleFloor(parameters, measureText, options) {
+export function layoutBubbleFloor(parameters, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
   const { nodes, xAxis, yAxis, valueLabel, prefix, suffix } = parameters;
   const wrap = (text, style, maxWidth = LABEL.width) => wrapLines(text, {
@@ -87,13 +88,13 @@ export function layoutBubbleFloor(parameters, measureText, options) {
   });
   const numeric = (values, length) => measureNumericAxis(
     values.every(value => value === 0) ? [0, 1] : [0, ...values],
-    { measureText, options: FIXED, length },
+    { language: localize.language, measureText, options: FIXED, length },
   );
   const xNumeric = numeric(nodes.map(node => node.x), PLOT.width);
   const yNumeric = numeric(nodes.map(node => node.y), PLOT.height);
-  const formatX = amountFormatter(nodes.map(node => node.x), { suffix: xAxis.unit });
-  const formatY = amountFormatter(nodes.map(node => node.y), { suffix: yAxis.unit });
-  const formatSize = amountFormatter(nodes.map(node => node.value), { prefix, suffix });
+  const formatX = amountFormatter(nodes.map(node => node.x), { suffix: xAxis.unit }, localize.language);
+  const formatY = amountFormatter(nodes.map(node => node.y), { suffix: yAxis.unit }, localize.language);
+  const formatSize = amountFormatter(nodes.map(node => node.value), { prefix, suffix }, localize.language);
   const xName = wrap([xAxis.label, xAxis.unit].filter(Boolean).join(" · "), textStyle.title, 300);
   const yName = wrap([yAxis.label, yAxis.unit].filter(Boolean).join(" · "), textStyle.title, 260);
   const largest = Math.max(...nodes.map(node => node.value));

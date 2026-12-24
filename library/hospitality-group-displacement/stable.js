@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { measure, Body } from "./hospitality-group-displacement.jsx";
@@ -44,8 +45,8 @@ export function validate(input) {
   if(rows.some(r=>r.quantity>capacity)||!rows.some(r=>r.quantity>0)) throw new TypeError("the proposed group must use some rooms and fit the hotel on every night");
   return { ...presentationText(input), unit, capacity, rows };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = measure(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = measure(parameters, measureText, options, localize);
   return { body: React.createElement(Body, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

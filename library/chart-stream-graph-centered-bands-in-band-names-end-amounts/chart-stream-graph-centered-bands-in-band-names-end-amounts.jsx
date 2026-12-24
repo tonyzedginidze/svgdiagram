@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   monotoneTangents,
   Connector,
   Surface,
@@ -107,11 +108,11 @@ function stackEndLabels(labels, top, bottom) {
 const stackHeight = (labels) => labels.reduce((sum, label) => sum + label.height + END_LABEL.gap, -END_LABEL.gap);
 const widestLabel = (labels) => Math.max(0, ...labels.map((label) => label.width));
 
-export function layoutStreamGraph({ categories, series, prefix, suffix }, measureText, options) {
+export function layoutStreamGraph({ categories, series, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options);
   const style = styleText(options);
   const totals = categories.map((_, i) => sumAmounts(series.map((entry) => entry.values[i])));
-  const format = amountFormatter([...series.flatMap((entry) => entry.values), ...totals], { prefix, suffix });
+  const format = amountFormatter([...series.flatMap((entry) => entry.values), ...totals], { prefix, suffix }, localize.language);
 
   const periods = categories.map((category, i) => wrapTitleBlock(
     { title: category, description: format(totals[i]) },
@@ -182,7 +183,7 @@ export function layoutStreamGraph({ categories, series, prefix, suffix }, measur
   const endLabelX = x + plotWidth + END_LABEL.leader;
   const periodTop = bottom + gap;
   const note = wrapLines(
-    "Thickness is the amount, exact at each period · In a band: its highest amount · Under a period: the total",
+    localize("Thickness is the amount, exact at each period · In a band: its highest amount · Under a period: the total"),
     { style: style.description, maxWidth: plotWidth, measureText },
   );
   const noteTop = periodTop + periodHeight + gap;

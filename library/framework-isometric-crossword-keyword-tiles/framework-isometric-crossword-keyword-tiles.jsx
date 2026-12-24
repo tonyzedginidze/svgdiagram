@@ -49,12 +49,18 @@ export function layoutCrosswordTiles({ hub, satellites }, { measureText }, optio
     return { at: [u + GRID.inset, v + GRID.inset, 0], size: [TILE, TILE, HEIGHT[tile.kind]], tile };
   })).map(({ at, size, tile }) => {
     const footprint = [[at[0], at[1]], [at[0] + TILE, at[1]], [at[0] + TILE, at[1] + TILE], [at[0], at[1] + TILE]];
+    const letter = measureLines([tile.letter], { style: LETTER, measureText });
+    const number = tile.number && measureLines([String(tile.number)], { style: NUMBER, measureText });
+    // Full-width characters need a little more room beside the clue number.
+    const inset = number && letter.width > TILE / 2 ? 2 : NUMBER.inset;
+    const letterX = number && letter.width > TILE / 2
+      ? Math.max(TILE / 2, inset + number.width + 2 + letter.width / 2)
+      : TILE / 2;
     return {
       ...tile, shift: project([...cellAt(tile), 0]),
       top: flatFaceTransform(project, [at[0], at[1] + TILE, size[2]], [0, -1], [1, 0]),
       cast: castShadow(project, footprint, 0, size[2]), contact: contactShadow(project, footprint, 0, CONTACT),
-      letter: measureLines([tile.letter], { style: LETTER, measureText }),
-      number: tile.number && measureLines([String(tile.number)], { style: NUMBER, measureText }),
+      letter, number, letterX, inset,
     };
   });
   const drawn = extentOf(placed.flatMap((tile) => [
@@ -106,8 +112,8 @@ export function CrosswordTilesBody({ layout, options }) {
       {layout.tiles.map((tile) => <g key={`${tile.row}-${tile.column}`}>
         <use href={`#${ids[tile.kind]}`} x={tile.shift[0]} y={tile.shift[1]} />
         <g transform={tile.top}>
-          <TextLines textLines={tile.letter} x={TILE / 2} y={(TILE - LETTER.lineSpacing) / 2} anchor="middle" textColor={inks[tile.kind]} />
-          {tile.number && <TextLines textLines={tile.number} x={NUMBER.inset} y={NUMBER.inset} textColor={inks[tile.kind]} />}
+          <TextLines textLines={tile.letter} x={tile.letterX} y={(TILE - LETTER.lineSpacing) / 2} anchor="middle" textColor={inks[tile.kind]} />
+          {tile.number && <TextLines textLines={tile.number} x={tile.inset} y={tile.inset} textColor={inks[tile.kind]} />}
         </g>
       </g>)}
     </g>

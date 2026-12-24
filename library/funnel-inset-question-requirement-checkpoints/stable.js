@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram-ai/kit";
 import { CheckpointFunnelBody, layoutCheckpointFunnel } from "./funnel-inset-question-requirement-checkpoints.jsx";
 
 export const id = "funnel-inset-question-requirement-checkpoints";
@@ -41,8 +41,8 @@ export function validate(value) {
   });
   return { ...presentationText(value), stages, edges };
 }
-export function render({ title, subtext, stages, edges }, { measureText, options }) {
-  const layout = layoutCheckpointFunnel(stages, edges, measureText, options);
+export function render({ title, subtext, stages, edges }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCheckpointFunnel(stages, edges, measureText, options, localize);
   return { body: React.createElement(CheckpointFunnelBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

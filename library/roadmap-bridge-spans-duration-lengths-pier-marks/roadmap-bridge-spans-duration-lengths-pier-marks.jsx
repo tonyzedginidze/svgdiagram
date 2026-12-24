@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Surface, TextLines, TYPE_SCALE, accentTint, amountFormatter, evenCeil, mixHex, rampColors, roundCoordinate, sumAmounts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -23,10 +24,10 @@ export function spanLengths(durations) {
   return durations.map((duration) => (duration / total) * SPAN.total);
 }
 
-export function layoutBridge({ unit, phases }, measureText) {
+export function layoutBridge({ unit, phases }, measureText, localize = englishLabels) {
   const durations = phases.map((phase) => phase.duration);
   const elapsed = [0, ...durations.map((_, index) => sumAmounts(durations.slice(0, index + 1)))];
-  const format = amountFormatter([...durations, ...elapsed]);
+  const format = amountFormatter([...durations, ...elapsed], undefined, localize.language);
   const lengths = spanLengths(durations);
   const wrap = (text, style) => wrapLines(text, { style, maxWidth: LABEL.maxWidth, wordCap: LABEL.wordCap, measureText });
 
@@ -69,7 +70,7 @@ export function layoutBridge({ unit, phases }, measureText) {
     label: wrapLines(format(value), { style: TYPE_SCALE.smallStrong, maxWidth: 80, measureText }),
   }));
   const marksY = waterY + WATER.depth + MARK.top;
-  const note = wrapLines(`Span length is duration between pier centers; marks give elapsed ${unit}. Arch heights are schematic.`, { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, measureText });
+  const note = wrapLines(localize("Span length is duration between pier centers; marks give elapsed {0}. Arch heights are schematic.", [unit]), { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, measureText });
   const noteY = marksY + TYPE_SCALE.smallStrong.lineSpacing + NOTE.top;
   const labelsLeft = Math.min(...labelled.map((span) => span.centerX - span.labelWidth / 2));
   const labelsRight = Math.max(...labelled.map((span) => span.centerX + span.labelWidth / 2));

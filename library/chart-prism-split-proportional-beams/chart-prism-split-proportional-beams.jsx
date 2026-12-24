@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, mixHex, prismFaceFills, roundCoordinate,
   scopedId, seriesColors, shareTexts, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -78,11 +79,11 @@ function settleFan(thicknesses, labelHeights) {
   return fan;
 }
 
-export function layoutPrismSplit({ sourceLabel, total, unit, parts }, measureText, options) {
+export function layoutPrismSplit({ sourceLabel, total, unit, parts }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const values = parts.map((part) => part.value);
-  const format = amountFormatter([total, ...values], { suffix: unit });
-  const shares = shareTexts(values);
+  const format = amountFormatter([total, ...values], { suffix: unit }, localize.language);
+  const shares = shareTexts(values, localize.language);
   const labels = parts.map((part, index) => measureLabel(part, index, { format, shares, unit, style, measureText }));
   const source = {
     title: wrapLines(sourceLabel, { style: style.title, maxWidth: LABEL.sourceWidth, wordCap: Infinity, measureText }),

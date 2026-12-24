@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredExactText, requiredIcon, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredExactText, requiredIcon, requiredText } from "svgdiagram-ai/kit";
 import { ConvergingTracksBody, layoutConvergingTracks } from "./process-parallel-track-ribbons-shared-convergence.jsx";
 
 export const id = "process-parallel-track-ribbons-shared-convergence";
@@ -41,8 +41,8 @@ export function validate(value) {
   });
   return { ...presentationText(value), tracks, steps, subject, edges };
 }
-export function render({ title, subtext, tracks, steps, subject, edges }, { measureText, options = {} }) {
-  const layout = layoutConvergingTracks(tracks, steps, subject, edges, measureText, options);
+export function render({ title, subtext, tracks, steps, subject, edges }, { measureText, options = {}, label: localize = englishLabels }) {
+  const layout = layoutConvergingTracks(tracks, steps, subject, edges, measureText, options, localize);
   return { body: React.createElement(ConvergingTracksBody, { layout, tracks, subject, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

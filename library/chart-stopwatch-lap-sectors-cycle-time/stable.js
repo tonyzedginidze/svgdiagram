@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber,
   requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -77,8 +78,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options, theme }) {
-  const layout = layoutStopwatchLaps(parameters, measureText, options);
+export function render(parameters, { measureText, options, theme, label: localize = englishLabels }) {
+  const layout = layoutStopwatchLaps(parameters, measureText, options, localize);
   const accent = options.accent ?? theme.colors.accent;
   return { body: React.createElement(StopwatchLapsBody, { layout, options, accent }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }

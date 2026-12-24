@@ -1,12 +1,12 @@
 import React from "react";
-import { Badge, Connector, Marker, StyleShape, Surface, TextLines, TYPE_SCALE, badgeDimensions, cardShadowReach, evenCeil, pointOnCircle, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, Badge, Connector, Marker, StyleShape, Surface, TextLines, TYPE_SCALE, badgeDimensions, cardShadowReach, evenCeil, pointOnCircle, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines } from "svgdiagram-ai/kit";
 
 // Padding grows by SPACING_STEP per spacing step beyond compact.
 const SPACING_STEP = 4;
 const FIELD = Object.freeze({ padding: 16, gap: 18, textWidth: 182, wordCap: 300, badgeGap: 10, contentGap: 9, hubPadding: 10, loopGap: 18, headReach: 6, arcGap: 12 });
 const ANGLES = Object.freeze([315, 405, 495, 585]);
 
-export function layoutQuarterLoop(center, stages, outputs, measureText, options) {
+export function layoutQuarterLoop(center, stages, outputs, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry({ ...options, cardFill: "tinted" }), text = styleText(options);
   const padding = FIELD.padding + treatment.spacing * SPACING_STEP, shadow = cardShadowReach(options);
   const textWidth = FIELD.textWidth * treatment.textScale, wordCap = FIELD.wordCap * treatment.textScale;
@@ -15,7 +15,7 @@ export function layoutQuarterLoop(center, stages, outputs, measureText, options)
   const hubRadius = evenCeil(Math.hypot(question.width / 2, question.height / 2) + FIELD.hubPadding);
   const radius = hubRadius + FIELD.loopGap;
   const notch = evenCeil(Math.SQRT2 * (radius + FIELD.headReach + 10) - FIELD.gap);
-  const outputHeading = wrapEyebrow("Output", { maxWidth: textWidth, measureText });
+  const outputHeading = wrapEyebrow(localize("Output"), { maxWidth: textWidth, measureText });
   const fields = stages.map(stage => {
     const title = wrapLines(stage.title, { maxWidth: textWidth, wordCap, style: text.title, measureText });
     const action = wrapLines(stage.description, { maxWidth: textWidth, wordCap, style: text.description, measureText });

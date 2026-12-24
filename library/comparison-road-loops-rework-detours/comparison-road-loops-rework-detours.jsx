@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LINE_WIDTHS, Pill, SolidShadow, TYPE_SCALE, TextLines, accentShade, amountFormatter, contrastRatio, evenCeil, intersectParts, measurePill, mixHex, offsetBand, prismFaceFills,
   roundCoordinate, styleGeometry, styleText, textOn, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -112,20 +113,20 @@ const pathOf = (points) => `M${points.map((point) => point.join(" ")).join("L")}
 
 const pageLength = (points) => points.reduce((sum, point, index) => sum + (index ? Math.hypot(point[0] - points[index - 1][0], point[1] - points[index - 1][1]) : 0), 0);
 
-function pluralLoops(count) {
-  return count === 0 ? "No loops" : count === 1 ? "1 loop" : `${count} loops`;
+function pluralLoops(count, localize) {
+  return count === 0 ? localize("No loops") : count === 1 ? localize("1 loop") : localize("{0} loops", [count]);
 }
 
-export function layoutRoadLoops({ startLabel, endLabel, valueLabel, unit, routes }, measureText, options) {
+export function layoutRoadLoops({ startLabel, endLabel, valueLabel, unit, routes }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const values = routes.map((route) => route.value);
-  const format = amountFormatter(values, { suffix: unit });
+  const format = amountFormatter(values, { suffix: unit }, localize.language);
   const direct = routes.find((route) => route.loopCount === 0).value;
   const line = (text, textStyle, maxWidth) => wrapLines(text, { style: textStyle, maxWidth, wordCap: Infinity, measureText });
   const texts = routes.map((route) => {
-    const parts = [line(route.name, style.title, LABEL.width), line(`${pluralLoops(route.loopCount)} · ${format(route.value)}`, TYPE_SCALE.smallStrong, LABEL.width), line(route.description, TYPE_SCALE.small, LABEL.width)];
-    const multiple = line(`${(route.value / direct).toFixed(1)}×`, style.title, LABEL.width);
-    const caption = line(route.loopCount === 0 ? "direct route" : "the direct route", TYPE_SCALE.small, LABEL.width);
+    const parts = [line(route.name, style.title, LABEL.width), line(`${pluralLoops(route.loopCount, localize)} · ${format(route.value)}`, TYPE_SCALE.smallStrong, LABEL.width), line(route.description, TYPE_SCALE.small, LABEL.width)];
+    const multiple = line(localize.decimal(`${(route.value / direct).toFixed(1)}×`), style.title, LABEL.width);
+    const caption = line(route.loopCount === 0 ? localize("direct route") : localize("the direct route"), TYPE_SCALE.small, LABEL.width);
     return { parts, height: parts.reduce((sum, part) => sum + part.height, 0) + LABEL.lineGap * (parts.length - 1), multiple, caption };
   });
   const labelWidth = Math.max(LABEL.width, ...texts.flatMap((text) => text.parts.map((part) => part.width)));
@@ -137,7 +138,7 @@ export function layoutRoadLoops({ startLabel, endLabel, valueLabel, unit, routes
   const labelPitch = Math.max(...texts.map((text) => text.height)) + LABEL.gap;
   const pitch = Math.max(loopReach + half + ROW.clearance, labelPitch / VIEW.squash);
   const startPill = measurePill(startLabel, { size: FLAG.size, measureText }), endPill = measurePill(endLabel, { size: FLAG.size, measureText });
-  const note = line(`Each loop is one supplied repeat; loop size and road length are schematic. Multiples compare ${valueLabel.toLowerCase()} with the direct route, rounded to 0.1.`, TYPE_SCALE.small, NOTE.width);
+  const note = line(localize("Each loop is one supplied repeat; loop size and road length are schematic. Multiples compare {0} with the direct route, rounded to 0.1.", [valueLabel.toLowerCase()]), TYPE_SCALE.small, NOTE.width);
 
   const sceneAt = (origin) => {
     const page = ([x, v, z]) => [roundCoordinate(origin.x + x), roundCoordinate(origin.y + v * VIEW.squash - z)];

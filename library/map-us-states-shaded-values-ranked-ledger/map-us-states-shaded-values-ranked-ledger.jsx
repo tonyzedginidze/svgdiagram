@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   ColorScale, LegendItem, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, geographicMap, legendColumns, measureColorScale, measureLegendItem,
   measureLines, mixHex, roundCoordinate, styleGeometry, textOn, useTheme, valuePosition, wrapEyebrow,
 } from "svgdiagram-ai/kit";
@@ -15,11 +16,11 @@ const KEY = Object.freeze({ gap: 14, headingGap: 8, partGap: 28, swatch: 12, swa
 
 const CODE_STYLE = TYPE_SCALE.eyebrow;
 
-export function layoutStateValues({ valueLabel, unit, nodes }, measureText, options) {
+export function layoutStateValues({ valueLabel, unit, nodes }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), pad = geometry.padding;
   const map = geographicMap({ region: "unitedStates", width: MAP.width });
   const values = nodes.map((node) => node.value), lowest = Math.min(...values), highest = Math.max(...values);
-  const format = amountFormatter(values);
+  const format = amountFormatter(values, undefined, localize.language);
   const valueOf = new Map(nodes.map((node) => [node.id, node.value]));
   const states = map.features.map((feature) => {
     const valued = valueOf.has(feature.id), code = measureLines([feature.id], { style: CODE_STYLE, measureText });
@@ -34,8 +35,8 @@ export function layoutStateValues({ valueLabel, unit, nodes }, measureText, opti
 
   const ranked = nodes.map((node, index) => ({ ...node, index })).sort((first, second) => second.value - first.value || first.index - second.index).slice(0, LEDGER.rows);
   const nameOf = new Map(map.features.map((feature) => [feature.id, feature.name]));
-  const heading = wrapEyebrow(`Highest ${ranked.length}`, { maxWidth: LEDGER.maxWidth + 60, measureText });
-  const items = ranked.map((node) => measureLegendItem({ label: nameOf.get(node.id), value: format(node.value) }, { size: "sm", maxWidth: LEDGER.maxWidth, measureText }));
+  const heading = wrapEyebrow(localize("Highest {0}", [ranked.length]), { maxWidth: LEDGER.maxWidth + 60, measureText });
+  const items = ranked.map((node) => measureLegendItem({ label: localize(nameOf.get(node.id)), value: format(node.value) }, { size: "sm", maxWidth: LEDGER.maxWidth, measureText }));
   const columns = legendColumns(items);
   const ledgerX = pad + map.width + LEDGER.gap;
   let rowY = pad + heading.height + LEDGER.headingGap;
@@ -52,7 +53,7 @@ export function layoutStateValues({ valueLabel, unit, nodes }, measureText, opti
   const single = ranged ? null : measureLines([format(highest)], { style: TYPE_SCALE.smallStrong, measureText });
   const scaleWidth = ranged ? colorScale.width : KEY.swatch + KEY.swatchGap + single.width, scaleHeight = ranged ? colorScale.height : Math.max(KEY.swatch, single.height);
   const missing = states.some((state) => !state.valued);
-  const unvalued = measureLines(["No value supplied"], { style: TYPE_SCALE.small, measureText });
+  const unvalued = measureLines([localize("No value supplied")], { style: TYPE_SCALE.small, measureText });
   const middle = (height) => roundCoordinate(scaleY + (scaleHeight - height) / 2);
   return {
     width: evenCeil(Math.max(ledgerX + Math.max(columns.width, heading.width) + pad, pad + scaleWidth + KEY.partGap + KEY.swatch + KEY.swatchGap + unvalued.width + pad)),

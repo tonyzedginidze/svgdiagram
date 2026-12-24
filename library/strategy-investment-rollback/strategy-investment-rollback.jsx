@@ -1,13 +1,14 @@
 import React from "react";
 import {
+  englishLabels,
   TextFitError, TextLines, TYPE_SCALE, amountFormatter, decimalIntegerGrid, measureLines, rationalNumber, readableInk, sectorPath, seriesColors, styleText, useTheme,
 } from "svgdiagram-ai/kit";
 
 
-export function measure(parameters, measureText, options) {
+export function measure(parameters, measureText, options, localize = englishLabels) {
   const { unit, choices: alternatives, outcomes: rows } = parameters;
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
-  const money=amountFormatter(rows.map(row=>row.value),unit==="$"?{prefix:unit}:{suffix:unit});
+  const money=amountFormatter(rows.map(row=>row.value),unit==="$"?{prefix:unit}:{suffix:unit}, localize.language);
   const probabilities=decimalIntegerGrid([100,...rows.map(({probability})=>probability)]).values;
   const payoffs=decimalIntegerGrid(rows.map(({value})=>value));
   const whole=probabilities[0];
@@ -19,19 +20,19 @@ export function measure(parameters, measureText, options) {
       const start=rationalNumber(offset*360n,whole);
       offset+=o.weight;
       return {...o,start,end:rationalNumber(offset*360n,whole),y:y+i*26,
-        text:line(o.label),pct:line(o.probability+"%",TYPE_SCALE.small),amount:line(money(o.value))};
+        text:line(o.label),pct:line(localize.decimal(o.probability+"%"),TYPE_SCALE.small),amount:line(money(o.value))};
     });
     const expected=outcomes.reduce((total,o)=>total+o.weight*o.payoff,0n);
     const expectedLabel=money(rationalNumber(expected,whole,payoffs.exponent));
     const cy=(outcomes[0].y+outcomes.at(-1).y)/2;
     y=outcomes.at(-1).y+54;
-    return {text:line(label,styleText(options).title),expected,expectedLabel,value:line("EV "+expectedLabel),outcomes,cy};
+    return {text:line(label,styleText(options).title),expected,expectedLabel,value:line(localize("EV {0}", [expectedLabel])),outcomes,cy};
   });
   if (choices.some(choice=>choices.some(other=>other.expected!==choice.expected&&other.expectedLabel===choice.expectedLabel))) {
     throw new TextFitError("Expected values are too close to display distinctly at their represented precision");
   }
   const best=choices.reduce((highest,{expected})=>expected>highest?expected:highest,choices[0].expected);
-  const headings=["Alternative","Probability","Outcome","Net payoff"].map(s=>line(s,TYPE_SCALE.small));
+  const headings=[localize("Alternative"),localize("Probability"),localize("Outcome"),localize("Net payoff")].map(s=>line(s,TYPE_SCALE.small));
   const chance=Math.max(162,headings[0].width+52,...choices.map(c=>Math.max(c.text.width,c.value.width)+52));
   const label=chance+Math.max(82,headings[1].width+30,...choices.flatMap(c=>c.outcomes.map(o=>o.pct.width+50)));
   const pay=label+Math.max(headings[2].width,...choices.flatMap(c=>c.outcomes.map(o=>o.text.width)))+18;

@@ -1,12 +1,13 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const PLOT = Object.freeze({ barHeight: 95, reachLength: 78, minColumn: 35, minRow: 25, inset: 12, dot: 5 });
 
-export function layoutAudienceIntersections(parameters, measureText, options) {
-  const format = amountFormatter(parameters.combinations.map(({ count }) => count));
+export function layoutAudienceIntersections(parameters, measureText, options, localize = englishLabels) {
+  const format = amountFormatter(parameters.combinations.map(({ count }) => count), undefined, localize.language);
   const fit = (text, style = TYPE_SCALE.smallStrong, maxWidth = 160) => wrapLines(text, {
     measureText, style, maxWidth, wordCap: Math.max(maxWidth, 360),
   });
@@ -23,10 +24,10 @@ export function layoutAudienceIntersections(parameters, measureText, options) {
   });
   const largestReach = Math.max(...sets.map(({ count }) => count));
   const total = combinations.reduce((sum, { count }) => sum + count, 0);
-  const summary = wrapTitleBlock({ eyebrow: "Unique reach", title: format(total), description: "People across all included combinations" },
+  const summary = wrapTitleBlock({ eyebrow: localize("Unique reach"), title: format(total), description: localize("People across all included combinations") },
     { measureText, style: styleText(options), maxWidth: 245, wordCap: 325 });
-  const title = fit("People in each combination", TYPE_SCALE.smallStrong, 216);
-  const reach = fit("Audience reach");
+  const title = fit(localize("People in each combination"), TYPE_SCALE.smallStrong, 216);
+  const reach = fit(localize("Audience reach"));
   const rowPitch = evenCeil(Math.max(PLOT.minRow, ...sets.flatMap(({ name, total }) => [name.height + 9, total.height + 9])));
   const totalX = PLOT.inset + PLOT.reachLength + 10;
   const left = totalX + Math.max(...sets.map(({ total }) => total.width)) + Math.max(...sets.map(({ name }) => name.width)) + 25;

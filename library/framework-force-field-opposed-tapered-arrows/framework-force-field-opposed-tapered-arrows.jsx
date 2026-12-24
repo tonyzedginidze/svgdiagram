@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Surface, TextLines, TYPE_SCALE, evenCeil, mixHex, roundCoordinate, scopedId, textOn, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -27,7 +28,7 @@ function layoutSide(forces, measureText) {
   }));
 }
 
-export function layoutForceField({ center, drivingLabel, restrainingLabel, driving, restraining }, measureText) {
+export function layoutForceField({ center, drivingLabel, restrainingLabel, driving, restraining }, measureText, localize = englishLabels) {
   const sides = { driving: layoutSide(driving, measureText), restraining: layoutSide(restraining, measureText) };
   const reach = (rows) => Math.max(SCALE.max * SCALE.unit, ...rows.map((row) => row.length + LABEL.gap + row.label.width));
   const heading = (label) => {
@@ -64,7 +65,7 @@ export function layoutForceField({ center, drivingLabel, restrainingLabel, drivi
     { score, x: wallRight + score * SCALE.unit, label: wrapLines(String(score), { style: TYPE_SCALE.small, maxWidth: 40, measureText }) },
   ]);
   const tickLabelY = rowsBottom + WALL.plinth + AXIS.top;
-  const note = wrapLines(`Arrow length is the strength of a force, from 1 (weak) to ${SCALE.max} (strong). Rows are staggered: no force is paired with another.`, { style: TYPE_SCALE.small, maxWidth: AXIS.noteWidth, measureText });
+  const note = wrapLines(localize("Arrow length is the strength of a force, from 1 (weak) to {0} (strong). Rows are staggered: no force is paired with another.", [SCALE.max]), { style: TYPE_SCALE.small, maxWidth: AXIS.noteWidth, measureText });
   const noteY = tickLabelY + TYPE_SCALE.small.lineSpacing + AXIS.noteTop;
 
   return {

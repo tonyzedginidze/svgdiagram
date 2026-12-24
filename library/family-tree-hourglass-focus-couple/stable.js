@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, ancestorTree, descendantTree, familyInstruction, familySchema, flattenTree, presentationInstruction,
   presentationText, requireEveryPerson, requireObject, validFamily,
 } from "svgdiagram-ai/kit";
@@ -46,8 +47,8 @@ export function validate(value) {
   return { ...presentationText(value), ...family };
 }
 
-export function render({ title, subtext, ...family }, { measureText, options }) {
-  const layout = layoutHourglass(family, measureText, options);
+export function render({ title, subtext, ...family }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutHourglass(family, measureText, options, localize);
   return {
     body: React.createElement(HourglassBody, { layout, options }),
     width: layout.width,

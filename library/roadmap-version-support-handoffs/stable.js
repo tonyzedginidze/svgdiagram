@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, calendarDay, requireDistinctText, requireList, requiredText,
 } from "svgdiagram-ai/kit";
 import { VersionSupportBody, layoutVersionSupport } from "./roadmap-version-support-handoffs.jsx";
@@ -69,8 +70,8 @@ export function validate(input) {
   return { ...presentationText(input), versions };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutVersionSupport(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutVersionSupport(parameters, measureText, options, localize);
   return { body: React.createElement(VersionSupportBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

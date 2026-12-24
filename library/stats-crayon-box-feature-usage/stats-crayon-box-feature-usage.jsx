@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, evenCeil, mixHex, roundCoordinate, seriesColors, styleGeometry,
   styleText, useTheme, wordFitWidth, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -72,9 +73,9 @@ function layoutCrayon(project, center, adoptionPercent) {
   };
 }
 
-export function layoutCrayonBox({ features }, measureText, options) {
+export function layoutCrayonBox({ features }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), labelStyle = styleText(options).title;
-  const format = amountFormatter(features.map((feature) => feature.adoptionPercent), { suffix: "%" });
+  const format = amountFormatter(features.map((feature) => feature.adoptionPercent), { suffix: "%" }, localize.language);
   const pitch = Math.ceil(Math.max(CRAYON.pitch, ...features.map(({ label }) => wordFitWidth(label, labelStyle, { maxWidth: CRAYON.pitch - FLAP.labelGap, wordCap: Infinity, measureText }) + FLAP.labelGap)));
   const width = features.length * pitch;
   const texts = features.map((feature) => {
@@ -82,7 +83,7 @@ export function layoutCrayonBox({ features }, measureText, options) {
     const value = wrapLines(format(feature.adoptionPercent), { style: TYPE_SCALE.smallStrong, maxWidth: pitch - FLAP.labelGap, measureText });
     return { label, value, height: label.height + FLAP.valueGap + value.height };
   });
-  const key = wrapLines(KEY_TEXT, { style: TYPE_SCALE.small, maxWidth: width - 2 * FLAP.padding, measureText });
+  const key = wrapLines(localize(KEY_TEXT), { style: TYPE_SCALE.small, maxWidth: width - 2 * FLAP.padding, measureText });
   const labelsHeight = Math.max(...texts.map((text) => text.height));
   const flapDepth = (2 * FLAP.padding + labelsHeight + FLAP.keyGap + key.height) / VIEW.rise;
   const front = BOX.depth + flapDepth;

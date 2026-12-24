@@ -9,10 +9,10 @@ import { useTheme } from "../themes/theme-context.js";
 
 export function measureNumericAxis(
   values,
-  { measureText, options, length = 360 },
+  { language, measureText, options, length = 360 },
 ) {
   const scale = valueScale(values, { ticks: 5 }),
-    format = amountFormatter(scale.ticks),
+    format = amountFormatter(scale.ticks, undefined, language),
     style = styleText(options),
     geometry = styleGeometry(options);
   const ticks = scale.ticks.map((value) => ({

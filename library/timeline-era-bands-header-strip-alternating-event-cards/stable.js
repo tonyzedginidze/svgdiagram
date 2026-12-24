@@ -101,8 +101,11 @@ export function validate(value) {
   events.slice(1).forEach((event, index) => {
     if (Number(event.year) < Number(events[index].year)) throw new TypeError(`events must be in chronological order; ${event.year} comes after ${events[index].year}`);
   });
-  const crowded = Object.entries(Object.groupBy(events, ({ year }) => year)).find(([, list]) => list.length > LIMITS.perYear);
-  if (crowded) throw new TypeError(`at most ${LIMITS.perYear} events may share a year; ${crowded[0]} has ${crowded[1].length}`);
+  const counts = new Map();
+  for (const { year } of events) counts.set(year, (counts.get(year) ?? 0) + 1);
+  for (const [year, count] of counts) {
+    if (count > LIMITS.perYear) throw new TypeError(`at most ${LIMITS.perYear} events may share a year; ${year} has ${count}`);
+  }
   return { ...presentationText(value), phases, events };
 }
 

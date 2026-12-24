@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   Marker,
@@ -256,14 +257,14 @@ function wrapEntryLabel(label, { style, textScale, measureText }) {
   }
 }
 
-export function layoutHypeCycle({ entries, stageNames, timeToPlateauLabel }, measureText, options) {
+export function layoutHypeCycle({ entries, stageNames, timeToPlateauLabel }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options),
     style = styleText(options),
     { padding, gap, textScale } = treatment;
   const scale = Math.max(1, textScale);
   const plot = { width: roundCoordinate(PLOT.width * scale), height: roundCoordinate(PLOT.height * scale) };
-  const yLabel = wrapEyebrow("Expectations", { maxWidth: 200, measureText }),
-    xLabel = wrapEyebrow("Time", { maxWidth: 200, measureText });
+  const yLabel = wrapEyebrow(localize("Expectations"), { maxWidth: 200, measureText }),
+    xLabel = wrapEyebrow(localize("Time"), { maxWidth: 200, measureText });
   const axis = padding * 2,
     left = axis + roundCoordinate(PLOT.axisInset * scale),
     top = padding + yLabel.height + gap,
@@ -280,7 +281,7 @@ export function layoutHypeCycle({ entries, stageNames, timeToPlateauLabel }, mea
       ...stage,
       x,
       width,
-      label: wrapLines(stageNames?.[i] ?? stage.name, {
+      label: wrapLines(stageNames?.[i] ?? localize(stage.name), {
         style: TYPE_SCALE.smallStrong,
         maxWidth: width - gap,
         wordCap: width,
@@ -325,9 +326,9 @@ export function layoutHypeCycle({ entries, stageNames, timeToPlateauLabel }, mea
   const stageTop = bottom + gap;
   const stageHeight = Math.max(...stages.map((s) => s.label.height));
   const footTop = stageTop + stageHeight + gap * 1.5;
-  const note = measureLines(["Schematic curve"], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize("Schematic curve")], { style: TYPE_SCALE.small, measureText });
   const reach = Math.max(...PLATEAU_TIMES.map((t) => markerExtent(ENTRY.size, t.kind)));
-  const keyTitle = wrapEyebrow(timeToPlateauLabel ?? PLATEAU_TIME_LABEL, { maxWidth: 240, measureText });
+  const keyTitle = wrapEyebrow(timeToPlateauLabel ?? localize(PLATEAU_TIME_LABEL), { maxWidth: 240, measureText });
   let keyX = axis + keyTitle.width + KEY.entryGap;
   const keyEntries = keyed
     ? PLATEAU_TIMES.map((t) => {

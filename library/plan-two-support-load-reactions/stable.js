@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { SupportReactionsBody, layoutSupportReactions } from "./plan-two-support-load-reactions.jsx";
@@ -74,8 +75,8 @@ export function validate(input) {
   return { ...presentationText(input), platformLength, leftSupport, rightSupport, positionUnit, unit, appliedLoads };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutSupportReactions(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSupportReactions(parameters, measureText, options, localize);
   return { body: React.createElement(SupportReactionsBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

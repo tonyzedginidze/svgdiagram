@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem,
   Surface,
   TYPE_SCALE,
@@ -134,16 +135,16 @@ function levelOutline(disc, highlighted) {
   return [[-reach, reach], [reach, reach], [reach, top], [-reach, top]];
 }
 
-export function layoutPersonField({ totalLabel, unit, segments }, measureText, options) {
+export function layoutPersonField({ totalLabel, unit, segments }, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
   const disc = packDisc(FIELD.units);
   const highlightedParts = segments.slice(0, -1);
   const highlighted = sumAmounts(highlightedParts.map(segment => segment.count));
-  const format = amountFormatter(segments.map(segment => segment.count), { suffix: "%" });
+  const format = amountFormatter(segments.map(segment => segment.count), { suffix: "%" }, localize.language);
 
   const headValue = measureLines([format(highlighted)], { style: TYPE_SCALE.display, measureText });
   const headLabel = wrapLines(totalLabel, { style: textStyle.title, maxWidth: HEAD.maxWidth, wordCap: HEAD.wordCap, measureText });
-  const headCount = wrapLines(`${highlighted} of every ${FIELD.units}${unit ? ` ${unit}` : ""}`,
+  const headCount = wrapLines(localize("{0} of every {1}{2}", [highlighted, FIELD.units, unit ? ` ${unit}` : ""]),
     { style: TYPE_SCALE.body, maxWidth: HEAD.maxWidth, wordCap: HEAD.wordCap, measureText });
   const headWidth = Math.ceil(Math.max(headValue.width, headLabel.width, headCount.width));
   const headHeight = headValue.height + HEAD.valueGap + headLabel.height + HEAD.labelGap + headCount.height;
@@ -154,9 +155,9 @@ export function layoutPersonField({ totalLabel, unit, segments }, measureText, o
       style: { title: textStyle.title, description: TYPE_SCALE.small, gap: 2 } },
   ));
   const columns = legendColumns(entries);
-  const unitText = wrapLines(`= 1 of ${FIELD.units}${unit ? ` ${unit}` : ""}`,
+  const unitText = wrapLines(localize("= 1 of {0}{1}", [FIELD.units, unit ? ` ${unit}` : ""]),
     { style: TYPE_SCALE.bodyStrong, maxWidth: KEY.maxWidth, wordCap: KEY.wordCap, measureText });
-  const note = wrapLines("Filled from the bottom row up, left to right.",
+  const note = wrapLines(localize("Filled from the bottom row up, left to right."),
     { style: TYPE_SCALE.small, maxWidth: Math.max(KEY.maxWidth, columns.width), wordCap: KEY.wordCap, measureText });
   const legendHeight = sumAmounts(entries.map(entry => entry.height)) + (entries.length - 1) * KEY.rowGap;
   const unitRowHeight = Math.max(FIGURE.height, unitText.height);

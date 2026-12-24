@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TitleBlock, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines,
   segmentBoxRange, styleText, sumAmountProducts, useTheme, valuePosition, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -12,7 +13,7 @@ export function minimumVarianceWeight(first, second, correlation) {
   return numerator / denominator;
 }
 
-export function layoutTwoAssetFrontier(P, measureText, options) {
+export function layoutTwoAssetFrontier(P, measureText, options, localize = englishLabels) {
   const title = (label, description, eyebrow) => wrapTitleBlock({ title: label, description, eyebrow }, { measureText, style: styleText(options), maxWidth: 162, wordCap: 480 });
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
   const [a,b]=[...P.assets].sort((a,b)=>a.expectedReturn-b.expectedReturn);
@@ -23,21 +24,21 @@ export function layoutTwoAssetFrontier(P, measureText, options) {
     vol:Math.hypot((1-w)*av+w*bv*corr,w*bv*orthogonal),
     ret:sumAmountProducts([[1-w,a.expectedReturn],[w,b.expectedReturn]]),
   });
-  const min=point(minWeight),fmt=amountFormatter([av,bv,Math.abs(corr),Math.abs(min.ret)]);
+  const min=point(minWeight),fmt=amountFormatter([av,bv,Math.abs(corr),Math.abs(min.ret)], undefined, localize.language);
   const short=(value)=>fmt(Number(value.toPrecision(6)));
   const weightReading=(fraction)=>{
-    if(fraction<0.0001)return "Under 0.01%";
-    if(fraction>0.9999)return "Over 99.99%";
-    return fmt(Number((100*fraction).toFixed(2)))+"%";
+    if(fraction<0.0001)return localize("Under 0.01%");
+    if(fraction>0.9999)return localize("Over 99.99%");
+    return fmt(Number((100*fraction).toFixed(2)))+localize.percent;
   };
   const values=[0,.25,.5,.75,1].map(w=>({w,...point(w)}));
-  const key=title(short(min.vol)+"% volatility",short(min.ret)+"% expected return","Minimum risk");
+  const key=title(localize("{0}% volatility", [short(min.vol)]),localize("{0}% expected return", [short(min.ret)]),localize("Minimum risk"));
   const allocation=[{name:line(a.label),pct:line(weightReading(1-minWeight))},{name:line(b.label),pct:line(weightReading(minWeight))}];
-  const correlation=line("Correlation  "+fmt(corr));
-  const notes=line("Minimum-risk readings rounded",TYPE_SCALE.small);
-  const minRisk=line(short(min.vol)+"%",TYPE_SCALE.small);
-  const maxRisk=line(fmt(Math.max(av,bv))+"%",TYPE_SCALE.small);
-  const returns=[a,b].map((asset)=>line(fmt(asset.expectedReturn)+"%",TYPE_SCALE.small));
+  const correlation=line(localize("Correlation  {0}", [fmt(corr)]));
+  const notes=line(localize("Minimum-risk readings rounded"),TYPE_SCALE.small);
+  const minRisk=line(short(min.vol)+localize.percent,TYPE_SCALE.small);
+  const maxRisk=line(fmt(Math.max(av,bv))+localize.percent,TYPE_SCALE.small);
+  const returns=[a,b].map((asset)=>line(fmt(asset.expectedReturn)+localize.percent,TYPE_SCALE.small));
   const left=Math.max(43,...returns.map(({width})=>width+12)),right=left+302;
   const detail=right+Math.max(30,maxRisk.width/2+13);
   const width=evenCeil(detail+Math.max(160,correlation.width+6,notes.width+6,key.width+6,...allocation.map(r=>r.name.width+r.pct.width+22)));
@@ -69,10 +70,10 @@ export function layoutTwoAssetFrontier(P, measureText, options) {
     lower.y = bottom + 12;
     lower.leaderX = endX;
   }
-  const risk = line("Volatility");
+  const risk = line(localize("Volatility"));
   return {a,b,minWeight,min,point,values,key,allocation,width,height:evenCeil(Math.max(266 + axisOffset,key.height+175)),
-    names,risk,ret:line("Expected return"),minRisk,maxRisk,returns,correlation,
-    efficient:line("Efficient mixes",TYPE_SCALE.small),left,right,detail,notes,x,y,branches,axisOffset};
+    names,risk,ret:line(localize("Expected return")),minRisk,maxRisk,returns,correlation,
+    efficient:line(localize("Efficient mixes"),TYPE_SCALE.small),left,right,detail,notes,x,y,branches,axisOffset};
 }
 
 export function TwoAssetFrontierBody({ layout }) {

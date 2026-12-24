@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalUnit,
@@ -137,8 +138,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutOffsetCylinderStack(parameters, measureText);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutOffsetCylinderStack(parameters, measureText, localize);
   return {
     body: React.createElement(OffsetCylinderStackBody, { layout, options }),
     width: layout.width,

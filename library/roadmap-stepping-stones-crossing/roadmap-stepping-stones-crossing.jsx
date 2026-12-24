@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   CONNECTOR_LABEL, Connector, LegendItem, STATUS_TONES, StyleSolid, Surface, TYPE_SCALE, TextLines, TitleBlock, amountFormatter, boxFaces, evenCeil, extrusionFaces,
   measureLegendItem, mixHex, roundCoordinate, spreadLabels, styleGeometry, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -143,15 +144,15 @@ function scenePoints(solids, hops) {
   ];
 }
 
-export function layoutSteppingStones(parameters, measureText, options) {
+export function layoutSteppingStones(parameters, measureText, options, localize = englishLabels) {
   const { startLabel, endLabel, timeUnit, deadline, valueLabel, prefix, suffix, doneLabel, pendingLabel, flagLabel, milestones } = parameters;
   const { padding } = styleGeometry(options), style = styleText(options);
   const { centers, radii } = stoneRadii(milestones, deadline);
   const scale = RIVER.length / deadline;
   const times = [0, ...milestones.map((milestone) => milestone.time), deadline];
   const gaps = times.slice(1).map((time, index) => sumAmounts([time, -times[index]]));
-  const formatTime = amountFormatter([...times, ...gaps]);
-  const formatValue = amountFormatter(milestones.map((milestone) => milestone.value), { prefix, suffix });
+  const formatTime = amountFormatter([...times, ...gaps], undefined, localize.language);
+  const formatValue = amountFormatter(milestones.map((milestone) => milestone.value), { prefix, suffix }, localize.language);
   const rings = centers.map((center, index) => stoneRing(center, radii[index], index));
 
   const labels = milestones.map((milestone) => wrapTitleBlock(
@@ -210,7 +211,7 @@ export function layoutSteppingStones(parameters, measureText, options) {
   }));
   const labelsBottom = labelsTop + Math.max(...labels.map((label) => label.height));
   const contentRight = Math.max(sceneBounds.maxX, labelsRight + shiftX);
-  const note = wrapLines(`Each stone's top area shows ${valueLabel} on one scale; its position across the river, and every hop, shows elapsed time on one scale. Stone outlines are schematic.`, {
+  const note = wrapLines(localize("Each stone's top area shows {0} on one scale; its position across the river, and every hop, shows elapsed time on one scale. Stone outlines are schematic.", [valueLabel]), {
     style: TYPE_SCALE.small, maxWidth: Math.min(NOTE.maxWidth, contentRight - padding), measureText,
   });
   const noteY = labelsBottom + NOTE.top;

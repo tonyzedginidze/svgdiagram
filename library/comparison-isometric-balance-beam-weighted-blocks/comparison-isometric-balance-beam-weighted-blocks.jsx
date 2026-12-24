@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SolidShadow,
   StyleSolid,
   TextLines,
@@ -61,18 +62,18 @@ function beamTilt(difference) {
   return Math.sign(difference) * Math.min(BALANCE_TILT.maxDegrees, Math.abs(difference) * BALANCE_TILT.degreesPerPoint);
 }
 
-export function layoutBalance(p, measureText, options) {
+export function layoutBalance(p, measureText, options, localize = englishLabels) {
   const text = styleText(options),
     geometry = styleGeometry(options),
     padX = evenCeil(geometry.padding * 0.5),
     padY = evenCeil(geometry.padding * 0.25),
     wrap = (value, style) => wrapLines(value, { style, maxWidth: BLOCK.labelWidth, wordCap: BLOCK.labelCap, measureText }),
     totals = [p.left, p.right].map((side) => sumAmounts(side.traits.map((trait) => trait.value))),
-    format = amountFormatter([...totals, ...[p.left, p.right].flatMap((side) => side.traits.map((trait) => trait.value))]),
+    format = amountFormatter([...totals, ...[p.left, p.right].flatMap((side) => side.traits.map((trait) => trait.value))], undefined, localize.language),
     difference = sumAmounts([totals[0], -totals[1]]),
     verdict = difference === 0
-      ? [wrap("Evenly balanced", text.title), wrap(`${format(totals[0])} points each`, text.description)]
-      : [wrap(difference > 0 ? p.left.name : p.right.name, text.title), wrap(`Heavier by ${format(Math.abs(difference))} ${Math.abs(difference) === 1 ? "point" : "points"}`, text.description)],
+      ? [wrap(localize("Evenly balanced"), text.title), wrap(localize("{0} points each", [format(totals[0])]), text.description)]
+      : [wrap(difference > 0 ? p.left.name : p.right.name, text.title), wrap(localize(Math.abs(difference) === 1 ? "Heavier by {0} point" : "Heavier by {0} points", [format(Math.abs(difference))]), text.description)],
     sides = [p.left, p.right].map((side, index) => ({
       name: [wrap(side.name, text.title)],
       total: [wrap(format(totals[index]), text.title)],

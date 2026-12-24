@@ -49,7 +49,7 @@ export async function renderStableWithDefinition(definition, parameters, { theme
   const font = await loadFont(fontId, locale);
   const rendered = await definition.render(validated, {
     fontId, measureText: font.measureText, glyphContours: font.glyphContours,
-    options: resolved, theme: styledTheme, label: diagramLabels(locale),
+    options: resolved, theme: styledTheme, label: await diagramLabels(locale, definition.id),
   });
   const unknown = Object.keys(rendered).filter((field) => !RENDER_FIELDS.includes(field));
   if (unknown.length) throw new TypeError(`Stable ${definition.id} render may only return ${RENDER_FIELDS.join(", ")}; received ${unknown.join(", ")}`);

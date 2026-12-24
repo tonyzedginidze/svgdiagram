@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem, Surface, TextLines, TYPE_SCALE, evenCeil, measureLegendItem, mixHex, roundCoordinate, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -36,7 +37,7 @@ function leanOnto(pivotX, next) {
   return (low + high) / 2;
 }
 
-export function layoutDominoes({ doneLabel, pendingLabel, steps }, measureText) {
+export function layoutDominoes({ doneLabel, pendingLabel, steps }, measureText, localize = englishLabels) {
   // Solved from the last domino back: an open step stands, the last of a fully fallen chain lies flat, and every
   // other done step leans on the one after it.
   const leans = [];
@@ -104,7 +105,7 @@ export function layoutDominoes({ doneLabel, pendingLabel, steps }, measureText) 
     cursor += item.width + KEY.gap;
     return { state, item, x, y: keyTop };
   });
-  const note = wrapLines("Pips count the step in the chain.", { style: TYPE_SCALE.small, maxWidth: KEY.noteWidth, measureText });
+  const note = wrapLines(localize("Pips count the step in the chain."), { style: TYPE_SCALE.small, maxWidth: KEY.noteWidth, measureText });
   const keyHeight = Math.max(note.height, ...legend.map(({ item }) => item.height));
 
   return {

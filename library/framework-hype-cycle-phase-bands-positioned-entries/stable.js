@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   DESIGN_STYLE_OPTIONS,
   presentationText,
@@ -107,8 +108,8 @@ export function validate(v) {
   };
 }
 
-export function render({ title, subtext, ...v }, { measureText, options }) {
-  const layout = layoutHypeCycle(v, measureText, options);
+export function render({ title, subtext, ...v }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutHypeCycle(v, measureText, options, localize);
   return {
     body: React.createElement(HypeCycleBody, { layout, options }),
     width: layout.width,

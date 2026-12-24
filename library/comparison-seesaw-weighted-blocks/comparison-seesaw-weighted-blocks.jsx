@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Pill, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, arcPath, boxFaces, contactShadow, evenCeil, measureLines, measurePill,
   mixHex, prismFaceFills, roundCoordinate, scopedId, sectorPath, seriesColors, styleGeometry, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -72,16 +73,16 @@ const picturePoints = (picture) => [
   ...(picture.angle ? [[picture.angle.level.x1, picture.angle.level.y], [picture.angle.level.x2, picture.angle.level.y], [picture.angle.labelX, picture.angle.arcTop]] : []),
 ];
 
-export function layoutSeesaw({ sides, unit }, measureText, styleOptions) {
+export function layoutSeesaw({ sides, unit }, measureText, styleOptions, localize = englishLabels) {
   const { padding } = styleGeometry(styleOptions);
   const counts = sides.map((side) => side.value), heavier = Math.max(...counts), difference = counts[0] - counts[1];
   const tilt = PLANK.maxTilt * difference / heavier, radians = tilt * Math.PI / 180;
   const pivotHeight = PLANK.half * Math.sin(PLANK.maxTilt * Math.PI / 180);
-  const format = amountFormatter(counts, { suffix: unit });
-  const tiltText = `${Number(Math.abs(tilt).toFixed(1))}°`, rounded = Math.abs(tilt) * 10 !== Math.round(Math.abs(tilt) * 10);
+  const format = amountFormatter(counts, { suffix: unit }, localize.language);
+  const tiltText = localize.decimal(`${Number(Math.abs(tilt).toFixed(1))}°`), rounded = Math.abs(tilt) * 10 !== Math.round(Math.abs(tilt) * 10);
   const angleLabel = measureLines([tiltText], { style: TYPE_SCALE.smallStrong, measureText });
   const note = wrapLines(
-    `One block per unit. Tilt = ${PLANK.maxTilt}° × difference ÷ heavier side = ${PLANK.maxTilt}° × ${Math.abs(difference)} ÷ ${heavier} = ${tiltText}${rounded ? " (rounded)" : ""}. Plank and block sizes are schematic.`,
+    localize("One block per unit. Tilt = {0}° × difference ÷ heavier side = {1}° × {2} ÷ {3} = {4}{5}. Plank and block sizes are schematic.", [PLANK.maxTilt, PLANK.maxTilt, Math.abs(difference), heavier, tiltText, rounded ? localize(" (rounded)") : ""]),
     { style: TYPE_SCALE.small, maxWidth: NOTE.width, wordCap: NOTE.wordCap, measureText },
   );
   const blocks = sides.map((side) => ({

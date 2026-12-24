@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields,
   requireList, requiredExactText, requiredNumber, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -68,8 +69,8 @@ export function validate(input) {
   }
   return { ...presentationText(input), unit, maximum, projects, cashFlows };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutCapexNpvCrossover(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCapexNpvCrossover(parameters, measureText, options, localize);
   return { body: React.createElement(CapexNpvCrossoverBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

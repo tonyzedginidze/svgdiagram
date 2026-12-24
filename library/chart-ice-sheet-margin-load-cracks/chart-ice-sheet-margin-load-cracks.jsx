@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, PILL, Pill, STATUS_TONES, SolidShadow, StyleShape, StyleSolid, Surface, TITLE_BLOCK_STYLE, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow,
   evenCeil, extrusionFaces, legendColumns, measureLegendItem, measureLines, measurePill, mixHex, prismFaceFills, roundCoordinate, styleGeometry, styleText, sumAmounts, useTheme,
   valueScale, wrapLines,
@@ -106,10 +107,10 @@ function crackScene(project, pieces, footprint) {
   return { rays, water };
 }
 
-export function layoutIceSheet({ buffers, unit, marginLabel, exposureLabel }, measureText, options) {
+export function layoutIceSheet({ buffers, unit, marginLabel, exposureLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const values = buffers.flatMap((buffer) => [buffer.margin, buffer.exposure]);
-  const format = amountFormatter(values, { suffix: unit ?? "" });
+  const format = amountFormatter(values, { suffix: unit ?? "" }, localize.language);
   const scale = valueScale([0, ...values], { ticks: 5 });
   const perUnit = SHEET.length / scale.max;
 
@@ -119,9 +120,9 @@ export function layoutIceSheet({ buffers, unit, marginLabel, exposureLabel }, me
     const title = wrapLines(buffer.label, { style: style.title, maxWidth: SEGMENT.text, wordCap: Infinity, measureText });
     const margin = measureLegendItem({ label: format(buffer.margin) }, { size: "sm", maxWidth: SEGMENT.text, wordCap: Infinity, measureText, style: VALUE_STYLE });
     const exposure = measureLegendItem({ label: format(buffer.exposure) }, { size: "sm", maxWidth: SEGMENT.text, wordCap: Infinity, measureText, style: VALUE_STYLE });
-    const amount = amountFormatter([difference], { suffix: unit ?? "" })(difference);
-    const verb = cracked ? "Cracks" : "Holds";
-    const detail = `${amount} ${cracked ? "over" : "spare"}`;
+    const amount = amountFormatter([difference], { suffix: unit ?? "" }, localize.language)(difference);
+    const verb = cracked ? localize("Cracks") : localize("Holds");
+    const detail = localize(cracked ? "{0} over" : "{0} spare", [amount]);
     const statusText = `${verb} · ${detail}`;
     const longStatus = statusText.length > PILL.maxLength;
     const status = measurePill(longStatus ? verb : statusText, { size: "sm", measureText });
@@ -138,7 +139,7 @@ export function layoutIceSheet({ buffers, unit, marginLabel, exposureLabel }, me
   const maxExposure = Math.max(...buffers.map((buffer) => buffer.exposure)), maxMargin = Math.max(...buffers.map((buffer) => buffer.margin));
   const reachTick = (limit) => scale.ticks.find((tick) => tick >= limit) ?? scale.max;
   const upTo = reachTick(maxExposure), downTo = reachTick(maxMargin);
-  const tickFormat = amountFormatter(scale.ticks);
+  const tickFormat = amountFormatter(scale.ticks, undefined, localize.language);
   const ticks = [
     ...scale.ticks.filter((tick) => tick > 0 && tick <= upTo).map((tick) => ({ value: tick, z: tick * perUnit })),
     { value: 0, z: 0 },
@@ -203,9 +204,9 @@ export function layoutIceSheet({ buffers, unit, marginLabel, exposureLabel }, me
 
   const keyTop = roundCoordinate(surface - waterBottom + KEY.gap);
   const keyItems = [
-    { kind: "ice", item: measureLegendItem({ label: marginLabel, description: "Ice thickness" }, { maxWidth: KEY.width, wordCap: Infinity, measureText }) },
-    { kind: "load", item: measureLegendItem({ label: exposureLabel, description: "Load height, same scale" }, { maxWidth: KEY.width, wordCap: Infinity, measureText }) },
-    { kind: "crack", item: measureLegendItem({ label: "Cracked ice", description: "Load taller than the ice is thick" }, { shape: "line", maxWidth: KEY.width, wordCap: Infinity, measureText }) },
+    { kind: "ice", item: measureLegendItem({ label: marginLabel, description: localize("Ice thickness") }, { maxWidth: KEY.width, wordCap: Infinity, measureText }) },
+    { kind: "load", item: measureLegendItem({ label: exposureLabel, description: localize("Load height, same scale") }, { maxWidth: KEY.width, wordCap: Infinity, measureText }) },
+    { kind: "crack", item: measureLegendItem({ label: localize("Cracked ice"), description: localize("Load taller than the ice is thick") }, { shape: "line", maxWidth: KEY.width, wordCap: Infinity, measureText }) },
   ];
   let keyX = lakeLeft;
   const key = keyItems.map((entry) => {

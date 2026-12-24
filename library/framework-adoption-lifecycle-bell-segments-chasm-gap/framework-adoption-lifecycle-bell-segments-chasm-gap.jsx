@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Marker, Pill, StyleCard, TextFitError, TextLines, cardShadowReach, evenCeil, itemColors, markerExtent, measurePill, rampColors, roundCoordinate, styleGeometry, styleText, TYPE_SCALE, useTheme, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, Marker, Pill, StyleCard, TextFitError, TextLines, cardShadowReach, evenCeil, itemColors, markerExtent, measurePill, rampColors, roundCoordinate, styleGeometry, styleText, TYPE_SCALE, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 // Rogers' adopter categories, split at the standard-deviation boundaries of a normal adoption-time curve.
 export const ADOPTER_SEGMENTS = Object.freeze([
@@ -42,11 +42,11 @@ function placeLabels(labels, width) {
   return sorted.map((label, index) => ({ ...label, x: roundCoordinate(PILL_SIDES[sides[index]](label)) }));
 }
 
-export function layoutAdoptionCurve({ segments, chasm, highlight }, measureText, options) {
+export function layoutAdoptionCurve({ segments, chasm, highlight }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options);
   const style = styleText(options);
   const shadow = cardShadowReach(options);
-  const names = ADOPTER_SEGMENTS.map((segment, index) => segments?.[index]?.name ?? segment.name);
+  const names = ADOPTER_SEGMENTS.map((segment, index) => segments?.[index]?.name ?? localize(segment.name));
   const nameBlocks = names.map((name) => wrapLines(name, { style: style.title, maxWidth: CURVE.minSigma - treatment.padding * 2, wordCap: CARD.wordCap * treatment.textScale, measureText }));
   const descriptionBlocks = (segments ?? []).filter((segment) => segment.description !== undefined).map((segment) =>
     wrapLines(segment.description, { style: TYPE_SCALE.small, maxWidth: CURVE.minSigma - treatment.padding * 2, wordCap: CARD.wordCap * treatment.textScale, measureText }));
@@ -76,7 +76,7 @@ export function layoutAdoptionCurve({ segments, chasm, highlight }, measureText,
     const path = `M${left} ${baseline}${curve.map(([x, y]) => `L${x} ${y}`).join("")}L${right} ${baseline}Z`;
     const cardWidth = right - left;
     const textWidth = cardWidth - shadow - treatment.padding * 2;
-    const share = measurePill(segment.share, { measureText });
+    const share = measurePill(localize.decimal(segment.share), { measureText });
     const name = wrapLines(names[index], { style: style.title, maxWidth: textWidth, wordCap: textWidth, measureText });
     const description = segments?.[index]?.description === undefined ? null : wrapLines(segments[index].description, { style: TYPE_SCALE.small, maxWidth: textWidth, wordCap: textWidth, measureText });
     return { index, left, right, path, cardWidth, textWidth, share, name, description };

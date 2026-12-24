@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, contactShadow, cylinderFaces, diagonalFloorPoint, evenCeil, 
   isometricProjection, measureLines, mixHex, offsetBand, prismFaces, roundCoordinate, styleGeometry, styleText, sumAmounts, unionParts, useTheme, visibleParts,
   wrapLines,
@@ -249,7 +250,7 @@ const scenePoints = (built) => [
   ]),
 ];
 
-export function layoutFirehoseVessels({ inflowLabel, capacityLabel, excessLabel, unit: amountUnit, periods }, measureText, options) {
+export function layoutFirehoseVessels({ inflowLabel, capacityLabel, excessLabel, unit: amountUnit, periods }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const excesses = periods.map((period) => Math.max(0, sumAmounts([period.inflow, -period.capacity])));
   const scales = {
@@ -257,7 +258,7 @@ export function layoutFirehoseVessels({ inflowLabel, capacityLabel, excessLabel,
     capacity: Math.max(...periods.map((period) => period.capacity)),
     excess: Math.max(...excesses),
   };
-  const format = amountFormatter(periods.flatMap((period, index) => [period.inflow, period.capacity, excesses[index]]));
+  const format = amountFormatter(periods.flatMap((period, index) => [period.inflow, period.capacity, excesses[index]]), undefined, localize.language);
   const plans = periods.map((period) => periodPlan(period, scales));
   const reaches = plans.map(periodReach);
   const reach = Object.fromEntries(["left", "right", "back", "front"].map((key) => [key, Math.max(...reaches.map((item) => item[key]))]));
@@ -283,7 +284,7 @@ export function layoutFirehoseVessels({ inflowLabel, capacityLabel, excessLabel,
     back: -Math.ceil(reach.back + TILE.margin), front: Math.ceil(reach.front + TILE.margin),
   };
 
-  const key = wrapLines(`In ${amountUnit} · stream and overflow widths, glass heights and pool areas are each drawn to scale`, {
+  const key = wrapLines(localize("In {0} · stream and overflow widths, glass heights and pool areas are each drawn to scale", [amountUnit]), {
     style: TYPE_SCALE.small, maxWidth: Math.max(240, tiles[tiles.length - 1].right - 2 * KEY.padX), measureText,
   });
   const keyWidth = evenCeil(key.width + 2 * KEY.padX), keyHeight = evenCeil(key.height + 2 * KEY.padY);

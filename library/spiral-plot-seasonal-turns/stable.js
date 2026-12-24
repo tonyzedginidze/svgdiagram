@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   presentationText,
   presentationInstruction,
@@ -71,8 +72,8 @@ export function validate(value) {
   return { ...presentationText(value), valueLabel, categories, series, ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }) };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutSpiralPlot(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSpiralPlot(parameters, measureText, localize);
   return {
     body: React.createElement(SpiralPlotBody, { layout, options }),
     width: layout.width,

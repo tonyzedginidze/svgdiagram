@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   Marker,
@@ -31,13 +32,13 @@ export function paretoCounts(bars) {
       (sumAmounts(sorted.slice(0, i + 1).map((x) => x.count)) / total) * 100,
   }));
 }
-export function layoutPareto({ bars, unit }, measureText, options) {
+export function layoutPareto({ bars, unit }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options),
     style = styleText(options),
     { padding, gap, textScale } = treatment,
     sorted = paretoCounts(bars),
     scale = valueScale([0, ...bars.map((b) => b.count)], { ticks: 5 }),
-    format = amountFormatter([0, ...bars.map((b) => b.count), ...scale.ticks]);
+    format = amountFormatter([0, ...bars.map((b) => b.count), ...scale.ticks], undefined, localize.language);
   const ticks = scale.ticks.map((v) => ({
       value: v,
       text: measureLines([format(v)], {
@@ -47,7 +48,7 @@ export function layoutPareto({ bars, unit }, measureText, options) {
     })),
     percentTicks = [0, 25, 50, 75, 100].map((v) => ({
       value: v,
-      text: measureLines([`${v}%`], { style: style.description, measureText }),
+      text: measureLines([localize.decimal(`${v}%`)], { style: style.description, measureText }),
     }));
   const columns = sorted.map((b) => ({
     ...b,
@@ -58,7 +59,7 @@ export function layoutPareto({ bars, unit }, measureText, options) {
       measureText,
     }),
     detail: wrapLines(
-      `${format(b.count)}; cumulative ${b.cumulative > 0 && b.cumulative < 0.1 ? "<0.1" : b.cumulative.toFixed(1)}%`,
+      localize("{0}; cumulative {1}%", [format(b.count), localize.decimal(b.cumulative > 0 && b.cumulative < 0.1 ? "<0.1" : b.cumulative.toFixed(1))]),
       {
         style: style.description,
         maxWidth: PLOT.labelWidth * textScale,
@@ -75,7 +76,7 @@ export function layoutPareto({ bars, unit }, measureText, options) {
     left = padding + Math.max(...ticks.map((t) => t.text.width)) + gap,
     right = left + columns.length * slotWidth;
   const caption = wrapLines(
-      `Count${unit ? " (" + unit + ")" : ""}; line: cumulative %`,
+      localize("Count{0}; line: cumulative %", [unit ? " (" + unit + ")" : ""]),
       {
         style: style.title,
         maxWidth: right - left,
@@ -106,7 +107,7 @@ export function layoutPareto({ bars, unit }, measureText, options) {
         padding,
     ),
     note = wrapLines(
-      "Descending counts; ties retain supplied order. Cumulative shares of the supplied total are rounded to 0.1%. No 80/20 conclusion is assumed.",
+      localize("Descending counts; ties retain supplied order. Cumulative shares of the supplied total are rounded to 0.1%. No 80/20 conclusion is assumed."),
       {
         style: style.description,
         maxWidth: width - padding * 2,

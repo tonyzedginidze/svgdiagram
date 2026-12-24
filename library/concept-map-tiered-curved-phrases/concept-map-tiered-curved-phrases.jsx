@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, DASHES, Surface, TYPE_SCALE, TextLines, evenCeil, layoutLinkedGraph, measureLines, mixHex, offsetBand, pathLength, pointAlongPath, rampColors,
   roundCoordinate, smoothPath, styleGeometry, styleText, textOn, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -46,7 +47,7 @@ function branchPieces(routes) {
   return { pieces, approach: [from, end] };
 }
 
-export async function layoutTieredConceptMap({ nodes, edges }, measureText, options) {
+export async function layoutTieredConceptMap({ nodes, edges }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), text = styleText(options);
   const labels = nodes.map((node) => wrapLines(node.label, { style: text.title, maxWidth: NODE.maxWidth, wordCap: NODE.wordCap, measureText }));
   const nodeHeight = evenCeil(Math.max(...labels.map((label) => label.height)) + NODE.paddingY * 2);
@@ -55,7 +56,7 @@ export async function layoutTieredConceptMap({ nodes, edges }, measureText, opti
 
   const rows = [...new Set(boxes.map((box) => graph.place.get(box.id).y))].sort((first, second) => first - second);
   const tierOf = new Map(boxes.map((box) => [box.id, rows.indexOf(graph.place.get(box.id).y)]));
-  const general = wrapEyebrow("General", { maxWidth: 120, measureText }), specific = wrapEyebrow("Specific", { maxWidth: 120, measureText });
+  const general = wrapEyebrow(localize("General"), { maxWidth: 120, measureText }), specific = wrapEyebrow(localize("Specific"), { maxWidth: 120, measureText });
   const gutter = Math.ceil(Math.max(general.width, specific.width));
   const pad = geometry.padding;
   const originX = pad + BAND.inset + gutter + RAIL.gap, originY = pad + BAND.inset - Math.min(0, rows[0] - BAND.inset);
@@ -95,7 +96,7 @@ export async function layoutTieredConceptMap({ nodes, edges }, measureText, opti
 
   const graphBottom = Math.max(originY + graph.height, bands.at(-1).y + bands.at(-1).height);
   const hasCross = links.some((link) => link.cross);
-  const keyTexts = ["Proposition", "Cross-link"].map((entry) => measureLines([entry], { style: TYPE_SCALE.small, measureText }));
+  const keyTexts = [localize("Proposition"), localize("Cross-link")].map((entry) => measureLines([entry], { style: TYPE_SCALE.small, measureText }));
   const keyY = graphBottom + KEY.gap;
   let keyX = pad + BAND.inset;
   const key = hasCross ? keyTexts.map((textLines, index) => {

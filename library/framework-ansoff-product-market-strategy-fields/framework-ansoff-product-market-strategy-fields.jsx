@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   StyleShape,
   TextLines,
@@ -15,7 +16,7 @@ import { GROWTH_ROLES } from "./roles.js";
 const CELL_WIDTH = 278;
 const HEADER_WIDTH = 108;
 const MARGIN = 12;
-export function layoutDiagram(parameters, measureText, options) {
+export function layoutDiagram(parameters, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options);
   const styles = styleText(options);
   const text = (value, style, maxWidth) =>
@@ -24,12 +25,12 @@ export function layoutDiagram(parameters, measureText, options) {
     const entry = parameters.entries.find((entry) => entry.kind === role.kind);
     const unknown = entry.points.length === 0;
     const points = (
-      unknown ? [parameters.unknownLabel ?? "Not specified"] : entry.points
+      unknown ? [parameters.unknownLabel ?? localize("Not specified")] : entry.points
     ).map((point) =>
       text(point, styles.description, CELL_WIDTH - geometry.padding * 2 - 18),
     );
     const label = text(
-      entry.label ?? role.label,
+      entry.label ?? localize(role.label),
       styles.title,
       CELL_WIDTH - geometry.padding * 2,
     );

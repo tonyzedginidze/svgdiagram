@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, boxFaces, contactShadow, countShareText, evenCeil,
   isometricPaintOrder, measureLines, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -66,17 +67,17 @@ function measureRowParts(parts, pad) {
   return { parts: placed, width: Math.ceil(x + pad.x), height };
 }
 
-export function layoutMonteCarloCubeGates(parameters, measureText, options) {
+export function layoutMonteCarloCubeGates(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const { unit, markValue, label, periods, targetDate } = parameters;
   const total = periods.reduce((sum, period) => sum + period.count, 0);
   let running = 0;
   const cumulative = periods.map((period) => (running += period.count));
-  const format = amountFormatter([...periods.map((period) => period.count), markValue]);
+  const format = amountFormatter([...periods.map((period) => period.count), markValue], undefined, localize.language);
   const targetIndex = targetDate === undefined ? -1 : periods.findIndex((period) => period.date === targetDate);
 
   const dates = periods.map((period) => line(period.date, TYPE_SCALE.small, measureText));
-  const shares = cumulative.map((runs) => line(countShareText(runs, total), TYPE_SCALE.small, measureText));
+  const shares = cumulative.map((runs) => line(countShareText(runs, total, localize.language), TYPE_SCALE.small, measureText));
   const cell = Math.max(CELL.min, evenCeil(Math.max(...dates.map((text) => text.width), ...shares.map((text) => text.width)) + CELL.textGap));
   const project = obliqueProjection(cell);
   const plinthHeight = (TYPE_SCALE.small.lineSpacing + PLINTH.padY * 2) / cell;
@@ -102,7 +103,7 @@ export function layoutMonteCarloCubeGates(parameters, measureText, options) {
     const boundary = period + 1;
     const [postX, baseY] = project([boundary, front - PLINTH.front + GATE.front, 0]);
     const flag = measureRowParts([
-      { text: line(levels.map((level) => `${level}%`).join(", "), style.title, measureText), role: "share" },
+      { text: line(levels.map((level) => localize.decimal(`${level}%`)).join(", "), style.title, measureText), role: "share" },
       { text: line(periods[period].date, TYPE_SCALE.body, measureText), role: "date" },
     ], { x: FLAG.padX, y: FLAG.padY, gap: FLAG.gap });
     const flagSpan = { left: postX - postHalf - flag.width, right: postX - postHalf };
@@ -138,7 +139,7 @@ export function layoutMonteCarloCubeGates(parameters, measureText, options) {
 
   const headerRight = faceLeft - ROW.headerGap;
   const wrapHeader = (text) => wrapLines(text, { style: TYPE_SCALE.small, maxWidth: ROW.headerWidth, measureText });
-  const axisHeader = wrapHeader(label), shareHeader = wrapHeader("Cumulative");
+  const axisHeader = wrapHeader(label), shareHeader = wrapHeader(localize("Cumulative"));
   const headers = [
     { text: axisHeader, x: headerRight, y: roundCoordinate(faceMiddle - axisHeader.height / 2) },
     { text: shareHeader, x: headerRight, y: roundCoordinate(shareTop + (shares[0].height - shareHeader.height) / 2) },
@@ -150,7 +151,7 @@ export function layoutMonteCarloCubeGates(parameters, measureText, options) {
     const callout = measureRowParts([
       { text: line(parameters.targetLabel, style.title, measureText), role: "label" },
       { text: line(targetDate, TYPE_SCALE.body, measureText), role: "date" },
-      { text: line(countShareText(cumulative[targetIndex], total), style.title, measureText), role: "share" },
+      { text: line(countShareText(cumulative[targetIndex], total, localize.language), style.title, measureText), role: "share" },
     ], { x: TARGET.padX, y: TARGET.padY, gap: TARGET.textGap });
     const top = rowsBottom + TARGET.gap;
     const left = Math.min(Math.max(x - callout.width / 2, faceLeft), faceRight - callout.width);
@@ -160,7 +161,7 @@ export function layoutMonteCarloCubeGates(parameters, measureText, options) {
 
   const swatchSpan = spanOf(facePoints(prototype));
   const swatchWidth = (swatchSpan.right - swatchSpan.left) * KEY.scale, swatchHeight = (swatchSpan.bottom - swatchSpan.top) * KEY.scale;
-  const keyTexts = [{ late: false, text: `= ${format(markValue)} ${unit}` }, ...(targetIndex >= 0 ? [{ late: true, text: `Finish after ${targetDate}` }] : [])];
+  const keyTexts = [{ late: false, text: `= ${format(markValue)} ${unit}` }, ...(targetIndex >= 0 ? [{ late: true, text: localize("Finish after {0}", [targetDate]) }] : [])];
   const keyTop = contentBottom + KEY.gap, keyRow = Math.max(swatchHeight, TYPE_SCALE.small.lineSpacing);
   let keyX = faceLeft;
   const keyEntries = keyTexts.map(({ late, text }) => {

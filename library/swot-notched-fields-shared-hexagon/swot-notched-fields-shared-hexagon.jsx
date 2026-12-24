@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SWOT_PARTS,
   Surface,
   StyleShape,
@@ -21,12 +22,12 @@ const FIELD = Object.freeze({
   pointIndent: 18,
   edgeInset: 36,
 });
-export function layoutDiagram(p, measureText, options) {
+export function layoutDiagram(p, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options),
     styles = styleText(options);
   const fields = SWOT_PARTS.map((part) => ({
     key: part.key,
-    label: wrapLines(p[part.key].label ?? part.label, {
+    label: wrapLines(p[part.key].label ?? localize(part.label), {
       style: styles.title,
       maxWidth: FIELD.pointWidth,
       measureText,
@@ -56,7 +57,7 @@ export function layoutDiagram(p, measureText, options) {
     fields,
     geometry,
     rowHeight,
-    center: wrapLines("SWOT", {
+    center: wrapLines(localize("SWOT"), {
       style: styles.title,
       maxWidth: 80,
       measureText,

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, decimalIntegerGrid, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -78,10 +79,10 @@ export function validate(value) {
   return { ...presentationText(value), ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), unitValue, parts };
 }
 
-export function render(parameters, { measureText, options }) {
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
   const stacks = coinStacks(parameters.unitValue, parameters.parts);
   const parts = parameters.parts.map((part, index) => ({ ...part, ...stacks[index] }));
-  const layout = layoutCoinSorter({ ...parameters, parts }, measureText, options);
+  const layout = layoutCoinSorter({ ...parameters, parts }, measureText, options, localize);
   return { body: React.createElement(CoinSorterBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

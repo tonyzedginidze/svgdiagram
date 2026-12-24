@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, arcPath, evenCeil, markerExtent,
   mixHex, pointOnCircle, rampColors, roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, styleText,
   useTheme, wrapLines,
@@ -200,7 +201,7 @@ function litCrestPaths(polygon) {
   return runs;
 }
 
-export function layoutSemicircleFan({ hub, segments }, measureText, options = {}) {
+export function layoutSemicircleFan({ hub, segments }, measureText, options = {}, localize = englishLabels) {
   const { padding, spacing, textScale } = styleGeometry(options);
   const style = styleText(options);
   const count = segments.length;
@@ -299,7 +300,7 @@ export function layoutSemicircleFan({ hub, segments }, measureText, options = {}
   const shadowCx = roundCoordinate(FAN.outerR * 0.42);
   const shadowCy = roundCoordinate(fanBottom + SHADE.shadowGap);
   const shadowBottom = shadowCy + SHADE.shadowRy;
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: 260, measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: 260, measureText });
   const noteY = roundCoordinate(shadowBottom + NOTE.gap);
 
   const left = Math.min(hubTextX - hubTextW, -FAN.hubR - 2);

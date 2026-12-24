@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, BADGE_SIZES, Connector, LegendItem, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, castShadow, contactShadow, evenCeil,
   extrusionFaces, insidePolygon, measureBadgeLabel, measureLegendItem, mixHex, roundCoordinate, scopedId, segmentBoxRange, spreadLabels, styleGeometry, styleText, useTheme,
   wrapLines,
@@ -112,7 +113,7 @@ function stringPaths(project, a, b, top, shadowReach) {
   return { cord, shadow };
 }
 
-export function layoutPinboard({ nodes, edges, conclusion }, measureText, options) {
+export function layoutPinboard({ nodes, edges, conclusion }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const badgeSize = BADGE_SIZES[LABEL.badge].badgeSize;
   const members = new Set(conclusion.members);
@@ -205,11 +206,11 @@ export function layoutPinboard({ nodes, edges, conclusion }, measureText, option
 
   const keyTop = Math.max(extent.maxY, ...labels.map((label) => label.bottom)) + KEY.gap;
   const keyEntries = [
-    { kind: "loop", label: "Conclusion loop", shape: "line" },
-    { kind: "edge", label: "Connection", shape: "line" },
-    { kind: "muted", label: "Unconnected signal", shape: "circle" },
+    { kind: "loop", label: localize("Conclusion loop"), shape: "line" },
+    { kind: "edge", label: localize("Connection"), shape: "line" },
+    { kind: "muted", label: localize("Unconnected signal"), shape: "circle" },
   ].map((entry) => ({ ...entry, item: measureLegendItem({ label: entry.label }, { shape: entry.shape, maxWidth: KEY.maxWidth, measureText }) }));
-  const note = wrapLines(KEY.note, { style: TYPE_SCALE.small, maxWidth: KEY.maxWidth, measureText });
+  const note = wrapLines(localize(KEY.note), { style: TYPE_SCALE.small, maxWidth: KEY.maxWidth, measureText });
   let keyX = extent.minX;
   const key = keyEntries.map((entry) => {
     const x = keyX;

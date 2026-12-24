@@ -27,4 +27,4 @@ jobs:
       - uses: oven-sh/setup-bun@v2
       - run: bun install
       - run: bun run build
-      - run: bun test test/oss.test.mjs
+      - run: NODE_ENV=production bun test test/oss.test.mjs

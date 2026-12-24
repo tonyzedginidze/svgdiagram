@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Pill, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextFitError, TextLines, boxFaces, contactShadow, evenCeil, measureLines, measurePill, mixHex,
   roundCoordinate, scopedId, styleGeometry, sumAmounts, textOn, useTheme,
 } from "svgdiagram-ai/kit";
@@ -39,7 +40,7 @@ const sceneProjection = (x, y) => ([u, v, z]) => [roundCoordinate(x + u + (glass
 const tokenProjection = ([u, v, z]) => [roundCoordinate(u + (TOKEN.depth - v) * VIEW.depthX), roundCoordinate(-(TOKEN.depth - v) * VIEW.depthY - z)];
 
 const polygon = (points) => points.map((point) => point.join(",")).join(" ");
-const plural = (count, word) => `${count} ${word}${count === 1 ? "" : "s"}`;
+const plural = (count, word, localize) => localize(word === "person-hour" ? (count === 1 ? "{0} person-hour" : "{0} person-hours") : (count === 1 ? "{0} hour" : "{0} hours"), [count]);
 
 // A head-and-shoulders figure on a token's front face, whose top left corner is the origin.
 function figurePath() {
@@ -81,7 +82,7 @@ function shortfallGeometry(project, u, from, to) {
   return { front: left, right };
 }
 
-export function layoutHeadcountGlass({ periods, unit }, measureText, options) {
+export function layoutHeadcountGlass({ periods, unit }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const token = tokenPrototype();
   const pitch = columnPitch(), depth = glassDepth();
@@ -150,9 +151,9 @@ export function layoutHeadcountGlass({ periods, unit }, measureText, options) {
   const surplusHours = surplus.length ? sumAmounts(surplus.map((column) => column.difference)) : 0;
   const keyTexts = [
     { kind: "token", text: unit, strong: false },
-    { kind: "glass", text: "Glass level: required staff", strong: false },
-    { kind: "ghost", text: `Short: ${plural(shortHours, "person-hour")} in ${plural(short.length, "hour")}`, strong: true },
-    { kind: "surplus", text: `Above required: ${plural(surplusHours, "person-hour")} in ${plural(surplus.length, "hour")}`, strong: true },
+    { kind: "glass", text: localize("Glass level: required staff"), strong: false },
+    { kind: "ghost", text: localize("Short: {0} in {1}", [plural(shortHours, "person-hour", localize), plural(short.length, "hour", localize)]), strong: true },
+    { kind: "surplus", text: localize("Above required: {0} in {1}", [plural(surplusHours, "person-hour", localize), plural(surplus.length, "hour", localize)]), strong: true },
   ];
   const glyph = { width: roundCoordinate((TOKEN.width + 2 * GLASS.margin + depth * VIEW.depthX) * KEY.scale), height: roundCoordinate((TOKEN.height + depth * VIEW.depthY) * KEY.scale) };
   const plinthBottom = Math.max(...plinth.left.map(([, y]) => y), ...plinth.right.map(([, y]) => y));

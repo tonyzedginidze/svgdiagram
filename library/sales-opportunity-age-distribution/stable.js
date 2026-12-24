@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { OpportunityAgeBody, layoutOpportunityAge } from "./sales-opportunity-age-distribution.jsx";
@@ -49,8 +50,8 @@ export function validate(input) {
   requireDistinctText(rows.map(({ label }) => label), "opportunity labels");
   return { ...presentationText(input), stages, rows };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutOpportunityAge(parameters, measureText, options);
-  return { body: React.createElement(OpportunityAgeBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutOpportunityAge(parameters, measureText, options, localize);
+  return { body: React.createElement(OpportunityAgeBody, { layout, localize }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   Marker,
@@ -56,18 +57,18 @@ function measureCallout(event, number, valueText, style, textScale, measureText)
   };
 }
 
-export function layoutAnnotatedLine({ categories, values, valueLabel, events, prefix, suffix }, measureText, options) {
+export function layoutAnnotatedLine({ categories, values, valueLabel, events, prefix, suffix }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options),
     style = styleText(options),
     { padding, gap, textScale } = treatment;
   const nonnegative = values.every((value) => value >= 0);
   const scale = valueScale(nonnegative ? [0, ...values, Math.max(...values) === 0 ? 1 : 0] : values, { ticks: 5 });
-  const tickFormat = amountFormatter(scale.ticks, { prefix, suffix }),
-    format = amountFormatter(values, { prefix, suffix });
+  const tickFormat = amountFormatter(scale.ticks, { prefix, suffix }, localize.language),
+    format = amountFormatter(values, { prefix, suffix }, localize.language);
   const ticks = scale.ticks.map((value) => ({ value, text: measureLines([tickFormat(value)], { style: style.description, measureText }) }));
   const periods = categories.map((label) => wrapLines(label, { style: style.description, maxWidth: PLOT.periodWidth * textScale, wordCap: 120 * textScale, measureText }));
   const axisName = wrapLines(valueLabel, { style: style.title, maxWidth: 360 * textScale, wordCap: Infinity, measureText });
-  const caption = measureLines([CAPTION], { style: style.description, measureText });
+  const caption = measureLines([localize(CAPTION)], { style: style.description, measureText });
 
   const indexOf = new Map(categories.map((label, index) => [label, index]));
   const callouts = events.map((event, index) => {

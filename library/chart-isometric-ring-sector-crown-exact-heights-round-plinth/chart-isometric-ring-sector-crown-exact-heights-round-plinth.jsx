@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SolidShadow,
   StyleSolid,
   Surface,
@@ -99,16 +100,16 @@ const polygonDiscs = (polygon, gap) => {
   }));
 };
 
-export function layoutRingCrown({ segments, valueLabel, prefix, suffix }, measureText, options) {
+export function layoutRingCrown({ segments, valueLabel, prefix, suffix }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options),
     text = styleText(options),
     pad = geometry.padding,
     gap = geometry.gap,
-    format = amountFormatter(segments.map((segment) => segment.value), { prefix, suffix }),
+    format = amountFormatter(segments.map((segment) => segment.value), { prefix, suffix }, localize.language),
     highest = Math.max(...segments.map((segment) => segment.value)),
     heights = segments.map((segment) => roundCoordinate(valuePosition(segment.value, 0, highest) * CROWN.plotHeight)),
     labels = segments.map((segment) => wrapTitleBlock({ title: format(segment.value), description: segment.label }, { maxWidth: LABEL.maxWidth * geometry.textScale, wordCap: LABEL.wordCap * geometry.textScale, measureText, style: text })),
-    wrapCaption = (width) => wrapTitleBlock({ title: valueLabel, description: HEIGHT_NOTE }, { maxWidth: width * geometry.textScale, wordCap: Infinity, measureText, style: text }),
+    wrapCaption = (width) => wrapTitleBlock({ title: valueLabel, description: localize(HEIGHT_NOTE) }, { maxWidth: width * geometry.textScale, wordCap: Infinity, measureText, style: text }),
     middleCaption = wrapCaption(CAPTION.width),
     span = 360 / segments.length,
     draft = isometricProjection({ x: 0, y: 0, ...UNIT });

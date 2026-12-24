@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, boxFaces, evenCeil, isometricPaintOrder, mixHex, readableInk, seriesColors, styleGeometry,
   styleText, sumAmountProducts, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -21,15 +22,15 @@ function platform(x,y,width,extent) {
   return boxFaces(trayProjection(x,y),[-9,7-extent,-8],[width,extent,8]);
 }
 
-export function layoutComponentPartsRollup({assemblies,parts,componentUses},measureText,options) {
+export function layoutComponentPartsRollup({assemblies,parts,componentUses},measureText,options, localize = englishLabels) {
   const fit=(text,style=TYPE_SCALE.small,maxWidth=204)=>wrapLines(text,{measureText,style,maxWidth,wordCap:maxWidth+24});
   const index=new Map(parts.map(({id},i)=>[id,i]));
   const quantities=new Map(assemblies.map(({id,quantity})=>[id,quantity]));
   const totals=parts.map(({id})=>sumAmountProducts(componentUses.filter(({partId})=>partId===id)
     .map(({assemblyId,quantity})=>[quantities.get(assemblyId),quantity])));
   const title=wrapTitleBlock({
-    eyebrow:"Bill of materials",title:sumAmounts(totals)+" units across "+parts.length+" component types",
-    description:"Each block represents one item in a single finished kit",
+    eyebrow:localize("Bill of materials"),title:localize("{0} units across {1} component types", [sumAmounts(totals), parts.length]),
+    description:localize("Each block represents one item in a single finished kit"),
   },{measureText,style:styleText(options),maxWidth:632,wordCap:662});
   const top=title.height+63;
   const source=assemblies.map(({id,name,quantity},i)=>{
@@ -56,9 +57,9 @@ export function layoutComponentPartsRollup({assemblies,parts,componentUses},meas
   const foot=Math.max(source.at(-1).y+100,bins.at(-1).y+87);
   return {
     width:evenCeil(columns.right+columns.width+30),height:evenCeil(foot+40), title,top,source,bins,totals,foot,
-    headers:[fit("Build by subassembly",TYPE_SCALE.bodyStrong),fit("Order by component",TYPE_SCALE.bodyStrong)],
-    arrow:fit("Count by part",TYPE_SCALE.smallStrong,101),
-    note:fit("Each subassembly copy has its own tray · the bins sum the same component units across all copies",TYPE_SCALE.small,680),
+    headers:[fit(localize("Build by subassembly"),TYPE_SCALE.bodyStrong),fit(localize("Order by component"),TYPE_SCALE.bodyStrong)],
+    arrow:fit(localize("Count by part"),TYPE_SCALE.smallStrong,101),
+    note:fit(localize("Each subassembly copy has its own tray · the bins sum the same component units across all copies"),TYPE_SCALE.small,680),
   };
 }
 

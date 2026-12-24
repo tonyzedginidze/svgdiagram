@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   DESIGN_STYLE_OPTIONS,
   NUMERIC_AXIS_SCHEMA,
@@ -90,8 +91,8 @@ export function validate(value) {
   return { ...presentationText(value), xAxis, yAxis, bars, ...(value.referenceLine !== undefined && { referenceLine: validReference(value.referenceLine) }) };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options, theme }) {
-  const layout = layoutCostCurve(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, theme, label: localize = englishLabels }) {
+  const layout = layoutCostCurve(parameters, measureText, options, localize);
   return {
     body: React.createElement(CostCurveBody, { layout, accent: options.accent ?? theme.colors.accent }),
     width: layout.width,

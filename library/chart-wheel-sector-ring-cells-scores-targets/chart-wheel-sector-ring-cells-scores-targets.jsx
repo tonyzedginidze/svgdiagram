@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem, SolidShadow, StyleSolid, Surface, TitleBlock, accentShade, anyBoxesOverlap, castShadow, cylinderFaces, evenCeil, floorCirclePoint, isometricProjection,
   measureLegendItem, mixHex, placeRadialLabel, ringSectorFaces, roundCoordinate, seriesColors, styleGeometry, styleText, useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -25,7 +26,7 @@ const ARC_STEP = 4;
 const LABEL = Object.freeze({ maxWidth: 120, pushStep: 4, maxPush: 240 });
 // Key items below the wheel: wrap width of each and the gap above the row.
 const KEY = Object.freeze({ maxWidth: 200 });
-const SCALE_NOTE = (max) => `One ring per point, 0 at the hub to ${max} at the rim`;
+const SCALE_NOTE = (max, localize) => localize("One ring per point, 0 at the hub to {0} at the rim", [max]);
 // Page y times this maps the disc's projected ellipses back to circles, where radial label placement works.
 const ROUND = 1 / SQUASH;
 // Spacing of the stacked discs that stand in for the wheel's silhouette in that circular space.
@@ -61,7 +62,7 @@ function floorArc(radius, startAngle, endAngle) {
   return Array.from({ length: steps + 1 }, (_, index) => floorCirclePoint([0, 0], radius, startAngle + ((endAngle - startAngle) * index) / steps));
 }
 
-export function layoutWheelRingCells({ segments, scoreMax, currentLabel, targetLabel }, measureText, options) {
+export function layoutWheelRingCells({ segments, scoreMax, currentLabel, targetLabel }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), text = styleText(options), pad = geometry.padding, gap = geometry.gap;
   const hasTargets = segments.some((segment) => segment.target !== undefined);
   const blocks = segments.map((segment) => wrapTitleBlock({
@@ -71,7 +72,7 @@ export function layoutWheelRingCells({ segments, scoreMax, currentLabel, targetL
   const keys = [
     { kind: "current", item: measureLegendItem({ label: currentLabel }, { maxWidth: KEY.maxWidth, wordCap: Infinity, measureText }) },
     ...(hasTargets ? [{ kind: "target", item: measureLegendItem({ label: targetLabel }, { shape: "line", maxWidth: KEY.maxWidth, wordCap: Infinity, measureText }) }] : []),
-    { kind: "scale", item: measureLegendItem({ label: SCALE_NOTE(scoreMax) }, { maxWidth: KEY.maxWidth * 1.6, measureText }) },
+    { kind: "scale", item: measureLegendItem({ label: SCALE_NOTE(scoreMax, localize) }, { maxWidth: KEY.maxWidth * 1.6, measureText }) },
   ];
   const sectors = wheelSectors(segments, scoreMax);
   const discRadius = WHEEL.outer + DISC.margin;

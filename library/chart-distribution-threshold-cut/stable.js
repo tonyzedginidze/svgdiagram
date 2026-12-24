@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireKnownFields, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -41,8 +42,8 @@ export function validate(input) {
   return { ...presentationText(input), label, unit, start, binWidth, threshold, counts };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutDistributionCut(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutDistributionCut(parameters, measureText, options, localize);
   return { body: React.createElement(DistributionCutBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

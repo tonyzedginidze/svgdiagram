@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, evenCeil,
   mixHex, prismFaceFills, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, textOn, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -14,24 +15,24 @@ function minimalCoalitions(members, threshold) {
     .sort((a, b) => a.group.length - b.group.length || a.total - b.total);
 }
 
-export function layoutApprovalQuorum({ threshold, members }, measureText, options) {
-  const format = amountFormatter([threshold, ...members.map(({ voteWeight }) => voteWeight)]);
+export function layoutApprovalQuorum({ threshold, members }, measureText, options, localize = englishLabels) {
+  const format = amountFormatter([threshold, ...members.map(({ voteWeight }) => voteWeight)], undefined, localize.language);
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 155) => wrapLines(text, { style, measureText, maxWidth, wordCap: maxWidth + 28 });
   const entries = members.map((member, i) => ({ ...member, index: i, code: String.fromCharCode(65 + i) }));
   const coalitions = minimalCoalitions(entries, threshold);
   const summary = wrapTitleBlock({
-    eyebrow: "Minimal approval combinations",
-    title: format(coalitions.length) + (coalitions.length === 1 ? " combination" : " combinations"),
-    description: "Approval threshold · " + format(threshold) + (threshold === 1 ? " vote" : " votes"),
+    eyebrow: localize("Minimal approval combinations"),
+    title: localize(coalitions.length === 1 ? "{0} combination" : "{0} combinations", [format(coalitions.length)]),
+    description: localize(threshold === 1 ? "Approval threshold · {0} vote" : "Approval threshold · {0} votes", [format(threshold)]),
   }, { measureText, style: styleText(options), maxWidth: 221, wordCap: 270 });
   const key = entries.map(({ code, label, voteWeight }) => fit(code + "  " + label + " · " + format(voteWeight), TYPE_SCALE.smallStrong));
   const texts = coalitions.map(({ group, total }) => ({
     key: fit(group.map(({ code }) => code).join(" + "), TYPE_SCALE.bodyStrong),
-    total: fit(format(total) + (total === 1 ? " vote" : " votes"), TYPE_SCALE.small),
+    total: fit(localize(total === 1 ? "{0} vote" : "{0} votes", [format(total)]), TYPE_SCALE.small),
   }));
   const pitch = evenCeil(Math.max(FRAME.pitch, ...texts.flatMap(({ key, total }) => [key.width, total.width]).map((width) => width + 17)));
   const totalHeight = Math.max(...coalitions.map(({ total }) => total));
-  const thresholdTag = fit("Approval threshold", TYPE_SCALE.smallStrong);
+  const thresholdTag = fit(localize("Approval threshold"), TYPE_SCALE.smallStrong);
   const left = FRAME.depth + FRAME.inset + 11;
   const keyHeight = Math.max(...key.map(({ height }) => height));
   const originY = summary.height + 10 + keyHeight + 18 + FRAME.depth * 0.41 + FRAME.height;
@@ -57,7 +58,7 @@ export function layoutApprovalQuorum({ threshold, members }, measureText, option
   });
   const keyWidth = key.reduce((sum, text) => sum + text.width + FRAME.keyGap + 15, 0);
   const ends = project([span, FRAME.depth, 0])[0];
-  const caption = fit("Each stack loses eligibility if any member is removed", TYPE_SCALE.small, 390);
+  const caption = fit(localize("Each stack loses eligibility if any member is removed"), TYPE_SCALE.small, 390);
   const width = evenCeil(Math.max(ends + thresholdTag.width + 21, FRAME.inset + keyWidth, caption.width + FRAME.inset * 2));
   const footerY = originY + Math.max(...texts.map(({ key, total }) => key.height + total.height)) + 33;
   const thresholdY = project([0, FRAME.depth, height(threshold)])[1];

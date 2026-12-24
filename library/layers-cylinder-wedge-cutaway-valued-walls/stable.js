@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, optionalUnit, requireDistinctText, requireKnownFields,
   requireList, requirePercentageTotal, requiredNumber, requiredText, sharesOf, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -71,8 +72,8 @@ export function validate(input) {
   return { ...presentationText(input), layers, ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), totalLabel };
 }
 
-export function render(parameters, { measureText, options: chosen, theme }) {
-  const layout = layoutCylinderCutaway(parameters, measureText, chosen);
+export function render(parameters, { measureText, options: chosen, theme, label: localize = englishLabels }) {
+  const layout = layoutCylinderCutaway(parameters, measureText, chosen, localize);
   return {
     body: React.createElement(CylinderCutawayBody, { layout, accent: chosen?.accent ?? theme.colors.accent }),
     width: layout.width, height: layout.height, text: presentationText(parameters),

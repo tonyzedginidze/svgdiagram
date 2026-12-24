@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   edgeSchema,
@@ -92,8 +93,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutArcDiagram(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutArcDiagram(parameters, measureText, options, localize);
   return {
     body: React.createElement(ArcDiagramBody, { layout, options }),
     width: layout.width,

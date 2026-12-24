@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredExactText, requiredText,
 } from "svgdiagram-ai/kit";
@@ -79,8 +80,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutYamazumi(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutYamazumi(chart, measureText, options, localize);
   return { body: React.createElement(YamazumiBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

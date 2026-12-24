@@ -1,8 +1,8 @@
 import React from "react";
-import { TYPE_SCALE, styleText, StyleSolid, TextLines, Connector, wrapLines, amountFormatter, itemColors, mixHex, styleGeometry, useTheme, evenCeil, roundCoordinate, TextFitError } from "svgdiagram-ai/kit";
+import { englishLabels, TYPE_SCALE, styleText, StyleSolid, TextLines, Connector, wrapLines, amountFormatter, itemColors, mixHex, styleGeometry, useTheme, evenCeil, roundCoordinate, TextFitError } from "svgdiagram-ai/kit";
 const TAPER = Object.freeze({ maximumHeight: 220, minimumPitch: 156, depthX: 32, depthY: -19, headingGap: 8, datumGap: 18, margin: 16 });
-export function layoutTaperSections(parameters, measureText, options = {}) {
- const format = amountFormatter(parameters.stages.map(({ value }) => value));
+export function layoutTaperSections(parameters, measureText, options = {}, localize = englishLabels) {
+ const format = amountFormatter(parameters.stages.map(({ value }) => value), undefined, localize.language);
  const labels = parameters.stages.map((stage) => ({ ...stage, titleBlock: wrapLines(stage.title, { style: styleText(options).title, maxWidth: 132, wordCap: Infinity, measureText }), valueBlock: wrapLines(format(stage.value), { style: TYPE_SCALE.display, maxWidth: 132, wordCap: Infinity, measureText }) }));
  const unit = wrapLines(parameters.unit, { style: TYPE_SCALE.body, maxWidth: 240, wordCap: Infinity, measureText });
  const labelHeight = Math.max(...labels.map(({ titleBlock, valueBlock }) => titleBlock.height + TAPER.headingGap + valueBlock.height));

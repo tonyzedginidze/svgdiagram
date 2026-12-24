@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, boxFaces, evenCeil, isometricProjection,
   mixHex, roundedRectPath, scopedId, seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -42,24 +43,24 @@ function tray(x, y, count, maxRows, original) {
   return { base, tokens, entry, exit };
 }
 
-export function layoutRankedBallotTransferTrays({ candidates, ballots }, measureText, options) {
+export function layoutRankedBallotTransferTrays({ candidates, ballots }, measureText, options, localize = englishLabels) {
   const { first, final, moved, eliminated, continuing } = tally(candidates, ballots);
   const minimum = Math.floor(continuing / 2) + 1;
   const winning = final.findIndex((size, i) => i !== eliminated && size >= minimum);
   const fit = (value, style = TYPE_SCALE.small, maxWidth = 170) => wrapLines(value, { measureText, style, maxWidth, wordCap: maxWidth + 28 });
   const summary = wrapTitleBlock({
-    eyebrow: "Round-two result",
-    title: winning < 0 ? "Tied final tally" : candidates[winning].name + " takes " + final[winning] + " of " + continuing,
-    description: minimum + " continuing ballots needed for a majority",
+    eyebrow: localize("Round-two result"),
+    title: winning < 0 ? localize("Tied final tally") : localize("{0} takes {1} of {2}", [candidates[winning].name, final[winning], continuing]),
+    description: localize("{0} continuing ballots needed for a majority", [minimum]),
   }, { measureText, style: styleText(options), maxWidth: 350, wordCap: 398 });
-  const headers = ["First choices", "After elimination"].map((value) => fit(value, TYPE_SCALE.smallStrong));
-  const key = ["Each token is one ballot", "From the eliminated choice"].map((value) => fit(value, TYPE_SCALE.small, 330));
+  const headers = [localize("First choices"), localize("After elimination")].map((value) => fit(value, TYPE_SCALE.smallStrong));
+  const key = [localize("Each token is one ballot"), localize("From the eliminated choice")].map((value) => fit(value, TYPE_SCALE.small, 330));
   const names = candidates.map(({ name }) => fit(name, TYPE_SCALE.smallStrong));
-  const exhausted = fit("Exhausted ballots", TYPE_SCALE.smallStrong);
+  const exhausted = fit(localize("Exhausted ballots"), TYPE_SCALE.smallStrong);
   const finalLabels = final.map((size, i) => fit(i === eliminated
-    ? size + " exhausted"
-    : size + " total · " + moved[i] + " transferred"));
-  const firstLabels = first.map((size, i) => fit(size + (size === 1 ? " ballot" : " ballots") + (i === eliminated ? " · eliminated" : "")));
+    ? localize("{0} exhausted", [size])
+    : localize("{0} total · {1} transferred", [size, moved[i]])));
+  const firstLabels = first.map((size, i) => fit(localize(i === eliminated ? "{0} · eliminated" : "{0}", [localize(size === 1 ? "{0} ballot" : "{0} ballots", [size])])));
   const maxRows = Math.max(1, Math.ceil(Math.max(...first, ...final) / TRAY.columns));
   const trayHeight = (TRAY.columns * TRAY.step + maxRows * TRAY.step + 2 * TRAY.pad) / 4 + 12;
   const rowHeight = evenCeil(trayHeight + Math.max(...names.map(({ height }) => height)) + 44);

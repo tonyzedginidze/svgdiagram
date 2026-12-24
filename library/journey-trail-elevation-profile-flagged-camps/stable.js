@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   DESIGN_STYLE_OPTIONS,
   presentationText,
@@ -106,8 +107,8 @@ export function validate(v) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutTrailProfile(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTrailProfile(parameters, measureText, options, localize);
   return {
     body: React.createElement(TrailProfileBody, { layout, options }),
     width: layout.width,

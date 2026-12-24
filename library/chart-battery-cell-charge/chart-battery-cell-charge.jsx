@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   TITLE_BLOCK_STYLE, TYPE_SCALE, TextLines, TitleBlock, accentShade, amountFormatter, evenCeil, measureLines, mixHex, roundCoordinate, roundedRectPath, scopedId, seriesColors, styleGeometry, styleText, useTheme,
   wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -28,10 +29,10 @@ function cellCharges(value) {
   return Array.from({ length: CELL.count }, (_, index) => (index < full ? 1 : index === full ? tenths - full : 0));
 }
 
-export function layoutBatteryCells({ metrics }, measureText, options) {
+export function layoutBatteryCells({ metrics }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const blockStyle = { ...TITLE_BLOCK_STYLE, title: style.title };
-  const format = amountFormatter(metrics.map(({ value }) => value), { suffix: "%" });
+  const format = amountFormatter(metrics.map(({ value }) => value), { suffix: "%" }, localize.language);
   const values = metrics.map((metric) => measureLines([format(metric.value)], { style: TYPE_SCALE.display, measureText }));
   const blocks = metrics.map((metric) => wrapTitleBlock(metric, { maxWidth: TEXT.width, wordCap: TEXT.wordCap, measureText, style: blockStyle }));
   const valueX = padding + BATTERY_WIDTH + TEXT.valueGap;
@@ -65,7 +66,7 @@ export function layoutBatteryCells({ metrics }, measureText, options) {
     top += rowHeight + TEXT.rowGap;
     return battery;
   });
-  const keyText = measureLines([KEY_TEXT], { style: TYPE_SCALE.small, measureText });
+  const keyText = measureLines([localize(KEY_TEXT)], { style: TYPE_SCALE.small, measureText });
   const keyY = top - TEXT.rowGap + TEXT.keyGap;
   return {
     width: evenCeil(textX + textWidth + padding),

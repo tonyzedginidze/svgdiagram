@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { MixerBody, SCALE, layoutMixer } from "./spectrum-mixer-faders-value-target-gap.jsx";
@@ -74,8 +75,8 @@ export function validate(value) {
   return { ...presentationText(value), valueLabel, targetLabel, rows };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutMixer(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutMixer(parameters, measureText, localize);
   return {
     body: React.createElement(MixerBody, { layout, options }),
     width: layout.width,

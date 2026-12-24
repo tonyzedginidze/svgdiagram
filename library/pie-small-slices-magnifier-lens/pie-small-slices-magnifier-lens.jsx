@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, arcPath, decimalIntegerGrid, evenCeil, legendColumns, measureLegendItem, measureLines,
   mixHex, pieSlices, pointOnCircle, readableInk, roundCoordinate, scopedId, sectorPath, segmentBoxRange, seriesColors, shareTexts, spreadLabels,
   styleText, sumAmounts, textOn, useTheme, wrapTitleBlock,
@@ -30,9 +31,9 @@ export function smallRun(values) {
   return [small[0], small.at(-1)];
 }
 
-export function layoutLensPie({ segments, prefix = "", suffix = "" }, measureText, options = {}) {
+export function layoutLensPie({ segments, prefix = "", suffix = "" }, measureText, options = {}, localize = englishLabels) {
   const values = segments.map(({ value }) => value), total = sumAmounts(values);
-  const format = amountFormatter([...values, total], { prefix, suffix }), shares = shareTexts(values);
+  const format = amountFormatter([...values, total], { prefix, suffix }, localize.language), shares = shareTexts(values, localize.language);
   const [first, last] = smallRun(values);
   // The pie turns so the small run faces the lens on its right, keeping the supplied order.
   const unturned = pieSlices(values);
@@ -63,7 +64,7 @@ export function layoutLensPie({ segments, prefix = "", suffix = "" }, measureTex
   });
   const calloutBottom = Math.max(...callouts.map(({ y, block }) => y + block.height));
   const firstLeaderX = Math.min(...callouts.map(({ leader }) => leader[0][0]));
-  const note = measureLines([`Magnified ${magnification}x`], { measureText, style: TYPE_SCALE.smallStrong });
+  const note = measureLines([localize("Magnified {0}x", [magnification])], { measureText, style: TYPE_SCALE.smallStrong });
   const noteY = lensY + LENS.radius + LENS.frame + 8;
   const noteBox = { x: lensX - note.width / 2, y: noteY, width: note.width, height: note.height };
   const noteIntersectsLeader = callouts.some(({ leader }) => segmentBoxRange(...leader, noteBox) !== null);

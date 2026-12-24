@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, calendarDay, requireList,
 } from "svgdiagram-ai/kit";
 import { ForecastWindowTighteningBody, layoutForecastWindowTightening } from "./roadmap-forecast-window-tightening.jsx";
@@ -70,8 +71,8 @@ export function validate(input) {
   return { ...presentationText(input), targetDate: input.targetDate, checkpoints };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutForecastWindowTightening(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutForecastWindowTightening(parameters, measureText, options, localize);
   return { body: React.createElement(ForecastWindowTighteningBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

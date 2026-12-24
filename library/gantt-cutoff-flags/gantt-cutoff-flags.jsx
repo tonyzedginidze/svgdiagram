@@ -1,21 +1,21 @@
 import React from "react";
-import { Connector, STATUS_TONES, Surface, TextLines, TitleBlock, TYPE_SCALE, accentShade, measureLines, mixHex, roundCoordinate, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, STATUS_TONES, Surface, TextLines, TitleBlock, TYPE_SCALE, accentShade, measureLines, mixHex, roundCoordinate, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
-export function measure({ tasks }, measureText, options) {
+export function measure({ tasks }, measureText, options, localize = englishLabels) {
   const style = styleText(options);
   const entries = tasks.map(task => {
     const { label, start, end, target } = task;
-    const interval = start === end ? `Day ${start}` : `Days ${start}–${end}`;
+    const interval = start === end ? localize("Day {0}", [start]) : localize("Days {0}–{1}", [start, end]);
     const difference = end - target;
     const days = Math.abs(difference);
-    const status = difference === 0 ? "on time" : `${days} ${days === 1 ? "day" : "days"} ${difference > 0 ? "late" : "early"}`;
-    const block = wrapTitleBlock({ title: label, description: `${interval} · due ${target} · ${status}` },
+    const status = difference === 0 ? localize("on time") : localize(days === 1 ? difference > 0 ? "{0} day late" : "{0} day early" : difference > 0 ? "{0} days late" : "{0} days early", [days]);
+    const block = wrapTitleBlock({ title: label, description: localize("{0} · due {1} · {2}", [interval, target, status]) },
       { measureText, style, maxWidth: 156, wordCap: 500 });
     return { ...task, block };
   });
   const days = Math.max(...tasks.map(t => Math.max(t.end, t.target)));
   const ticks = Array.from({ length: days }, (_, i) => measureLines([String(i + 1)], { measureText, style: TYPE_SCALE.smallStrong }));
-  const heading = measureLines(["Project day"], { measureText, style: TYPE_SCALE.smallStrong });
+  const heading = measureLines([localize("Project day")], { measureText, style: TYPE_SCALE.smallStrong });
   const left = Math.max(heading.width, ...entries.map(t => t.block.width)) + 28, row = Math.max(57, ...entries.map(t => t.block.height + 18));
   const cell = Math.max(30, roundCoordinate(280 / days));
   return { entries, ticks, heading, left, row, cell, width: left + cell * days + 18, height: 33 + row * entries.length };

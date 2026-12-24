@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Callout, Connector, Surface, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, measureCallout, mixHex, roundCoordinate, scopedId, shareTexts, sumAmounts,
   useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -44,11 +45,11 @@ export function bucketWaterDepth(share) {
   return (low + high) / 2;
 }
 
-export function layoutBucket({ prefix, suffix, capacityLabel, capacity, remainingLabel, segments }, measureText) {
+export function layoutBucket({ prefix, suffix, capacityLabel, capacity, remainingLabel, segments }, measureText, localize = englishLabels) {
   const values = segments.map((segment) => segment.value);
   const kept = sumAmounts([capacity, ...values.map((value) => -value)]);
-  const format = amountFormatter([capacity, kept, ...values], { prefix, suffix });
-  const shares = shareTexts([...values, kept]);
+  const format = amountFormatter([capacity, kept, ...values], { prefix, suffix }, localize.language);
+  const shares = shareTexts([...values, kept], localize.language);
   const callout = (title, description) => measureCallout({ title, description }, { maxWidth: LABEL.calloutWidth, wordCap: LABEL.calloutWidth + 40, measureText });
   const inflowCallout = callout(capacityLabel, format(capacity));
   const keptCallout = callout(remainingLabel, `${format(kept)} · ${shares[segments.length]}`);
@@ -79,7 +80,7 @@ export function layoutBucket({ prefix, suffix, capacityLabel, capacity, remainin
   });
   const labelsTop = floorY + LABEL.top;
   const labelsBottom = labelsTop + Math.max(...leakLabels.map((label) => label.height));
-  const note = wrapLines("Stream widths share one scale. The water level shows the kept share by area.", { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, measureText });
+  const note = wrapLines(localize("Stream widths share one scale. The water level shows the kept share by area."), { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, measureText });
   const noteY = labelsBottom + NOTE.top;
   const inflowY = PADDING + SPOUT.height + SPOUT.drop / 2;
   const waterY = baseY + BUCKET.baseRound - depth;

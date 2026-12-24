@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, sumAmounts, countedFishboneInstruction, countedFishboneSchema, presentationInstruction, validCountedFishbone,
 } from "svgdiagram-ai/kit";
 import { CellBladesBody, layoutCellBlades } from "./fishbone-cell-blades.jsx";
@@ -36,8 +37,8 @@ export function validate(value) {
   return validated;
 }
 
-export function render({ title, subtext, effect, unit, categories, causes }, { measureText, options }) {
-  const layout = layoutCellBlades({ effect, unit, categories, causes }, measureText, options);
+export function render({ title, subtext, effect, unit, categories, causes }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCellBlades({ effect, unit, categories, causes }, measureText, options, localize);
   return {
     body: React.createElement(CellBladesBody, { layout, options }),
     width: layout.width,

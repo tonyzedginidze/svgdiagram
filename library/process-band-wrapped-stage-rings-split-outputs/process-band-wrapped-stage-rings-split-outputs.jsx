@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleShape, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrudedWalls, itemColors, measureLines, mixHex, offsetBand, prismFaceFills, rampColors,
   roundCoordinate, roundedPolygonPath, scopedId, shareTexts, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -98,11 +99,11 @@ function visibleRuns(hidden) {
 
 const smoothstep = (t) => t * t * (3 - 2 * t);
 
-export function layoutWrappedBandSplit({ sourceLabel, total, unit, stages, outputs }, measureText, options) {
+export function layoutWrappedBandSplit({ sourceLabel, total, unit, stages, outputs }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const half = BAND.height / 2, wall = project([0, 0, BAND.depth]);
-  const format = amountFormatter([total, ...outputs.map((output) => output.value)], { suffix: unit ?? "" });
-  const shares = shareTexts(outputs.map((output) => output.value));
+  const format = amountFormatter([total, ...outputs.map((output) => output.value)], { suffix: unit ?? "" }, localize.language);
+  const shares = shareTexts(outputs.map((output) => output.value), localize.language);
 
   const sourceTitle = wrapLines(sourceLabel, { style: style.title, maxWidth: SOURCE.width, wordCap: Infinity, measureText });
   const sourceAmount = measureLines([format(total)], { style: TYPE_SCALE.bodyStrong, measureText });
@@ -203,7 +204,7 @@ export function layoutWrappedBandSplit({ sourceLabel, total, unit, stages, outpu
   ];
   const minX = Math.min(...boxes.map(([x]) => x)), maxX = Math.max(...boxes.map(([x]) => x));
   const minY = Math.min(...boxes.map(([, y]) => y)), maxY = Math.max(...boxes.map(([, y]) => y));
-  const note = wrapLines("Band and ribbon widths to scale of the total · ring spacing shows stage order only", { style: TYPE_SCALE.small, maxWidth: Math.max(LABEL.width, maxX - minX), measureText });
+  const note = wrapLines(localize("Band and ribbon widths to scale of the total · ring spacing shows stage order only"), { style: TYPE_SCALE.small, maxWidth: Math.max(LABEL.width, maxX - minX), measureText });
   const noteY = maxY + NOTE.gap;
   const shift = [padding - minX, padding - minY];
   return {

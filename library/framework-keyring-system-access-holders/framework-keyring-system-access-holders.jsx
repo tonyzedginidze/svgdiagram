@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem, Pill, STATUS_TONES, StyleCard, StyleSolid, TYPE_SCALE, TextFitError, TextLines, anyBoxesOverlap, boxesOverlap, evenCeil, extrusionFaces, measureLegendItem,
   measurePill, mixHex, rampColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -30,7 +31,7 @@ const RAMP = Object.freeze({ faintest: 0.78 });
 const WARNING_ICON = "tabler:alert-triangle";
 
 const binOf = (value) => BINS.findIndex((bin) => value >= bin.min && value <= bin.max);
-const holderText = (value) => `${value} ${value === 1 ? "holder" : "holders"}`;
+const holderText = (value, localize) => localize(value === 1 ? "{0} holder" : "{0} holders", [value]);
 
 const circle = (cx, cy, radius, samples) => Array.from({ length: samples }, (_, index) => {
   const turn = (2 * Math.PI * index) / samples;
@@ -77,26 +78,26 @@ function clearRadiusFor(width, height) {
   }));
 }
 
-function measureLabels(systems, measureText, style) {
+function measureLabels(systems, measureText, style, localize) {
   return systems.map((system) => {
     const name = wrapLines(system.label, { style: style.title, maxWidth: LABEL.text, wordCap: Infinity, measureText });
     const single = system.value === 1;
-    const pill = measurePill(holderText(system.value), { size: LABEL.pill, ...(single ? { icon: WARNING_ICON } : { dot: true }), measureText });
+    const pill = measurePill(holderText(system.value, localize), { size: LABEL.pill, ...(single ? { icon: WARNING_ICON } : { dot: true }), measureText });
     const width = Math.ceil(Math.max(name.width, pill.width)) + LABEL.padX * 2;
     return { name, pill, single, width, height: LABEL.padY * 2 + name.height + LABEL.pillGap + pill.height };
   });
 }
 
-function measureSummary(systems, measureText) {
+function measureSummary(systems, measureText, localize) {
   const singles = systems.filter((system) => system.value === 1).length;
-  const figure = wrapLines(`${singles} of ${systems.length}`, { style: TYPE_SCALE.display, maxWidth: SUMMARY.note, measureText });
-  const note = wrapLines(singles === 1 ? "system has a single keyholder" : "systems have a single keyholder", { style: TYPE_SCALE.small, maxWidth: SUMMARY.note, measureText });
+  const figure = wrapLines(localize("{0} of {1}", [singles, systems.length]), { style: TYPE_SCALE.display, maxWidth: SUMMARY.note, measureText });
+  const note = wrapLines(singles === 1 ? localize("system has a single keyholder") : localize("systems have a single keyholder"), { style: TYPE_SCALE.small, maxWidth: SUMMARY.note, measureText });
   const width = Math.ceil(Math.max(figure.width, note.width)) + SUMMARY.padX * 2;
   return { singles, figure, note, width, height: SUMMARY.padY * 2 + figure.height + SUMMARY.gap + note.height };
 }
 
-function measureLegend(measureText) {
-  const items = BINS.map((bin) => measureLegendItem({ label: bin.label }, { maxWidth: LEGEND.maxWidth, measureText }));
+function measureLegend(measureText, localize) {
+  const items = BINS.map((bin) => measureLegendItem({ label: localize(bin.label) }, { maxWidth: LEGEND.maxWidth, measureText }));
   const height = Math.max(...items.map((item) => item.height)) + LEGEND.padY * 2;
   const width = items.reduce((sum, item) => sum + item.width, 0) + LEGEND.itemGap * (items.length - 1) + LEGEND.padX * 2;
   return { items, width: Math.ceil(width), height: Math.ceil(height) };
@@ -133,11 +134,11 @@ function placeCard([x, y], { width, height }, keyPoints) {
   return boxAt(reach);
 }
 
-export function layoutKeyring({ systems }, measureText, options) {
+export function layoutKeyring({ systems }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const labels = measureLabels(systems, measureText, style);
-  const summary = measureSummary(systems, measureText);
-  const legend = measureLegend(measureText);
+  const labels = measureLabels(systems, measureText, style, localize);
+  const summary = measureSummary(systems, measureText, localize);
+  const legend = measureLegend(measureText, localize);
   const bowRing = (KEY.bow + RING.bowGap / 2) / Math.sin(Math.PI / systems.length) - KEY.bowOffset;
   const summaryRing = clearRadiusFor(summary.width, summary.height) + SUMMARY.inset + KEY.bow - KEY.bowOffset;
   const ring = Math.ceil(Math.max(RING.minRadius, bowRing, summaryRing));

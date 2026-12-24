@@ -1,18 +1,18 @@
 import React from "react";
-import { Connector, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, accentTint, cardShadowReach, evenCeil, layoutColumns, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, accentTint, cardShadowReach, evenCeil, layoutColumns, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // One continuous band keeps the proposed states ordered; exact routes belong to the shared column-layout engine.
 const CHAIN = Object.freeze({ inner: 168, minimumHeight: 84, minimumGap: 60, headingGap: 10, wordCap: 360 });
 // Each measured bay attaches to its own transition run, with a flat raised cap preserving visible leader contact.
 const ASSUMPTION = Object.freeze({ inner: 208, drop: 28, capHalf: 16, shoulder: 12 });
 
-export async function layoutStateChain({ nodes, edges }, measureText, options) {
+export async function layoutStateChain({ nodes, edges }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), textStyle = styleText(options);
   const { padding, gap, textScale } = treatment;
   const shadow = cardShadowReach(options);
   const states = nodes.map(node => ({ ...node, block: wrapTitleBlock(node, { maxWidth: CHAIN.inner * textScale, wordCap: CHAIN.wordCap * textScale, measureText, style: textStyle }) }));
-  const assumptions = edges.map(edge => ({ ...edge, block: wrapTitleBlock({ eyebrow: "Assumption", title: edge.label }, { maxWidth: ASSUMPTION.inner, wordCap: CHAIN.wordCap, measureText, style: { title: TYPE_SCALE.body, gap: 6 } }) }));
-  const heading = wrapEyebrow("Proposed chain", { maxWidth: CHAIN.inner, measureText });
+  const assumptions = edges.map(edge => ({ ...edge, block: wrapTitleBlock({ eyebrow: localize("Assumption"), title: edge.label }, { maxWidth: ASSUMPTION.inner, wordCap: CHAIN.wordCap, measureText, style: { title: TYPE_SCALE.body, gap: 6 } }) }));
+  const heading = wrapEyebrow(localize("Proposed chain"), { maxWidth: CHAIN.inner, measureText });
   const nodeWidth = evenCeil(Math.max(CHAIN.inner, ...states.map(state => state.block.width)) + padding * 2);
   const nodeHeight = evenCeil(Math.max(CHAIN.minimumHeight, ...states.map(state => state.block.height + padding * 2)));
   const bayWidth = evenCeil(Math.max(ASSUMPTION.inner, ...assumptions.map(assumption => assumption.block.width)) + padding * 2) + shadow;

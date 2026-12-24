@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   AmountLabel, BADGE_SIZES, Badge, Connector, Pill, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, boxFaces,
   contactShadow, diagonalFloorPoint, evenCeil, extrusionFaces, isometricProjection, measureAmountLabel, measureBadgeLabel, measurePill, mixHex, prismFaceFills,
   roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
@@ -103,8 +104,8 @@ function frontText(level, index, measureText, style) {
   return { label, description, number: measureBadgeLabel(String(index + 1), { size: SLAB.badge, measureText }) };
 }
 
-function groundText(valueLabel, measureText) {
-  const eyebrow = wrapEyebrow("Floor gaps to scale", { maxWidth: GROUND.textWidth, wordCap: Infinity, measureText });
+function groundText(valueLabel, measureText, localize) {
+  const eyebrow = wrapEyebrow(localize("Floor gaps to scale"), { maxWidth: GROUND.textWidth, wordCap: Infinity, measureText });
   const label = wrapLines(valueLabel, { style: TYPE_SCALE.small, maxWidth: GROUND.textWidth, wordCap: Infinity, measureText });
   return { eyebrow, label, width: Math.ceil(Math.max(eyebrow.width, label.width)), height: eyebrow.height + GROUND.textGap + label.height };
 }
@@ -130,20 +131,20 @@ function ladderParts(project, center, z, top) {
   };
 }
 
-export function layoutFloorLadders({ levels, unit, valueLabel, currentMarker }, measureText, options) {
+export function layoutFloorLadders({ levels, unit, valueLabel, currentMarker }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const badgeSize = BADGE_SIZES[SLAB.badge].badgeSize;
   const texts = levels.map((level, index) => frontText(level, index, measureText, style));
   const labelColumn = Math.ceil(Math.max(...texts.map((text) => text.label.width)));
   const descriptionColumn = Math.ceil(Math.max(...texts.map((text) => text.description.width)));
   const thickness = evenCeil(Math.max(badgeSize, ...texts.flatMap((text) => [text.label.height, text.description.height])) + SLAB.padY * 2);
-  const ground = groundText(valueLabel, measureText);
+  const ground = groundText(valueLabel, measureText, localize);
   const groundThickness = evenCeil(Math.max(GROUND.glyphHeight, ground.height) + SLAB.padY * 2);
   const rowWidth = badgeSize + SLAB.badgeGap + labelColumn + SLAB.columnGap + descriptionColumn;
   const length = evenCeil(Math.max(rowWidth, GROUND.glyphWidth + SLAB.badgeGap + ground.width) + SLAB.padX * 2);
 
   const values = levels.map((level) => level.value);
-  const scale = gapScale(values), format = amountFormatter(values, { suffix: unit });
+  const scale = gapScale(values), format = amountFormatter(values, { suffix: unit }, localize.language);
   const amounts = values.map((value) => measureAmountLabel(format(value), measureText));
   let top = groundThickness;
   const floors = levels.map((level, index) => {

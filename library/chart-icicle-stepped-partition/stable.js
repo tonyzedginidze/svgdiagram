@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   NODE_ID_PROPERTIES,
   STABLE_RESPONSE_PROPERTIES,
@@ -95,8 +96,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutSteppedIcicle(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSteppedIcicle(parameters, measureText, options, localize);
   return {
     body: React.createElement(SteppedIcicleBody, { layout, options }),
     width: layout.width,

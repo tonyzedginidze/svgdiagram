@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   optionalUnit,
   presentationInstruction,
@@ -83,8 +84,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutCliffStrata(parameters, measureText);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCliffStrata(parameters, measureText, localize);
   return {
     body: React.createElement(CliffStrataBody, { layout, options }),
     width: layout.width,

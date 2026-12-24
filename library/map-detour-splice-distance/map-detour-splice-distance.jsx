@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, mixHex, readableInk, roundCoordinate, seriesColors, styleText,
   sumAmounts, useTheme, valueScale, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -20,12 +21,12 @@ function trackLengths(points) {
   return points.slice(1).map(({x,y},i)=>Math.hypot(sumAmounts([x,-points[i].x]),sumAmounts([y,-points[i].y])));
 }
 
-export function layoutDetourSpliceDistance({unit,width,depth,waypoints,referencePath,alternatePath},measureText,options) {
+export function layoutDetourSpliceDistance({unit,width,depth,waypoints,referencePath,alternatePath},measureText,options, localize = englishLabels) {
   const fit=(text,style=TYPE_SCALE.small,maxWidth=175)=>wrapLines(text,{measureText,style,maxWidth,wordCap:Math.max(maxWidth+26,Math.ceil(measureText(text,style)))});
   const {prefix,suffix}=sharedEnds(referencePath,alternatePath);
   const scale=Math.min(495/width,274/depth);
   const floorW=width*scale,floorH=depth*scale;
-  const fmt=amountFormatter([width,depth]);
+  const fmt=amountFormatter([width,depth], undefined, localize.language);
   const distance=(value)=>{
     const rounded=Number(value.toPrecision(4));
     return (rounded===value?"":"~")+fmt(rounded)+" "+unit;
@@ -39,8 +40,8 @@ export function layoutDetourSpliceDistance({unit,width,depth,waypoints,reference
   });
   const change=sumAmounts([parts[1].part,-parts[0].part]);
   const summary=wrapTitleBlock({
-    eyebrow:"Route comparison",title:change===0?"Both paths cover the same distance":"Alternate is "+distance(Math.abs(change))+(change>0?" longer":" shorter"),
-    description:distance(parts[0].total)+" reference · "+distance(parts[1].total)+" alternate",
+    eyebrow:localize("Route comparison"),title:change===0?localize("Both paths cover the same distance"):localize(change>0 ? "Alternate is {0} longer" : "Alternate is {0} shorter", [distance(Math.abs(change))]),
+    description:localize("{0} reference · {1} alternate", [distance(parts[0].total), distance(parts[1].total)]),
   },{measureText,style:styleText(options),maxWidth:647,wordCap:675});
   const top=summary.height+66;
   const siteRight=pad+floorW+30;
@@ -72,15 +73,15 @@ export function layoutDetourSpliceDistance({unit,width,depth,waypoints,reference
   const lengthX=(value)=>rulerLeft+rulerW*domain.position(value);
   const rulers=parts.map(({total,pre,part,post},i)=>({
     from:lengthX(0),pre:lengthX(pre),changed:lengthX(sumAmounts([pre,part])),to:lengthX(total),post,total,part,
-    label:fit(routeKeys[i+1],TYPE_SCALE.smallStrong),details:fit(distance(part)+" replacement",TYPE_SCALE.smallStrong,204),
+    label:fit(localize(routeKeys[i+1]),TYPE_SCALE.smallStrong),details:fit(localize("{0} replacement", [distance(part)]),TYPE_SCALE.smallStrong,204),
     y:rulerTop+26+i*52,
   }));
-  const denseNote=named.some(({dense})=>dense)?" · Close points are keyed by coordinates":"";
-  const note=fit(`Double rings mark the detour junctions · ~ marks rounded distances${denseNote}`,TYPE_SCALE.small,689);
+  const denseNote=named.some(({dense})=>dense)?localize(" · Close points are keyed by coordinates"):"";
+  const note=fit(localize("Double rings mark the detour junctions · ~ marks rounded distances{0}", [denseNote]),TYPE_SCALE.small,689);
   const axisY=rulerTop+119;
   return {summary,top,floorW,floorH,siteRight,named,strokes,rulers,parts,change,axisY,note,
     tickLabels:domain.ticks.map((value,i)=>({at:lengthX(value),label:tickLabels[i]})),
-    axis:fit("Path length ("+unit+")",TYPE_SCALE.smallStrong),legend:routeKeys.map((label)=>fit(label,TYPE_SCALE.smallStrong)),
+    axis:fit(localize("Path length ({0})", [unit]),TYPE_SCALE.smallStrong),legend:routeKeys.map((label)=>fit(localize(label),TYPE_SCALE.smallStrong)),
     width:evenCeil(Math.max(siteRight+205,lengthX(domain.max)+tickLabels.at(-1).width/2+pad,note.width+pad*2,
       summary.width+pad*2,...named.map(({name,coordinate})=>siteRight+20+Math.max(name.width,coordinate?.width??0)+pad),
       ...rulers.map(({pre,changed,details})=>(pre+changed)/2+details.width/2+pad))),height:evenCeil(axisY+80+note.height)};

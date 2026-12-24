@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   NUMERIC_AXIS_SCHEMA,
   STABLE_RESPONSE_PROPERTIES,
   validNumericAxis,
@@ -80,8 +81,8 @@ export function validate(value) {
   return { ...presentationText(value), xAxis, yAxis, countLabel, groups };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutContourDensity(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutContourDensity(parameters, measureText, localize);
   return {
     body: React.createElement(ContourDensityBody, { layout, options }),
     width: layout.width,

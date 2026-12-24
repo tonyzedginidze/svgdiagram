@@ -1,5 +1,5 @@
 import React from "react";
-import { amountFormatter, countShareText, evenCeil, measureLines, rampColors, roundCoordinate, styleGeometry, styleText, Surface, TextLines, TYPE_SCALE, useTheme, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, amountFormatter, countShareText, evenCeil, measureLines, rampColors, roundCoordinate, styleGeometry, styleText, Surface, TextLines, TYPE_SCALE, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 // Two funnels share one count scale and meet at a spine of stage names; each band's count and kept share sit past its end.
 const FUNNEL = Object.freeze({
@@ -19,41 +19,41 @@ const FUNNEL = Object.freeze({
 
 
 // Right share minus left share, in tenths of a percentage point rounded half away from zero, from the exact counts.
-function gapText(left, leftWhole, right, rightWhole) {
+function gapText(left, leftWhole, right, rightWhole, localize) {
   if (!leftWhole || !rightWhole) return "–";
   const numerator = BigInt(right) * BigInt(leftWhole) - BigInt(left) * BigInt(rightWhole);
-  if (numerator === 0n) return "0 pts";
+  if (numerator === 0n) return localize("0 pts");
   const denominator = BigInt(leftWhole) * BigInt(rightWhole);
   const magnitude = numerator < 0n ? -numerator : numerator;
   const tenths = Number((2000n * magnitude + denominator) / (2n * denominator));
   const sign = numerator < 0n ? "−" : "+";
-  return tenths === 0 ? `${sign}<0.1 pts` : `${sign}${(tenths / 10).toFixed(1)} pts`;
+  return tenths === 0 ? localize("{0}<0.1 pts", [sign]) : localize("{0}{1} pts", [sign, localize.decimal((tenths / 10).toFixed(1))]);
 }
 
-export function layoutMirroredFunnel({ unit, sides, stages }, measureText, options) {
+export function layoutMirroredFunnel({ unit, sides, stages }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options), style = styleText(options);
   const wordCap = FUNNEL.wordCap * textScale;
   const counts = stages.flatMap((stage) => [stage.left, stage.right]);
-  const format = amountFormatter(counts);
+  const format = amountFormatter(counts, undefined, localize.language);
   const peak = Math.max(stages[0].left, stages[0].right);
   const halfWidth = evenCeil(FUNNEL.halfWidth * textScale);
   const line = (value, typeStyle) => measureLines([value], { style: typeStyle, measureText });
   const end = (count, previous) => {
     const countText = line(format(count), TYPE_SCALE.bodyStrong);
-    const shareLines = previous === undefined ? null : line(countShareText(count, previous), TYPE_SCALE.small);
+    const shareLines = previous === undefined ? null : line(countShareText(count, previous, localize.language), TYPE_SCALE.small);
     return { count, countText, shareLines, width: Math.max(countText.width, shareLines?.width ?? 0), height: countText.height + (shareLines ? FUNNEL.captionGap + shareLines.height : 0), band: peak ? (count / peak) * halfWidth : 0 };
   };
   const rows = stages.map((stage, index) => {
     const previous = stages[index - 1];
     const name = wrapLines(stage.title, { maxWidth: FUNNEL.spineText * textScale, wordCap, style: style.title, measureText });
-    const gapLines = previous ? line(gapText(stage.left, previous.left, stage.right, previous.right), TYPE_SCALE.smallStrong) : null;
+    const gapLines = previous ? line(gapText(stage.left, previous.left, stage.right, previous.right, localize), TYPE_SCALE.smallStrong) : null;
     return { title: stage.title, name, gapLines, left: end(stage.left, previous?.left), right: end(stage.right, previous?.right) };
   });
-  const overall = (key) => stages.length > 1 ? countShareText(stages.at(-1)[key], stages[0][key]) : null;
+  const overall = (key) => stages.length > 1 ? countShareText(stages.at(-1)[key], stages[0][key], localize.language) : null;
   const headers = sides.map((side, index) => {
     const key = index ? "right" : "left";
     const titleLines = wrapLines(side.title, { maxWidth: halfWidth, wordCap, style: TYPE_SCALE.bodyStrong, measureText });
-    const overallLines = line(`${overall(key)} overall`, TYPE_SCALE.small);
+    const overallLines = line(localize("{0} overall", [overall(key)]), TYPE_SCALE.small);
     return { titleLines, overallLines, width: Math.max(titleLines.width, overallLines.width), height: titleLines.height + FUNNEL.captionGap + overallLines.height };
   });
   const unitLines = unit ? line(unit, TYPE_SCALE.smallStrong) : null;
@@ -74,7 +74,7 @@ export function layoutMirroredFunnel({ unit, sides, stages }, measureText, optio
   const rowBottom = rows.at(-1).top + rowHeight;
   const width = evenCeil(spineX + spineWidth + FUNNEL.attach + rightReach + padding);
   const [leftTitle, rightTitle] = sides.map((side) => side.title);
-  const note = wrapLines(`Band widths share one scale. Percentages are kept from the previous stage, rounded; gaps are ${rightTitle} minus ${leftTitle}, in percentage points.`, { maxWidth: width - padding * 2, wordCap: width - padding * 2, style: TYPE_SCALE.small, measureText });
+  const note = wrapLines(localize("Band widths share one scale. Percentages are kept from the previous stage, rounded; gaps are {0} minus {1}, in percentage points.", [rightTitle, leftTitle]), { maxWidth: width - padding * 2, wordCap: width - padding * 2, style: TYPE_SCALE.small, measureText });
   const noteTop = rowBottom + FUNNEL.noteGap;
   return { width, height: evenCeil(noteTop + note.height + padding), padding, gap, rows, rowHeight, rowTop, rowBottom, spineX, spineWidth, leftEdge, rightEdge, headers, headerTop: padding, headerHeight, unitLines, note, noteTop };
 }

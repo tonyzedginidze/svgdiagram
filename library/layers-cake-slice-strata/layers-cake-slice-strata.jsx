@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Bracket, Callout, SolidShadow, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, contactShadow, evenCeil, floorCirclePoint,
   isometricProjection, measureBracket, measureCallout, measureLines, readableInk, ringSectorFaces, roundCoordinate, seriesColors, shareTexts,
   spreadLabels, styleGeometry, styleText, sumAmounts, useTheme, wrapTitleBlock,
@@ -18,9 +19,9 @@ const TOTAL = Object.freeze({ gap: 14, labelGap: 8, maxWidth: 150, wordCap: 260 
 const NOTE = Object.freeze({ gap: 12, text: "Each layer's thickness is its share of the whole" });
 const INK_GUTTER = 8;
 
-export function layoutCakeSlice({ segments, totalLabel, prefix = "", suffix = "" }, measureText, options = {}) {
+export function layoutCakeSlice({ segments, totalLabel, prefix = "", suffix = "" }, measureText, options = {}, localize = englishLabels) {
   const values = segments.map(({ value }) => value), total = sumAmounts(values);
-  const format = amountFormatter([...values, total], { prefix, suffix }), shares = shareTexts(values);
+  const format = amountFormatter([...values, total], { prefix, suffix }, localize.language), shares = shareTexts(values, localize.language);
   const textStyle = styleText(options);
 
   const build = (project) => {
@@ -68,7 +69,7 @@ export function layoutCakeSlice({ segments, totalLabel, prefix = "", suffix = ""
   );
   const bracketX = roundCoordinate(solid.left + shiftX - TOTAL.gap);
   const bracketMiddle = (placed.crustTop[1] + placed.crustBase[1]) / 2;
-  const note = measureLines([NOTE.text], { measureText, style: TYPE_SCALE.small });
+  const note = measureLines([localize(NOTE.text)], { measureText, style: TYPE_SCALE.small });
   const noteY = roundCoordinate(bodyHeight + NOTE.gap);
   const width = Math.max(labelX + Math.max(...callouts.map(({ width }) => width)), INK_GUTTER + note.width) + INK_GUTTER;
 

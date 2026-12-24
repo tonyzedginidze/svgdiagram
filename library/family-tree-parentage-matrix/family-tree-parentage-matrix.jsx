@@ -1,14 +1,15 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, Surface, TitleBlock, accentShade, descendantTree, flattenTree, foundingUnion, lifespanText, markerExtent, mixHex, readableInk, styleText, useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
-export function measure(family, measureText, options, limits) {
+export function measure(family, measureText, options, limits, localize = englishLabels) {
   const entries = flattenTree(descendantTree(family, foundingUnion(family))).sort((a, b) => a.depth - b.depth);
   const people = new Map(family.people.map(person => [person.id, person]));
   const label = (id, maxWidth) => {
     const person = people.get(id);
-    return wrapTitleBlock({ title: person.name, description: lifespanText(person, limits) },
+    return wrapTitleBlock({ title: person.name, description: lifespanText(person, limits, localize) },
       { measureText, maxWidth, wordCap: 600, style: styleText(options) });
   };
   const groups = entries.filter(entry => entry.union).map(({ union }) => ({

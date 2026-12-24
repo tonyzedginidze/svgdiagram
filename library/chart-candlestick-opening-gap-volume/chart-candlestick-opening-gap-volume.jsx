@@ -1,14 +1,14 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, mixHex, readableInk, roundCoordinate, scopedId,
   seriesColors, styleText, sumAmounts, useTheme, valueScale, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const PLOT = Object.freeze({ minStep: 53, priceHeight: 217, volumeHeight: 76, volumeGap: 56, candle: 15, inset: 8 });
 const GAP_OPACITY = 0.065;
-const dates = new Intl.DateTimeFormat("en", { month: "short", day: "numeric", timeZone: "UTC" });
 
-export function layoutCandlestickOpeningGapVolume({ priceUnit, unit, observations }, measureText, options) {
+export function layoutCandlestickOpeningGapVolume({ priceUnit, unit, observations }, measureText, options, localize = englishLabels) {
   const delta = observations.slice(1).map(({ openPrice }, index) => sumAmounts([openPrice, -observations[index].closePrice]));
   const abs = Math.max(...delta.map(Math.abs));
   const index = delta.findIndex((amount) => Math.abs(amount) === abs);
@@ -16,26 +16,27 @@ export function layoutCandlestickOpeningGapVolume({ priceUnit, unit, observation
   const from = observations[index].closePrice, to = observations[index + 1].openPrice;
   const prices = observations.flatMap(({ highPrice, lowPrice }) => [highPrice, lowPrice]);
   const scale = valueScale(prices.every((price) => price === 0) ? [0, 1] : prices, { ticks: 6 });
-  const priceFormat = amountFormatter([...delta, from, to, ...scale.ticks]);
+  const priceFormat = amountFormatter([...delta, from, to, ...scale.ticks], undefined, localize.language);
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 176) => wrapLines(text, { measureText, style, maxWidth, wordCap: maxWidth + 62 });
   const summary = wrapTitleBlock({
-    eyebrow: tie ? "Largest opening gap · first of a tie" : "Largest opening gap",
-    title: abs ? (delta[index] > 0 ? "+" : "") + priceFormat(delta[index]) + " " + priceUnit : "No opening gaps",
-    description: abs ? priceFormat(from) + " previous close · " + priceFormat(to) + " next open" : "Each later session opened at the preceding close",
+    eyebrow: tie ? localize("Largest opening gap · first of a tie") : localize("Largest opening gap"),
+    title: abs ? (delta[index] > 0 ? "+" : "") + priceFormat(delta[index]) + " " + priceUnit : localize("No opening gaps"),
+    description: abs ? localize("{0} previous close · {1} next open", [priceFormat(from), priceFormat(to)]) : localize("Each later session opened at the preceding close"),
   }, { measureText, style: styleText(options), maxWidth: 320, wordCap: 550 });
   const tickLabels = scale.ticks.map((value) => fit(priceFormat(value)));
   const peak = Math.max(...observations.map(({ tradedUnits }) => tradedUnits));
-  const volumeFormat = amountFormatter([peak]);
+  const volumeFormat = amountFormatter([peak], undefined, localize.language);
   const volLabels = [fit("0"), fit(volumeFormat(peak))];
   const year = observations[0].date.slice(0, 4) === observations.at(-1).date.slice(0, 4);
-  const sessionLabels = observations.map(({ date }) => fit(dates.format(new Date(date + "T00:00:00Z")) + (year ? "" : " " + date.slice(0, 4)), TYPE_SCALE.small, 87));
+  const dates = new Intl.DateTimeFormat(localize.language ?? "en", { year: localize.language && !year ? "numeric" : undefined, month: "short", day: "numeric", timeZone: "UTC" });
+  const sessionLabels = observations.map(({ date }) => fit(dates.format(new Date(date + "T00:00:00Z")) + (year || localize.language ? "" : " " + date.slice(0, 4)), TYPE_SCALE.small, 87));
   const left = Math.max(...tickLabels.map(({ width }) => width), volLabels[1].width) + 18;
   const step = Math.max(PLOT.minStep, Math.max(...sessionLabels.map(({ width }) => width)) + 15);
   const plotWidth = step * observations.length;
   const right = left + plotWidth;
-  const titles = [fit("Price (" + priceUnit + ")", TYPE_SCALE.smallStrong), fit("Traded volume (" + unit + ")", TYPE_SCALE.smallStrong),
-    fit(year ? "Observed sessions · " + observations[0].date.slice(0, 4) : "Observed sessions", TYPE_SCALE.smallStrong)];
-  const key = ["Closed higher", "Closed lower", "Open = close", ...(abs ? ["Opening gap"] : [])].map((label) => fit(label));
+  const titles = [fit(localize("Price ({0})", [priceUnit]), TYPE_SCALE.smallStrong), fit(localize("Traded volume ({0})", [unit]), TYPE_SCALE.smallStrong),
+    fit(year ? localize("Observed sessions · {0}", [observations[0].date.slice(0, 4)]) : localize("Observed sessions"), TYPE_SCALE.smallStrong)];
+  const key = [localize("Closed higher"), localize("Closed lower"), localize("Open = close"), ...(abs ? [localize("Opening gap")] : [])].map((label) => fit(label));
   const keyWidth = key.reduce((sum, entry) => sum + entry.width + 32, 0);
   const keyHeight = Math.max(...key.map(({ height }) => height));
   const top = summary.height + 31 + keyHeight + titles[0].height;

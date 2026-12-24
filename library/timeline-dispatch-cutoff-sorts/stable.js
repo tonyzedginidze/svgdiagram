@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { DispatchCutoffSortsBody, layoutDispatchCutoffSorts } from "./timeline-dispatch-cutoff-sorts.jsx";
@@ -93,8 +94,8 @@ export function validate(input) {
   return {...presentationText(input),timeUnit:requiredText(input.timeUnit,"timeUnit",{max:fields.timeUnit.maxLength}),dispatches,orders};
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutDispatchCutoffSorts(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutDispatchCutoffSorts(parameters, measureText, options, localize);
   return { body: React.createElement(DispatchCutoffSortsBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

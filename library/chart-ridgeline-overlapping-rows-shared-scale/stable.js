@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   DESIGN_STYLE_OPTIONS,
   presentationText,
@@ -46,8 +47,8 @@ export function validate(value) {
   return { ...presentationText(value), ...content, ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }) };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutRidgeline(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRidgeline(parameters, measureText, options, localize);
   return {
     body: React.createElement(RidgelineBody, { layout, options }),
     width: layout.width,

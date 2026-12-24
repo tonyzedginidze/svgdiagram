@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge,
   CONNECTOR_HEAD,
   Connector,
@@ -184,7 +185,7 @@ function placeValuePill({ cx, cy, pill, markerR, panelLeft, panelRight, plotTop,
   };
 }
 
-export function layoutStageCurve(parameters, measureText, options = {}) {
+export function layoutStageCurve(parameters, measureText, options = {}, localize = englishLabels) {
   const { attributes, stages, valueLabel, xAxis, prefix, suffix } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -197,7 +198,7 @@ export function layoutStageCurve(parameters, measureText, options = {}) {
   const rawValues = stages.map((stage) => stage.value);
   const scaleDomain = rawValues.every((v) => v >= 0) ? [0, ...rawValues] : rawValues.every((v) => v <= 0) ? [...rawValues, 0] : rawValues;
   const scale = valueScale(scaleDomain, { ticks: PLOT.ticks });
-  const formatAmount = amountFormatter([...rawValues, ...scale.ticks], { prefix, suffix });
+  const formatAmount = amountFormatter([...rawValues, ...scale.ticks], { prefix, suffix }, localize.language);
 
   const tickBlocks = scale.ticks.map((tick) => ({
     value: tick,
@@ -323,7 +324,7 @@ export function layoutStageCurve(parameters, measureText, options = {}) {
   const axisStartX = panelsLeft;
   const axisEndX = panelsRight + TIMELINE.arrowOverhang;
   const periodTop = timelineY + TIMELINE.labelGap;
-  const noteBlock = measureLines([SCHEMATIC_NOTE], { style: TYPE_SCALE.small, measureText });
+  const noteBlock = measureLines([localize(SCHEMATIC_NOTE)], { style: TYPE_SCALE.small, measureText });
   const noteTop = evenCeil(periodTop + maxPeriodHeight + TIMELINE.noteGap);
 
   const width = evenCeil(Math.max(axisEndX + TIMELINE.axisLabelGap + xAxisLabelBlock.width, panelsLeft + noteBlock.width));

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, contactShadow, evenCeil, extrusionFaces,
   floorCirclePoint, interiorLabelPoint, isometricProjection, mixHex, prismFaceFills, prismFaces, roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, styleText,
   sumAmounts, useTheme, visibleParts, wrapEyebrow, wrapLines,
@@ -163,7 +164,7 @@ function extentOf(pie) {
   return { minX: Math.min(...points.map(([x]) => x)), maxX: Math.max(...points.map(([x]) => x)), minY: Math.min(...points.map(([, y]) => y)), maxY: Math.max(...points.map(([, y]) => y)) };
 }
 
-export function layoutJigsawPie({ heightLabel, heightUnit, segments }, measureText, options) {
+export function layoutJigsawPie({ heightLabel, heightUnit, segments }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const count = segments.length, values = segments.map((segment) => segment.value);
   const angles = [0, ...values.slice(0, -1).map((_, index) => (360 * sumAmounts(values.slice(0, index + 1))) / 100), 360];
@@ -184,11 +185,11 @@ export function layoutJigsawPie({ heightLabel, heightUnit, segments }, measureTe
   }
   if (draftAnchors.some((anchor) => !anchor)) throw new TextFitError("A wedge is hidden behind taller wedges at every viewing angle; choose a different chart for these shares and heights");
 
-  const share = amountFormatter(values, { suffix: "%" });
-  const amount = amountFormatter(segments.map((segment) => segment.heightValue), { suffix: heightUnit ?? "" });
+  const share = amountFormatter(values, { suffix: "%" }, localize.language);
+  const amount = amountFormatter(segments.map((segment) => segment.heightValue), { suffix: heightUnit ?? "" }, localize.language);
   const texts = segments.map((segment) => {
     const title = wrapLines(segment.label, { style: style.title, maxWidth: LABEL.text, wordCap: Infinity, measureText });
-    const detail = wrapLines(`${share(segment.value)} share · ${heightLabel} ${amount(segment.heightValue)}`, { style: TYPE_SCALE.small, maxWidth: LABEL.text, wordCap: Infinity, measureText });
+    const detail = wrapLines(localize("{0} share · {1} {2}", [share(segment.value), heightLabel, amount(segment.heightValue)]), { style: TYPE_SCALE.small, maxWidth: LABEL.text, wordCap: Infinity, measureText });
     return { title, detail, width: Math.ceil(Math.max(title.width, detail.width)), height: title.height + LABEL.detailGap + detail.height };
   });
 
@@ -220,7 +221,7 @@ export function layoutJigsawPie({ heightLabel, heightUnit, segments }, measureTe
     });
   });
 
-  const keyText = wrapEyebrow(`Angle shows share · height shows ${heightLabel} from zero`, { maxWidth: extent.maxX - extent.minX, measureText });
+  const keyText = wrapEyebrow(localize("Angle shows share · height shows {0} from zero", [heightLabel]), { maxWidth: extent.maxX - extent.minX, measureText });
   const keyY = Math.max(extent.maxY, ...labels.map((label) => label.bottom)) + LABEL.keyGap;
   const keyX = roundCoordinate(pie.center[0]);
   return {

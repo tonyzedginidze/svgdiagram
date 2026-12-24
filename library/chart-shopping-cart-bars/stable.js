@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText,
   requireAllOrNone, requireDistinctText, requireKnownFields, requireList, requireObject, requiredIcon, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -70,8 +71,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutShoppingCartBars(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutShoppingCartBars(parameters, measureText, options, localize);
   return { body: React.createElement(ShoppingCartBarsBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

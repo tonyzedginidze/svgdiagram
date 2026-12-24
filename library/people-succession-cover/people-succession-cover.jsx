@@ -1,10 +1,11 @@
 import React from "react";
 import {
+  englishLabels,
   TextLines, TYPE_SCALE, measureLines, readableInk, styleText, textOn, useTheme,
 } from "svgdiagram-ai/kit";
 
 
-export function measure(P, measureText, options) {
+export function measure(P, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
   const roles=P.roles.map(r=>({...r,name:line(r.label)})),candidates=P.candidates.map(c=>({...c,name:line(c.label,TYPE_SCALE.small)}));
   const assess=(r,c)=>P.assessments.find(a=>a.from===r&&a.to===c)?.kind;
@@ -13,13 +14,14 @@ export function measure(P, measureText, options) {
     visited.add(c.label);if(!owner.has(c.label)||assign(owner.get(c.label),visited)){owner.set(c.label,role);return true;}}return false;}
   roles.forEach(r=>assign(r.label,new Set()));
   const left=Math.max(110,...roles.map(r=>r.name.width+16)),step=Math.max(56,...candidates.map(c=>c.name.width+13)),side=left+step*candidates.length+14;
-  const results=roles.map(r=>{const chosen=[...owner].find(([,role])=>role===r.label)?.[0];return {role:r,chosen,text:line(chosen||"Uncovered"),cells:candidates.map(c=>assess(r.label,c.label))};});
-  const head=line(owner.size+" of "+roles.length+" roles can be covered together",styleText(options).title);
-  const legend=["Assigned now","Ready now","Developing","Blank · unassessed"].map(s=>line(s,TYPE_SCALE.small));
+  const results=roles.map(r=>{const chosen=[...owner].find(([,role])=>role===r.label)?.[0];return {role:r,chosen,text:line(chosen||localize("Uncovered")),cells:candidates.map(c=>assess(r.label,c.label))};});
+  const head=line(localize("{0} of {1} roles can be covered together", [owner.size, roles.length]),styleText(options).title);
+  const legend=[localize("Assigned now"),localize("Ready now"),localize("Developing"),localize("Blank · unassessed")].map(s=>line(s,TYPE_SCALE.small));
   const top=Math.max(67,head.height+38);
+  const col=line(localize("Assigned cover"),TYPE_SCALE.small);
   return {results,candidates,step,left,side,top,head,legend,
-    width:Math.max(side+Math.max(118,...results.map(r=>r.text.width+8)),head.width+8,legend.reduce((n,item)=>n+item.width+30,0)),
-    height:top+68+roles.length*32,col:line("Assigned cover",TYPE_SCALE.small)};
+    width:Math.max(side+Math.max(118,col.width+8,...results.map(r=>r.text.width+8)),head.width+8,legend.reduce((n,item)=>n+item.width+30,0)),
+    height:top+68+roles.length*32,col};
 }
 
 export function Body({ layout }) {

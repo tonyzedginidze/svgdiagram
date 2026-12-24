@@ -37,6 +37,7 @@ export { rationalNumber } from "./layout/rational-number.js";
 export { sampleQuantile } from "./layout/sample-quantile.js";
 export { intersectAmountLines } from "./layout/amount-lines.js";
 export { amountFormatter } from "./text/amount-format.js";
+export { englishLabels } from "./library/label-formatter.js";
 export { quotedText } from "./text/quoted-text.js";
 
 export { evenCeil, roundCoordinate } from "./layout/coordinates.js";

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, Surface, TYPE_SCALE, TextLines, amountFormatter, badgeDimensions, evenCeil, measureLines, mixHex, offsetBand, roundCoordinate, roundedPolygonPath, roundedRectPath,
   scopedId, seriesColors, shareTexts, sharesOf, styleText, sumAmounts, textOn, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -99,13 +100,13 @@ function measureHead(input, { titleStyle, measureText, valueText, shareText }) {
     valueWidth: share ? Math.max(share.width, value.width) : 0, valueHeight: share ? share.height + value.height : 0 };
 }
 
-export function layoutBraidedInputs({ inputs, outcome, unit }, measureText, options) {
+export function layoutBraidedInputs({ inputs, outcome, unit }, measureText, options, localize = englishLabels) {
   const count = inputs.length, style = styleText(options), badge = badgeDimensions(BADGE_SIZE).badgeSize;
   const valued = inputs[0].value !== undefined;
   const values = valued ? inputs.map((input) => input.value) : [];
   const total = valued ? sumAmounts(values) : 0;
-  const format = valued ? amountFormatter([...values, total]) : undefined;
-  const shares = valued ? shareTexts(values) : [];
+  const format = valued ? amountFormatter([...values, total], undefined, localize.language) : undefined;
+  const shares = valued ? shareTexts(values, localize.language) : [];
 
   const heads = inputs.map((input, index) => measureHead(input, { titleStyle: style.title, measureText, valueText: valued && format(input.value), shareText: shares[index] }));
   const textWidth = Math.max(...heads.map((head) => head.textWidth));

@@ -1,16 +1,16 @@
 import React from "react";
-import { Connector, Pill, StyleCard, StyleShape, TitleBlock, evenCeil, itemColors, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, Pill, StyleCard, StyleShape, TitleBlock, evenCeil, itemColors, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
 
 // One measured pitch holds the label, value and transition chip; taper is illustrative only.
 const SEGMENT = Object.freeze({ minTextWidth: 112, maxTextWidth: 156, wordCap: 300, taper: 76 });
 
-export function layoutHorizontalFunnel(stages, measureText, options, label) {
+export function layoutHorizontalFunnel(stages, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options);
   const labels = stages.map((stage) => wrapTitleBlock(stage, { maxWidth: SEGMENT.maxTextWidth, wordCap: SEGMENT.wordCap * treatment.textScale, measureText, style: styleText(options) }));
   const values = stages.map((stage) => stage.value === undefined ? null : measurePill(stage.value, { measureText }));
   const rates = stages.map((stage) => stage.rate === undefined ? null : measurePill(stage.rate, { measureText }));
-  const note = measurePill(label("Schematic shape"), { measureText });
-  const rateHeader = rates.some(Boolean) ? measurePill("From previous", { measureText }) : null;
+  const note = measurePill(localize("Schematic shape"), { measureText });
+  const rateHeader = rates.some(Boolean) ? measurePill(localize("From previous"), { measureText }) : null;
   const shadow = cardShadowReach(options);
   const textWidth = evenCeil(Math.max(SEGMENT.minTextWidth, ...labels.map((label) => label.width)));
   const segmentWidth = evenCeil(Math.max(textWidth + treatment.padding * 2, ...values.map((value) => (value?.width || 0) + treatment.padding * 2), (rateHeader?.width || 0) + treatment.gap + Math.max(...rates.map((rate) => (rate?.width || 0) / 2))));

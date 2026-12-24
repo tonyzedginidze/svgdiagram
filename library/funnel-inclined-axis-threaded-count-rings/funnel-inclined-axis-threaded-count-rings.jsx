@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, countShareText, cylinderFaces, evenCeil, extrusionFaces, intersectParts, isometricProjection,
   measureLines, rampColors, roundCoordinate, scopedId, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -27,7 +28,7 @@ const circle = (radius) => Array.from({ length: RING.segments }, (_, index) => {
 });
 const facePolygons = (faces) => [faces.top, ...faces.sides.map((side) => side.points)];
 
-export function layoutThreadedRingFunnel({ stages }, measureText, options) {
+export function layoutThreadedRingFunnel({ stages }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const project = isometricProjection({ x: 0, y: 0, ...VIEW });
   const count = stages.length, first = stages[0].count;
@@ -60,11 +61,11 @@ export function layoutThreadedRingFunnel({ stages }, measureText, options) {
     minY: Math.min(...solidPoints.map(([, y]) => y)), maxY: Math.max(...solidPoints.map(([, y]) => y)),
   };
 
-  const formatCount = amountFormatter(stages.map((stage) => stage.count));
+  const formatCount = amountFormatter(stages.map((stage) => stage.count), undefined, localize.language);
   const texts = stages.map((stage, index) => {
     const title = wrapLines(stage.title, { style: style.title, maxWidth: LABEL.text, wordCap: Infinity, measureText });
     const amount = measureLines([formatCount(stage.count)], { style: TYPE_SCALE.bodyStrong, measureText });
-    const rate = index ? measureLines([`${countShareText(stage.count, stages[index - 1].count)} of previous`], { style: TYPE_SCALE.small, measureText }) : null;
+    const rate = index ? measureLines([localize("{0} of previous", [countShareText(stage.count, stages[index - 1].count, localize.language)])], { style: TYPE_SCALE.small, measureText }) : null;
     const figuresWidth = amount.width + (rate ? LABEL.rateGap + rate.width : 0);
     return {
       title, amount, rate,
@@ -86,7 +87,7 @@ export function layoutThreadedRingFunnel({ stages }, measureText, options) {
     return { index, text, top, textX, anchor: anchors[index] };
   });
 
-  const noteLines = wrapLines("Ring diameter proportional to count · cone taper and equal spacing are schematic", {
+  const noteLines = wrapLines(localize("Ring diameter proportional to count · cone taper and equal spacing are schematic"), {
     style: TYPE_SCALE.small, maxWidth: Math.max(LABEL.text, solid.maxX - solid.minX), measureText,
   });
   const contentTop = Math.min(solid.minY, ...rawLabels.map((label) => label.top));

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SOLID_FACE_RADIUS, StyleShape, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxesOverlap, evenCeil, extrudedWalls, mixHex, offsetBand,
   prismFaceFills, roundCoordinate, seriesColors, shareTexts, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -115,11 +116,11 @@ function headings(count) {
   return Array.from({ length: count }, (_, index) => ((-half + (2 * half * index) / (count - 1)) * Math.PI) / 180);
 }
 
-export function layoutRootSplitArrows({ sourceLabel, total, unit, parts }, measureText, options) {
+export function layoutRootSplitArrows({ sourceLabel, total, unit, parts }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const values = parts.map((part) => part.value);
-  const format = amountFormatter([total, ...values], { suffix: unit });
-  const shares = shareTexts(values);
+  const format = amountFormatter([total, ...values], { suffix: unit }, localize.language);
+  const shares = shareTexts(values, localize.language);
   const labels = parts.map((part, index) => measureLabel(part, index, { format, shares, unit, style, measureText }));
   const widths = values.map((value) => (SHAFT.whole * value) / total);
   const rootWidths = widths.map((width) => width * SHAFT.root);
@@ -128,13 +129,13 @@ export function layoutRootSplitArrows({ sourceLabel, total, unit, parts }, measu
 
   const source = {
     title: wrapLines(sourceLabel, { style: style.title, maxWidth: PLINTH.noteWidth, wordCap: Infinity, measureText }),
-    figure: wrapLines(`${format(total)} · 100%`, { style: TYPE_SCALE.smallStrong, maxWidth: PLINTH.noteWidth, wordCap: Infinity, measureText }),
+    figure: wrapLines(`${format(total)} · 100${localize.percent}`, { style: TYPE_SCALE.smallStrong, maxWidth: PLINTH.noteWidth, wordCap: Infinity, measureText }),
   };
   const sourceText = Math.ceil(Math.max(source.title.width, source.figure.width));
   const plinthWidth = evenCeil(Math.max(bundle + PLINTH.margin * 2, sourceText + PLINTH.padX * 2));
   const plinthHeight = evenCeil(source.title.height + LABEL.lineGap + source.figure.height + PLINTH.padY * 2);
   const plinth = [[-plinthWidth / 2, 0], [plinthWidth / 2, 0], [plinthWidth / 2, plinthHeight], [-plinthWidth / 2, plinthHeight]];
-  const note = wrapLines(NOTE, { style: TYPE_SCALE.small, maxWidth: PLINTH.noteWidth, wordCap: Infinity, measureText });
+  const note = wrapLines(localize(NOTE), { style: TYPE_SCALE.small, maxWidth: PLINTH.noteWidth, wordCap: Infinity, measureText });
   const noteTop = plinthHeight + PLINTH.noteGap;
   const fixedBoxes = [
     { left: -plinthWidth / 2, right: plinthWidth / 2 + DEPTH[0], top: DEPTH[1], bottom: plinthHeight },

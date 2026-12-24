@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText } from "svgdiagram-ai/kit";
 import { CompleteGraphPlatformsBody, layoutCompleteGraphPlatforms } from "./chart-complete-graph-disc-platforms.jsx";
 
 export const id = "chart-complete-graph-disc-platforms";
@@ -57,8 +57,8 @@ export function validate(value) {
   return { ...presentationText(value), countLabel, edgeLabel, groups };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutCompleteGraphPlatforms(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCompleteGraphPlatforms(chart, measureText, options, localize);
   return { body: React.createElement(CompleteGraphPlatformsBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalText,
@@ -134,8 +135,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions }) {
-  const layout = layoutFoldedMountainGrowthArrow(parameters, measureText, renderOptions);
+export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions, label: localize = englishLabels }) {
+  const layout = layoutFoldedMountainGrowthArrow(parameters, measureText, renderOptions, localize);
   return {
     body: React.createElement(FoldedMountainGrowthArrowBody, { layout, options: renderOptions }),
     width: layout.width,

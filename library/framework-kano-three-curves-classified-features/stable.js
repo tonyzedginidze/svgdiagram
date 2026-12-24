@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   matrixAxisSchema,
@@ -108,8 +109,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...model }, { measureText, options }) {
-  const layout = layoutKano(model, measureText, options);
+export function render({ title, subtext, ...model }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutKano(model, measureText, options, localize);
   return {
     body: React.createElement(KanoBody, { layout, options }),
     width: layout.width,

@@ -1,14 +1,14 @@
 import React from "react";
-import { Connector, Surface, TitleBlock, amountFormatter, mixHex, readableInk, styleText, sumAmounts, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, Surface, TitleBlock, amountFormatter, mixHex, readableInk, styleText, sumAmounts, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
-export function layoutSheetLiveArea({ width: w, height: h, bleed, inset, unit }, measureText, options) {
-  const amount = amountFormatter([w, h, bleed, inset]);
+export function layoutSheetLiveArea({ width: w, height: h, bleed, inset, unit }, measureText, options, localize = englishLabels) {
+  const amount = amountFormatter([w, h, bleed, inset], undefined, localize.language);
   const expanded = (value) => sumAmounts([value, bleed, bleed]);
   const insetBy = (value) => sumAmounts([value, -inset, -inset]);
   const sizes = [
-    { label: "Artwork extent", w: expanded(w), h: expanded(h), note: `${amount(bleed)} ${unit} bleed` },
-    { label: "Final trim", w, h, note: "Cut size" },
-    { label: "Text-safe area", w: insetBy(w), h: insetBy(h), note: `${amount(inset)} ${unit} inset` },
+    { label: localize("Artwork extent"), w: expanded(w), h: expanded(h), note: localize("{0} {1} bleed", [amount(bleed), unit]) },
+    { label: localize("Final trim"), w, h, note: localize("Cut size") },
+    { label: localize("Text-safe area"), w: insetBy(w), h: insetBy(h), note: localize("{0} {1} inset", [amount(inset), unit]) },
   ];
   const scale = Math.min(268 / sizes[0].w, 220 / sizes[0].h);
   for (const s of sizes) s.block = wrapTitleBlock({ title: s.label, description: `${amount(s.w)} × ${amount(s.h)} ${unit} · ${s.note}` },

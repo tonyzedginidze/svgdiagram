@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { PercentileShiftBody, layoutPercentileShift } from "./chart-percentile-shift-bridge.jsx";
@@ -67,8 +68,8 @@ export function validate(input) {
   return { ...presentationText(input), beforeLabel, afterLabel, unit, samples };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutPercentileShift(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPercentileShift(parameters, measureText, options, localize);
   return { body: React.createElement(PercentileShiftBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, STATUS_TONES, SolidShadow, StyleSolid, TITLE_BLOCK_STYLE, TYPE_SCALE, TextFitError, TextLines, amountFormatter,
   boxFaces, contactShadow, evenCeil, measureLegendItem, measureLines, wrapLines, mixHex, paletteColor, readableInk, roundCoordinate, scopedId, seriesColors,
   styleGeometry, styleText, sumAmounts, useTheme, valuePosition,
@@ -53,9 +54,9 @@ function freeRuns(capacity, occupied) {
   return runs;
 }
 
-export function layoutRackRow({ racks, devices }, measureText, options) {
+export function layoutRackRow({ racks, devices }, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.small) => measureLines([text], { style, measureText });
-  const format = amountFormatter([...racks.map(({ powerBudget }) => powerBudget), ...devices.map(({ watts }) => watts)]);
+  const format = amountFormatter([...racks.map(({ powerBudget }) => powerBudget), ...devices.map(({ watts }) => watts)], undefined, localize.language);
   const watts = (value) => `${format(value)} W`;
   const numbers = racks.map(({ capacity }) => [1, ...Array.from({ length: Math.floor(capacity / RAIL.numberStep) }, (_, i) => (i + 1) * RAIL.numberStep)]);
   const numberWidth = Math.max(...numbers.flat().map((unit) => line(String(unit)).width));
@@ -77,10 +78,10 @@ export function layoutRackRow({ racks, devices }, measureText, options) {
     const headroom = sumAmounts([rack.powerBudget, ...own.map(({ watts: value }) => -value)]);
     return {
       rack, devices: own, runs, load, over: headroom < 0,
-      space: line(`${free} of ${rack.capacity} U free`, styleText(options).title),
-      gap: line(free ? `Largest gap ${largest} U` : "No free units"),
-      power: line(`${watts(load)} of ${watts(rack.powerBudget)}`),
-      balance: line(headroom < 0 ? `${watts(-headroom)} over budget` : `${watts(headroom)} headroom`),
+      space: line(localize("{0} of {1} U free", [free, rack.capacity]), styleText(options).title),
+      gap: line(free ? localize("Largest gap {0} U", [largest]) : localize("No free units")),
+      power: line(localize("{0} of {1}", [watts(load), watts(rack.powerBudget)])),
+      balance: line(headroom < 0 ? localize("{0} over budget", [watts(-headroom)]) : localize("{0} headroom", [watts(headroom)])),
     };
   });
   const summaryWidth = Math.max(...summaries.flatMap(({ space, gap, power, balance }) => [space.width, gap.width, power.width, balance.width]));
@@ -155,8 +156,8 @@ export function layoutRackRow({ racks, devices }, measureText, options) {
 
   const kinds = DEVICE_KINDS.filter((kind) => devices.some((device) => device.kind === kind));
   const keyEntries = [
-    ...kinds.map((kind) => ({ kind, item: measureLegendItem({ label: KIND_NAMES[kind] }, { size: "sm", maxWidth: 200, measureText, style: KEY_STYLE }) })),
-    { kind: "blank", item: measureLegendItem({ label: "Free unit, blanking plate" }, { size: "sm", maxWidth: 200, measureText, style: KEY_STYLE }) },
+    ...kinds.map((kind) => ({ kind, item: measureLegendItem({ label: localize(KIND_NAMES[kind]) }, { size: "sm", maxWidth: 200, measureText, style: KEY_STYLE }) })),
+    { kind: "blank", item: measureLegendItem({ label: localize("Free unit, blanking plate") }, { size: "sm", maxWidth: 200, measureText, style: KEY_STYLE }) },
   ];
   const keyWidth = maxX - minX;
   let cursorX = minX, cursorY = summaryBottom + KEY.gap, rowHeight = 0;
@@ -171,7 +172,7 @@ export function layoutRackRow({ racks, devices }, measureText, options) {
     rowHeight = Math.max(rowHeight, item.height);
     return entry;
   });
-  const note = { lines: wrapLines("Device fronts are schematic · load bars share one watt scale, each tick marks that rack's budget", { style: TYPE_SCALE.small, maxWidth: keyWidth * 0.9, measureText }), x: minX, y: cursorY + rowHeight + KEY.noteGap };
+  const note = { lines: wrapLines(localize("Device fronts are schematic · load bars share one watt scale, each tick marks that rack's budget"), { style: TYPE_SCALE.small, maxWidth: keyWidth * 0.9, measureText }), x: minX, y: cursorY + rowHeight + KEY.noteGap };
   const maxY = note.y + note.lines.height;
   const right = Math.max(maxX, minX + note.lines.width);
   return {

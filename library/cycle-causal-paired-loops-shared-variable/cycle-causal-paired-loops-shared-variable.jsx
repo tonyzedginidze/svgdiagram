@@ -1,17 +1,17 @@
 import React from "react";
-import { CONNECTOR_HEAD, Connector, Marker, StyleCard, Surface, TextFitError, TextLines, TYPE_SCALE, anyBoxesOverlap, cardShadowReach, styleGeometry, styleText, evenAngles, evenCeil, markerExtent, measureLines, placeRadialLabel, pointOnCircle, quotedText, radialBounds, useTheme, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, CONNECTOR_HEAD, Connector, Marker, StyleCard, Surface, TextFitError, TextLines, TYPE_SCALE, anyBoxesOverlap, cardShadowReach, styleGeometry, styleText, evenAngles, evenCeil, markerExtent, measureLines, placeRadialLabel, pointOnCircle, quotedText, radialBounds, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 // Padding grows by SPACING_STEP per spacing step beyond compact.
 const SPACING_STEP = 4;
 const LOOP = Object.freeze({ radiusMinimum: 124, labelWidth: 128, variableWidth: 146, sharedWidthMinimum: 144, padding: 18, textGap: 6, labelGap: 14, portGap: 8, marker: "sm", footerGap: 16, wordCap: 260 });
 const DEGREES = 180 / Math.PI;
-export function layoutFeedback({ subject, left, right, edges }, measureText, cornerRadius, options) {
+export function layoutFeedback({ subject, left, right, edges }, measureText, cornerRadius, options, localize = englishLabels) {
   const geometry = styleGeometry({ ...options, cardFill: "tinted" }), text = styleText(options);
   const padding = LOOP.padding + geometry.spacing * SPACING_STEP, shadow = cardShadowReach(options);
   const wrap = (value, width, style) => wrapLines(value, { maxWidth: width * geometry.textScale, wordCap: LOOP.wordCap * geometry.textScale, style, measureText });
   const variables = [subject, ...left.nodes, ...right.nodes].map(node => ({ ...node, key: measureLines([quotedText(node.id).slice(1, -1)], { style: TYPE_SCALE.small, measureText }), titleBlock: wrap(node.title, LOOP.variableWidth, text.title) }));
   variables.forEach(node => { node.textWidth = Math.max(node.key.width, node.titleBlock.width); node.textHeight = node.key.height + LOOP.textGap + node.titleBlock.height; });
-  const shared = variables[0], sharedRole = measureLines(["SHARED VARIABLE"], { style: TYPE_SCALE.eyebrow, measureText });
+  const shared = variables[0], sharedRole = measureLines([localize("SHARED VARIABLE")], { style: TYPE_SCALE.eyebrow, measureText });
   shared.width = evenCeil(Math.max(LOOP.sharedWidthMinimum, shared.textWidth + padding * 2, sharedRole.width + padding * 2));
   const headings = [left, right].map(loop => wrap(loop.title, LOOP.labelWidth, TYPE_SCALE.bodyStrong));
   const reach = markerExtent(LOOP.marker, "ring"), portSeparation = Math.max(reach * 2, CONNECTOR_HEAD.halfWidth * 2 + geometry.lineWidth) + LOOP.portGap;
@@ -55,8 +55,8 @@ export function layoutFeedback({ subject, left, right, edges }, measureText, cor
   variables.slice(1).forEach(node => { node.point = [node.point[0] + dx, node.point[1] + dy]; node.label = { ...node.label, left: node.label.left + dx, right: node.label.right + dx, top: node.label.top + dy, bottom: node.label.bottom + dy, textX: node.label.textX + dx }; });
   links.forEach(link => { link.arc.cx += dx; link.arc.cy += dy; link.startPoint = [link.startPoint[0] + dx, link.startPoint[1] + dy]; link.endPoint = [link.endPoint[0] + dx, link.endPoint[1] + dy]; });
   ports.forEach(port => { port.point = [port.point[0] + dx, port.point[1] + dy]; });
-  const legend = measureLines(["+ Same relative direction · − Opposite relative direction"], { style: TYPE_SCALE.small, measureText });
-  const caption = measureLines(["Proposed influences, with other influences held fixed."], { style: TYPE_SCALE.small, measureText });
+  const legend = measureLines([localize("+ Same relative direction · − Opposite relative direction")], { style: TYPE_SCALE.small, measureText });
+  const caption = measureLines([localize("Proposed influences, with other influences held fixed.")], { style: TYPE_SCALE.small, measureText });
   const legendY = graphHeight + LOOP.footerGap, captionY = legendY + legend.height + LOOP.textGap;
   return { geometry, padding, shadow, width: Math.max(graphWidth, evenCeil(legend.width + padding * 2), evenCeil(caption.width + padding * 2)), height: evenCeil(captionY + caption.height + padding), graphWidth, graphHeight, radius, reach, portSeparation, shared, sharedRole, variables, loops, links, ports, legend, legendY, caption, captionY };
 }

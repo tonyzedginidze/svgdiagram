@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   presentationText,
   presentationInstruction,
@@ -81,8 +82,8 @@ export function validate(v) {
   const unit = optionalUnit(v.unit, "unit", { max: 12 });
   return { ...presentationText(v), ...(unit !== undefined && { unit }), bars };
 }
-export function render({ title, subtext, ...v }, { measureText, options }) {
-  const layout = layoutPareto(v, measureText, options);
+export function render({ title, subtext, ...v }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPareto(v, measureText, options, localize);
   return {
     body: React.createElement(ParetoBody, { layout, options }),
     width: layout.width,

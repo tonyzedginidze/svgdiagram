@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
   presentationText,
@@ -94,8 +95,8 @@ export function validate(value) {
   return { ...presentationText(value), unit, durationUnit, openingStock, reorderPoint, safetyStock, periods, orders };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutInventorySawtooth(parameters, measureText);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutInventorySawtooth(parameters, measureText, localize);
   return {
     body: React.createElement(InventorySawtoothBody, { layout, options }),
     width: layout.width,

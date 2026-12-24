@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BRACKET, Bracket, Connector, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces,
   intersectParts, isometricProjection, measureBracket, measureLines, prismFaceFills, rampColors, roundCoordinate, scopedId, shareTexts, styleGeometry, styleText, sumAmounts, useTheme,
   wrapLines,
@@ -155,12 +156,12 @@ function barbellScene({ left, right }, grip, texts, bracketLabel) {
   return { pieces, tilt, turn, labels, bracket, shortfall };
 }
 
-export function layoutBarbell(parameters, measureText, options) {
+export function layoutBarbell(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const { left, right, prefix, suffix, middleLabel } = parameters;
   const totals = [left, right].map((side) => sumAmounts(side.parts.map((part) => part.value)));
-  const format = amountFormatter([...left.parts, ...right.parts].map((part) => part.value).concat(totals), { prefix, suffix });
-  const shares = shareTexts(totals);
+  const format = amountFormatter([...left.parts, ...right.parts].map((part) => part.value).concat(totals), { prefix, suffix }, localize.language);
+  const shares = shareTexts(totals, localize.language);
 
   const plateText = (part) => {
     const title = wrapLines(part.label, { style: style.title, maxWidth: LABEL.text, wordCap: Infinity, measureText });
@@ -185,7 +186,7 @@ export function layoutBarbell(parameters, measureText, options) {
     const box = extent(pieces.filter((piece) => piece.kind === "plate" && piece.side === side).flatMap((piece) => piece.outline.map(turn)));
     const center = (box.left + box.right) / 2, radiusX = (box.right - box.left) / 2 + SHADOW.reach;
     const name = wrapLines(parameters[side].name, { style: style.title, maxWidth: END.text, wordCap: Infinity, measureText });
-    const figures = measureLines([`${format(totals[sideIndex])} total · ${shares[sideIndex]}`], { style: TYPE_SCALE.small, measureText });
+    const figures = measureLines([localize("{0} total · {1}", [format(totals[sideIndex]), shares[sideIndex]])], { style: TYPE_SCALE.small, measureText });
     const shadow = Array.from({ length: SHADOW.segments }, (_, index) => {
       const angle = (index * 2 * Math.PI) / SHADOW.segments;
       return [center + radiusX * Math.cos(angle), floor + SHADOW.height * Math.sin(angle)];
@@ -201,7 +202,7 @@ export function layoutBarbell(parameters, measureText, options) {
     left: Math.min(...boxes.map((box) => box.left)), right: Math.max(...boxes.map((box) => box.right)),
     top: Math.min(...boxes.map((box) => box.top)), bottom: Math.max(...boxes.map((box) => box.bottom)),
   };
-  const noteLines = wrapLines("Plate face area proportional to amount · plate thickness and bar length are schematic", {
+  const noteLines = wrapLines(localize("Plate face area proportional to amount · plate thickness and bar length are schematic"), {
     style: TYPE_SCALE.small, maxWidth: Math.max(LABEL.text, content.right - content.left), measureText,
   });
   const shiftX = padding - content.left, shiftY = padding - content.top;

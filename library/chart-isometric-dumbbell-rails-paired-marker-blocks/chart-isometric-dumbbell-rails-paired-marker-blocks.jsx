@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   LegendItem,
   StyleSolid,
@@ -34,11 +35,11 @@ const facesPoints = ({ top, sides }) => [top, ...sides.map(({ points }) => point
 // The front edge is horizontal; the nonquantitative depth recedes behind it along the same isometric floor axis.
 const floorPoint = (along, depth) => [along / 2, -along / 2 + depth];
 
-export function layoutDumbbellRails(parameters, measureText, options) {
+export function layoutDumbbellRails(parameters, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
   const values = parameters.changes.flatMap(({ before, after }) => [before, after]);
   const scale = valueScale(values.every((value) => value === 0) ? [0, 1] : [0, ...values], { ticks: 6 });
-  const format = amountFormatter([...values, ...scale.ticks]);
+  const format = amountFormatter([...values, ...scale.ticks], undefined, localize.language);
   const wrap = (text, style, maxWidth) => wrapLines(text, { style, maxWidth, wordCap: Infinity, measureText });
   const names = parameters.changes.map(({ aspect }) => wrap(aspect, textStyle.title, SPACE.nameWidth));
   const amounts = parameters.changes.map(({ before, after }) => [before, after].map((value) => wrap(format(value), textStyle.title, 160)));

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText,
   requireAllOrNone, requireChoice, requireDistinctText, requireKnownFields, requireList, requiredText,
 } from "svgdiagram-ai/kit";
@@ -81,8 +82,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...model }, { measureText, options }) {
-  const layout = layoutSevenS(model, measureText, options);
+export function render({ title, subtext, ...model }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSevenS(model, measureText, options, localize);
   return {
     body: React.createElement(SevenSBody, { layout, options }),
     width: layout.width,

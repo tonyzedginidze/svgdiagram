@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   sumAmounts,
   amountFormatter,
   evenCeil,
@@ -21,7 +22,7 @@ const DONUT = Object.freeze({
   gap: 12,
   row: 42,
 });
-export function layout(p, measureText, options) {
+export function layout(p, measureText, options, localize = englishLabels) {
   const style = styleText(options),
     totals = [
       sumAmounts(p.rows.map((r) => r.before)),
@@ -30,7 +31,7 @@ export function layout(p, measureText, options) {
     format = amountFormatter([
       ...p.rows.flatMap((r) => [r.before, r.after]),
       ...totals,
-    ]),
+    ], undefined, localize.language),
     headers = [p.beforeLabel, p.afterLabel].map((title) =>
       wrapTitleBlock(
         { title },

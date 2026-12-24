@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, BADGE_SIZES, Connector, Pill, ProgressBar, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, measurePill, measureProgressLabel, mixHex, roundCoordinate, seriesColors,
   spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -21,14 +22,14 @@ const CALLOUT = Object.freeze({ gap: 34, badge: "md", textGap: 12, text: 220, wo
 
 const polygonPath = (points) => `M${points.map((point) => point.map(roundCoordinate).join(" ")).join("L")}Z`;
 
-export function layoutSummitMountain({ milestones }, measureText, options) {
+export function layoutSummitMountain({ milestones }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const badgeSize = BADGE_SIZES[CALLOUT.badge].badgeSize;
   const blocks = milestones.map((milestone) => {
     const date = milestone.date ? measurePill(milestone.date, { size: "sm", measureText }) : null;
     const title = wrapLines(milestone.title, { style: style.title, maxWidth: CALLOUT.text, wordCap: CALLOUT.wordCap, measureText });
     const description = wrapLines(milestone.description, { style: TYPE_SCALE.small, maxWidth: CALLOUT.text, wordCap: CALLOUT.wordCap, measureText });
-    const progress = milestone.progress === undefined ? null : measureProgressLabel(`${milestone.progress}%`, { measureText });
+    const progress = milestone.progress === undefined ? null : measureProgressLabel(localize.decimal(`${milestone.progress}%`), { measureText });
     const parts = [date?.height, title.height, description.height, progress && Math.max(progress.text.height, 6)].filter(Boolean);
     const width = Math.max(date?.width ?? 0, title.width, description.width, progress ? CALLOUT.progress + progress.width : 0);
     return { date, title, description, progress, width: Math.ceil(width), height: parts.reduce((sum, part) => sum + part, 0) + CALLOUT.lineGap * (parts.length - 1) };

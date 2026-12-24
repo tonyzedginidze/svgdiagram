@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList, requiredExactText,
 } from "svgdiagram-ai/kit";
 import { measure, Body } from "./people-succession-cover.jsx";
@@ -61,8 +62,8 @@ export function validate(input) {
   for(const a of assessments){const key=JSON.stringify([a.from,a.to]);if(!roles.some(r=>r.label===a.from)||!candidates.some(c=>c.label===a.to)||pairs.has(key)) throw new TypeError("readiness must uniquely link a supplied role and candidate");pairs.add(key);}
   return { ...presentationText(input), roles, candidates, assessments };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = measure(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = measure(parameters, measureText, options, localize);
   return { body: React.createElement(Body, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, BADGE_SIZES, Connector, measureBadgeLabel, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, measureLines, mixHex, roundCoordinate, seriesColors, styleGeometry, styleText,
   useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -15,9 +16,9 @@ const ROW = Object.freeze({ anchorRise: 14, gap: 64, badge: "sm", textGap: 12, r
 
 export const BULLSEYE_MIN_BAND_SHARE = (ROW.dot * 2 + TARGET.separator + 2) / TARGET.radius;
 
-export function layoutBullseye({ levels, prefix, suffix }, measureText, options) {
+export function layoutBullseye({ levels, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter(levels.map((level) => level.value), { prefix, suffix });
+  const format = amountFormatter(levels.map((level) => level.value), { prefix, suffix }, localize.language);
   const rows = levels.map((level, index) => {
     const title = wrapLines(level.title, { style: style.title, maxWidth: ROW.text, wordCap: ROW.wordCap, measureText });
     const description = wrapLines(level.description, { style: TYPE_SCALE.small, maxWidth: ROW.text, wordCap: ROW.wordCap, measureText });

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Divider, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, measureLines, mixHex, roundCoordinate, styleGeometry,
   styleText, sumAmounts, textOn, useTheme, valuePosition, valueScale, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -44,7 +45,7 @@ function referenceValues(highest) {
   return [...new Set(picks.length ? picks : [highest])];
 }
 
-export function layoutBubbleGrid({ rowAxis, columnAxis, rows, columns, cells, prefix, suffix }, measureText, options) {
+export function layoutBubbleGrid({ rowAxis, columnAxis, rows, columns, cells, prefix, suffix }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), text = styleText(options);
   const { padding, gap, textScale } = treatment;
   const byPlace = new Map(cells.map((cell) => [`${cell.row}:${cell.column}`, cell.value]));
@@ -59,9 +60,9 @@ export function layoutBubbleGrid({ rowAxis, columnAxis, rows, columns, cells, pr
   const values = cells.map((cell) => cell.value);
   const highest = Math.max(...values);
   const totals = [...rowTotals, ...columnTotals, grandTotal].filter((total) => total !== null);
-  const format = amountFormatter([...values, ...totals]);
+  const format = amountFormatter([...values, ...totals], undefined, localize.language);
   const references = referenceValues(highest);
-  const formatUnit = amountFormatter([...values, ...references, ...totals], { prefix, suffix });
+  const formatUnit = amountFormatter([...values, ...references, ...totals], { prefix, suffix }, localize.language);
   const label = (value, style) => measureLines([format(value)], { style, measureText });
 
   const measuredCrossings = rows.flatMap((_, row) => columns.map((__, column) => {
@@ -80,7 +81,7 @@ export function layoutBubbleGrid({ rowAxis, columnAxis, rows, columns, cells, pr
 
   const rowHeads = rows.map((name) => wrapLines(name, { style: TYPE_SCALE.bodyStrong, maxWidth: HEAD.rowWidth, wordCap: HEAD.wordCap * textScale, measureText }));
   const columnHeads = columns.map((name) => wrapLines(name, { style: text.description, maxWidth: HEAD.columnWidth, wordCap: HEAD.wordCap * textScale, measureText }));
-  const totalHead = wrapEyebrow("Total", { maxWidth: HEAD.columnWidth, measureText });
+  const totalHead = wrapEyebrow(localize("Total"), { maxWidth: HEAD.columnWidth, measureText });
   const rowAxisText = wrapEyebrow(rowAxis, { maxWidth: HEAD.rowWidth, wordCap: HEAD.wordCap, measureText });
   const columnAxisText = wrapEyebrow(columnAxis, { maxWidth: HEAD.wordCap * 2, wordCap: HEAD.wordCap, measureText });
   const rowTotalLabels = rowTotals.map((total) => (total === null ? null : label(total, TYPE_SCALE.bodyStrong)));
@@ -130,8 +131,8 @@ export function layoutBubbleGrid({ rowAxis, columnAxis, rows, columns, cells, pr
   const keyLabelHeight = measureLines(["0"], { style: TYPE_SCALE.small, measureText }).height;
   const hasZero = cells.some((cell) => cell.value === 0);
   const extraMarks = [
-    hasZero && { kind: "zero", label: measureLines(["Zero"], { style: TYPE_SCALE.small, measureText }) },
-    !allComplete && { kind: "missing", label: measureLines(["Not supplied"], { style: TYPE_SCALE.small, measureText }) },
+    hasZero && { kind: "zero", label: measureLines([localize("Zero")], { style: TYPE_SCALE.small, measureText }) },
+    !allComplete && { kind: "missing", label: measureLines([localize("Not supplied")], { style: TYPE_SCALE.small, measureText }) },
   ].filter(Boolean);
   let keyX = gridLeft;
   const keyItems = [...keyCircles.map((circle) => ({ ...circle, kind: "size" })), ...extraMarks].map((item) => {
@@ -141,7 +142,7 @@ export function layoutBubbleGrid({ rowAxis, columnAxis, rows, columns, cells, pr
     keyX += width + KEY.keyGap;
     return placed;
   });
-  const notes = [AREA_NOTE, MARGIN_NOTE, ...(allComplete ? [] : [INCOMPLETE_NOTE])].map((note) => measureLines([note], { style: TYPE_SCALE.small, measureText }));
+  const notes = [localize(AREA_NOTE), localize(MARGIN_NOTE), ...(allComplete ? [] : [localize(INCOMPLETE_NOTE)])].map((note) => measureLines([note], { style: TYPE_SCALE.small, measureText }));
   const notesLeft = keyX + KEY.keyGap;
   const keyHeight = Math.max(keyRadius * 2 + BUBBLE.labelGap + keyLabelHeight, notes.reduce((sum, note) => sum + note.height, 0));
   const keyBaseline = keyTop + keyRadius * 2;

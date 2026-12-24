@@ -74,6 +74,20 @@ export function textRepairNotice(repairs) {
   return "Note: unsupported characters were changed in " + fields.slice(0, 5).join(", ") + rest + ". Check the result before sharing it.";
 }
 
+// The canvas fields travel with the content for repair. Never let a user field act as a canvas override.
+export function repairRenderParameters({ parameters = {}, title, caption }) {
+  for (const key of ["__title", "__caption"]) {
+    if (parameters && Object.hasOwn(parameters, key)) {
+      throw Object.assign(new RangeError(`Unknown diagram parameter ${key}.`), { code: "invalid_parameters" });
+    }
+  }
+  return repairParameters({
+    ...parameters,
+    ...(title !== undefined && { __title: title }),
+    ...(typeof caption === "string" && { __caption: caption }),
+  });
+}
+
 export function repairParameters(parameters) {
   const repairs = [];
   const iconState = { lookups: 0, cache: new Map() };

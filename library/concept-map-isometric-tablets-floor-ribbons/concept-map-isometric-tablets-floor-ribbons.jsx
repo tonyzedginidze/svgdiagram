@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Pill, offsetBand, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextFitError, TextLines, boxFaces, castShadow, conceptLevels, contactShadow, evenCeil,
   flatFaceTransform, insidePolygon, isometricPaintOrder, isometricProjection, measureLines, measurePill, mixHex, rampColors, roundCoordinate, styleGeometry, styleText, useTheme,
   wrapLines,
@@ -147,7 +148,7 @@ function ribbonLine(points, radius) {
   return { line, base, end, direction };
 }
 
-export function layoutIsometricConceptMap({ nodes, edges }, measureText, options) {
+export function layoutIsometricConceptMap({ nodes, edges }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), text = styleText(options);
   const levels = conceptLevels(nodes, edges), depth = Math.max(...levels.values()) + 1;
   const sizes = new Map(nodes.map((node) => {
@@ -225,7 +226,7 @@ export function layoutIsometricConceptMap({ nodes, edges }, measureText, options
   const maxX = Math.max(...points.map(([x]) => x)), maxY = Math.max(...points.map(([, y]) => y));
   const pad = geometry.padding;
   const hasCross = draft.links.some((link) => link.cross);
-  const keyTexts = ["Proposition", "Cross-link"].map((entry) => measureLines([entry], { style: TYPE_SCALE.small, measureText }));
+  const keyTexts = [localize("Proposition"), localize("Cross-link")].map((entry) => measureLines([entry], { style: TYPE_SCALE.small, measureText }));
   const keyY = roundCoordinate(maxY - minY + pad + KEY.gap);
   let keyX = pad;
   const key = hasCross ? keyTexts.map((textLines, index) => {

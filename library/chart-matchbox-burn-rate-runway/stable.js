@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredNumber, requiredText, validPeriods,
 } from "svgdiagram-ai/kit";
@@ -70,8 +71,8 @@ export function validate(value) {
   return result;
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutMatchbox(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutMatchbox(parameters, measureText, options, localize);
   return { body: React.createElement(MatchboxBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

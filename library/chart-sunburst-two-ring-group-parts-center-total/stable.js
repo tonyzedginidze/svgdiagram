@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireList,
   requireObject, requiredExactText, requiredNumber, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -84,8 +85,8 @@ export function validate(value) {
   return { ...presentationText(value), groups, segments, ...fields };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutSunburst(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSunburst(parameters, measureText, options, localize);
   return { body: React.createElement(SunburstBody, { layout }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, Pill, STATUS_TONES, StyleCard, Surface, TYPE_SCALE, TextLines, accentTint, anyBoxesOverlap, cardShadowReach,
   evenCeil, markerDimensions, measurePill, pointOnCircle, roundCoordinate, segmentBoxRange, styleGeometry, styleText, textOn, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -69,13 +70,13 @@ function captionBox(angle, x, y, radius, width, height) {
   return box(x - width / 2, y < 0 ? y - radius - CARD.gap - height : y + radius + CARD.gap, width, height);
 }
 
-export function layoutSevenS(model, measureText, options) {
+export function layoutSevenS(model, measureText, options, localize = englishLabels) {
   const { blocks } = model;
   const treatment = styleGeometry(options), style = styleText(options), shadow = cardShadowReach(options);
   const { padding } = treatment;
   const marked = blocks.some((block) => block.kind);
   const byId = Object.fromEntries(blocks.map((block) => [block.block, block]));
-  const labelOf = (spec) => byId[spec.id].label ?? spec.label;
+  const labelOf = (spec) => byId[spec.id].label ?? localize(spec.label);
 
   const core = BLOCKS[0], coreBlock = byId[core.id];
   const coreLabel = wrapLines(labelOf(core), { style: style.title, maxWidth: CORE.text * treatment.textScale, wordCap: CORE.wordCap * treatment.textScale, measureText });

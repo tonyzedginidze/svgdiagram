@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, evenCeil, extrusionFaces, measureLines, mixHex, paletteColor,
   prismFaceFills, roundCoordinate, scopedId, shareTexts, styleGeometry, sumAmounts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -56,15 +57,15 @@ function cutCoinRing(centre, fraction) {
   return [centre, ...arc.map((offset) => floorAt(centre, COIN.radius, offset))];
 }
 
-export function layoutCoinSorter({ prefix, suffix, unitValue, parts }, measureText, options) {
+export function layoutCoinSorter({ prefix, suffix, unitValue, parts }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const values = parts.map((part) => part.value);
-  const total = sumAmounts(values), shares = shareTexts(values);
+  const total = sumAmounts(values), shares = shareTexts(values, localize.language);
   const tallest = Math.max(...parts.map((part) => part.coins));
   const levels = tallest + TUBE.headroom;
   const majors = Array.from({ length: Math.floor(levels / STRIP.step) }, (_, index) => (index + 1) * STRIP.step);
   const majorAmounts = majors.map((count) => sumAmounts(Array.from({ length: count }, () => unitValue)));
-  const format = amountFormatter([unitValue, total, ...values, ...majorAmounts], { prefix, suffix });
+  const format = amountFormatter([unitValue, total, ...values, ...majorAmounts], { prefix, suffix }, localize.language);
 
   const T = COIN.height, tubeRadius = COIN.radius + TUBE.clearance;
   const majorTexts = majorAmounts.map((amount) => measureLines([format(amount)], { style: TYPE_SCALE.small, measureText }));
@@ -72,8 +73,8 @@ export function layoutCoinSorter({ prefix, suffix, unitValue, parts }, measureTe
   const tubeHeight = evenCeil(Math.max(levels * T, majors.at(-1) * T + markHeight / 2 + STRIP.pad));
   const stripWidth = evenCeil(Math.max(...majorTexts.map((text) => text.width)) + STRIP.major + 3 * STRIP.pad);
 
-  const unitText = measureLines([`1 coin = ${format(unitValue)}`], { style: TYPE_SCALE.smallStrong, measureText });
-  const totalText = measureLines([`Total ${format(total)}`], { style: TYPE_SCALE.small, measureText });
+  const unitText = measureLines([localize("1 coin = {0}", [format(unitValue)])], { style: TYPE_SCALE.smallStrong, measureText });
+  const totalText = measureLines([localize("Total {0}", [format(total)])], { style: TYPE_SCALE.small, measureText });
   const labels = parts.map((part, index) => ({
     name: wrapLines(part.label, { style: TYPE_SCALE.smallStrong, maxWidth: SLOT.label, wordCap: SLOT.wordCap, measureText }),
     detail: measureLines([`${format(part.value)} · ${shares[index]}`], { style: TYPE_SCALE.small, measureText }),

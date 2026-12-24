@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, PERSON_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireAllOrNone, requireChoice,
   requireDistinctText, requireKnownFields, requireList, requireObject, requiredIcon, requiredText,
 } from "svgdiagram-ai/kit";
@@ -99,8 +100,8 @@ export function validate(v) {
   return { ...presentationText(v), itemLabel, roles, tasks };
 }
 
-export function render({ title, subtext, ...v }, { measureText, options }) {
-  const layout = layoutRaci(v, measureText, options);
+export function render({ title, subtext, ...v }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRaci(v, measureText, options, localize);
   return {
     body: React.createElement(RaciBody, { layout, options }),
     width: layout.width,

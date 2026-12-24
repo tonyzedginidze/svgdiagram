@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalUnit,
@@ -77,8 +78,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), rows, columns, cells };
 }
 
-export function render({ title, subtext, ...grid }, { measureText, options }) {
-  const layout = layoutPrismGrid(grid, measureText, options);
+export function render({ title, subtext, ...grid }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPrismGrid(grid, measureText, options, localize);
   return { body: React.createElement(PrismGridBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, evenCeil, mixHex, readableInk, roundedRectPath, seriesColors, styleText,
   useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -27,22 +28,22 @@ function bestAssignments(options, original) {
   return best;
 }
 
-export function layoutSupplierReassignmentChain({ tasks, suppliers, edges, failedSupplierId }, measureText, options) {
+export function layoutSupplierReassignmentChain({ tasks, suppliers, edges, failedSupplierId }, measureText, options, localize = englishLabels) {
   const initial = tasks.map(({ supplierId }) => supplierId);
   const available = tasks.map(({ id }) => suppliers.filter(({ id: supplier }) => edges.some(({ from, to }) => from === id && to === supplier)).map(({ id }) => id));
   const { plan, served, changes, ties } = bestAssignments(available.map((row) => row.filter((id) => id !== failedSupplierId)), initial);
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 151) => wrapLines(text, { measureText, style, maxWidth, wordCap: maxWidth + 33 });
   const taskNames = tasks.map(({ name }) => fit(name, TYPE_SCALE.smallStrong));
   const supplierNames = suppliers.map(({ name }) => fit(name, TYPE_SCALE.smallStrong, 105));
-  const status = fit("Unavailable");
-  const key = ["Eligible", "Retained assignment", "Reassigned", "Original assignment"].map((value) => fit(value));
+  const status = fit(localize("Unavailable"));
+  const key = [localize("Eligible"), localize("Retained assignment"), localize("Reassigned"), localize("Original assignment")].map((value) => fit(value));
   const changed = served === tasks.length
-    ? changes + (changes === 1 ? " reassignment" : " reassignments")
-    : served + " of " + tasks.length + " tasks covered";
+    ? localize(changes === 1 ? "{0} reassignment" : "{0} reassignments", [changes])
+    : localize("{0} of {1} tasks covered", [served, tasks.length]);
   const summary = wrapTitleBlock({
-    eyebrow: "Coverage after supplier loss", title: changed,
-    description: ties > 1 ? "One of " + ties + " equally optimal assignments" : served === tasks.length
-      ? "All tasks stay covered with the fewest changes" : "Maximum coverage using the supplied eligibility",
+    eyebrow: localize("Coverage after supplier loss"), title: changed,
+    description: ties > 1 ? localize("One of {0} equally optimal assignments", [ties]) : served === tasks.length
+      ? localize("All tasks stay covered with the fewest changes") : localize("Maximum coverage using the supplied eligibility"),
   }, { measureText, style: styleText(options), maxWidth: 355, wordCap: 395 });
   const failedIndex = suppliers.findIndex(({ id }) => id === failedSupplierId);
   const titleRise = supplierNames.map(({ height }, i) => 31 + height + (i === failedIndex ? 1 : -status.height));
@@ -71,8 +72,8 @@ export function layoutSupplierReassignmentChain({ tasks, suppliers, edges, faile
   }
   const sideX = gridRight + GRID.gap;
   const assignments = plan.map((id, index) => ({
-    y: top + (index + 0.5) * GRID.row, name: fit(suppliers.find((entry) => entry.id === id)?.name ?? "Uncovered", TYPE_SCALE.smallStrong),
-    status: fit(initial[index] === id ? "Retained" : id === null ? "Unassigned" : "Reassigned"),
+    y: top + (index + 0.5) * GRID.row, name: fit(suppliers.find((entry) => entry.id === id)?.name ?? localize("Uncovered"), TYPE_SCALE.smallStrong),
+    status: fit(initial[index] === id ? localize("Retained") : id === null ? localize("Unassigned") : localize("Reassigned")),
     changed: initial[index] !== id,
   }));
   const columns = supplierNames.map((title, i) => ({
@@ -84,7 +85,7 @@ export function layoutSupplierReassignmentChain({ tasks, suppliers, edges, faile
     height: evenCeil(gridBottom + 65),
     summary, top, left, col, gridRight, gridBottom, assignments, sideX, columns, status,
     taskRows: taskNames.map((label, index) => ({ label, y: top + (index + 0.5) * GRID.row })),
-    chain, key, nodes, sideTitle: fit("After supplier loss", TYPE_SCALE.smallStrong),
+    chain, key, nodes, sideTitle: fit(localize("After supplier loss"), TYPE_SCALE.smallStrong),
     failedIndex,
   };
 }

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
 } from "svgdiagram-ai/kit";
 import { StackedHoopsBody, layoutStackedHoops } from "./layers-stacked-hollow-hoops.jsx";
@@ -45,8 +46,8 @@ export function validate(value) {
   return { ...presentationText(value), layers };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutStackedHoops(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutStackedHoops(parameters, measureText, options, localize);
   return { body: React.createElement(StackedHoopsBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

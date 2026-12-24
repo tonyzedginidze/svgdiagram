@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem, STATUS_TONES, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, boxFaces, contactShadow, countShareText, evenCeil,
   extrusionFaces, flatFaceTransform, intersectParts, measureLegendItem, measureLines, mixHex, paletteColor, prismFaceFills, roundCoordinate, scopedId, styleGeometry, styleText,
   uprightFaceTransform, useTheme, wordFitWidth, wrapLines,
@@ -56,7 +57,7 @@ function extentOf(points) {
 
 const boxPoints = (faces) => [faces.top, faces.left, faces.right].flat();
 
-export function layoutPillOrganizer({ periods, slots }, measureText, options) {
+export function layoutPillOrganizer({ periods, slots }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const cosYaw = Math.cos(VIEW.yaw), cosPitch = Math.cos(VIEW.pitch);
   const tiers = slots.length, columns = periods.length;
@@ -65,8 +66,8 @@ export function layoutPillOrganizer({ periods, slots }, measureText, options) {
   const cellWidth = longestPeriod > baseLetterWidth ? Math.ceil((longestPeriod + 2 * LID.letterPad) / cosYaw + 2 * LID.inset) : CELL.width;
   const kinds = slots.flatMap((slot) => slot.values);
   const done = kinds.filter((kind) => kind === "done").length, due = kinds.filter((kind) => kind !== "upcoming").length;
-  const share = wrapLines(`${countShareText(done, due)} done`, { style: style.title, maxWidth: columns * cellWidth * cosYaw, measureText });
-  const tally = wrapLines(`${done} of ${due} due so far`, { style: TYPE_SCALE.small, maxWidth: columns * cellWidth * cosYaw, measureText });
+  const share = wrapLines(localize("{0} done", [countShareText(done, due, localize.language)]), { style: style.title, maxWidth: columns * cellWidth * cosYaw, measureText });
+  const tally = wrapLines(localize("{0} of {1} due so far", [done, due]), { style: TYPE_SCALE.small, maxWidth: columns * cellWidth * cosYaw, measureText });
   const frontHeight = Math.max(BODY.front, Math.ceil((share.height + tally.height + LID.letterPad) / cosPitch));
   const tierTop = (index) => frontHeight + (tiers - 1 - index) * CELL.depth;
   const faceHeight = (index) => (index === tiers - 1 ? frontHeight : CELL.depth) * cosPitch;
@@ -129,7 +130,7 @@ export function layoutPillOrganizer({ periods, slots }, measureText, options) {
     caplet: extrusionFaces(local, [capletRing(PILL.caplet)], 0, PILL.caplet.height),
   };
 
-  const keyItems = DOSE_KINDS.map((kind) => ({ kind, item: measureLegendItem({ label: KEY_TEXT[kind][0], description: KEY_TEXT[kind][1] }, { maxWidth: KEY.width, measureText }) }));
+  const keyItems = DOSE_KINDS.map((kind) => ({ kind, item: measureLegendItem({ label: localize(KEY_TEXT[kind][0]), description: localize(KEY_TEXT[kind][1]) }, { maxWidth: KEY.width, measureText }) }));
   const keyTop = roundCoordinate(drawn.maxY + KEY.gap);
   let keyX = padding;
   const key = keyItems.map(({ kind, item }) => {

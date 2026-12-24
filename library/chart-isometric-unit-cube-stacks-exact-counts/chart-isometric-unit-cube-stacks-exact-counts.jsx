@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   boxFaces,
   contactShadow,
   diagonalFloor,
@@ -65,11 +66,11 @@ function unitSeams(project, [u0, v0, z0], [du, dv, dz]) {
   };
 }
 
-export function layoutUnitCubeStacks({ bars, unit }, measureText, options) {
+export function layoutUnitCubeStacks({ bars, unit }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
   const counts = bars.map((bar) => wrapLines(String(bar.value), { style: style.title, maxWidth: LABEL.wordCap, measureText }));
   const names = bars.map((bar) => wrapLines(bar.label, { style: style.description, maxWidth: LABEL.maxWidth, wordCap: LABEL.wordCap, measureText }));
-  const key = wrapLines(`= 1 ${unit}, ${LAYER_SIZE} per full layer`, { style: style.description, maxWidth: KEY.maxWidth, measureText });
+  const key = wrapLines(localize("= 1 {0}, {1} per full layer", [unit, LAYER_SIZE]), { style: style.description, maxWidth: KEY.maxWidth, measureText });
   const nameWidth = Math.max(...names.map((name) => name.width));
   const pitch = Math.max(FOOTPRINT.u, FOOTPRINT.v, (FOOTPRINT.u + FOOTPRINT.v + BLOCK.gap) / 2, (nameWidth + LABEL.gap) / (2 * CUBE.unitX));
   const band = evenCeil(Math.max(...names.map((name) => name.height)) + FLOOR.labelPadding * 2);

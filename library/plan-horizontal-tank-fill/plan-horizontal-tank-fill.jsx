@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, arcPath, evenCeil, mixHex, pointOnCircle, scopedId,
   seriesColors, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -32,36 +33,36 @@ function vesselTank(cx,cy,height,radius) {
   return {cx,cy,outer,sheet,liquid,start,end,full:height===radius*2};
 }
 
-export function layoutHorizontalTankFill({unit,radius,length,before,after},measureText,options) {
+export function layoutHorizontalTankFill({unit,radius,length,before,after},measureText,options, localize = englishLabels) {
   const fit=(text,style=TYPE_SCALE.small,maxWidth=264)=>wrapLines(text,{measureText,style,maxWidth,wordCap:maxWidth+24});
   const volume=Math.PI*radius*radius*length;
   const fractions=[before,after].map((height)=>volumeFraction(height,radius));
-  const fmt=amountFormatter([radius,length,before,after]);
-  const volumeText=(value)=>(value>0?"About ":"")+fmt(Number(value.toPrecision(5)))+" cubic "+unit;
+  const fmt=amountFormatter([radius,length,before,after], undefined, localize.language);
+  const volumeText=(value)=>localize("{0} cubic {1}", [(value>0?localize("About "):"")+fmt(Number(value.toPrecision(5))), unit]);
   const share=(fraction,height)=>{
-    if(height===0)return "0%";
-    if(height===radius*2)return "100%";
-    if(fraction<0.0001)return "under 0.01%";
-    if(fraction>0.9999)return "over 99.99%";
+    if(height===0)return localize.decimal("0%");
+    if(height===radius*2)return localize.decimal("100%");
+    if(fraction<0.0001)return localize("under 0.01%");
+    if(fraction>0.9999)return localize("over 99.99%");
     const rounded=Number((100*fraction).toFixed(2));
-    return (rounded===100*fraction?"":"about ")+fmt(rounded)+"%";
+    return (rounded===100*fraction?"":localize("about "))+fmt(rounded)+localize.percent;
   };
   const title=wrapTitleBlock({
-    eyebrow:"Cylinder volume",title:volumeText(volume)+" total capacity",
-    description:fmt(radius)+" "+unit+" internal radius · "+fmt(length)+" "+unit+" internal length",
+    eyebrow:localize("Cylinder volume"),title:localize("{0} total capacity", [volumeText(volume)]),
+    description:localize("{0} {1} internal radius · {2} {3} internal length", [fmt(radius), unit, fmt(length), unit]),
   },{measureText,style:styleText(options),maxWidth:640,wordCap:666});
   const cy=title.height+206;
   const vessels=[before,after].map((height,i)=>{
     const model=vesselTank(pad+119+i*span,cy,height,radius);
     const liquidVolume=fractions[i]*volume;
-    const volumeReading=height>0&&liquidVolume===0?"Nonzero volume below display precision":volumeText(liquidVolume);
+    const volumeReading=height>0&&liquidVolume===0?localize("Nonzero volume below display precision"):volumeText(liquidVolume);
     return {...model,volume:liquidVolume,share:fractions[i],height,
-      name:fit(i?"After":"Before",TYPE_SCALE.bodyStrong),
-      level:fit(fmt(height)+" "+unit+" liquid height",TYPE_SCALE.smallStrong),
-      reading:fit(volumeReading+" · "+share(fractions[i],height)+" full",TYPE_SCALE.bodyStrong),
+      name:fit(i?localize("After"):localize("Before"),TYPE_SCALE.bodyStrong),
+      level:fit(localize("{0} {1} liquid height", [fmt(height), unit]),TYPE_SCALE.smallStrong),
+      reading:fit(localize("{0} · {1} full", [volumeReading, share(fractions[i],height)]),TYPE_SCALE.bodyStrong),
     };
   });
-  const note=fit("The end section is to scale · the liquid area determines volume · axial projection is schematic",TYPE_SCALE.small,678);
+  const note=fit(localize("The end section is to scale · the liquid area determines volume · axial projection is schematic"),TYPE_SCALE.small,678);
   const foot=cy+frontRadius+Math.max(73,...vessels.map(({reading})=>reading.height+39));
   return {width:evenCeil(Math.max(span*2+pad,title.width+2*pad,note.width+2*pad)),height:evenCeil(foot+note.height+18),title,vessels,note,foot,cy,volume};
 }

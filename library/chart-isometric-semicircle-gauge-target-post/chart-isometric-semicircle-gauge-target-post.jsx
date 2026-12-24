@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, PlotAnnotation, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextFitError, TextLines,
   amountFormatter, boxFaces, castShadow, cylinderFaces, evenAngles, evenCeil, floorCirclePoint, isometricProjection,
   mixHex, plotAnnotationCorners, pointOnCircle, ringSectorFaces, ringSectorPaintOrder, roundCoordinate,
@@ -15,9 +16,9 @@ const UNIT = Object.freeze({ unitX: 1, unitY: 1 / Math.sqrt(3), unitZ: 1 });
 const FIXED = Object.freeze(Object.fromEntries(Object.entries(DESIGN_STYLE_OPTIONS).map(([name, specification]) => [name, specification.default])));
 const solidPoints = faces => faces.sides ? [...faces.top, ...faces.sides.flatMap(side => side.points)] : [faces.top, faces.left, faces.right].flat();
 
-export function layoutSemicircleGauge(parameters, measureText, options) {
+export function layoutSemicircleGauge(parameters, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
-  const format = amountFormatter([parameters.start, parameters.end, parameters.value, parameters.target], parameters);
+  const format = amountFormatter([parameters.start, parameters.end, parameters.value, parameters.target], parameters, localize.language);
   const wrap = (value, style, maxWidth) => wrapLines(value, { style, maxWidth, wordCap: Infinity, measureText });
   const current = wrap(format(parameters.value), TYPE_SCALE.display, CENTER.width);
   const label = wrap(parameters.label, textStyle.title, CENTER.width);

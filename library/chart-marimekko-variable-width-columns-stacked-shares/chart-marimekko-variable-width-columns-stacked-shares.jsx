@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   Surface,
   TextLines,
@@ -44,9 +45,9 @@ const LEADER = Object.freeze({ inset: 3, drop: 8, lane: 6, radius: 4 });
 
 const prefixShares = (amounts, total) => amounts.map((_, i) => (i ? sumAmounts(amounts.slice(0, i)) / total : 0));
 
-function columnShareTexts(totals) {
-  const texts = shareTexts(totals);
-  return totals.map((total, i) => (total === 0 ? "0%" : texts[i]));
+function columnShareTexts(totals, localize) {
+  const texts = shareTexts(totals, localize.language);
+  return totals.map((total, i) => (total === 0 ? localize.decimal("0%") : texts[i]));
 }
 
 const clearsCell = (block, cell) =>
@@ -54,10 +55,10 @@ const clearsCell = (block, cell) =>
 
 // One column's cells from the bottom up, each at its share of the column; zero amounts keep no cell, and a share label
 // shows only where it clears the cell's seams.
-function stackCells(values, total, { left, right, top, bottom, measureText, style }) {
+function stackCells(values, total, { left, right, top, bottom, measureText, style }, localize) {
   const plotHeight = bottom - top;
   const heights = prefixShares(values, total);
-  const texts = shareTexts(values);
+  const texts = shareTexts(values, localize.language);
   return values.flatMap((value, j) => {
     if (value === 0) return [];
     const y1 = bottom - heights[j] * plotHeight;
@@ -92,7 +93,7 @@ function leaderPoints(column, lane, { bottom, ledgerTop }) {
 
 // Every cell too small for its share label is listed beside the plot under its column's name, by series with its amount
 // and share; one that can hold a number carries it, and its key row repeats the number.
-function layoutCellKey(columns, series, { format, measureText, style, textScale }) {
+function layoutCellKey(columns, series, { format, measureText, style, textScale }, localize) {
   const keyedColumns = columns.filter((column) => column.cells.some((cell) => !cell.label));
   if (!keyedColumns.length) return null;
   const wrap = { maxWidth: KEY.labelWidth * textScale, wordCap: KEY.wordCap * textScale, measureText };
@@ -106,7 +107,7 @@ function layoutCellKey(columns, series, { format, measureText, style, textScale 
       return { series: cell.series, item: measureLegendItem({ label, value: format(cell.value), secondary: cell.share }, { ...wrap, size: "sm" }) };
     }),
   }));
-  const caption = wrapEyebrow("Cells too small to label", { maxWidth: KEY.labelWidth * textScale, measureText });
+  const caption = wrapEyebrow(localize("Cells too small to label"), { maxWidth: KEY.labelWidth * textScale, measureText });
   const rowColumns = legendColumns(groups.flatMap((group) => group.rows.map((row) => row.item)));
   let y = caption.height + style.gap;
   groups.forEach((group, i) => {
@@ -122,17 +123,17 @@ function layoutCellKey(columns, series, { format, measureText, style, textScale 
   return { caption, groups, columns: rowColumns, width, height: y - KEY.rowGap };
 }
 
-export function layoutMarimekko({ categories, series, prefix, suffix }, measureText, options) {
+export function layoutMarimekko({ categories, series, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options);
   const style = styleText(options);
   const totals = categories.map((_, i) => sumAmounts(series.map((entry) => entry.values[i])));
   const grand = sumAmounts(totals);
-  const format = amountFormatter([...totals, grand], { prefix, suffix });
+  const format = amountFormatter([...totals, grand], { prefix, suffix }, localize.language);
   const empty = grand === 0;
-  const widthTexts = empty ? [] : columnShareTexts(totals);
+  const widthTexts = empty ? [] : columnShareTexts(totals, localize);
 
   const legend = measureChartLegend(series.map((entry) => entry.name), measureText, options);
-  const ticks = TICKS.map((share) => ({ share, text: measureLines([`${share * 100}%`], { style: style.description, measureText }) }));
+  const ticks = TICKS.map((share) => ({ share, text: measureLines([localize.decimal(`${share * 100}%`)], { style: style.description, measureText }) }));
   const tickWidth = Math.max(...ticks.map((tick) => tick.text.width));
   const ledgers = categories.map((name, i) =>
     wrapTitleBlock(
@@ -151,10 +152,10 @@ export function layoutMarimekko({ categories, series, prefix, suffix }, measureT
   const columns = categories.map((name, i) => {
     const left = empty ? x + ((i + 0.5) / categories.length) * plotWidth : x + starts[i] * plotWidth;
     const right = empty ? left : x + (i + 1 < categories.length ? starts[i + 1] : 1) * plotWidth;
-    const cells = totals[i] > 0 ? stackCells(series.map((entry) => entry.values[i]), totals[i], { left, right, top, bottom, measureText, style }) : [];
+    const cells = totals[i] > 0 ? stackCells(series.map((entry) => entry.values[i]), totals[i], { left, right, top, bottom, measureText, style }, localize) : [];
     return { name, left, right, center: (left + right) / 2, cells, ledger: ledgers[i] };
   });
-  const key = layoutCellKey(columns, series, { format, measureText, style, textScale });
+  const key = layoutCellKey(columns, series, { format, measureText, style, textScale }, localize);
   // The plot is at least as wide as the ledger run, so every ledger block fits under the plot's span.
   const lefts = spreadLabels(columns.map((column) => ({ center: column.center, height: column.ledger.width })), { top: x, bottom: x + plotWidth, gap });
   columns.forEach((column, i) => {
@@ -166,8 +167,8 @@ export function layoutMarimekko({ categories, series, prefix, suffix }, measureT
     columns[i].leader = leaderPoints(columns[i], lane, { bottom, ledgerTop });
   });
   const ledgerHeight = Math.max(...columns.map((column) => column.ledger.height));
-  const message = empty ? measureLines(["All supplied amounts are zero: no shares to draw"], { style: style.description, measureText }) : null;
-  const note = empty ? null : measureLines([`Width: share of ${format(grand)} total · Height: share within column · Shares rounded`], { style: style.description, measureText });
+  const message = empty ? measureLines([localize("All supplied amounts are zero: no shares to draw")], { style: style.description, measureText }) : null;
+  const note = empty ? null : measureLines([localize("Width: share of {0} total · Height: share within column · Shares rounded", [format(grand)])], { style: style.description, measureText });
   const noteTop = ledgerTop + ledgerHeight + gap;
   const keyX = x + plotWidth + gap;
   const right = Math.max(x + plotWidth + (key ? gap + key.width : 0), note ? x + note.width : 0);

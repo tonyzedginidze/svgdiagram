@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem, PlotAnnotation, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextFitError, TextLines, contactShadow, countShareText,
   evenCeil, isometricProjection, measureLegendItem, mixHex, paletteColor, prismFaces, roundCoordinate, scopedId, styleGeometry, styleText,
   useTheme, wrapLines,
@@ -33,7 +34,7 @@ const LANE_RISE = Math.ceil(Math.max(
   BED.depth / SQRT3 + BED.height,
 ));
 
-export function layoutRailYard(parameters, measureText, options) {
+export function layoutRailYard(parameters, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
   const wrap = (text, style, maxWidth) => wrapLines(text, { style, maxWidth, wordCap: Infinity, measureText });
   const { periods, lanes, events } = parameters;
@@ -56,7 +57,7 @@ export function layoutRailYard(parameters, measureText, options) {
   });
   const values = totals.map(({ total, negative }) => [
     wrap(String(total), textStyle.title, 120),
-    wrap(total ? `${negative} · ${countShareText(negative, total)}` : countShareText(negative, total), textStyle.title, 160),
+    wrap(total ? `${negative} · ${countShareText(negative, total, localize.language)}` : countShareText(negative, total, localize.language), textStyle.title, 160),
   ]);
   const headers = [parameters.totalLabel, parameters.negativeLabel].map((label) => wrap(label, TYPE_SCALE.smallStrong, 110));
   const columnWidths = [0, 1].map((column) => Math.max(headers[column].width, ...values.map((row) => row[column].width)));

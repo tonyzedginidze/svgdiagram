@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Marker, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, markerExtent, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, Marker, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, markerExtent, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // Fixed categorical anchors preserve each supplied choice between its own human descriptor pair.
 const PROFILE = Object.freeze({ contextWidth: 188, descriptorWidth: 172, laneLength: 180, headerWidth: 78, labelGap: 8, captionGap: 8, wordCap: 340 });
@@ -7,7 +7,7 @@ const POSITIONS = Object.freeze({ left: 0, balanced: 0.5, right: 1 });
 const CHOICES = Object.freeze({ left: "Left emphasis", balanced: "Balanced", right: "Right emphasis" });
 const DESCRIPTOR_STYLE = Object.freeze({ title: TYPE_SCALE.bodyStrong, description: TYPE_SCALE.small, gap: 4 });
 
-export function layoutTraitProfile({ subject, rows, subjectLabel }, measureText, options) {
+export function layoutTraitProfile({ subject, rows, subjectLabel }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), textStyle = styleText(options);
   const { padding, gap, textScale } = treatment;
   const shadow = cardShadowReach(options);
@@ -15,19 +15,20 @@ export function layoutTraitProfile({ subject, rows, subjectLabel }, measureText,
   const contextInner = PROFILE.contextWidth - padding * 2;
   const wrapContext = maxWidth => wrapTitleBlock({ eyebrow: subjectLabel, ...subject }, { maxWidth, wordCap: PROFILE.wordCap * textScale, measureText, style: textStyle });
   const context = wrapContext(Math.max(contextInner, wrapContext(contextInner).width));
-  const headers = ["Left", "Balanced", "Right"].map(label => wrapEyebrow(label, { maxWidth: PROFILE.headerWidth, measureText }));
+  const headers = [localize("Left"), localize("Balanced"), localize("Right")].map(label => wrapEyebrow(label, { maxWidth: PROFILE.headerWidth, wordCap: Infinity, measureText }));
   const records = rows.map(row => ({
     label: wrapEyebrow(row.label, { maxWidth: PROFILE.descriptorWidth, measureText }),
     left: wrapTitleBlock(row.left, { maxWidth: PROFILE.descriptorWidth, wordCap: PROFILE.wordCap, measureText, style: DESCRIPTOR_STYLE }),
     right: wrapTitleBlock(row.right, { maxWidth: PROFILE.descriptorWidth, wordCap: PROFILE.wordCap, measureText, style: DESCRIPTOR_STYLE }),
     kind: row.kind,
-    caption: wrapLines(CHOICES[row.kind], { maxWidth: PROFILE.laneLength, style: TYPE_SCALE.smallStrong, measureText }),
+    caption: wrapLines(localize(CHOICES[row.kind]), { maxWidth: PROFILE.laneLength, style: TYPE_SCALE.smallStrong, measureText }),
   }));
   const descriptorWidth = evenCeil(Math.max(PROFILE.descriptorWidth, ...records.flatMap(row => [row.label.width, row.left.width, row.right.width])));
   const contextWidth = evenCeil(Math.max(PROFILE.contextWidth, context.width + padding * 2)) + shadow;
   const leftX = padding + contextWidth + gap;
   const laneX = leftX + descriptorWidth + gap + markerReach;
-  const laneLength = evenCeil(Math.max(PROFILE.laneLength, ...records.map(row => row.caption.width + padding * 2)));
+  const headerSpan = headers[1].width + Math.max(headers[0].width, headers[2].width) + 2 * PROFILE.labelGap;
+  const laneLength = evenCeil(Math.max(PROFILE.laneLength, headerSpan, ...records.map(row => row.caption.width + padding * 2)));
   const rightX = laneX + laneLength + markerReach + gap;
   const width = rightX + descriptorWidth + padding;
   const headerHeight = Math.max(...headers.map(header => header.height)) + padding * 2;
@@ -39,7 +40,7 @@ export function layoutTraitProfile({ subject, rows, subjectLabel }, measureText,
     row.y = headerHeight + i * (rowHeight + rowGap);
     row.center = roundCoordinate(row.y + padding + labelHeight + PROFILE.labelGap + contentHeight / 2);
   });
-  const note = wrapLines("Qualitative positions; no numerical scale.", { maxWidth: width - contextWidth - padding * 2 - gap, style: TYPE_SCALE.small, measureText });
+  const note = wrapLines(localize("Qualitative positions; no numerical scale."), { maxWidth: width - contextWidth - padding * 2 - gap, style: TYPE_SCALE.small, measureText });
   const noteY = records.at(-1).y + rowHeight + gap / 2;
   const rowsBottom = noteY + note.height + padding;
   // The context card spans every lane, so it reads as the shared frame of all the choices.

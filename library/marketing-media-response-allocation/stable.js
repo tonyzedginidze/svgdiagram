@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { MediaAllocationBody, layoutMediaAllocation } from "./marketing-media-response-allocation.jsx";
@@ -43,8 +44,8 @@ export function validate(input) {
   if (!channels.some(({ spend }) => spend > 0)) throw new TypeError("The total channel budget must be positive");
   return { ...presentationText(input), unit, outcomeLabel, channels };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutMediaAllocation(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutMediaAllocation(parameters, measureText, options, localize);
   return { body: React.createElement(MediaAllocationBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalUnit,
@@ -143,8 +144,8 @@ export function validate(v) {
   return out;
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions }) {
-  const layout = layoutPerspectiveConvergingLanes(parameters, measureText, renderOptions);
+export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions, label: localize = englishLabels }) {
+  const layout = layoutPerspectiveConvergingLanes(parameters, measureText, renderOptions, localize);
   return {
     body: React.createElement(PerspectiveConvergingLanesBody, { layout, options: renderOptions }),
     width: layout.width,

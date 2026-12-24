@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Pill, STATUS_TONES, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentTint, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil,
   measurePill, mixHex, paletteColor, prismFaceFills, roundCoordinate, styleGeometry, textOn, uprightFaceTransform, useTheme, wordFitWidth, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -82,10 +83,10 @@ function breakerAt(breaker, column, z, scaleTop) {
 }
 
 // The directory card's rows, measured for a card of the given width.
-function directoryCard({ breakers, valueLabel, flagLabel }, measureText, width) {
-  const format = amountFormatter(breakers.map((breaker) => breaker.loadPercent));
+function directoryCard({ breakers, valueLabel, flagLabel }, measureText, width, localize) {
+  const format = amountFormatter(breakers.map((breaker) => breaker.loadPercent), undefined, localize.language);
   const numbers = breakers.map((_, index) => wrapLines(String(index + 1), { style: TYPE_SCALE.smallStrong, maxWidth: 40, measureText }));
-  const loads = breakers.map((breaker) => wrapLines(`${format(breaker.loadPercent)}%`, { style: TYPE_SCALE.bodyStrong, maxWidth: 80, measureText }));
+  const loads = breakers.map((breaker) => wrapLines(`${format(breaker.loadPercent)}${localize.percent}`, { style: TYPE_SCALE.bodyStrong, maxWidth: 80, measureText }));
   const heading = wrapEyebrow(valueLabel, { maxWidth: 160, measureText });
   const flag = measurePill(flagLabel, { size: "sm", measureText });
   const numberWidth = Math.ceil(Math.max(...numbers.map((lines) => lines.width)));
@@ -105,11 +106,11 @@ function directoryCard({ breakers, valueLabel, flagLabel }, measureText, width) 
   return { width, height: y - CARD.rowGap + CARD.padding, heading, flag, rows, columns };
 }
 
-export function layoutBreakerPanel(parameters, measureText, options) {
+export function layoutBreakerPanel(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const { breakers } = parameters, { wall, depth, top, bottom } = PANEL;
   const baseWidth = columnsAcross().width;
-  const card = directoryCard(parameters, measureText, VIEW.scale * baseWidth - 2 * CARD.inset);
+  const card = directoryCard(parameters, measureText, VIEW.scale * baseWidth - 2 * CARD.inset, localize);
   const { columns, bus, width } = columnsAcross(Math.max(0, (card.width + 2 * CARD.inset) / VIEW.scale - baseWidth));
   const rows = Math.ceil(breakers.length / 2);
   const breakersHeight = 2 * wall + bottom + top + (rows - 1) * BREAKER.pitch + BREAKER.height;
@@ -153,7 +154,7 @@ export function layoutBreakerPanel(parameters, measureText, options) {
     { kind: "contact", points: contactShadow(project, boxFootprint, 0, SHADOW.contact) },
     { kind: "contact", points: contactShadow(project, doorFootprint, 0, SHADOW.contact) },
   ];
-  const fullLabel = wrapLines(`${FULL_LOAD}%`, { style: TYPE_SCALE.small, maxWidth: 60, measureText });
+  const fullLabel = wrapLines(localize.decimal(`${FULL_LOAD}%`), { style: TYPE_SCALE.small, maxWidth: 60, measureText });
   const fullLabels = topRow.map((breaker) => ({ at: breaker.tickTop, lines: fullLabel }));
   const fullPoints = fullLabels.flatMap(({ at }) => {
     const [x, y] = project(at);

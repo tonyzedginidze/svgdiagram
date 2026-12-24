@@ -1,13 +1,13 @@
 import React from "react";
-import { Connector, Marker, Surface, TextFitError, TextLines, TYPE_SCALE, evenCeil, itemColors, markerExtent, measureLines, roundCoordinate, styleGeometry, styleText, useTheme, valuePosition, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, Marker, Surface, TextFitError, TextLines, TYPE_SCALE, evenCeil, itemColors, markerExtent, measureLines, roundCoordinate, styleGeometry, styleText, useTheme, valuePosition, wrapLines } from "svgdiagram-ai/kit";
 
 // Paired middle ports share one ordinal observation; the exact key sits in their measured, stroke-free label gap.
 const RANK = Object.freeze({ nameWidth: 124, keyGap: 8, nameGap: 5, headingGap: 24, leader: 26, span: 140, middleWidth: 92, minimumPlotHeight: 220, rowGap: 14, marker: "md", wordCap: 360 });
 
-export function layoutRankPaths({ periods, series }, measureText, options) {
+export function layoutRankPaths({ periods, series }, measureText, options, localize = englishLabels) {
   const { padding, textScale } = styleGeometry(options), style = styleText(options), wordCap = RANK.wordCap * textScale;
   const headings = periods.map(period => wrapLines(period, { maxWidth: 140 * textScale, wordCap, style: style.title, measureText }));
-  const rankHeading = wrapLines("Rank", { maxWidth: 70, style: TYPE_SCALE.smallStrong, measureText });
+  const rankHeading = wrapLines(localize("Rank"), { maxWidth: 70, style: TYPE_SCALE.smallStrong, measureText });
   const highestRank = Math.max(...series.flatMap(entry => entry.values));
   const ranks = Array.from({ length: highestRank }, (_, index) => ({ rank: index + 1, block: measureLines([String(index + 1)], { style: TYPE_SCALE.small, measureText }) }));
   const entries = series.map(entry => ({ ...entry, key: measureLines([entry.id], { style: TYPE_SCALE.smallStrong, measureText }), nameBlock: wrapLines(entry.name, { maxWidth: RANK.nameWidth, wordCap, style: TYPE_SCALE.bodyStrong, measureText }) }));

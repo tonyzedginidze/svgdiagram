@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalText,
@@ -109,8 +110,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options: renderOptions }) {
-  const measured = layout(parameters, measureText, renderOptions);
+export function render(parameters, { measureText, options: renderOptions, label: localize = englishLabels }) {
+  const measured = layout(parameters, measureText, renderOptions, localize);
   return {
     body: React.createElement(Body, { layout: measured, options: renderOptions }),
     width: measured.width,

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { DupontFactorBridgeBody, layoutDupontFactorBridge } from "./finance-dupont-factor-bridge.jsx";
@@ -38,8 +39,8 @@ export function validate(input) {
   requireDistinctText(periods.map(item => item.label), "period labels");
   return { ...presentationText(input), periods };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutDupontFactorBridge(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutDupontFactorBridge(parameters, measureText, options, localize);
   return { body: React.createElement(DupontFactorBridgeBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

@@ -1,11 +1,11 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, Pill, STATUS_TONES, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, evenCeil, measurePill, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
+import { englishLabels, BADGE_SIZES, Badge, Connector, Pill, STATUS_TONES, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, evenCeil, measurePill, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
 
 export const COMPLETION_ICONS = Object.freeze({ confirmed: "tabler:check", pending: "tabler:circle" });
 const TEXT_WIDTH = 400;
-export function layoutChecklist(tasks, measureText, options) {
+export function layoutChecklist(tasks, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), badgeSize = BADGE_SIZES[treatment.icon].badgeSize, shadow = cardShadowReach(options);
-  const key = [measurePill("Confirmed", { icon: COMPLETION_ICONS.confirmed, measureText }), measurePill("To check", { icon: COMPLETION_ICONS.pending, measureText })];
+  const key = [measurePill(localize("Confirmed"), { icon: COMPLETION_ICONS.confirmed, measureText }), measurePill(localize("To check"), { icon: COMPLETION_ICONS.pending, measureText })];
   const keyWidth = key[0].width + treatment.gap + key[1].width, keyHeight = Math.max(...key.map(pill => pill.height)) + 2;
   const rows = tasks.map((item, index) => {
     const texts = [[item.title, style.title], [item.description, style.description]].filter(([text]) => text !== undefined);

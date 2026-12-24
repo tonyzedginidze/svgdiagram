@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   FONT_WEIGHTS,
   LINE_WIDTHS,
   Surface,
@@ -48,10 +49,10 @@ const PANEL = Object.freeze({
   descGap: 3,
 });
 
-function formatValue(val, fmt, unit) {
+function formatValue(val, fmt, unit, localize) {
   const num = fmt(val);
   if (!unit) return num;
-  return unit === "%" ? `${num}%` : `${num} ${unit}`;
+  return unit === "%" ? `${num}${localize.percent}` : `${num} ${unit}`;
 }
 
 function buildConduitPath(zeroX, cy, r, barH) {
@@ -80,7 +81,7 @@ function buildConduitHighlightPath(zeroX, cy, r, barH) {
   return `M ${x} ${roundCoordinate(cy - rHi)} A ${rHi} ${rHi} 0 0 0 ${x} ${roundCoordinate(cy + rHi)}`;
 }
 
-export function layoutHairpinArcBars(parameters, measureText, options = {}) {
+export function layoutHairpinArcBars(parameters, measureText, options = {}, localize = englishLabels) {
   const { bars, unit } = parameters;
   const count = bars.length;
   const hasDescriptions = bars[0].description !== undefined;
@@ -103,10 +104,10 @@ export function layoutHairpinArcBars(parameters, measureText, options = {}) {
   // 1. Exact shared numeric scale anchored at 0.
   const values = bars.map((b) => b.value);
   const scale = valueScale([0, ...values], { ticks: 5 });
-  const fmt = amountFormatter([...values, ...scale.ticks]);
+  const fmt = amountFormatter([...values, ...scale.ticks], undefined, localize.language);
 
   const tickItems = scale.ticks.map((tick) => {
-    const text = formatValue(tick, fmt, unit);
+    const text = formatValue(tick, fmt, unit, localize);
     const width = measureText(text, tickStyle);
     return { tick, text, width, frac: scale.position(tick) };
   });
@@ -122,7 +123,7 @@ export function layoutHairpinArcBars(parameters, measureText, options = {}) {
   const measuredBars = bars.map((bar, index) => {
     // bars[0] is topmost/outermost (ringIdx = count - 1), bars[count - 1] is innermost (ringIdx = 0).
     const ringIdx = count - 1 - index;
-    const valueText = formatValue(bar.value, fmt, unit);
+    const valueText = formatValue(bar.value, fmt, unit, localize);
     const valueWidth = measureText(valueText, valueStyle);
     const labelWidth = measureText(bar.label, labelStyle);
     const frac = scale.position(bar.value);
@@ -163,7 +164,7 @@ export function layoutHairpinArcBars(parameters, measureText, options = {}) {
       );
     }
     textW = evenCeil(Math.min(PANEL.maxWidth, textW));
-    const eyebrow = wrapEyebrow("BREAKDOWN", { maxWidth: textW, measureText });
+    const eyebrow = wrapEyebrow(localize("BREAKDOWN"), { maxWidth: textW, measureText });
 
     const panelX = evenCeil(chartRightEdge + PANEL.gap + geom.spacing);
     const panelW = evenCeil(textW + PANEL.padX * 2);

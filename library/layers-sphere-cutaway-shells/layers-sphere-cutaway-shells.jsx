@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Callout, Connector, Surface, TextLines, TYPE_SCALE, evenCeil, measureCallout, mixHex, rampColors, roundCoordinate, scopedId, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -35,12 +36,12 @@ function quarterArc(from, to, radius) {
   return Array.from({ length: BALL.arcSteps + 1 }, (_, step) => onFace(from, to, radius, (step / BALL.arcSteps) * (Math.PI / 2)));
 }
 
-export function layoutCutawaySphere({ layers }, measureText) {
+export function layoutCutawaySphere({ layers }, measureText, localize = englishLabels) {
   const thickness = BALL.radius / (layers.length - 1 + BALL.coreShare);
   const outerRadii = layers.map((_, index) => (index + BALL.coreShare) * thickness);
   const innerRadii = [0, ...outerRadii.slice(0, -1)];
   const callouts = layers.map((layer) => measureCallout(layer, { maxWidth: LABEL.maxWidth, wordCap: LABEL.wordCap, measureText }));
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: BALL.radius * 2, measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: BALL.radius * 2, measureText });
 
   const rowHeight = Math.max(...callouts.map((callout) => callout.height));
   const pitch = rowHeight + LABEL.gap;

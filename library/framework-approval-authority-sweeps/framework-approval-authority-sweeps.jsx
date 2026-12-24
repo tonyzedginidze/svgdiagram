@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, arcPath, evenCeil, mixHex, pointOnCircle, readableInk,
   sectorPath, seriesColors, styleText, useTheme, valuePosition, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -7,13 +8,13 @@ import {
 const sweep = {start:-90,end:90};
 const pad = 18;
 
-export function layoutApprovalAuthoritySweeps({unit, maximum, roles}, measureText, options) {
-  const fmt = amountFormatter([maximum,...roles.map((role)=>role.maximum)]);
+export function layoutApprovalAuthoritySweeps({unit, maximum, roles}, measureText, options, localize = englishLabels) {
+  const fmt = amountFormatter([maximum,...roles.map((role)=>role.maximum)], undefined, localize.language);
   const fit = (text,style=TYPE_SCALE.small,maxWidth=175)=>wrapLines(text,{measureText,style,maxWidth,wordCap:maxWidth+25});
   const ceiling = roles.at(-1).maximum;
   const summary = wrapTitleBlock({
-    eyebrow:"Delegated approval", title:"Listed authority through "+fmt(ceiling)+" "+unit,
-    description:"Each role may independently approve an amount up to its ceiling",
+    eyebrow:localize("Delegated approval"), title:localize("Listed authority through {0} {1}", [fmt(ceiling), unit]),
+    description:localize("Each role may independently approve an amount up to its ceiling"),
   },{measureText,style:styleText(options),maxWidth:630,wordCap:660});
   const outer = 171 + 7*(roles.length-4);
   const cx = outer + 49, cy = summary.height + outer + 59;
@@ -34,9 +35,9 @@ export function layoutApprovalAuthoritySweeps({unit, maximum, roles}, measureTex
   });
   const side = Math.max(2*cx+24,ticks[4].at[0]+ticks[4].label.width+20);
   const band = sectorPath({...projection,inner:48,outer:outer+7,start:maxAngle,end:sweep.end});
-  const sideTitle = fit("ROLE  ·  INCLUSIVE CEILING",TYPE_SCALE.smallStrong,230);
-  const beyond = fit("Above "+fmt(ceiling)+" "+unit+" · no listed role",TYPE_SCALE.smallStrong,220);
-  const axis = fit("Amount ("+unit+")",TYPE_SCALE.smallStrong);
+  const sideTitle = fit(localize("ROLE  ·  INCLUSIVE CEILING"),TYPE_SCALE.smallStrong,230);
+  const beyond = fit(localize("Above {0} {1} · no listed role", [fmt(ceiling), unit]),TYPE_SCALE.smallStrong,220);
+  const axis = fit(localize("Amount ({0})", [unit]),TYPE_SCALE.smallStrong);
   let rowY = summary.height+80;
   const rings = roles.map(({name,maximum:limit},i)=>{
     const radius = outer-12-(roles.length-1-i)*24;

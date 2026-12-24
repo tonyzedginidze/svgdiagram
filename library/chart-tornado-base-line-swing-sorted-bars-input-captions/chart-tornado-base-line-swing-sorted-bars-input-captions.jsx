@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Surface, TextFitError, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, roundCoordinate, styleGeometry, styleText, rampColors, sumAmounts, useTheme, valueScale, wrapEyebrow, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, Surface, TextFitError, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, roundCoordinate, styleGeometry, styleText, rampColors, sumAmounts, useTheme, valueScale, wrapEyebrow, wrapLines } from "svgdiagram-ai/kit";
 
 // Factor names sit in a left column; each bar's outcome and the setting that produced it sit just past its end.
 const TORNADO = Object.freeze({ labelWidth: 168, inputWidth: 120, wordCap: 400, columnGap: 20, barHeight: 22, endGap: 10, captionGap: 2, minimumPlotWidth: 360, tickGap: 18, baseGap: 10, axisGap: 8, faintest: 0.72, deepest: 0.4 });
@@ -12,11 +12,11 @@ function endSides(sensitivity, base) {
   return { low: -1, high: 1 };
 }
 
-export function layoutTornado({ valueLabel, baseLabel, base, prefix, suffix, sensitivities }, measureText, options) {
+export function layoutTornado({ valueLabel, baseLabel, base, prefix, suffix, sensitivities }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options), style = styleText(options);
   const outcomes = sensitivities.flatMap(sensitivity => [sensitivity.lowValue, sensitivity.highValue]);
   const scale = valueScale([base, ...outcomes], { ticks: 5 });
-  const format = amountFormatter([base, ...outcomes, ...scale.ticks], { prefix, suffix });
+  const format = amountFormatter([base, ...outcomes, ...scale.ticks], { prefix, suffix }, localize.language);
   const wordCap = TORNADO.wordCap * textScale;
   const endBlock = (value, input) => ({ amountText: measureLines([format(value)], { style: TYPE_SCALE.bodyStrong, measureText }), settingText: wrapLines(input, { maxWidth: TORNADO.inputWidth * textScale, wordCap, style: TYPE_SCALE.small, measureText }) });
   const ordered = sensitivities.map((sensitivity, index) => ({ ...sensitivity, index, swing: Math.abs(sumAmounts([sensitivity.highValue, -sensitivity.lowValue])) })).sort((a, b) => b.swing - a.swing || a.index - b.index);

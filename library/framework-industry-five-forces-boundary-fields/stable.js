@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requiredExactText, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requiredExactText, requiredText } from "svgdiagram-ai/kit";
 import { INDUSTRY_KINDS, IndustryForcesBody, layoutIndustryForces } from "./framework-industry-five-forces-boundary-fields.jsx";
 
 export const id = "framework-industry-five-forces-boundary-fields";
@@ -36,8 +36,8 @@ export function validate(value) {
   return { ...presentationText(value), subject, nodes };
 }
 
-export function render(parameters, { measureText, options, theme }) {
-  const layout = layoutIndustryForces(parameters, measureText, theme.radius, options);
+export function render(parameters, { measureText, options, theme, label: localize = englishLabels }) {
+  const layout = layoutIndustryForces(parameters, measureText, theme.radius, options, localize);
   return { body: React.createElement(IndustryForcesBody, { layout, options }), width: layout.width, height: layout.height, text: { title: parameters.title, subtext: parameters.subtext } };
 }
 export default { id, responseSchema, systemInstruction, options, validate, render };

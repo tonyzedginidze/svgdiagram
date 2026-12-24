@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Callout, Connector, Surface, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureCallout, mixHex, roundCoordinate, scopedId, useTheme, valueScale, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -12,12 +13,12 @@ const HEADLINE = Object.freeze({ gap: 26, maxWidth: 200, lineGap: 4 });
 const PADDING = 24;
 
 // A value's share of the goal in tenths of a percent, never read as zero or as complete when it is neither.
-function shareOfGoal(value, target) {
-  if (value === 0) return "0%";
+function shareOfGoal(value, target, localize) {
+  if (value === 0) return localize.decimal("0%");
   const tenths = Math.round((value / target) * 1000);
-  if (tenths === 0) return "<0.1%";
-  if (tenths === 1000 && value < target) return ">99.9%";
-  return `${(tenths / 10).toFixed(1).replace(/\.0$/, "")}%`;
+  if (tenths === 0) return localize.decimal("<0.1%");
+  if (tenths === 1000 && value < target) return localize.decimal(">99.9%");
+  return localize.decimal(`${(tenths / 10).toFixed(1).replace(/\.0$/, "")}%`);
 }
 
 export function thermometerScale(value, target, milestones = []) {
@@ -29,17 +30,17 @@ export function thermometerScale(value, target, milestones = []) {
   return { scale, length };
 }
 
-export function layoutThermometer({ prefix, suffix, valueLabel, value, targetLabel, target, milestones = [] }, measureText) {
+export function layoutThermometer({ prefix, suffix, valueLabel, value, targetLabel, target, milestones = [] }, measureText, localize = englishLabels) {
   const { scale, length } = thermometerScale(value, target, milestones);
-  const format = amountFormatter([value, target, ...milestones.map((milestone) => milestone.value)], { prefix, suffix });
-  const tickFormat = amountFormatter(scale.ticks, { prefix, suffix });
+  const format = amountFormatter([value, target, ...milestones.map((milestone) => milestone.value)], { prefix, suffix }, localize.language);
+  const tickFormat = amountFormatter(scale.ticks, { prefix, suffix }, localize.language);
   const callout = (title, description) => measureCallout({ title, description }, { maxWidth: MARK.maxWidth, wordCap: MARK.maxWidth + 40, measureText });
   const marks = [...milestones.map((milestone) => ({ value: milestone.value, callout: callout(milestone.label, format(milestone.value)), goal: false })), { value: target, callout: callout(targetLabel, format(target)), goal: true }];
   const tickLabels = scale.ticks.map((tick) => wrapLines(tickFormat(tick), { style: TYPE_SCALE.small, maxWidth: 110, measureText }));
   const headline = [
     wrapEyebrow(valueLabel, { maxWidth: HEADLINE.maxWidth, wordCap: HEADLINE.maxWidth, measureText }),
     wrapLines(format(value), { style: TYPE_SCALE.display, maxWidth: HEADLINE.maxWidth, wordCap: HEADLINE.maxWidth + 80, measureText }),
-    wrapLines(`${shareOfGoal(value, target)} of ${format(target)}`, { style: TYPE_SCALE.small, maxWidth: HEADLINE.maxWidth, measureText }),
+    wrapLines(localize("{0} of {1}", [shareOfGoal(value, target, localize), format(target)]), { style: TYPE_SCALE.small, maxWidth: HEADLINE.maxWidth, measureText }),
   ];
   const headlineHeight = headline.reduce((sum, line) => sum + line.height, 0) + HEADLINE.lineGap * 2;
   const headlineWidth = Math.max(...headline.map((line) => line.width));

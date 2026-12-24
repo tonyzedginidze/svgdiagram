@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireList, requireObject,
   requireChoice, requiredIcon, requiredText,
 } from "svgdiagram-ai/kit";
@@ -65,8 +66,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(hasChips && { chipKind: value.chipKind }), steps };
 }
 
-export function render({ title, subtext, chipKind, steps }, { measureText, options }) {
-  const layout = layoutArrowCards({ steps, chipKind }, measureText, options);
+export function render({ title, subtext, chipKind, steps }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutArrowCards({ steps, chipKind }, measureText, options, localize);
   return {
     body: React.createElement(ArrowCardsBody, { steps, layout, options }),
     width: layout.width,

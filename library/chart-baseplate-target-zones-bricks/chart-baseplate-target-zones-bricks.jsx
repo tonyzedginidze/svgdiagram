@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   CALLOUT, Callout, Connector, DESIGN_STYLE_OPTIONS, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, TitleBlock, accentShade, boxFaces,
   contactShadow, countShareText, cylinderFaces, evenCeil, extrusionFaces, isometricPaintOrder, isometricProjection, measureCallout, mixHex, prismFaceFills,
   roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, sumAmounts, unionParts, useTheme, wrapLines, wrapTitleBlock,
@@ -161,13 +162,13 @@ const bounds = (points) => ({
   minY: Math.min(...points.map(([, y]) => y)), maxY: Math.max(...points.map(([, y]) => y)),
 });
 
-const statusText = (planned, actual) => {
-  if (actual > planned) return `${actual - planned} over target`;
-  if (actual < planned) return `${planned - actual} open`;
-  return "on target";
+const statusText = (planned, actual, localize) => {
+  if (actual > planned) return localize("{0} over target", [actual - planned]);
+  if (actual < planned) return localize("{0} open", [planned - actual]);
+  return localize("on target");
 };
 
-export function layoutBaseplate({ capacityLabel, unit, parts }, measureText) {
+export function layoutBaseplate({ capacityLabel, unit, parts }, measureText, localize = englishLabels) {
   const capacity = sumAmounts(parts.map((part) => part.plannedCount));
   const allocated = sumAmounts(parts.map((part) => part.actualCount));
   const columns = plateColumns(capacity);
@@ -185,13 +186,13 @@ export function layoutBaseplate({ capacityLabel, unit, parts }, measureText) {
   const plateBox = bounds(draft.points);
   const ox = roundCoordinate(PADDING - plateBox.minX);
 
-  const balance = allocated <= capacity ? `${capacity - allocated} unallocated` : `${allocated - capacity} overcommitted`;
+  const balance = allocated <= capacity ? localize("{0} unallocated", [capacity - allocated]) : localize("{0} overcommitted", [allocated - capacity]);
   const summary = wrapTitleBlock(
-    { title: capacityLabel, description: `${capacity} studs, each ${unit} · ${allocated} allocated · ${balance}` },
+    { title: capacityLabel, description: localize("{0} studs, each {1} · {2} allocated · {3}", [capacity, unit, allocated, balance]) },
     { maxWidth: COLUMN.labelWidth, wordCap: COLUMN.wordCap, measureText },
   );
   const callouts = parts.map((part) => measureCallout(
-    { title: part.label, description: `Target ${part.plannedCount} (${countShareText(part.plannedCount, capacity)}) · ${part.actualCount} allocated · ${statusText(part.plannedCount, part.actualCount)}` },
+    { title: part.label, description: localize("Target {0} ({1}) · {2} allocated · {3}", [part.plannedCount, countShareText(part.plannedCount, capacity, localize.language), part.actualCount, statusText(part.plannedCount, part.actualCount, localize)]) },
     { maxWidth: COLUMN.labelWidth, wordCap: COLUMN.wordCap, measureText },
   ));
   const calloutsHeight = sumAmounts(callouts.map((callout) => callout.height)) + COLUMN.labelGap * (callouts.length - 1);
@@ -212,7 +213,7 @@ export function layoutBaseplate({ capacityLabel, unit, parts }, measureText) {
   const columnBottom = Math.max(...labels.map((label) => label.y + label.callout.height));
   const columnRight = columnX + Math.max(CALLOUT.gap + summary.width, ...callouts.map((callout) => callout.width));
 
-  const keyTexts = ["Open target point", "Allocated point", "Allocated over target"].map((text) => wrapLines(text, { style: TYPE_SCALE.small, maxWidth: 200, measureText }));
+  const keyTexts = [localize("Open target point"), localize("Allocated point"), localize("Allocated over target")].map((text) => wrapLines(text, { style: TYPE_SCALE.small, maxWidth: 200, measureText }));
   const glyphProbe = keyGlyphs(projection(0, 0));
   const glyphBox = (glyph) => bounds([...Object.values(glyph).flatMap((part) => (part.top ? [...part.top, ...(part.left ?? []), ...(part.right ?? []), ...(part.sides ?? []).flatMap((side) => side.points)] : []))]);
   const glyphBoxes = [glyphProbe.tile, glyphProbe.brick, glyphProbe.stacked].map(glyphBox);

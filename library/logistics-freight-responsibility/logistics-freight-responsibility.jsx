@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, TextLines, TYPE_SCALE, evenCeil, markerExtent, mixHex, seriesColors, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -24,15 +25,15 @@ const RAIL_Y = 82;
 const MODE_LABELS = { road: "Road", rail: "Rail", sea: "Ocean" };
 const ROW_LABELS = [{ field: "payer", title: "Freight cost" }, { field: "riskHolder", title: "Cargo risk" }];
 
-export function layoutFreightResponsibility({ legs }, measureText, options) {
+export function layoutFreightResponsibility({ legs }, measureText, options, localize = englishLabels) {
   const fit = (text, style = TYPE_SCALE.smallStrong) => wrapLines(text, {
     style, measureText, maxWidth: 105, wordCap: Math.max(160, Math.ceil(measureText(text, style))),
   });
-  const modes = legs.map(({ kind }) => ({ kind, label: fit(MODE_LABELS[kind], TYPE_SCALE.small) }));
+  const modes = legs.map(({ kind }) => ({ kind, label: fit(localize(MODE_LABELS[kind]), TYPE_SCALE.small) }));
   const nodes = [legs[0].from, ...legs.map(({ to }) => to)].map((label) => fit(label));
   const parties = [...new Set(legs.flatMap(({ payer, riskHolder }) => [payer, riskHolder]))];
   const labels = new Map(parties.map((name, index) => [name, { index, label: fit(name) }]));
-  const titles = ROW_LABELS.map(({ title }) => fit(title, styleText(options).title));
+  const titles = ROW_LABELS.map(({ title }) => fit(localize(title), styleText(options).title));
   const step = evenCeil(Math.max(110, ...[...nodes, ...[...labels.values()].map(({ label }) => label)].map(({ width }) => width + 14)));
   const left = evenCeil(Math.max(81, nodes[0].width / 2 + PAD, ...titles.map(({ width }) => width + 10 + PAD)));
   const right = left + step * legs.length;
@@ -52,7 +53,7 @@ export function layoutFreightResponsibility({ legs }, measureText, options) {
     bandY += height + 10;
     return { spans, title, y, height };
   });
-  const note = wrapLines("Equal leg widths are schematic", { style: TYPE_SCALE.small, maxWidth: 220, measureText });
+  const note = wrapLines(localize("Equal leg widths are schematic"), { style: TYPE_SCALE.small, maxWidth: 220, measureText });
   return {
     modes, nodes, step, left, right, bands, parties,
     bandBottom: bandY - 7, note, noteY: bandY + 3,

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction,
   presentationText, requireAllOrNone, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
@@ -136,8 +137,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, inputs, stages, unit, outcome }, { measureText, options: renderOptions }) {
-  const layout = layoutFunnelVortex({ inputs, stages, unit, outcome }, measureText, renderOptions);
+export function render({ title, subtext, inputs, stages, unit, outcome }, { measureText, options: renderOptions, label: localize = englishLabels }) {
+  const layout = layoutFunnelVortex({ inputs, stages, unit, outcome }, measureText, renderOptions, localize);
   return {
     body: React.createElement(FunnelVortexBody, { layout, options: renderOptions }),
     width: layout.width,

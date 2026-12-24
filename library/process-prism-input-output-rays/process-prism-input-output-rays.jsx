@@ -1,7 +1,7 @@
 import React from 'react';
-import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, cardShadowReach, StyleShape, Connector, itemColors, useTheme } from 'svgdiagram-ai/kit';
+import { englishLabels, wrapTitleBlock, TitleBlock, styleText, styleGeometry, cardShadowReach, StyleShape, Connector, itemColors, useTheme } from 'svgdiagram-ai/kit';
 
-export function layoutPrism(parameters, measureText, options) {
+export function layoutPrism(parameters, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), { padding, gap, textScale } = treatment, style = styleText(options);
   const input = wrapTitleBlock({ title: parameters.inputs[0] }, { maxWidth: 154 * textScale, wordCap: 480, measureText, style });
   const outputs = parameters.outputs.map(entry => wrapTitleBlock({ title: entry.label, description: entry.description }, { maxWidth: 182 * textScale, wordCap: 480, measureText, style }));
@@ -9,7 +9,7 @@ export function layoutPrism(parameters, measureText, options) {
   const height = Math.max(270 * textScale, outputs.length * pitch) + padding * 2 + cardShadowReach(options), cy = height / 2;
   const prismX = padding + input.width + gap * 4, prismWidth = 150 * textScale;
   const labelX = prismX + prismWidth + gap * 4;
-  const note = wrapTitleBlock({ title: 'Conceptual decomposition' }, { maxWidth: 260, measureText, style: { title: styleText(options).description } });
+  const note = wrapTitleBlock({ title: localize("Conceptual decomposition") }, { maxWidth: 260, measureText, style: { title: styleText(options).description } });
   return { note, treatment, input, outputs, pitch, prismX, prismWidth, labelX, cy, radius: Math.max(105 * textScale, height / 2 - padding - 10),
     width: labelX + Math.max(...outputs.map(block => block.width)) + padding, height };
 }
@@ -28,7 +28,7 @@ function PrismBody({ layout: l }) {
     })}
   </g>;
 }
-export function renderBody(parameters, { measureText, options }) {
-  const layout = layoutPrism(parameters, measureText, options);
+export function renderBody(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPrism(parameters, measureText, options, localize);
   return { body: <g><PrismBody layout={layout} /><TitleBlock titleBlock={layout.note} x={layout.width / 2} y={layout.height + layout.treatment.gap} anchor="middle" /></g>, width: layout.width, height: layout.height + layout.treatment.gap + layout.note.height + layout.treatment.padding };
 }

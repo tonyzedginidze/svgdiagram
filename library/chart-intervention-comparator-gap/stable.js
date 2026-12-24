@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, calendarDay, requireDistinctText, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { InterventionGapBody, layoutInterventionGap } from "./chart-intervention-comparator-gap.jsx";
@@ -75,8 +76,8 @@ export function validate(input) {
   return { ...presentationText(input), targetLabel, comparisonLabel, eventLabel, unit, eventDate: input.eventDate, observations };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutInterventionGap(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutInterventionGap(parameters, measureText, options, localize);
   return { body: React.createElement(InterventionGapBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

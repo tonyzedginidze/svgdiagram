@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STATUS_TONES,
   SolidShadow,
   StyleSolid,
@@ -104,7 +105,7 @@ function parcel(project, at, size) {
   };
 }
 
-export function layoutWindowSlotLanes({ routes }, measureText, options) {
+export function layoutWindowSlotLanes({ routes }, measureText, options, localize = englishLabels) {
   const text = styleText(options), geometry = styleGeometry(options), pad = geometry.padding;
   const wrap = (content, style, maxWidth) => wrapLines(content, { style, maxWidth, wordCap: Infinity, measureText });
   const axis = clockSpan(routes);
@@ -115,15 +116,15 @@ export function layoutWindowSlotLanes({ routes }, measureText, options) {
     return {
       start, end, arrivals, counts,
       name: wrap(route.name, text.title, COLUMN.name * geometry.textScale),
-      window: wrap(`Window ${route.start}–${route.end}`, TYPE_SCALE.small, COLUMN.name * geometry.textScale),
-      share: wrap(countShareText(counts.inWindow, arrivals.length), text.title, COLUMN.oneLine),
-      count: wrap(`${counts.inWindow} of ${arrivals.length} in window`, TYPE_SCALE.small, COLUMN.oneLine),
-      misses: wrap(`${counts.early} early · ${counts.late} late`, TYPE_SCALE.small, COLUMN.oneLine),
+      window: wrap(localize("Window {0}–{1}", [route.start, route.end]), TYPE_SCALE.small, COLUMN.name * geometry.textScale),
+      share: wrap(countShareText(counts.inWindow, arrivals.length, localize.language), text.title, COLUMN.oneLine),
+      count: wrap(localize("{0} of {1} in window", [counts.inWindow, arrivals.length]), TYPE_SCALE.small, COLUMN.oneLine),
+      misses: wrap(localize("{0} early · {1} late", [counts.early, counts.late]), TYPE_SCALE.small, COLUMN.oneLine),
     };
   });
   const inWindow = lanes.reduce((sum, lane) => sum + lane.counts.inWindow, 0), arrivalCount = lanes.reduce((sum, lane) => sum + lane.arrivals.length, 0);
-  const totalShare = wrap(countShareText(inWindow, arrivalCount), text.title, COLUMN.oneLine);
-  const totalCount = wrap(`${inWindow} of ${arrivalCount} overall`, TYPE_SCALE.small, COLUMN.oneLine);
+  const totalShare = wrap(countShareText(inWindow, arrivalCount, localize.language), text.title, COLUMN.oneLine);
+  const totalCount = wrap(localize("{0} of {1} overall", [inWindow, arrivalCount]), TYPE_SCALE.small, COLUMN.oneLine);
 
   const ticks = [60, 120, 180].map((step) => {
     const minutes = Array.from({ length: Math.floor((axis.end - axis.start) / step) + 1 }, (_, index) => axis.start + index * step);
@@ -176,7 +177,7 @@ export function layoutWindowSlotLanes({ routes }, measureText, options) {
   const axisBottom = axisY + Math.max(...ticks.labels.map((label) => label.textLines.height));
   const total = { share: { textLines: totalShare, x: statX, y: axisY }, count: { textLines: totalCount, x: statX, y: axisY + totalShare.height + COLUMN.statGap } };
 
-  const keyTexts = [...STATUS.map((status) => status.label), "Promised window, edges included"].map((label) => wrap(label, TYPE_SCALE.small, COLUMN.oneLine));
+  const keyTexts = [...STATUS.map((status) => localize(status.label)), localize("Promised window, edges included")].map((label) => wrap(label, TYPE_SCALE.small, COLUMN.oneLine));
   const glyphHeight = Math.max(KEY.parcel[2] + KEY.parcel[1] * RECEDE.y, KEY.slot[2] + KEY.slot[1] * RECEDE.y);
   const rowHeight = Math.max(glyphHeight, ...keyTexts.map((entry) => entry.height));
   const glyphWidth = (size) => size[0] + size[1] * RECEDE.x;

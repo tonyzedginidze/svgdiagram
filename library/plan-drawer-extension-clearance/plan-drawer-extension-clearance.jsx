@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, accentShade, amountFormatter, boxFaces, evenCeil, isometricProjection,
   mixHex, seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -9,17 +10,17 @@ const SCENE=Object.freeze({
   slope:0.38, lift:1.12, planeHeight:1.45, deckShare:0.055, railShare:0.035,
 });
 
-export function layoutDrawerExtensionClearance({unit,cabinetDepth,drawerDepth,drawerWidth,drawerHeight,drawerTravel,aisleClearance},measureText,options) {
+export function layoutDrawerExtensionClearance({unit,cabinetDepth,drawerDepth,drawerWidth,drawerHeight,drawerTravel,aisleClearance},measureText,options, localize = englishLabels) {
   const stop=cabinetDepth+aisleClearance;
   const full=cabinetDepth+drawerTravel;
   const over=Math.max(0,drawerTravel-aisleClearance), remaining=Math.max(0,aisleClearance-drawerTravel);
-  const format=amountFormatter([drawerTravel,aisleClearance]);
+  const format=amountFormatter([drawerTravel,aisleClearance], undefined, localize.language);
   const amount=(value)=>format(value)+" "+unit;
   const fit=(text,style=TYPE_SCALE.small,maxWidth=190)=>wrapLines(text,{measureText,style,maxWidth,wordCap:maxWidth+31});
   const summary=wrapTitleBlock({
-    eyebrow:"At the requested extension",
-    title:over?amount(over)+" beyond the plane":remaining?amount(remaining)+" short of the plane":"Touches the clearance plane",
-    description:amount(drawerTravel)+" requested travel · "+amount(aisleClearance)+" available",
+    eyebrow:localize("At the requested extension"),
+    title:over?localize("{0} beyond the plane", [amount(over)]):remaining?localize("{0} short of the plane", [amount(remaining)]):localize("Touches the clearance plane"),
+    description:localize("{0} requested travel · {1} available", [amount(drawerTravel), amount(aisleClearance)]),
   },{measureText,style:styleText(options),maxWidth:479,wordCap:515});
   const run=Math.max(full,stop);
   const deckDepth=drawerWidth*SCENE.deckShare, rail=drawerWidth*SCENE.railShare;
@@ -42,20 +43,20 @@ export function layoutDrawerExtensionClearance({unit,cabinetDepth,drawerDepth,dr
     const plane=[[stop,-rail,-deckDepth],[stop,drawerWidth+rail,-deckDepth],
       [stop,drawerWidth+rail,planeHeight],[stop,-rail,planeHeight]].map(project);
     const arrow=[project([cabinetDepth,drawerWidth+rail,-deckDepth*2]),project([end,drawerWidth+rail,-deckDepth*2])];
-    const railLabel=fit(i?amount(travel)+" travel":"Closed front");
+    const railLabel=fit(i?localize("{0} travel", [amount(travel)]):localize("Closed front"));
     const railLabelX=Math.max(SCENE.pad+railLabel.width/2,(arrow[0][0]+arrow[1][0])/2);
     return {i,floor,backRail,frontRail,visible,blocked,plane,arrow,railLabel,railLabelX,
-      name:fit(i?"Requested extension":"Fully stowed",TYPE_SCALE.bodyStrong), nameY:rowTop-26,
-      desc:fit(i?over?amount(over)+" overrun":remaining?amount(remaining)+" remaining":"At the boundary":"Front aligned with cabinet",TYPE_SCALE.smallStrong),
+      name:fit(i?localize("Requested extension"):localize("Fully stowed"),TYPE_SCALE.bodyStrong), nameY:rowTop-26,
+      desc:fit(i?over?localize("{0} overrun", [amount(over)]):remaining?localize("{0} remaining", [amount(remaining)]):localize("At the boundary"):localize("Front aligned with cabinet"),TYPE_SCALE.smallStrong),
     };
   });
   const right=Math.max(...scene.flatMap(({plane,arrow})=>[...plane,...arrow].map(([x])=>x)))+SCENE.inset;
   const labelX=Math.max(right+50,SCENE.pad+SCENE.plot+17);
   const bottom=Math.max(...scene.flatMap(({plane,arrow})=>[...plane,...arrow].map(([,y])=>y)))+57;
-  const key=["Drawer","Clearance plane","Overrun"].map((text)=>fit(text));
-  const fixed=fit("Same length scale in both views · the plane stays fixed relative to the cabinet",TYPE_SCALE.small,670);
-  const notes=[fit("Cabinet depth · "+amount(cabinetDepth)),fit("Drawer depth · "+amount(drawerDepth)),
-    fit("Drawer width · "+amount(drawerWidth)),fit("Drawer height · "+amount(drawerHeight))];
+  const key=[localize("Drawer"),localize("Clearance plane"),localize("Overrun")].map((text)=>fit(text));
+  const fixed=fit(localize("Same length scale in both views · the plane stays fixed relative to the cabinet"),TYPE_SCALE.small,670);
+  const notes=[fit(localize("Cabinet depth · {0}", [amount(cabinetDepth)])),fit(localize("Drawer depth · {0}", [amount(drawerDepth)])),
+    fit(localize("Drawer width · {0}", [amount(drawerWidth)])),fit(localize("Drawer height · {0}", [amount(drawerHeight)]))];
   return {
     width:evenCeil(Math.max(
       labelX+Math.max(...notes.map(({width})=>width),...scene.map(({desc})=>desc.width))+24,

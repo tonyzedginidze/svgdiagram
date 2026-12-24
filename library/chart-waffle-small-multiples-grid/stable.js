@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -73,8 +74,8 @@ export function validate(v) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions }) {
-  const layout = layoutWaffleSmallMultiples(parameters, measureText, renderOptions);
+export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions, label: localize = englishLabels }) {
+  const layout = layoutWaffleSmallMultiples(parameters, measureText, renderOptions, localize);
   return {
     body: React.createElement(WaffleSmallMultiplesBody, { layout, options: renderOptions }),
     width: layout.width,

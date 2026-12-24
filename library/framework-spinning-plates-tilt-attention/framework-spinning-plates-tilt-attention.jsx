@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DASHES, LINE_WIDTHS, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, contactShadow, evenCeil, extrusionFaces, itemColors, offsetBand,
   roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -104,7 +105,7 @@ const extentOf = (points) => ({
   minY: Math.min(...points.map(([, y]) => y)), maxY: Math.max(...points.map(([, y]) => y)),
 });
 
-export function layoutSpinningPlates({ plates, maximum, unit, valueLabel }, measureText, options) {
+export function layoutSpinningPlates({ plates, maximum, unit, valueLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const texts = plates.map((plate) => {
     const parts = [
@@ -117,7 +118,7 @@ export function layoutSpinningPlates({ plates, maximum, unit, valueLabel }, meas
   const alone = plates.map((plate) => extentOf(plateOutline(plateAt(viewProjection(0, 0), plate, 0, maximum))));
   const reach = Math.max(...alone.map((extent) => extent.maxX)) - Math.min(...alone.map((extent) => extent.minX));
   const pitch = Math.ceil(Math.max(reach + PLATE_GAP, Math.max(...texts.map((text) => text.width)) + LABEL.gap));
-  const note = wrapLines(`Tilt is drawn to scale: ${valueLabel}, level at 0 and steepest at ${maximum} ${unit}. Speed strokes shrink as a plate tilts.`, {
+  const note = wrapLines(localize("Tilt is drawn to scale: {0}, level at 0 and steepest at {1} {2}. Speed strokes shrink as a plate tilts.", [valueLabel, maximum, unit]), {
     style: TYPE_SCALE.small, maxWidth: Math.max(LABEL.noteWidth, pitch * plates.length), measureText,
   });
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Surface, TYPE_SCALE, TextLines, amountFormatter, countShareText, evenCeil, itemColors, measureLines, mixHex, rampColors, roundCoordinate, scopedId,
   spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -89,13 +90,13 @@ function ellipseArc(cx, cy, rx, ry, sweepFront) {
   return `M${point(cx - rx, cy)}A${roundCoordinate(rx)} ${roundCoordinate(ry)} 0 0 ${sweepFront ? 0 : 1} ${point(cx + rx, cy)}`;
 }
 
-export function layoutGlassSieveFunnel({ lostLabel, markValue, stages, unit }, measureText, options) {
+export function layoutGlassSieveFunnel({ lostLabel, markValue, stages, unit }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const r = DOT.diameter / 2;
   const values = stages.map((stage) => stage.value);
   const losses = values.slice(1).map((value, index) => values[index] - value);
   const lostTotal = values[0] - values.at(-1);
-  const format = amountFormatter([markValue, ...values, ...losses, lostTotal]);
+  const format = amountFormatter([markValue, ...values, ...losses, lostTotal], undefined, localize.language);
   const fill = funnelFill(values.map((value) => value / markValue));
   const half = (t) => fill.top - CONE.slope * t;
   const outer = fill.top + CONE.wall, lip = outer + CONE.lip;
@@ -105,7 +106,7 @@ export function layoutGlassSieveFunnel({ lostLabel, markValue, stages, unit }, m
   const labels = stages.map((stage, index) => {
     const name = wrapLines(stage.title, { style: style.title, maxWidth: LABEL.width, wordCap: Infinity, measureText });
     const count = line(format(stage.value), TYPE_SCALE.bodyStrong);
-    const rate = index ? line(`${countShareText(stage.value, values[index - 1])} of previous`, TYPE_SCALE.small) : null;
+    const rate = index ? line(localize("{0} of previous", [countShareText(stage.value, values[index - 1], localize.language)]), TYPE_SCALE.small) : null;
     const height = name.height + LABEL.lineGap + count.height + (rate ? rate.height : 0);
     return { name, count, rate, height, width: Math.max(name.width, count.width, rate ? rate.width : 0) };
   });
@@ -179,7 +180,7 @@ export function layoutGlassSieveFunnel({ lostLabel, markValue, stages, unit }, m
   );
   const noteTop = roundCoordinate(contentBottom + NOTE.gap);
   const width = evenCeil(right + padding);
-  const note = wrapLines(`Each dot = ${format(markValue)} of the ${unit} · Schematic shape`, { style: TYPE_SCALE.small, maxWidth: width - 2 * padding, measureText });
+  const note = wrapLines(localize("Each dot = {0} of the {1} · Schematic shape", [format(markValue), unit]), { style: TYPE_SCALE.small, maxWidth: width - 2 * padding, measureText });
 
   return {
     width, height: evenCeil(noteTop + note.height + padding), count: stages.length,

@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { ValueSlabsBody, layoutValueSlabs } from "./timeline-isometric-value-height-duration-slabs-milestone-flags.jsx";
 
 export const id = "timeline-isometric-value-height-duration-slabs-milestone-flags";
@@ -90,8 +90,8 @@ export function validate(value) {
   return { ...presentationText(value), valueLabel, ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), phases, milestones };
 }
 
-export function render({ title, subtext, ...timeline }, { measureText, options }) {
-  const layout = layoutValueSlabs(timeline, measureText, options);
+export function render({ title, subtext, ...timeline }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutValueSlabs(timeline, measureText, options, localize);
   return { body: React.createElement(ValueSlabsBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

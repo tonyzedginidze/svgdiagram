@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, Pill, Surface, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLegendItem, measurePill, mixHex, roundCoordinate, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -32,18 +33,18 @@ const niceBelow = (limit) => {
   return Number(`${factor}e${exponent}`);
 };
 
-export function layoutCapacityPipe({ stages, unit }, measureText) {
+export function layoutCapacityPipe({ stages, unit }, measureText, localize = englishLabels) {
   const capacities = stages.map((stage) => stage.capacity);
   const largest = Math.max(...capacities), throughput = Math.min(...capacities);
-  const format = amountFormatter(capacities);
+  const format = amountFormatter(capacities, undefined, localize.language);
   const withUnit = (amount) => (unit ? `${format(amount)} ${unit}` : format(amount));
   const radiusOf = (capacity) => roundCoordinate((capacity / largest) * PIPE.maxDiameter / 2);
   const small = (text) => wrapLines(text, { style: TYPE_SCALE.small, maxWidth: KEY.maxWidth, measureText });
-  const constraintPill = measurePill("Constraint", { size: "sm", measureText });
+  const constraintPill = measurePill(localize("Constraint"), { size: "sm", measureText });
 
   const names = stages.map((stage) => wrapLines(stage.title, { style: TYPE_SCALE.title, maxWidth: LABEL.maxWidth, wordCap: LABEL.wordCap, measureText }));
   const amounts = capacities.map((capacity) => wrapLines(format(capacity), { style: TYPE_SCALE.title, maxWidth: LABEL.maxWidth, wordCap: LABEL.wordCap, measureText }));
-  const unused = capacities.map((capacity) => (capacity === throughput ? null : small(`${format(capacity - throughput)} unused`)));
+  const unused = capacities.map((capacity) => (capacity === throughput ? null : small(localize("{0} unused", [format(capacity - throughput)]))));
   const columnWidth = Math.max(constraintPill.width, ...[...names, ...amounts, ...unused.filter(Boolean)].map((block) => block.width));
   const stageLength = evenCeil(Math.max(PIPE.minStage, columnWidth - PIPE.reducer + 12));
   const pitch = stageLength + PIPE.reducer;
@@ -64,10 +65,10 @@ export function layoutCapacityPipe({ stages, unit }, measureText) {
 
   const scaleAmount = niceBelow(largest / KEY.scaleShare);
   const scaleLength = roundCoordinate((scaleAmount / largest) * PIPE.maxDiameter);
-  const scaleText = small(`Diameter of ${withUnit(scaleAmount)}`);
+  const scaleText = small(localize("Diameter of {0}", [withUnit(scaleAmount)]));
   const legend = [
-    { tone: "core", item: measureLegendItem({ label: `Throughput of ${withUnit(throughput)}` }, { size: "sm", maxWidth: KEY.maxWidth, measureText }) },
-    { tone: "shell", item: measureLegendItem({ label: "Unused capacity" }, { size: "sm", maxWidth: KEY.maxWidth, measureText }) },
+    { tone: "core", item: measureLegendItem({ label: localize("Throughput of {0}", [withUnit(throughput)]) }, { size: "sm", maxWidth: KEY.maxWidth, measureText }) },
+    { tone: "shell", item: measureLegendItem({ label: localize("Unused capacity") }, { size: "sm", maxWidth: KEY.maxWidth, measureText }) },
   ];
   const keyHeight = Math.max(scaleLength, scaleText.height, ...legend.map(({ item }) => item.height));
   const scaleWidth = KEY.tick + KEY.textGap + scaleText.width;

@@ -1,9 +1,9 @@
 import React from "react";
-import { Connector, Marker, Surface, TitleBlock, accentShade, mixHex, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, Marker, Surface, TitleBlock, accentShade, mixHex, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
-export function measure({ rows }, measureText, options) {
+export function measure({ rows }, measureText, options, localize = englishLabels) {
   const block = (title, eyebrow) => wrapTitleBlock({ title, eyebrow }, { measureText, style: styleText(options), maxWidth: 108, wordCap: 500 });
-  const pairs = rows.map(row => [block(row.label, "Setup"), block(row.description, "Payoff")]);
+  const pairs = rows.map(row => [block(row.label, localize("Setup")), block(row.description, localize("Payoff"))]);
   const cell = Math.max(96, ...pairs.flat().map(b => b.width + 18)), base = pairs.length * 31 + 32;
   return { pairs, cell, base, width: pairs.length * cell * 2, height: base + Math.max(...pairs.flat().map(b => b.height)) + 34 };
 }

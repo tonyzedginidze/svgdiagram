@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Surface, TextLines, TYPE_SCALE, evenCeil, mixHex, roundCoordinate, scopedId, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -16,7 +17,7 @@ const FLOW = Object.freeze({ gap: 14, length: 40 });
 const NOTE = Object.freeze({ top: 16, maxWidth: 520 });
 const PADDING = 24;
 
-export function layoutConveyor({ stages, unit }, measureText) {
+export function layoutConveyor({ stages, unit }, measureText, localize = englishLabels) {
   const signs = stages.map((stage) => {
     const name = wrapLines(stage.name, { style: TYPE_SCALE.title, maxWidth: SIGN.maxWidth, wordCap: SIGN.maxWidth + 30, measureText });
     const detail = wrapLines(unit ? `${unit}: ${stage.count}` : String(stage.count), { style: TYPE_SCALE.small, maxWidth: SIGN.maxWidth, wordCap: SIGN.maxWidth + 30, measureText });
@@ -53,7 +54,7 @@ export function layoutConveyor({ stages, unit }, measureText) {
   const loopBottom = beltY + BELT.edge + BELT.loop;
   const floorY = loopBottom + FRAME.height;
   const total = stages.reduce((sum, stage) => sum + stage.count, 0);
-  const note = wrapLines(`${unit ? `One carton per unit, counted in ${unit}` : "One carton per unit"}. ${total} in progress in total.`, { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, measureText });
+  const note = wrapLines(localize("{0}. {1} in progress in total.", [unit ? localize("One carton per unit, counted in {0}", [unit]) : localize("One carton per unit"), total]), { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, measureText });
   const noteY = floorY + FRAME.floor + NOTE.top;
   const flowX = beltRight + BELT.depthX + FLOW.gap;
 

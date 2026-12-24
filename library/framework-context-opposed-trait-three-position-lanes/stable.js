@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, TIMELINE_STYLE_OPTIONS, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, TIMELINE_STYLE_OPTIONS, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { TraitProfileBody, layoutTraitProfile } from "./framework-context-opposed-trait-three-position-lanes.jsx";
 
 export const id = "framework-context-opposed-trait-three-position-lanes";
@@ -49,8 +49,8 @@ export function validate(value) {
   requireDistinctText(rows.map(row => row.label), "trait labels");
   return { ...presentationText(value), subjectLabel, subject, rows };
 }
-export function render({ title, subtext, ...parameters }, { measureText, options = {} }) {
-  const layout = layoutTraitProfile(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options = {}, label: localize = englishLabels }) {
+  const layout = layoutTraitProfile(parameters, measureText, options, localize);
   return { body: React.createElement(TraitProfileBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, responseSchema, systemInstruction, options, validate, render };

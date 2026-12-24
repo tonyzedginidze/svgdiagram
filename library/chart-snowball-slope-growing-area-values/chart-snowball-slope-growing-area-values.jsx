@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface, TextLines, TYPE_SCALE, amountFormatter, evenCeil, mixHex, roundCoordinate, scopedId, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -18,9 +19,9 @@ export function snowballRadii(values) {
 
 export const minimumSnowballRadius = BALL.minimumRadius;
 
-export function layoutSnowball({ bars, prefix, suffix }, measureText) {
+export function layoutSnowball({ bars, prefix, suffix }, measureText, localize = englishLabels) {
   const values = bars.map((bar) => bar.value);
-  const format = amountFormatter(values, { prefix, suffix });
+  const format = amountFormatter(values, { prefix, suffix }, localize.language);
   const angle = (SLOPE.degrees * Math.PI) / 180, along = [Math.cos(angle), Math.sin(angle)], up = [Math.sin(angle), -Math.cos(angle)];
   const radii = snowballRadii(values);
   const valueLines = bars.map((bar) => wrapLines(format(bar.value), { style: TYPE_SCALE.title, maxWidth: 120, wordCap: 160, measureText }));
@@ -54,7 +55,7 @@ export function layoutSnowball({ bars, prefix, suffix }, measureText) {
   const right = Math.max(slopeEnd[0], ...balls.map((ball) => Math.max(ball.center[0] + Math.max(ball.radius, ball.value.width / 2), ball.contact[0] + ball.label.width / 2)));
   const originX = roundCoordinate(PADDING - left), originY = roundCoordinate(PADDING - top);
   const groundY = slopeEnd[1] + SLOPE.depth;
-  const note = wrapLines("Each snowball's area is proportional to its value.", { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, measureText });
+  const note = wrapLines(localize("Each snowball's area is proportional to its value."), { style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth, measureText });
 
   return {
     width: evenCeil(originX + right + PADDING),

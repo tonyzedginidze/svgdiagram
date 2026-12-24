@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requiredNumber,
 } from "svgdiagram-ai/kit";
 import { CashConversionClockBody, layoutCashConversionClock } from "./finance-cash-conversion-clock.jsx";
@@ -27,8 +28,8 @@ export function validate(input) {
   if (inventoryDays === 0 && receivableDays === 0 && payableDays === 0) throw new TypeError("At least one working-capital duration must be positive");
   return { ...presentationText(input), inventoryDays, receivableDays, payableDays };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutCashConversionClock(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCashConversionClock(parameters, measureText, options, localize);
   return { body: React.createElement(CashConversionClockBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

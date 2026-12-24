@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, PlotAnnotation, SolidShadow, StyleSolid, TYPE_SCALE, TextFitError, TextLines, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil,
   itemColors, markerExtent, measureLines, mixHex, placePointLabels, plotAnnotationCorners, roundCoordinate, styleGeometry, sumAmountProducts, sumAmounts, useTheme,
   wordFitWidth, wrapLines,
@@ -95,14 +96,14 @@ function plateBottomAt(x, width, depth, thickness) {
   return from[1] + ((x - from[0]) / (to[0] - from[0])) * (to[1] - from[1]);
 }
 
-export function layoutPlateWeights({ xAxis, yAxis, valueLabel, prefix, suffix, weights, before }, measureText, options) {
+export function layoutPlateWeights({ xAxis, yAxis, valueLabel, prefix, suffix, weights, before }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const reachFor = (text) => wordFitWidth(text, TYPE_SCALE.smallStrong, { maxWidth: LABEL.width, wordCap: Infinity, measureText });
   const labelReach = Math.max(...weights.map(({ label }) => reachFor(label)));
   const span = PLATE.span + (labelReach - LABEL.width) * 4;
   const inset = DISC.maxRadius + PLATE.margin, size = span + 2 * inset;
   const floorAt = ({ x, y }) => [inset + (x / PLATE.scale) * span, inset + ((PLATE.scale - y) / PLATE.scale) * span];
-  const format = amountFormatter(weights.map((weight) => weight.value), { prefix, suffix });
+  const format = amountFormatter(weights.map((weight) => weight.value), { prefix, suffix }, localize.language);
   const radiusOf = discScale(weights, floorAt, Math.max(...weights.map((weight) => weight.value)));
 
   const total = sumAmounts(weights.map((weight) => weight.value));
@@ -195,7 +196,7 @@ export function layoutPlateWeights({ xAxis, yAxis, valueLabel, prefix, suffix, w
     return { ...part, x: roundCoordinate(edgeX - AXIS.gap - part.text.width), y: roundCoordinate(edgeY - part.text.height / 2) };
   });
 
-  const centreText = measureLines(["Weighted centre"], { style: TYPE_SCALE.smallStrong, measureText });
+  const centreText = measureLines([localize("Weighted centre")], { style: TYPE_SCALE.smallStrong, measureText });
   const weightTexts = discs.map((disc) => {
     const name = wrapLines(disc.weight.label, { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.width, wordCap: Infinity, measureText });
     const amount = measureLines([format(disc.weight.value)], { style: TYPE_SCALE.small, measureText });
@@ -238,7 +239,7 @@ export function layoutPlateWeights({ xAxis, yAxis, valueLabel, prefix, suffix, w
   const labels = discs.map((disc) => ({ index: disc.index, ...labelOf(disc.index), texts: weightTexts[disc.index] }));
 
   const valueText = measureLines([valueLabel], { style: TYPE_SCALE.smallStrong, measureText });
-  const scaleText = measureLines(["Disc area to scale"], { style: TYPE_SCALE.small, measureText });
+  const scaleText = measureLines([localize("Disc area to scale")], { style: TYPE_SCALE.small, measureText });
   const annotationCorners = [
     ...labels.map((label) => label.label), labelOf("centre").label, ...(ghost ? [labelOf("before").label] : []),
     ...yAxisText.map((part) => ({ x: part.x, y: part.y, width: part.text.width, height: part.text.height })),

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireObject, requiredNumber, requiredText, seriesSchema,
   sumAmounts, validSeries,
 } from "svgdiagram-ai/kit";
@@ -44,8 +45,8 @@ export function validate(value) {
   return { ...presentationText(value), unit, maximum, ...chart };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutBottleFills(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBottleFills(parameters, measureText, options, localize);
   return { body: React.createElement(BottleFillsBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

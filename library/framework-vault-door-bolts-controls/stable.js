@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredText,
 } from "svgdiagram-ai/kit";
 import { VaultDoorBody, layoutVaultDoor } from "./framework-vault-door-bolts-controls.jsx";
@@ -57,8 +58,8 @@ export function validate(value) {
   return { ...presentationText(value), placedLabel, missingLabel, controls };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutVaultDoor(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutVaultDoor(parameters, measureText, options, localize);
   return { body: React.createElement(VaultDoorBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

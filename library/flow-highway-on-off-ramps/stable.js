@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredNumber, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -112,8 +113,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutHighway(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutHighway(parameters, measureText, options, localize);
   return {
     body: React.createElement(HighwayBody, { layout }),
     width: layout.width,

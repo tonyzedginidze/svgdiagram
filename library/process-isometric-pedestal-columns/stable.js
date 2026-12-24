@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, NODE_ICON_INSTRUCTION, STABLE_RESPONSE_PROPERTIES, optionalUnit,
   presentationInstruction, presentationText, requireAllOrNone, requireKnownFields, requireList,
   requireObject, requiredIcon, requiredNumber, requiredText,
@@ -87,8 +88,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, unit, steps }, { measureText, options: renderOptions }) {
-  const layout = layoutIsometricPedestals({ unit, steps }, measureText, renderOptions);
+export function render({ title, subtext, unit, steps }, { measureText, options: renderOptions, label: localize = englishLabels }) {
+  const layout = layoutIsometricPedestals({ unit, steps }, measureText, renderOptions, localize);
   return {
     body: React.createElement(IsometricPedestalsBody, { layout, options: renderOptions }),
     width: layout.width,

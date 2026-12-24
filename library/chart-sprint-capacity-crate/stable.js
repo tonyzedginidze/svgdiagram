@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -100,8 +101,8 @@ export function validate(value) {
   return { ...presentationText(value), unit: requiredText(value.unit, "unit", { max: LIMITS.unit }), capacity, members, commitments, ...headings };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutCapacityCrate({ ...parameters, starts: packCommitments(parameters) }, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCapacityCrate({ ...parameters, starts: packCommitments(parameters) }, measureText, options, localize);
   return { body: React.createElement(CapacityCrateBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { BackupBaysBody, layoutBackupBays } from "./architecture-parallel-backup-bays.jsx";
@@ -64,8 +65,8 @@ export function validate(input) {
   return { ...presentationText(input), stages, routes };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutBackupBays(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBackupBays(parameters, measureText, options, localize);
   return { body: React.createElement(BackupBaysBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SolidShadow, StableIcon, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil, mixHex, paletteColor, prismFaceFills, roundCoordinate,
   scopedId, styleGeometry, styleText, textOn, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -111,16 +112,16 @@ function carShares(queue, markValue) {
   return [...Array.from({ length: whole }, () => 1), ...(remainder > 0 ? [remainder / markValue] : [])];
 }
 
-function waitText(queue, capacity, timeUnit) {
+function waitText(queue, capacity, timeUnit, localize) {
   const [perUnit, name] = WAIT_UNITS[timeUnit], wait = (queue * perUnit) / capacity;
   const rounded = wait >= WAIT_ROUNDING.whole ? Math.round(wait) : Math.round(wait * 10) / 10;
-  return { wait, text: `${rounded} ${name}` };
+  return { wait, text: `${rounded} ${localize(name)}` };
 }
 
-function measureSign(lane, format, timeUnit, measureText) {
+function measureSign(lane, format, timeUnit, measureText, localize) {
   const name = wrapLines(lane.name, { style: TYPE_SCALE.bodyStrong, maxWidth: SIGN.text, wordCap: SIGN.wordCap, measureText });
   const rate = wrapLines(format(lane.capacity), { style: TYPE_SCALE.bodyStrong, maxWidth: SIGN.wordCap, wordCap: Infinity, measureText });
-  const per = wrapLines(`/ ${timeUnit}`, { style: TYPE_SCALE.body, maxWidth: SIGN.wordCap, wordCap: Infinity, measureText });
+  const per = wrapLines(`/ ${localize(timeUnit)}`, { style: TYPE_SCALE.body, maxWidth: SIGN.wordCap, wordCap: Infinity, measureText });
   const headWidth = SIGN.icon + SIGN.iconGap + name.width, rateWidth = rate.width + SIGN.unitGap + per.width;
   const width = evenCeil(Math.max(headWidth, rateWidth) + SIGN.padX * 2);
   const headHeight = Math.max(SIGN.icon, name.height);
@@ -226,12 +227,12 @@ function plazaExtent(scene, prototypes) {
   return extentOf([...boxPoints(scene.road), ...boxPoints(scene.canopy), ...scene.signs.flatMap((sign) => boxPoints(sign.faces)), ...carExtents.flat()]);
 }
 
-export function layoutTollPlaza(parameters, measureText, options) {
+export function layoutTollPlaza(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const { unit, timeUnit, markValue, lanes } = parameters;
-  const format = amountFormatter([markValue, ...lanes.flatMap((lane) => [lane.queue, lane.capacity])]);
-  const waits = lanes.map((lane) => waitText(lane.queue, lane.capacity, timeUnit));
-  const signs = lanes.map((lane) => measureSign(lane, format, timeUnit, measureText));
+  const format = amountFormatter([markValue, ...lanes.flatMap((lane) => [lane.queue, lane.capacity])], undefined, localize.language);
+  const waits = lanes.map((lane) => waitText(lane.queue, lane.capacity, timeUnit, localize));
+  const signs = lanes.map((lane) => measureSign(lane, format, timeUnit, measureText, localize));
   const marks = lanes.map((lane, index) => measureMark(lane, waits[index], format, unit, style, measureText));
   const plaza = buildPlaza(parameters, signs, marks, waits);
 
@@ -253,10 +254,10 @@ export function layoutTollPlaza(parameters, measureText, options) {
   const keyText = (text) => wrapLines(text, { style: TYPE_SCALE.small, maxWidth: 360, wordCap: Infinity, measureText });
   const entries = [
     { swatch: "neutral", lines: keyText(`= ${format(markValue)} ${unit}`) },
-    ...(partial ? [{ lines: keyText(`Shorter car = part of ${format(markValue)}`) }] : []),
-    ...(highlighted ? [{ swatch: "highlight", lines: keyText("Longest wait") }] : []),
-    { lines: keyText(`Sign = ${unit} handled per ${timeUnit}`) },
-    { lines: keyText("Painted wait = waiting / rate, rounded") },
+    ...(partial ? [{ lines: keyText(localize("Shorter car = part of {0}", [format(markValue)])) }] : []),
+    ...(highlighted ? [{ swatch: "highlight", lines: keyText(localize("Longest wait")) }] : []),
+    { lines: keyText(localize("Sign = {0} handled per {1}", [unit, localize(timeUnit)])) },
+    { lines: keyText(localize("Painted wait = waiting / rate, rounded")) },
   ];
   const keyWidth = extent.maxX - extent.minX, rowHeight = Math.max(swatchSize[1], TYPE_SCALE.small.lineSpacing);
   let x = 0, row = 0;

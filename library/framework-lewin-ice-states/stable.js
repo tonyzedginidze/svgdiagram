@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredText,
 } from "svgdiagram-ai/kit";
@@ -64,8 +65,8 @@ export function validate(value) {
   return { ...presentationText(value), stages, ...(stageNames && { stageNames }) };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutLewinIce(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutLewinIce(parameters, measureText, options, localize);
   return { body: React.createElement(LewinIceBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

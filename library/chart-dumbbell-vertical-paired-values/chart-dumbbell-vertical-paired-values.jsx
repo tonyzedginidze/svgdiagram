@@ -1,11 +1,11 @@
 import React from 'react';
-import { layoutCategoryPlot, CategoryPlotAxes, measureChartLegend, ChartLegend, amountFormatter, Connector, TitleBlock, itemColors, useTheme } from 'svgdiagram-ai/kit';
+import { englishLabels, layoutCategoryPlot, CategoryPlotAxes, measureChartLegend, ChartLegend, amountFormatter, Connector, TitleBlock, itemColors, useTheme } from 'svgdiagram-ai/kit';
 
-export function layoutVerticalDumbbell(parameters, measureText, options) {
+export function layoutVerticalDumbbell(parameters, measureText, options, localize = englishLabels) {
   const values = parameters.changes.flatMap(entry => [entry.before, entry.after]);
-  const format = amountFormatter(values, parameters);
+  const format = amountFormatter(values, parameters, localize.language);
   const legend = measureChartLegend([parameters.beforeLabel, parameters.afterLabel], measureText, options);
-  const plot = layoutCategoryPlot({ labels: parameters.changes.map(entry => entry.aspect), values,
+  const plot = layoutCategoryPlot({ language: localize.language, labels: parameters.changes.map(entry => entry.aspect), values,
     valueLabels: parameters.changes.map(entry => `${format(entry.before)} / ${format(entry.after)}`), top: legend.height, minimumWidth: Math.max(620, legend.width), measureText, options });
   return { ...plot, options, legend, changes: parameters.changes };
 }
@@ -21,7 +21,7 @@ function VerticalDumbbellBody({ layout: l }) {
     </g>; })}
   </g>;
 }
-export function renderBody(parameters, { measureText, options }) {
-  const layout = layoutVerticalDumbbell(parameters, measureText, options);
+export function renderBody(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutVerticalDumbbell(parameters, measureText, options, localize);
   return { body: <VerticalDumbbellBody layout={layout} />, width: layout.width, height: layout.height };
 }

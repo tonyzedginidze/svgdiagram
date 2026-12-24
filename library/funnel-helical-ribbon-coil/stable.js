@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -75,8 +76,8 @@ export function validate(value) {
   return { ...presentationText(value), unit: requiredText(value.unit, "unit", { max: LIMITS.unit }), stages };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutCoilFunnel(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCoilFunnel(parameters, measureText, options, localize);
   return {
     body: React.createElement(CoilFunnelBody, { layout, options }),
     width: layout.width,

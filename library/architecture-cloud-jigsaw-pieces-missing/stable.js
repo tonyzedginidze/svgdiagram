@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, NODE_ICON_INSTRUCTION, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requiredIcon, requiredText,
 } from "svgdiagram-ai/kit";
@@ -63,8 +64,8 @@ export function validate(value) {
   return { ...presentationText(value), placedLabel, missingLabel, components };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutCloudJigsaw(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCloudJigsaw(parameters, measureText, options, localize);
   return { body: React.createElement(CloudJigsawBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

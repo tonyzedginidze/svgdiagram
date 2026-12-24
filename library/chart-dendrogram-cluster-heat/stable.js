@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText,
   requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -170,8 +171,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options, theme }) {
-  const layout = layoutDendrogram(parameters, measureText, options);
+export function render(parameters, { measureText, options, theme, label: localize = englishLabels }) {
+  const layout = layoutDendrogram(parameters, measureText, options, localize);
   return { body: React.createElement(DendrogramBody, { layout, options, palette: options.palette || theme.colors.palette }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

@@ -1,12 +1,12 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, Marker, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, accentTint, cardShadowReach, evenCeil, markerExtent, measureBadgeLabel, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, BADGE_SIZES, Badge, Connector, Marker, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, accentTint, cardShadowReach, evenCeil, markerExtent, measureBadgeLabel, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // One editorial ledger aligns each stage's activity, produced work and accountability across the loop.
 // Padding grows by SPACING_STEP per spacing step beyond compact.
 const SPACING_STEP = 4;
 const LEDGER = Object.freeze({ padding: 14, gutter: 112, column: 174, textWidth: 146, rowPadding: 10, header: 48, badge: "sm", badgeGap: 9, routeMargin: 28, routeGap: 18, feedbackWidth: 300, stepArrow: 24 });
 
-export function layoutStageLedgerLoop(center, centerLabel, stages, outputs, edges, measureText, options) {
+export function layoutStageLedgerLoop(center, centerLabel, stages, outputs, edges, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), text = styleText(options), titleStyle = { title: text.title, description: text.description, gap: text.gap };
   const padding = LEDGER.padding + treatment.spacing * SPACING_STEP, shadow = cardShadowReach(options);
   const textWidth = LEDGER.textWidth * treatment.textScale, wordCap = 310 * treatment.textScale;
@@ -17,10 +17,11 @@ export function layoutStageLedgerLoop(center, centerLabel, stages, outputs, edge
   const owners = stages.map(stage => wrapLines(stage.owner, { maxWidth: textWidth, wordCap, style: TYPE_SCALE.smallStrong, measureText }));
   const work = stages.map(stage => outputs.find(output => output.stage === stage.id));
   const products = work.map(output => wrapTitleBlock(output, { maxWidth: textWidth, wordCap, measureText, style: titleStyle }));
-  const rowLabels = ["Activity", "Output", "Owner"].map(label => wrapEyebrow(label, { maxWidth: LEDGER.gutter - LEDGER.padding * 2, measureText }));
-  const feedback = wrapTitleBlock({ eyebrow: `Feedback to ${stages[0].title}`, title: work.at(-1).title, description: edges[0].label }, { maxWidth: LEDGER.feedbackWidth, wordCap: 400, measureText, style: titleStyle });
+  const rowLabels = [localize("Activity"), localize("Output"), localize("Owner")].map(label => wrapEyebrow(label, { maxWidth: LEDGER.gutter - LEDGER.padding * 2, wordCap, measureText }));
+  const feedback = wrapTitleBlock({ eyebrow: localize("Feedback to {0}", [stages[0].title]), title: work.at(-1).title, description: edges[0].label }, { maxWidth: LEDGER.feedbackWidth, wordCap: 400, measureText, style: titleStyle });
   const column = evenCeil(Math.max(LEDGER.column, ...stageTitles.map(block => block.width + badgeSize + LEDGER.badgeGap + padding * 2 + LEDGER.stepArrow), ...activities.map(block => block.width + padding * 2), ...owners.map(block => block.width + padding * 2), ...products.map(block => block.width + padding * 2)));
-  const left = LEDGER.padding + LEDGER.gutter;
+  const gutter = evenCeil(Math.max(LEDGER.gutter, ...rowLabels.map(label => label.width + LEDGER.padding * 2)));
+  const left = LEDGER.padding + gutter;
   const right = left + stages.length * column;
   const width = right + LEDGER.routeMargin + LEDGER.padding;
   const promiseHeight = promise.height + padding * 2;

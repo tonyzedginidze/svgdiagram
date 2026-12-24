@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   FONT_WEIGHTS,
   LINE_WIDTHS,
@@ -217,7 +218,7 @@ function buildSpineSilhouettePath({ tailLeftX, spineY, headBaseX, headW, headHal
   ].join(" ");
 }
 
-export function layoutFinWedgeFishbone(parameters, measureText, options = {}) {
+export function layoutFinWedgeFishbone(parameters, measureText, options = {}, localize = englishLabels) {
   const { effect, categories, causes } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -307,7 +308,7 @@ export function layoutFinWedgeFishbone(parameters, measureText, options = {}) {
   finW = evenCeil(finW);
 
   // 3. Measure effect text and size the rounded triangular fish head so it holds the text cleanly.
-  const effectEyebrow = wrapEyebrow("EFFECT", { maxWidth: 120, measureText });
+  const effectEyebrow = wrapEyebrow(localize("EFFECT"), { maxWidth: 120, measureText });
   const effectMaxW = Math.max(
     112,
     wordFitWidth(effect.label, effectTitleStyle, { maxWidth: 118, wordCap: 152, measureText }),

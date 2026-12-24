@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, decimalIntegerGrid, presentationInstruction, presentationText, requireKnownFields, segmentsInstruction, segmentsSchema, sharesOf, validSegments,
 } from "svgdiagram-ai/kit";
 import { ExplodedSphereBody, WEDGE_PERCENT, layoutExplodedSphere } from "./pie-exploded-sphere-wedges.jsx";
@@ -35,8 +36,8 @@ export function validate(input) {
   return { ...presentationText(input), ...content };
 }
 
-export function render(parameters, { measureText, options: chosen }) {
-  const layout = layoutExplodedSphere(parameters, measureText, chosen);
+export function render(parameters, { measureText, options: chosen, label: localize = englishLabels }) {
+  const layout = layoutExplodedSphere(parameters, measureText, chosen, localize);
   return { body: React.createElement(ExplodedSphereBody, { layout, options: chosen }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

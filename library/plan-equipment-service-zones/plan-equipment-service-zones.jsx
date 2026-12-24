@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxesOverlap, evenCeil,
   measureBadgeLabel, mixHex, placePointLabels, readableInk, scopedId, segmentBoxRange, seriesColors, STATUS_TONES,
   styleText, sumAmounts, textOn, useTheme, wrapLines, wrapTitleBlock,
@@ -60,9 +61,9 @@ function clearanceZone(bounds,accessSide,serviceDepth) {
   return reach[accessSide]();
 }
 
-export function layoutEquipmentServiceZones({unit,width,depth,equipment,obstacles},measureText,options) {
+export function layoutEquipmentServiceZones({unit,width,depth,equipment,obstacles},measureText,options, localize = englishLabels) {
   const fit=(text,style=TYPE_SCALE.small,maxWidth=168)=>wrapLines(text,{measureText,style,maxWidth,wordCap:maxWidth+24});
-  const amount=amountFormatter([width,depth,...equipment.map(({serviceDepth})=>serviceDepth)]);
+  const amount=amountFormatter([width,depth,...equipment.map(({serviceDepth})=>serviceDepth)], undefined, localize.language);
   const solidBodies=[...equipment,...obstacles].map(({name,...item},index)=>({name,index,rect:floorBounds(item)}));
   const zones=equipment.map(({name,accessSide,serviceDepth},i)=>{
     const body=solidBodies[i].rect,zone=clearanceZone(body,accessSide,serviceDepth);
@@ -78,8 +79,8 @@ export function layoutEquipmentServiceZones({unit,width,depth,equipment,obstacle
   });
   const blocked=zones.filter(({conflicts})=>conflicts.length).length;
   const summary=wrapTitleBlock({
-    eyebrow:"Service-face clearance",title:(zones.length-blocked)+" of "+zones.length+" service zones clear",
-    description:amount(width)+" × "+amount(depth)+" "+unit+" room · room and clearances share one scale",
+    eyebrow:localize("Service-face clearance"),title:localize("{0} of {1} service zones clear", [zones.length-blocked, zones.length]),
+    description:localize("{0} × {1} {2} room · room and clearances share one scale", [amount(width), amount(depth), unit]),
   },{measureText,style:styleText(options),maxWidth:655,wordCap:678});
   const envelope={
     left:Math.min(0,...zones.map(({zone})=>zone.left)),top:Math.min(0,...zones.map(({zone})=>zone.top)),
@@ -96,10 +97,10 @@ export function layoutEquipmentServiceZones({unit,width,depth,equipment,obstacle
   const marks=solidBodies.map(({name,rect},i)=>{
     const body=graphic(rect);
     const source=zones[i];
-    const details=source?fit(amount(source.serviceDepth)+" "+unit+" · "+source.accessSide+" face"):null;
+    const details=source?fit(localize("{0} {1} · {2} face", [amount(source.serviceDepth), unit, localize(source.accessSide)])):null;
     const title=fit(name,TYPE_SCALE.bodyStrong);
-    const obstructionNames=source?[...(source.wall?["Room wall"]:[]),...source.blockers.map(({name})=>name)]:[];
-    const state=source?fit(obstructionNames.length?"Overlap  ·  "+obstructionNames.join(", "):"Clear",TYPE_SCALE.smallStrong,185):null;
+    const obstructionNames=source?[...(source.wall?[localize("Room wall")]:[]),...source.blockers.map(({name})=>name)]:[];
+    const state=source?fit(obstructionNames.length?localize("Overlap  ·  {0}", [obstructionNames.join(", ")]):localize("Clear"),TYPE_SCALE.smallStrong,185):null;
     const interval=(conflict)=>{
       const {left,right,top,bottom}=source.zone;
       const distances={
@@ -122,7 +123,7 @@ export function layoutEquipmentServiceZones({unit,width,depth,equipment,obstacle
   });
   const badges=labelFootprints(marks,{x:5,y:top-40,width:side-10,height:y(envelope.bottom)-top+81});
   const foot=Math.max(y(envelope.bottom),listY)+42;
-  const note=fit("Hatching marks overlap · inset strips measure obstructions out from the equipment face",TYPE_SCALE.small,680);
+  const note=fit(localize("Hatching marks overlap · inset strips measure obstructions out from the equipment face"),TYPE_SCALE.small,680);
   const legendWidth=Math.max(...marks.map(({title,detail,state})=>Math.max(title.width,detail?.width??0,state?.width??0)));
   return {summary,floor,marks,badges,side,foot,note,zones,blocked,
     width:evenCeil(Math.max(side+223,side+19+legendWidth+pad,Math.max(summary.width,note.width)+2*pad)),height:evenCeil(foot+note.height+17)};

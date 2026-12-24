@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LINE_WIDTHS, SOLID_FACE_RADIUS, SolidShadow, StyleShape, TYPE_SCALE, TextFitError, TextLines, TitleBlock, accentShade, amountFormatter, contactShadow,
   evenCeil, measureLines, prismFaceFills, rampColors, readableInk, roundCoordinate, scopedId, shareTexts, spreadLabels, styleGeometry, styleText,
   sumAmounts, useTheme, visibleParts, wrapTitleBlock,
@@ -86,10 +87,10 @@ function fitDomeTotal(project, block) {
   return { radius, ...(radius === DOME.radius ? initial : domeSkin(project, radius)) };
 }
 
-export function layoutSlicedDome({ segments, totalLabel, prefix = "", suffix = "" }, measureText, options = {}) {
+export function layoutSlicedDome({ segments, totalLabel, prefix = "", suffix = "" }, measureText, options = {}, localize = englishLabels) {
   const project = domeProjection(), tiltSin = Math.sin(radians(DOME.tilt));
   const values = segments.map(({ value }) => value), total = sumAmounts(values);
-  const format = amountFormatter([...values, total], { prefix, suffix }), shares = shareTexts(values);
+  const format = amountFormatter([...values, total], { prefix, suffix }, localize.language), shares = shareTexts(values, localize.language);
   const style = styleText(options);
   const totalBlock = wrapTitleBlock({ title: format(total), description: totalLabel }, { measureText, style, maxWidth: TOTAL.maxWidth, wordCap: Infinity });
   const { radius, skin, outline } = fitDomeTotal(project, totalBlock);
@@ -126,7 +127,7 @@ export function layoutSlicedDome({ segments, totalLabel, prefix = "", suffix = "
   const tops = spreadLabels(entries.map(({ anchor, block }) => ({ center: anchor[1], height: block.height })), { top: -radius, gap: CALLOUT.between });
   const callouts = entries.map((entry, position) => ({ ...entry, y: tops[position], center: roundCoordinate(tops[position] + entry.block.height / 2), x: columnX }));
 
-  const note = measureLines(["Layer heights on the cut show each part's share of the whole"], { measureText, style: TYPE_SCALE.small });
+  const note = measureLines([localize("Layer heights on the cut show each part's share of the whole")], { measureText, style: TYPE_SCALE.small });
   const left = Math.min(...outline.map(([x]) => x), ...shadow.map(([x]) => x)) - CALLOUT.inkGutter;
   const top = Math.min(-radius, ...callouts.map(({ y }) => y)) - 2;
   const solidBottom = Math.max(...shadow.map(([, y]) => y), ...callouts.map(({ y, block }) => y + block.height));

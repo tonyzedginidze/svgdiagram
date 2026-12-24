@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, StyleSolid, Surface, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, evenCeil, measureLines, mixHex, paletteColor, prismFaceFills,
   roundCoordinate, scopedId, styleGeometry, sumAmounts, textOn, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -161,13 +162,13 @@ function measureEntry({ label, value }, width, format, fit) {
   return { name, amount, textHeight: name.height + fit.gap + amount.height };
 }
 
-export function layoutRaft(parameters, measureText, options) {
+export function layoutRaft(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const { floats, commitments, capacityLabel, totalLabel, remainingLabel, excessLabel, prefix = "", unit = "" } = parameters;
   const capacity = sumAmounts(floats.map((entry) => entry.value));
   const total = sumAmounts(commitments.map((entry) => entry.value));
   const left = sumAmounts([capacity, -total]);
-  const format = amountFormatter([capacity, total, Math.abs(left), ...floats.map((entry) => entry.value), ...commitments.map((entry) => entry.value)], { prefix, suffix: unit });
+  const format = amountFormatter([capacity, total, Math.abs(left), ...floats.map((entry) => entry.value), ...commitments.map((entry) => entry.value)], { prefix, suffix: unit }, localize.language);
   const scale = RAFT.span / capacity;
 
   let a = 0;
@@ -208,7 +209,7 @@ export function layoutRaft(parameters, measureText, options) {
 
   const highest = Math.max(1, Math.ceil(draft / STAFF.step) * STAFF.step);
   const marks = Array.from({ length: Math.round(highest / STAFF.step) + 1 }, (_, index) => index * STAFF.step);
-  const percent = amountFormatter(marks.map((mark) => mark * 100), { suffix: "%" });
+  const percent = amountFormatter(marks.map((mark) => mark * 100), { suffix: "%" }, localize.language);
   const ticks = marks.map((mark, index) => ({
     mark, level: levels.raftBottom + mark * RADIUS * 2,
     text: index % STAFF.labelEvery === 0 ? measureLines([percent(mark * 100)], { style: TYPE_SCALE.small, measureText }) : null,

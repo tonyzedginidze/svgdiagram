@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireKnownFields, requireObject, seriesSchema, validSeries } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireKnownFields, requireObject, seriesSchema, validSeries } from "svgdiagram-ai/kit";
 import { StackedPrismColumnsBody, layoutStackedPrismColumns } from "./chart-isometric-stacked-prism-columns-segment-values.jsx";
 
 export const id = "chart-isometric-stacked-prism-columns-segment-values";
@@ -34,8 +34,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), ...chart };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutStackedPrismColumns(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutStackedPrismColumns(chart, measureText, options, localize);
   return { body: React.createElement(StackedPrismColumnsBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

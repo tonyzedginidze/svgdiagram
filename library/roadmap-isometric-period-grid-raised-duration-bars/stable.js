@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -91,8 +92,8 @@ export function validate(value) {
   return { ...presentationText(value), periods, initiatives };
 }
 
-export function render(parameters, { measureText, options, theme }) {
-  const layout = layoutIsometricSchedule(parameters, measureText, options);
+export function render(parameters, { measureText, options, theme, label: localize = englishLabels }) {
+  const layout = layoutIsometricSchedule(parameters, measureText, options, localize);
   return {
     body: React.createElement(IsometricScheduleBody, {
       layout,

@@ -1,15 +1,16 @@
 import React from "react";
 import {
+  englishLabels,
   Marker, Surface, TitleBlock, descendantTree, foundingUnion, lifespanText, mixHex, styleText, useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
-export function measure(family, measureText, options, limits) {
+export function measure(family, measureText, options, limits, localize = englishLabels) {
   const root = descendantTree(family, foundingUnion(family));
-  const block = (person, eyebrow) => wrapTitleBlock({ eyebrow, title: person.name, description: lifespanText(person, limits) },
+  const block = (person, eyebrow) => wrapTitleBlock({ eyebrow, title: person.name, description: lifespanText(person, limits, localize) },
     { maxWidth: 166, wordCap: 600, measureText, style: styleText(options) });
   const crown = root.people.map(person => block(person));
   const sides = root.children.map(child => ({
-    parent: block(child.people[0], "Parent"), cousin: block(child.children[0].people[0], "Cousin"),
+    parent: block(child.people[0], localize("Parent")), cousin: block(child.children[0].people[0], localize("Cousin")),
   }));
   const margin = Math.max(110, ...sides.map(side => side.parent.width + 28));
   const crownWidth = crown.reduce((width, item) => width + item.width + 24, 0);

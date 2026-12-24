@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, conceptMapInstruction, conceptMapSchema, presentationInstruction, presentationText,
   requireKnownFields, validConceptMap,
 } from "svgdiagram-ai/kit";
@@ -31,8 +32,8 @@ export function validate(value) {
   return { ...presentationText(value), ...validConceptMap(value, LIMITS) };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutArcConceptMap(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutArcConceptMap(parameters, measureText, options, localize);
   return {
     body: React.createElement(ArcConceptMapBody, { layout, options }),
     width: layout.width,

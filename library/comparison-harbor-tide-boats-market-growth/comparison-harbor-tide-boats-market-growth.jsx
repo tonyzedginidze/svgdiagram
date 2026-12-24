@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, intersectParts, measureLines, mixHex, paletteColor,
   prismFaceFills, roundCoordinate, styleGeometry, styleText, sumAmounts, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -126,14 +127,14 @@ const scenePoints = (scene) => [
   ...Object.values(scene.water).flat(),
 ];
 
-export function layoutHarborTide({ valueLabel, referenceLine, boats }, measureText, options) {
+export function layoutHarborTide({ valueLabel, referenceLine, boats }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const reference = referenceLine.value;
   const differences = boats.map((boat) => sumAmounts([boat.value, -reference]));
   const widest = Math.max(0, ...differences.map(Math.abs));
   const scale = widest ? Math.min(SCALE.max, SCALE.reach / widest) : SCALE.max;
-  const percent = amountFormatter([reference, ...boats.map((boat) => boat.value)], { suffix: "%" });
-  const points = amountFormatter(differences.map(Math.abs), { suffix: "pts" });
+  const percent = amountFormatter([reference, ...boats.map((boat) => boat.value)], { suffix: "%" }, localize.language);
+  const points = amountFormatter(differences.map(Math.abs), { suffix: localize("pts") }, localize.language);
   const signed = (difference) => (difference > 0 ? `+${points(difference)}` : difference < 0 ? `-${points(-difference)}` : points(0));
 
   const flags = boats.map((boat, index) => {
@@ -153,7 +154,7 @@ export function layoutHarborTide({ valueLabel, referenceLine, boats }, measureTe
   const step = niceStep(scale), places = decimals(step);
   const tickValues = [];
   for (let k = Math.ceil(valueAt(STAFF.margin) / step); k * step <= valueAt(staffTop - STAFF.margin); k++) tickValues.push(Number((k * step).toFixed(places)));
-  const tickFormat = amountFormatter(tickValues, { suffix: "%" });
+  const tickFormat = amountFormatter(tickValues, { suffix: "%" }, localize.language);
   const ticks = tickValues.map((value) => ({ value, level: waterLevel + (value - reference) * scale, text: measureLines([tickFormat(value)], { style: TYPE_SCALE.small, measureText }) }));
   const staffWidth = evenCeil(Math.max(...ticks.map((tick) => tick.text.width)) + STAFF.tick + STAFF.pad * 3);
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   LINE_WIDTHS,
   Marker,
@@ -82,15 +83,15 @@ function railAnglesDeg(count) {
   return [-158, -124, -90, -56, -22];
 }
 
-function formatValueText(value, unit, fmt) {
+function formatValueText(value, unit, fmt, localize) {
   const num = fmt(value);
   if (!unit) return num;
   if (/^[$€£¥]/.test(unit)) return `${unit[0]}${num}${unit.slice(1)}`;
-  if (unit === "%") return `${num}%`;
+  if (unit === "%") return `${num}${localize.percent}`;
   return `${num} ${unit}`;
 }
 
-export function layoutConcentricRainbowArc(parameters, measureText, options = {}) {
+export function layoutConcentricRainbowArc(parameters, measureText, options = {}, localize = englishLabels) {
   const { layers, unit } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -134,7 +135,7 @@ export function layoutConcentricRainbowArc(parameters, measureText, options = {}
   }
 
   // 2. Measure band crown labels, optional value pills, and surrounding detail cards.
-  const fmt = hasValues ? amountFormatter(layers.map((l) => l.value)) : null;
+  const fmt = hasValues ? amountFormatter(layers.map((l) => l.value), undefined, localize.language) : null;
   const measured = layers.map((layer, index) => {
     const rIn = index === 0 ? 0 : radii[index - 1];
     const rOut = radii[index];
@@ -146,7 +147,7 @@ export function layoutConcentricRainbowArc(parameters, measureText, options = {}
       throw new TextFitError(`Layer label "${layer.label}" does not fit inside its semicircular band`);
     }
 
-    const valuePill = hasValues ? measureAmountLabel(formatValueText(layer.value, unit, fmt), measureText) : null;
+    const valuePill = hasValues ? measureAmountLabel(formatValueText(layer.value, unit, fmt, localize), measureText) : null;
     return { index, layer, rIn, rOut, labelMidR, bandLabel, valuePill };
   });
 
@@ -255,7 +256,7 @@ export function layoutConcentricRainbowArc(parameters, measureText, options = {}
   const baseY = evenCeil(-minY + ARC.padY);
   const width = evenCeil(cx + maxX + ARC.padX);
 
-  const noteText = hasValues ? "Band area proportional to value" : "Schematic areas";
+  const noteText = hasValues ? localize("Band area proportional to value") : localize("Schematic areas");
   const noteBlock = measureLines([noteText], { style: TYPE_SCALE.small, measureText });
   const noteY = evenCeil(baseY + ARC.noteGap);
   const height = evenCeil(noteY + noteBlock.height + 4);

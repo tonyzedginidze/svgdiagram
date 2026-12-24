@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TYPE_SCALE, amountFormatter, decimalIntegerGrid, evenCeil, floorCirclePoint,
   isometricProjection, mixHex, prismFaceFills, ringSectorFaces, ringSectorPaintOrder,
   rationalNumber, readableInk, seriesColors, shareTexts, styleGeometry, styleText, sumAmounts, textOn, useTheme, visibleParts, wrapLines,
@@ -8,14 +9,14 @@ import {
 const RING = Object.freeze({ outer: 137, inner: 83, height: 15, unitX: 0.9, unitY: 0.75, gap: 8, inset: 17 });
 const KEY = Object.freeze({ leftGap: 28, pad: 18, lineGap: 6, minName: 98, quantityGap: 22 });
 
-export function layoutPairedMixRings({ countLabel, valueLabel, unit, segments }, measureText, options) {
+export function layoutPairedMixRings({ countLabel, valueLabel, unit, segments }, measureText, options, localize = englishLabels) {
   const count = segments.map((segment) => segment.count);
   const value = segments.map((segment) => segment.value);
-  const counts = shareTexts(count);
-  const values = shareTexts(value);
+  const counts = shareTexts(count, localize.language);
+  const values = shareTexts(value, localize.language);
   const countTotal = sumAmounts(count);
   const valueTotal = sumAmounts(value);
-  const number = amountFormatter([...count, ...value, countTotal, valueTotal]);
+  const number = amountFormatter([...count, ...value, countTotal, valueTotal], undefined, localize.language);
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 155) => wrapLines(text, { style, measureText, maxWidth, wordCap: Math.max(maxWidth, 440) });
   const names = [fit(countLabel, TYPE_SCALE.bodyStrong, 146), fit(valueLabel, TYPE_SCALE.bodyStrong, 146)];
   const headingStyle = styleText(options).title;
@@ -51,7 +52,7 @@ export function layoutPairedMixRings({ countLabel, valueLabel, unit, segments },
     }));
   });
   const ledgerX = centerX * 2 + KEY.leftGap;
-  const headers = ["Segment", "Count · share", "Value · share"].map((text) => fit(text, TYPE_SCALE.smallStrong));
+  const headers = [localize("Segment"), localize("Count · share"), localize("Value · share")].map((text) => fit(text, TYPE_SCALE.smallStrong));
   const rows = segments.map(({ label }, i) => ({
     name: fit(label, TYPE_SCALE.bodyStrong),
     countShare: fit(number(count[i]) + " · " + counts[i]),
@@ -64,7 +65,7 @@ export function layoutPairedMixRings({ countLabel, valueLabel, unit, segments },
   const valueX = countX + KEY.quantityGap + valueColumn;
   const rowPitch = Math.max(34, ...rows.flatMap(({ name, countShare, valueShare }) => [name.height + 10, countShare.height + 10, valueShare.height + 10]));
   const ledgerTop = centerY - 71;
-  const footer = fit("Each half totals 100% · shares are rounded", TYPE_SCALE.small, 290);
+  const footer = fit(localize("Each half totals 100% · shares are rounded"), TYPE_SCALE.small, 290);
   const bottom = centerY + radiusY + 12;
   return {
     width: evenCeil(Math.max(valueX, ledgerX + footer.width) + KEY.pad),

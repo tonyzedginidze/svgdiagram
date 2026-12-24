@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { measure, Body } from "./project-critical-path-network.jsx";
@@ -59,8 +60,8 @@ export function validate(input) {
   if(queue.length!==nodes.length) throw new TypeError("activity dependencies cannot form a cycle");
   return { ...presentationText(input), unit, nodes, edges };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = measure(parameters, measureText, options);
+export function render(parameters, { measureText, label: localize = englishLabels }) {
+  const layout = measure(parameters, measureText, localize);
   return { body: React.createElement(Body, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

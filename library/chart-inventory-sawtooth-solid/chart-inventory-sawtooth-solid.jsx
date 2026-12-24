@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Bracket,
   Connector,
   DESIGN_STYLE_OPTIONS,
@@ -151,7 +152,7 @@ function skylineAt(polygons, x) {
   return top;
 }
 
-export function layoutInventorySawtooth(parameters, measureText) {
+export function layoutInventorySawtooth(parameters, measureText, localize = englishLabels) {
   const { unit, durationUnit, openingStock, reorderPoint, safetyStock, periods, orders } = parameters;
   const profile = stockProfile(parameters);
   const count = periods.length;
@@ -159,19 +160,19 @@ export function layoutInventorySawtooth(parameters, measureText) {
   const scale = valueScale([0, highest], { ticks: 5 });
   const level = (stock) => scale.position(stock) * PLOT.height;
   const format = amountFormatter([...scale.ticks, openingStock, reorderPoint, safetyStock, ...orders.map((order) => order.receiptQuantity),
-    ...profile.stockouts.map((stockout) => stockout.unmet)]);
+    ...profile.stockouts.map((stockout) => stockout.unmet)], undefined, localize.language);
   const text = (content, style = TYPE_SCALE.smallStrong) => measureLines([content], { style, measureText });
   const periodTexts = periods.map((period) => text(period.label));
   const pitch = evenCeil(Math.max(PLOT.minimumPitch, ...periodTexts.map((label) => label.width + LABEL.gap * 2)));
   const tickTexts = scale.ticks.map((tick) => text(format(tick), TYPE_SCALE.small));
-  const axisTitle = text(`On hand · ${unit}`);
-  const receiptTexts = orders.map((order) => text(`+${format(order.receiptQuantity)} received`));
-  const datumTexts = { reorder: text(`Reorder point ${format(reorderPoint)}`), safety: text(`Safety stock ${format(safetyStock)}`) };
+  const axisTitle = text(localize("On hand · {0}", [unit]));
+  const receiptTexts = orders.map((order) => text(localize("+{0} received", [format(order.receiptQuantity)])));
+  const datumTexts = { reorder: text(localize("Reorder point {0}", [format(reorderPoint)])), safety: text(localize("Safety stock {0}", [format(safetyStock)])) };
   const spans = [
     ...orders.map((order) => ({ kind: "order", start: order.start, end: order.end, order,
-      label: `Order to receipt · ${order.end - order.start} ${durationUnit}` })),
+      label: localize("Order to receipt · {0} {1}", [order.end - order.start, durationUnit]) })),
     ...profile.stockouts.map((stockout) => ({ kind: "stockout", start: stockout.start, end: stockout.end,
-      label: `Stockout · ${format(stockout.unmet)} ${unit} unmet` })),
+      label: localize("Stockout · {0} {1} unmet", [format(stockout.unmet), unit]) })),
   ].map((span) => {
     const length = Math.max(BRACKET_ROW.minimumSpan, (span.end - span.start) * pitch);
     return { ...span, length, bracket: measureBracket({ label: text(span.label, TYPE_SCALE.small) }, { length, shape: "square", side: "bottom" }) };
@@ -249,7 +250,7 @@ export function layoutInventorySawtooth(parameters, measureText) {
     };
     const receipts = orders.map((order, index) => {
       const peak = at(order.end, profile.startStock[order.end], PLOT.depth / 2);
-      return { text: receiptTexts[index], ...findClearSpot(receiptTexts[index], peak[0], peak[1] - PLOT.depth / Math.sqrt(3) / 2 - LABEL.gap, "Receipt") };
+      return { text: receiptTexts[index], ...findClearSpot(receiptTexts[index], peak[0], peak[1] - PLOT.depth / Math.sqrt(3) / 2 - LABEL.gap, localize("Receipt")) };
     });
 
     const datumX = roundCoordinate(Math.max(point(plinthRight, PLOT.depth + PLINTH.back, 0)[0], reorder[2][0]) + LABEL.endGap);

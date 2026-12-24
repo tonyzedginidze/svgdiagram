@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   AmountLabel, Connector, LegendItem, Pill, SOLID_FACE_RADIUS, StyleCard, StyleShape, TYPE_SCALE, TextLines, accentShade, amountFormatter, cardShadowReach, evenCeil,
   measureAmountLabel, measureLegendItem, measureLines, measurePill, mixHex, offsetBand, prismFaceFills, roundCoordinate, styleGeometry, styleText, useTheme, valueScale, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -135,12 +136,12 @@ function measureTicks(scale, format, measureText) {
   return scale.ticks.map((value) => ({ value, text: measureLines([format(value)], { style: TYPE_SCALE.small, measureText }) }));
 }
 
-export function layoutGrowthPlants({ stages, valueLabel, rootLabel, prefix, suffix }, measureText, options) {
+export function layoutGrowthPlants({ stages, valueLabel, rootLabel, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding, gap } = styleGeometry(options), style = styleText(options), reach = cardShadowReach(options);
   const values = stages.map((stage) => stage.value), rootValues = stages.map((stage) => stage.rootValue);
-  const format = amountFormatter([...values, ...rootValues], { prefix, suffix });
+  const format = amountFormatter([...values, ...rootValues], { prefix, suffix }, localize.language);
   const scale = valueScale([0, ...values, ...rootValues], { ticks: SCALE.ticks });
-  const ticks = measureTicks(scale, amountFormatter(scale.ticks, { prefix, suffix }), measureText);
+  const ticks = measureTicks(scale, amountFormatter(scale.ticks, { prefix, suffix }, localize.language), measureText);
   const plot = Math.ceil(Math.max(SCALE.plot, scale.minimumLength(ticks.map((tick) => tick.text.height), SCALE.tickGap)));
   const zero = scale.position(0) * plot;
   // The distance of a value from the ground line, the same px per unit above and below it.

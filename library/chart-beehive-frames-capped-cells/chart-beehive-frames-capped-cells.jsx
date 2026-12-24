@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SolidShadow, StyleSolid, TYPE_SCALE, TextLines, boxFaces, castShadow, contactShadow, evenCeil, measureLines, mixHex, paletteColor, prismFaceFills,
   roundCoordinate, scopedId, styleGeometry, styleText, sumAmounts, textOn, uprightFaceTransform, useTheme, wordFitWidth, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -61,19 +62,19 @@ function combCells(load) {
   });
 }
 
-function averageText(loads) {
+function averageText(loads, localize) {
   const sum = sumAmounts(loads), exact = sum % loads.length === 0;
-  return { value: exact ? `${sum / loads.length}%` : `${(Math.round((sum / loads.length) * 10) / 10).toFixed(1)}%`, note: `Unweighted mean of ${loads.length} frames${exact ? "" : ", rounded"}` };
+  return { value: exact ? localize.decimal(`${sum / loads.length}%`) : localize.decimal(`${(Math.round((sum / loads.length) * 10) / 10).toFixed(1)}%`), note: localize(exact ? "Unweighted mean of {0} frames" : "Unweighted mean of {0} frames, rounded", [loads.length]) };
 }
 
-export function layoutBeehiveFrames({ frames, averageLabel }, measureText, options) {
+export function layoutBeehiveFrames({ frames, averageLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const headline = styleText(options).title;
-  const average = averageText(frames.map((frame) => frame.loadPercent));
+  const average = averageText(frames.map((frame) => frame.loadPercent), localize);
   const title = `${averageLabel} ${average.value}`;
   const frameLabels = frames.map(({ label, loadPercent }) => ({
     label: measureLines([label], { style: TYPE_SCALE.bodyStrong, measureText }),
-    percent: measureLines([`${loadPercent}%`], { style: TYPE_SCALE.bodyStrong, measureText }),
+    percent: measureLines([localize.decimal(`${loadPercent}%`)], { style: TYPE_SCALE.bodyStrong, measureText }),
   }));
   const titleWidth = wordFitWidth(title, headline, { maxWidth: BASE_WIDTH * ACROSS - 2 * TEXT.pad, wordCap: Infinity, measureText });
   const requiredWidth = Math.max(titleWidth, ...frameLabels.map(({ label, percent }) => label.width + TEXT.gap + percent.width)) + 2 * TEXT.pad;
@@ -125,7 +126,7 @@ export function layoutBeehiveFrames({ frames, averageLabel }, measureText, optio
     ...placed.flatMap((frame) => ["comb", "leftBar", "rightBar", "bottomBar", "topBar"].flatMap((part) => facePoints(frame[part]))),
   ];
   const solids = extentOf(solidPoints);
-  const entries = ["In use", "Free", "1 cell = 1% of capacity"].map((text) => measureLines([text], { style: TYPE_SCALE.small, measureText }));
+  const entries = [localize("In use"), localize("Free"), localize("1 cell = 1% of capacity")].map((text) => measureLines([text], { style: TYPE_SCALE.small, measureText }));
   const entryWidths = entries.map((lines, index) => (index < 2 ? KEY.swatch + KEY.swatchGap : 0) + lines.width);
   const keyWidth = entryWidths.reduce((sum, width) => sum + width, 0) + KEY.entryGap * (entries.length - 1);
   const keyY = Math.ceil(solids.maxY + KEY.gap);

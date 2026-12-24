@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, descendantTree, flattenTree, foundingUnion, familyInstruction, familySchema,
   presentationInstruction, presentationText, requireEveryPerson, requireKnownFields, validFamily,
 } from "svgdiagram-ai/kit";
@@ -34,8 +35,8 @@ export function validate(value) {
   return { ...presentationText(value), ...family };
 }
 
-export function render({ title, subtext, ...family }, { measureText, options }) {
-  const layout = measure(family, measureText, options, limits);
+export function render({ title, subtext, ...family }, { measureText, options, label: localize = englishLabels }) {
+  const layout = measure(family, measureText, options, limits, localize);
   return { body: React.createElement(Body, { layout }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

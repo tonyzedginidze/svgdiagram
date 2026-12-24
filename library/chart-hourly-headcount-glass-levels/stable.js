@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { HeadcountGlassBody, layoutHeadcountGlass } from "./chart-hourly-headcount-glass-levels.jsx";
@@ -52,8 +53,8 @@ export function validate(value) {
   return { ...presentationText(value), unit, periods };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutHeadcountGlass(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutHeadcountGlass(parameters, measureText, options, localize);
   return { body: React.createElement(HeadcountGlassBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

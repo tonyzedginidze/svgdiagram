@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, mixHex, roundCoordinate, seriesColors,
   measureLines, spreadLabels, styleGeometry, styleText, sumAmounts, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -72,11 +73,11 @@ function chainGeometry({ primaryActivities, supportActivities, marginPercent }) 
   return { chevrons, plates, end, total, wedge: { back, reach, ring: [[back, 0], [back + reach, total / 2], [back, total]] } };
 }
 
-export function layoutValueChain(parameters, measureText, options) {
+export function layoutValueChain(parameters, measureText, options, localize = englishLabels) {
   const { primaryActivities, supportActivities, marginPercent } = parameters;
   const { padding } = styleGeometry(options), style = styleText(options);
-  const headings = { ...DEFAULT_HEADINGS, ...Object.fromEntries(["primaryLabel", "supportLabel", "marginLabel"].filter((key) => parameters[key]).map((key) => [key, parameters[key]])) };
-  const format = amountFormatter([...primaryActivities, ...supportActivities].map((activity) => activity.sharePercent).concat(marginPercent), { suffix: "%" });
+  const headings = Object.fromEntries(["primaryLabel", "supportLabel", "marginLabel"].map((key) => [key, parameters[key] ?? localize(DEFAULT_HEADINGS[key])]));
+  const format = amountFormatter([...primaryActivities, ...supportActivities].map((activity) => activity.sharePercent).concat(marginPercent), { suffix: "%" }, localize.language);
   const share = (value, shareStyle) => measureLines([format(value)], { style: shareStyle, measureText });
 
   const supportTexts = supportActivities.map((activity) => ({
@@ -92,7 +93,7 @@ export function layoutValueChain(parameters, measureText, options) {
   const marginText = { eyebrow: wrapEyebrow(headings.marginLabel, { maxWidth: LANE.title, wordCap: Infinity, measureText }), share: share(marginPercent, style.title) };
   marginText.width = Math.ceil(Math.max(marginText.eyebrow.width, marginText.share.width));
   marginText.height = marginText.eyebrow.height + BELOW.shareGap + marginText.share.height;
-  const note = wrapLines(DEFAULT_HEADINGS.note, { style: TYPE_SCALE.small, maxWidth: LANE.title, wordCap: Infinity, measureText });
+  const note = wrapLines(localize(DEFAULT_HEADINGS.note), { style: TYPE_SCALE.small, maxWidth: LANE.title, wordCap: Infinity, measureText });
 
   const geometry = chainGeometry(parameters);
   const { wedge } = geometry;

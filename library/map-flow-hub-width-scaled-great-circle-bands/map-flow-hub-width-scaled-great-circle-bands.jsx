@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Marker, PlotAnnotation, Surface, TYPE_SCALE, TextFitError, TextLines, TitleBlock, amountFormatter, evenCeil, featureBounds, geographicMap, markerExtent,
   measureLines, mixHex, offsetBand, placePointLabels, plotAnnotationCorners, roundCoordinate, styleGeometry, useTheme, wrapEyebrow, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -57,11 +58,11 @@ function centeredMap(hub, nodes) {
   return best;
 }
 
-export function layoutFlowMap({ valueLabel, unit, hub, nodes }, measureText, options) {
+export function layoutFlowMap({ valueLabel, unit, hub, nodes }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), pad = geometry.padding;
   const { map, routes } = centeredMap(hub, nodes);
   const land = map.features.filter((feature) => feature.id !== MAP.omitted), frame = featureBounds(land);
-  const format = amountFormatter(nodes.map((node) => node.value), { suffix: unit });
+  const format = amountFormatter(nodes.map((node) => node.value), { suffix: unit }, localize.language);
   const largest = Math.max(...nodes.map((node) => node.value));
   const widthOf = (value) => (largest > 0 ? roundCoordinate((BAND.maxWidth * value) / largest) : 0);
   const hubReach = markerExtent("lg", "solid"), endReach = markerExtent("sm", "ring");
@@ -111,7 +112,7 @@ export function layoutFlowMap({ valueLabel, unit, hub, nodes }, measureText, opt
     keyX += KEY.sample + KEY.textGap + Math.ceil(amount.width) + KEY.itemGap;
     return item;
   });
-  const note = measureLines(["Band width is proportional to the amount"], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize("Band width is proportional to the amount")], { style: TYPE_SCALE.small, measureText });
   return {
     width: evenCeil(Math.max(right - left + pad * 2, keyX + note.width + pad)),
     height: evenCeil(rowY + rowHeight + pad),

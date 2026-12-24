@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem, STATUS_TONES, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, anyBoxesOverlap, evenCeil,
   extrusionFaces, intersectParts, measureLegendItem, measureLines, mixHex, prismFaceFills, roundCoordinate, scopedId, styleGeometry, styleText, sumAmounts,
   unionParts, useTheme, wrapLines,
@@ -164,16 +165,16 @@ function endText({ name, value, note }, style, measureText) {
   };
 }
 
-export function layoutHighway({ startLabel, total, endLabel, unit, inLabel, outLabel, ramps }, measureText, options) {
+export function layoutHighway({ startLabel, total, endLabel, unit, inLabel, outLabel, ramps }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), titleStyle = styleText(options).title;
   const running = [total];
   ramps.forEach((ramp) => running.push(sumAmounts([running.at(-1), ramp.direction === "in" ? ramp.value : -ramp.value])));
   const closing = running.at(-1);
   const scale = ROAD.maxWidth / Math.max(...running);
-  const plain = amountFormatter([...running, ...ramps.map((ramp) => ramp.value)], { suffix: unit });
+  const plain = amountFormatter([...running, ...ramps.map((ramp) => ramp.value)], { suffix: unit }, localize.language);
   const signed = {
-    in: amountFormatter(ramps.map((ramp) => ramp.value), { prefix: "+", suffix: unit }),
-    out: amountFormatter(ramps.map((ramp) => ramp.value), { prefix: "-", suffix: unit }),
+    in: amountFormatter(ramps.map((ramp) => ramp.value), { prefix: "+", suffix: unit }, localize.language),
+    out: amountFormatter(ramps.map((ramp) => ramp.value), { prefix: "-", suffix: unit }, localize.language),
   };
 
   // On-ramps add lanes along the far edge, off-ramps take them from the near edge: each edge steps by exactly the
@@ -198,7 +199,7 @@ export function layoutHighway({ startLabel, total, endLabel, unit, inLabel, outL
     in: measureLegendItem({ label: inLabel }, { size: KEY.size, maxWidth: KEY.maxWidth, wordCap: Infinity, measureText }),
     out: measureLegendItem({ label: outLabel }, { size: KEY.size, maxWidth: KEY.maxWidth, wordCap: Infinity, measureText }),
   };
-  const startText = endText({ name: startLabel, value: plain(total), note: ENDS.note }, titleStyle, measureText);
+  const startText = endText({ name: startLabel, value: plain(total), note: localize(ENDS.note) }, titleStyle, measureText);
   const startRight = project([0, opening.bottom, 0])[0] - ENDS.gap;
   const startLeft = startRight - startText.width;
   const startMiddle = project([0, (opening.top + opening.bottom) / 2, VIEW.thickness / 2])[1];

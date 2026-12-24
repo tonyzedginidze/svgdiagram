@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredNumber,
 } from "svgdiagram-ai/kit";
 import { measure, Body } from "./strategy-wardley-landscape.jsx";
@@ -71,8 +72,8 @@ export function validate(input) {
   if(seen.size!==nodes.length) throw new TypeError("all components must support the named user need");
   return { ...presentationText(input), need, nodes, edges };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = measure(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = measure(parameters, measureText, options, localize);
   return { body: React.createElement(Body, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

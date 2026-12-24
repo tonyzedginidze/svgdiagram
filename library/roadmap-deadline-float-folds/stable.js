@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, criticalPath, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { DeadlineFloatFoldsBody, layoutDeadlineFloatFolds } from "./roadmap-deadline-float-folds.jsx";
@@ -103,8 +104,8 @@ export function validate(input) {
   return {...presentationText(input),timeUnit:requiredText(input.timeUnit,"timeUnit",{max:fields.timeUnit.maxLength}),nodes,edges,deadline};
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutDeadlineFloatFolds(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutDeadlineFloatFolds(parameters, measureText, options, localize);
   return { body: React.createElement(DeadlineFloatFoldsBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

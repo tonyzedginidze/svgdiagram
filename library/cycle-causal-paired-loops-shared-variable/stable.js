@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram-ai/kit";
 import { FeedbackBody, layoutFeedback } from "./cycle-causal-paired-loops-shared-variable.jsx";
 
 export const id = "cycle-causal-paired-loops-shared-variable";
@@ -57,8 +57,8 @@ export function validate(value) {
   });
   return { ...presentationText(value), subject, left, right, edges };
 }
-export function render({ title, subtext, ...parameters }, { measureText, options, theme }) {
-  const layout = layoutFeedback(parameters, measureText, theme.radius, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, theme, label: localize = englishLabels }) {
+  const layout = layoutFeedback(parameters, measureText, theme.radius, options, localize);
   return { body: React.createElement(FeedbackBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, responseSchema, systemInstruction, options, validate, render };

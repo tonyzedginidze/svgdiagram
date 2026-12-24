@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   equalAmountSums,
@@ -73,8 +74,8 @@ export function validate(value) {
   return { ...presentationText(value), valueLabel: requiredText(value.valueLabel, "valueLabel", { max: 36 }), ...columns, edges };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutSolidSankey(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSolidSankey(parameters, measureText, options, localize);
   return { body: React.createElement(SolidSankeyBody, { layout, options }), width: layout.width, height: layout.height, text: { title: parameters.title, subtext: parameters.subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

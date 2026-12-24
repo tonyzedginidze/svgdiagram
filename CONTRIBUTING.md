@@ -4,7 +4,7 @@ Contributions are welcome, especially new diagram templates, layout improvements
 
 ## Development setup
 
-Requires Node.js 20.6+ or Bun.
+Use Node.js 22 or later for installation. The runtime also works with Node.js 20.6+ or Bun, but one dependency requires Node.js 22 under strict npm engine checks.
 
 ```bash
 git clone https://github.com/tonyzedginidze/svgdiagram.git
@@ -13,6 +13,8 @@ npm install
 npm run build
 npm test
 ```
+
+Keep React and React DOM on the same release line. Before upgrading them, run `NODE_ENV=production bun test test/oss.test.mjs` as well as the Node tests. React DOM 19.3.1 failed to load under Bun 1.3.8 in production mode. We verified 19.2.9 on Bun 1.3.8 and 1.3.14.
 
 ## Contributing a new diagram template
 
@@ -40,27 +42,50 @@ library/<id>/
 4. **Support light and dark themes + all 4 bundled fonts.** Read colors from `useTheme()` rather than hardcoding light-only hex values.
 5. **Reject invalid inputs strictly.** Anything forbidden by `responseSchema` (`maxLength`, `minItems`, `maxItems`, `required`, `enum`, numeric bounds) must throw in `validate()`.
 
+### Localize a new template
+
+The canonical fixture supplies the English example. For every other language in `src/library/diagram-languages.js`, add the template ID to these files under `src/library/`. The Chinese title index and all other language files must contain exactly the published IDs.
+
+- Use `titles/<tag>.js` for the template name and `descriptions/<tag>.js` for the description and usage note.
+- Put the translated example heading in `example-titles/<tag>.js`. In `examples/<tag>.json`, map each visible string from the canonical fixture to its translation, including the heading and any unchanged brand names. Preserve schema keys, IDs, numeric data, units and references.
+- Add any new field names, option labels and choice labels to `fields/<tag>.js`. Use `labels/<tag>.js` for built-in annotations and translate them before measuring the text. Leave user-supplied text untouched.
+
+### Add a language
+
+- Add the tag and display name to `src/library/diagram-languages.js`. Create the catalog files above for every published template, using the same tag for filenames and `--language`.
+- Add category names and search terms in `src/library/search/<tag>.js`. Import and register that vocabulary in `src/library/search/vocabulary.js`.
+- Add `bin/messages/<tag>.json` for the CLI, preserving all placeholders. Link a complete translated guide from the README and list the language in both `SKILL.md` and `skills/svgdiagram/SKILL.md`.
+- Run the build and tests above. Check search, a saved SVG and a piped render with the new tag. Exercise all four fonts on long and short examples. Inspect both the lettering and the bounding box.
+
 ### Validate your template locally
 
-Run the built-in checker before opening a pull request:
+Run the built-in checker before opening a pull request. Replace the sample ID with your template ID and use the same shell for the preview commands below.
 
 ```bash
-npm run check <your-design-id>
+id=swot-quadrant-letter-badges-bullets
+npm run check -- "$id"
 ```
 
-`svgdiagram check` compiles your `.jsx` template, validates `design.json` and `docs/vocabulary.md` compliance, checks that `validate()` rejects every schema violation on `maximum.json`, and renders every fixture in both `light` and `dark` appearances across all 4 fonts (`inter`, `source-sans-3`, `archivo`, `barlow-condensed`).
+`svgdiagram check` compiles your `.jsx` template, validates `design.json`, checks field names and options against `docs/vocabulary.md`, and verifies that `validate()` rejects selected invalid variations of `maximum.json`. It renders every fixture in both `light` and `dark` appearances across all four fonts (`inter`, `source-sans-3`, `archivo`, `barlow-condensed`).
+
+For `check`, `--language` changes the messages only. Rebuild after adding a template or translating the catalog. To preview a localized example, pass the same tag to `design` and `render`.
+
+```bash
+node bin/svgdiagram.js design "$id" --language fr --example > /tmp/example-fr.json
+node bin/svgdiagram.js render "$id" --language fr --parameters /tmp/example-fr.json --out /tmp/preview-fr.svg
+```
 
 ### Render a visual preview
 
-Inspect your rendered SVG in a browser in both light and dark modes before submitting:
+Inspect your rendered SVG in a browser in both light and dark modes before submitting.
 
 ```bash
-node bin/svgdiagram.js render <your-design-id> \
-  --parameters library/<your-design-id>/fixtures/canonical.json \
+node bin/svgdiagram.js render "$id" \
+  --parameters "library/$id/fixtures/canonical.json" \
   --out /tmp/preview-light.svg
 
-node bin/svgdiagram.js render <your-design-id> \
-  --parameters library/<your-design-id>/fixtures/canonical.json \
+node bin/svgdiagram.js render "$id" \
+  --parameters "library/$id/fixtures/canonical.json" \
   --appearance dark \
   --out /tmp/preview-dark.svg
 ```

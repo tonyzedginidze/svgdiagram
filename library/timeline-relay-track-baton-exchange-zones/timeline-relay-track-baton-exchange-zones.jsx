@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, Pill, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, calendarDay, contactShadow, evenCeil, extrusionFaces, isometricProjection,
   measureBadgeLabel, measurePill, mixHex, roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, valuePosition, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -44,10 +45,10 @@ function batonFaces(lane, [s, w], z, angle) {
 }
 
 // The handoff between consecutive phases: days of overlap (positive), a same-day handoff (zero) or a gap (negative).
-function handoffText(days) {
-  if (days > 0) return `${days}-day overlap`;
-  if (days < 0) return `${-days}-day gap`;
-  return "Same-day handoff";
+function handoffText(days, localize) {
+  if (days > 0) return localize("{0}-day overlap", [days]);
+  if (days < 0) return localize("{0}-day gap", [-days]);
+  return localize("Same-day handoff");
 }
 
 const extent = (points) => ({
@@ -56,7 +57,7 @@ const extent = (points) => ({
 });
 const facePoints = (faces) => [faces.top, ...faces.sides.map((side) => side.points)].flat();
 
-export function layoutRelayTrack({ phases }, measureText, options) {
+export function layoutRelayTrack({ phases }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const badgeSize = BADGE_SIZES[LABEL.badge].badgeSize;
   const days = phases.map((phase) => [calendarDay(phase.start, "start"), calendarDay(phase.end, "end")]);
@@ -67,7 +68,7 @@ export function layoutRelayTrack({ phases }, measureText, options) {
     const index = offset + 1, previousEnd = days[index - 1][1], start = days[index][0];
     const overlap = previousEnd - start;
     const from = along(Math.min(previousEnd, start)), to = along(Math.max(previousEnd, start));
-    return { index, overlap, from, to, middle: (from + to) / 2, pill: measurePill(handoffText(overlap), { measureText }) };
+    return { index, overlap, from, to, middle: (from + to) / 2, pill: measurePill(handoffText(overlap, localize), { measureText }) };
   });
 
   // Each phase's own stretch, full width, and each overlap split into the outgoing leg's back half and the incoming

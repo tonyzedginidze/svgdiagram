@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText } from "svgdiagram-ai/kit";
 import { FillCylindersBody, MAX_ATTAINMENT, layoutFillCylinders } from "./chart-isometric-fill-level-cylinders-percent-of-target.jsx";
 
 export const id = "chart-isometric-fill-level-cylinders-percent-of-target";
@@ -57,8 +57,8 @@ export function validate(value) {
   return { ...presentationText(value), targetLabel, metrics };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutFillCylinders(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutFillCylinders(chart, measureText, options, localize);
   return { body: React.createElement(FillCylindersBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

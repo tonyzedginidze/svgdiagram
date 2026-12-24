@@ -1,20 +1,21 @@
 import React from "react";
 import {
+  englishLabels,
   useTheme, TextLines, TYPE_SCALE, measureLines, mixHex, textOn,
 } from "svgdiagram-ai/kit";
 
 
-export function measure(P, measureText, options) {
+export function measure(P, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
   const axes = ["priorities","measures","goals","objectives"].map(kind => P.nodes.filter(n => n.kind === kind).map(n => ({ ...n, text: line(n.label) })));
   const step = 25, core = Math.max(154, ...axes.flat().map(n => n.text.width + 26));
   const [north,east,south,west] = axes;
   const x = west.length * step, y = north.length * step;
-  const key = ["Primary","Supporting"].map(s => line(s,TYPE_SCALE.small));
+  const key = [localize("Primary"),localize("Supporting")].map(s => line(s,TYPE_SCALE.small));
   return {axes, step, core, x, y, key, links:P.edges, width:x + core + east.length*step, height:y + core + south.length*step + 34};
 }
 
-export function Body({ layout }) {
+export function Body({ layout, localize = englishLabels }) {
   const theme = useTheme(), { colors } = theme;
   const {axes,step,core,x,y,width,height,links,key} = layout;
   const [north,east,south,west] = axes;
@@ -37,10 +38,10 @@ export function Body({ layout }) {
     <g transform={`translate(${left+(i+0.5)*step} ${cy}) rotate(-90)`}><TextLines textLines={n.text} x={0} y={-n.text.height/2} anchor="middle"/></g>
   </g>);
   const wedges=[
-    [`M${x} ${y}h${core}L${cx} ${cy}Z`,cx,y+core*.14,"Priorities",0],
-    [`M${x+core} ${y}v${core}L${cx} ${cy}Z`,x+core*.85,cy,"Measures",-90],
-    [`M${x} ${y+core}h${core}L${cx} ${cy}Z`,cx,y+core*.86,"Long-term goals",0],
-    [`M${x} ${y}v${core}L${cx} ${cy}Z`,x+core*.15,cy,"Annual objectives",-90],
+    [`M${x} ${y}h${core}L${cx} ${cy}Z`,cx,y+core*.14,localize("Priorities"),0],
+    [`M${x+core} ${y}v${core}L${cx} ${cy}Z`,x+core*.85,cy,localize("Measures"),-90],
+    [`M${x} ${y+core}h${core}L${cx} ${cy}Z`,cx,y+core*.86,localize("Long-term goals"),0],
+    [`M${x} ${y}v${core}L${cx} ${cy}Z`,x+core*.15,cy,localize("Annual objectives"),-90],
   ];
   return <g>
     {cells(north,west,0,0)}{cells(north,east,x+core,0)}{cells(south,west,0,y+core)}{cells(south,east,x+core,y+core)}

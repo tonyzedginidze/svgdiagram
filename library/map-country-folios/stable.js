@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields,
   GEOGRAPHIC_FEATURES, optionalText, requireChoice, requireList,
 } from "svgdiagram-ai/kit";
@@ -32,8 +33,8 @@ export function validate(value) {
   if (new Set(nodes.map(({ id }) => id)).size !== nodes.length) throw new TypeError("Country codes must be unique");
   return { ...presentationText(value), nodes };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutCountryFolios(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCountryFolios(parameters, measureText, options, localize);
   return { body: React.createElement(CountryFoliosBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

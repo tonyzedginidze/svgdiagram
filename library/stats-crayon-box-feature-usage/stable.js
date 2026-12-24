@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { CrayonBoxBody, layoutCrayonBox } from "./stats-crayon-box-feature-usage.jsx";
@@ -50,8 +51,8 @@ export function validate(value) {
   return { ...presentationText(value), features };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutCrayonBox(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCrayonBox(parameters, measureText, options, localize);
   return { body: React.createElement(CrayonBoxBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

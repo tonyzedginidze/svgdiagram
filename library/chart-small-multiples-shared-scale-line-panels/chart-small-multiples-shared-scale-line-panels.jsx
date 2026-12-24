@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   Marker,
@@ -32,14 +33,14 @@ const PERIOD = Object.freeze({ gap: 6 });
 
 const columnsFor = (count) => Math.ceil(count / Math.ceil(count / GRID.maxColumns));
 
-export function layoutSmallMultiples({ categories, series, valueLabel, reference, highlight, prefix, suffix }, measureText, options) {
+export function layoutSmallMultiples({ categories, series, valueLabel, reference, highlight, prefix, suffix }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options),
     style = styleText(options),
     { padding, gap, textScale } = treatment;
   const amounts = [...series.flatMap((entry) => entry.values), ...(reference ? reference.values : [])];
   const scale = valueScale([0, ...amounts], { ticks: 4 });
-  const tickFormat = amountFormatter(scale.ticks, { prefix, suffix }),
-    format = amountFormatter(amounts, { prefix, suffix });
+  const tickFormat = amountFormatter(scale.ticks, { prefix, suffix }, localize.language),
+    format = amountFormatter(amounts, { prefix, suffix }, localize.language);
   const ticks = scale.ticks.map((value) => ({ value, text: measureLines([tickFormat(value)], { style: TYPE_SCALE.small, measureText }) }));
   const tickWidth = Math.max(...ticks.map((tick) => tick.text.width));
 
@@ -80,7 +81,7 @@ export function layoutSmallMultiples({ categories, series, valueLabel, reference
 
   const legendEntries = [
     { kind: "series", text: measureLines([valueLabel], { style: TYPE_SCALE.small, measureText }) },
-    ...(reference ? [{ kind: "reference", text: measureLines([`${reference.name} · ${format(reference.values.at(-1))} in ${lastPeriod}`], { style: TYPE_SCALE.small, measureText }) }] : []),
+    ...(reference ? [{ kind: "reference", text: measureLines([localize("{0} · {1} in {2}", [reference.name, format(reference.values.at(-1)), lastPeriod])], { style: TYPE_SCALE.small, measureText }) }] : []),
   ];
   let legendX = 0;
   const legend = legendEntries.map((entry) => {
@@ -125,7 +126,7 @@ export function layoutSmallMultiples({ categories, series, valueLabel, reference
     };
   });
 
-  const note = wrapLines(`Every panel shares one scale · Panel values: ${lastPeriod}`, {
+  const note = wrapLines(localize("Every panel shares one scale · Panel values: {0}", [lastPeriod]), {
     style: TYPE_SCALE.small,
     maxWidth: gridRight - padding,
     measureText,

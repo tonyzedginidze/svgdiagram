@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredNumber, requiredText, optionalUnit,
 } from "svgdiagram-ai/kit";
@@ -51,8 +52,8 @@ export function validate(value) {
   return { ...presentationText(value), valueLabel, groups, ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }) };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutBoxPlot(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBoxPlot(parameters, measureText, options, localize);
   return { body: React.createElement(BoxPlotBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

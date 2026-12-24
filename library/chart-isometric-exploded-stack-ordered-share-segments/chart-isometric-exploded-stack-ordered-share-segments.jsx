@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   CALLOUT_MARKER,
   Callout,
   SolidShadow,
@@ -60,13 +61,13 @@ function segmentLevels(shares, plotHeight) {
   });
 }
 
-export function layoutExplodedStack({ segments, prefix, suffix, totalLabel }, measureText, options) {
+export function layoutExplodedStack({ segments, prefix, suffix, totalLabel }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options), scale = geometry.textScale;
   const titleStyle = { ...TITLE_BLOCK_STYLE, title: style.title, description: style.description };
   const values = segments.map((segment) => segment.value);
   const total = sumAmounts(values), shares = sharesOf(values);
-  const format = amountFormatter([...values, total], { prefix, suffix });
-  const roundedShares = suffix === "%" ? null : shareTexts(values);
+  const format = amountFormatter([...values, total], { prefix, suffix }, localize.language);
+  const roundedShares = suffix === "%" ? null : shareTexts(values, localize.language);
   const callouts = segments.map((segment, index) => {
     const content = { title: segment.label, description: roundedShares ? `${format(segment.value)} · ${roundedShares[index]}` : format(segment.value) };
     const maxWidth = LABEL.maxWidth * scale;
@@ -77,7 +78,7 @@ export function layoutExplodedStack({ segments, prefix, suffix, totalLabel }, me
     { title: format(total), description: totalLabel },
     { maxWidth: TOTAL.maxWidth * scale, wordCap: Infinity, measureText, style: titleStyle },
   );
-  const caption = wrapEyebrow(roundedShares ? "Heights to scale · gaps carry no data · shares rounded" : "Heights to scale · gaps carry no data", { maxWidth: LABEL.captionWidth * scale, measureText });
+  const caption = wrapEyebrow(roundedShares ? localize("Heights to scale · gaps carry no data · shares rounded") : localize("Heights to scale · gaps carry no data"), { maxWidth: LABEL.captionWidth * scale, measureText });
   // Every label stacked with its gap fits beside the tower's data height, so labels stay level with their segments.
   const stacked = callouts.reduce((sum, callout) => sum + callout.height + LABEL.rowGap, -LABEL.rowGap) - (segments.length - 1) * TOWER.gap;
   const plotHeight = evenCeil(Math.max(TOWER.minHeight, stacked));

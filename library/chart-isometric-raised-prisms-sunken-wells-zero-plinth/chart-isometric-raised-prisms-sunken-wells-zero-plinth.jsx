@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   PlotAnnotation,
   plotAnnotationCorners,
   amountFormatter,
@@ -71,9 +72,9 @@ function courseOutline(cells, shadows) {
   ];
 }
 
-export function layoutSignedPrisms({ bars, prefix, suffix }, measureText, options) {
+export function layoutSignedPrisms({ bars, prefix, suffix }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
-  const format = signedText(amountFormatter(bars.map((bar) => bar.value), { prefix, suffix }));
+  const format = signedText(amountFormatter(bars.map((bar) => bar.value), { prefix, suffix }, localize.language));
   const wrap = (text, textStyle) => wrapLines(text, { style: textStyle, maxWidth: LABEL.maxWidth * geometry.textScale, wordCap: Infinity, measureText });
   const values = bars.map((bar) => wrap(format(bar.value), style.title));
   const names = bars.map((bar) => wrap(bar.label, style.description));

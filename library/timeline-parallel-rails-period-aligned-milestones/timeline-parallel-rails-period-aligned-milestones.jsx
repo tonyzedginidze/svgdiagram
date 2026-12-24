@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Connector, Marker, StyleCard, StyleNodeCard, Surface, TextLines, TitleBlock, TYPE_SCALE,
   cardShadowReach, evenCeil, itemColors, markerExtent, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -9,7 +10,7 @@ const PERIOD = Object.freeze({ minWidth: 140, maxWidth: 180, wordCap: 300 });
 const CARD = Object.freeze({ minText: 80, maxText: 170, wordCap: 380 });
 const CONTEXT = "Equal-width periods; stacked cards share one position.";
 
-export function layoutTimelineParallelRails({ laneLabel, lanes, periods, milestones }, measureText, options) {
+export function layoutTimelineParallelRails({ laneLabel, lanes, periods, milestones }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), shadow = cardShadowReach(options);
   const { padding, gap, textScale, centered } = treatment;
   const iconSize = BADGE_SIZES[treatment.icon].badgeSize;
@@ -51,7 +52,7 @@ export function layoutTimelineParallelRails({ laneLabel, lanes, periods, milesto
     return result;
   });
   const gridBottom = laneLayouts.at(-1).bottom;
-  const context = wrapLines(CONTEXT, { style: TYPE_SCALE.small, maxWidth: width - padding * 2, measureText });
+  const context = wrapLines(localize(CONTEXT), { style: TYPE_SCALE.small, maxWidth: width - padding * 2, measureText });
   const contextTop = gridBottom + gap;
   return { width, height: contextTop + context.height + padding, treatment, shadow, reach, axis, headers, headerHeight,
     laneWidth, cardWidth, columnWidth, gridLeft, gridTop, gridBottom, centers, lanes: laneLayouts, context, contextTop };

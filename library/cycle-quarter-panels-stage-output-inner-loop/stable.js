@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredExactText, requiredIcon, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredExactText, requiredIcon, requiredText } from "svgdiagram-ai/kit";
 import { QuarterLoopBody, layoutQuarterLoop } from "./cycle-quarter-panels-stage-output-inner-loop.jsx";
 
 export const id = "cycle-quarter-panels-stage-output-inner-loop";
@@ -37,8 +37,8 @@ export function validate(value) {
   if (new Set(outputs.map(output => output.stage)).size !== 4) throw new TypeError("Each quarter stage requires exactly one output");
   return { ...presentationText(value), center: requiredText(value.center, "center", { max: 40 }), stages, outputs };
 }
-export function render({ title, subtext, center, stages, outputs }, { measureText, options }) {
-  const layout = layoutQuarterLoop(center, stages, outputs, measureText, options);
+export function render({ title, subtext, center, stages, outputs }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutQuarterLoop(center, stages, outputs, measureText, options, localize);
   return { body: React.createElement(QuarterLoopBody, { layout, stages, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

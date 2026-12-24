@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, mixHex, roundCoordinate, scopedId,
   readableInk, seriesColors, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -7,11 +8,11 @@ import {
 const PLAN = Object.freeze({ maxWidth: 315, maxHeight: 233, pad: 19, separation: 48, wall: 7 });
 const LETTERS = "ABC";
 
-export function layoutQuarterSwingClearance({ unit, roomWidth, roomDepth, swingLength, beforeLabel, afterLabel, obstacles, placements }, measureText, options) {
+export function layoutQuarterSwingClearance({ unit, roomWidth, roomDepth, swingLength, beforeLabel, afterLabel, obstacles, placements }, measureText, options, localize = englishLabels) {
   const fit = (value, style = TYPE_SCALE.small, maxWidth = 310) => wrapLines(value, { measureText, style, maxWidth, wordCap: maxWidth + 30 });
   const scale = Math.min(PLAN.maxWidth / roomWidth, PLAN.maxHeight / roomDepth);
   const width = roundCoordinate(roomWidth * scale), depth = roundCoordinate(roomDepth * scale), reach = roundCoordinate(swingLength * scale);
-  const format = amountFormatter([roomWidth, roomDepth, swingLength]);
+  const format = amountFormatter([roomWidth, roomDepth, swingLength], undefined, localize.language);
   const fmt = (value) => format(value) + " " + unit;
   const obstaclesById = new Map(obstacles.map((obstacle, index) => [obstacle.id, { ...obstacle, index }]));
   const square = swingLength ** 2;
@@ -32,25 +33,24 @@ export function layoutQuarterSwingClearance({ unit, roomWidth, roomDepth, swingL
     const arc = distance > 0 ? [from[0] * swingLength / distance, depth - (depth - from[1]) * swingLength / distance] : null;
     const exactMargin = Math.abs(distance - swingLength);
     const margin = Number(exactMargin.toFixed(1));
-    const clearance = nearest.state === "Touches" ? "Nearest corner touches the sweep"
-      : "Nearest corner " + (margin ? (margin === exactMargin ? "" : "about ") + fmt(margin) : "under " + fmt(0.1)) +
-        (nearest.state === "Overlap" ? " inside the sweep" : " past the sweep");
+    const clearance = nearest.state === "Touches" ? localize("Nearest corner touches the sweep")
+      : localize(nearest.state === "Overlap" ? "Nearest corner {0} inside the sweep" : "Nearest corner {0} past the sweep", [margin ? localize(margin === exactMargin ? "{0}" : "about {0}", [fmt(margin)]) : localize("under {0}", [fmt(0.1)])]);
     return {
       marks, blocked, name: fit(name, TYPE_SCALE.bodyStrong),
-      result: fit(blocked ? blocked + (blocked === 1 ? " obstruction" : " obstructions") : "Sweep clear of supplied obstacles", TYPE_SCALE.smallStrong),
+      result: fit(blocked ? localize(blocked === 1 ? "{0} obstruction" : "{0} obstructions", [blocked]) : localize("Sweep clear of supplied obstacles"), TYPE_SCALE.smallStrong),
       clearance: fit(clearance), ruler: arc && nearest.state !== "Touches" ? [arc, from] : null,
     };
   };
   const panels = [scene(beforeLabel), scene(afterLabel)];
   const summary = wrapTitleBlock({
-    eyebrow: "Obstacles in contact with the sweep",
-    title: panels[0].blocked + " to " + panels[1].blocked,
-    description: fmt(swingLength) + " panel reach · same hinge and floor in both plans",
+    eyebrow: localize("Obstacles in contact with the sweep"),
+    title: localize("{0} to {1}", [panels[0].blocked, panels[1].blocked]),
+    description: localize("{0} panel reach · same hinge and floor in both plans", [fmt(swingLength)]),
   }, { measureText, style: styleText(options), maxWidth: 430, wordCap: 467 });
   const rowStart = summary.height + 26;
   const top = rowStart + Math.max(...panels.map(({ name }) => name.height)) + 25;
-  const legend = [fit("Door sweep"), fit("Overlap with an obstacle"), fit("Closed and open positions")];
-  const foot = fit("Quarter-turn plan · excludes panel thickness and installation tolerances", TYPE_SCALE.small, 660);
+  const legend = [fit(localize("Door sweep")), fit(localize("Overlap with an obstacle")), fit(localize("Closed and open positions"))];
+  const foot = fit(localize("Quarter-turn plan · excludes panel thickness and installation tolerances"), TYPE_SCALE.small, 660);
   const diagramWidth = Math.max(width + PLAN.wall + 15, ...panels.map(({ name, result, clearance }) => Math.max(name.width, result.width, clearance.width) + 17));
   const bX = PLAN.pad + diagramWidth + PLAN.separation;
   const texts = obstacles.map(({ label, width, depth }, index) => fit(LETTERS[index] + "  " + label + " · " + format(width) + " × " + fmt(depth)));
@@ -60,7 +60,7 @@ export function layoutQuarterSwingClearance({ unit, roomWidth, roomDepth, swingL
   const ledgerTop = top + depth + Math.max(65, ...panels.map(({ result, clearance }) => result.height + clearance.height + 36));
   let tail = ledgerTop + Math.max(29, ...panels.map(({ name }) => name.height + 12));
   const rows = texts.map((label, index) => {
-    const states = panels.map(({ marks }) => fit(marks[index].state, TYPE_SCALE.smallStrong));
+    const states = panels.map(({ marks }) => fit(localize(marks[index].state), TYPE_SCALE.smallStrong));
     const height = Math.max(25, label.height + 8, ...states.map(({ height }) => height + 8));
     const row = { label, index, states, y: tail, height };
     tail += height;

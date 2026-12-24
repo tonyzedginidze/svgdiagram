@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge,
   LINE_WIDTHS,
   AmountLabel,
@@ -49,7 +50,7 @@ function polyPath(points) {
   return `M${points.map(([x, y]) => `${roundCoordinate(x)} ${roundCoordinate(y)}`).join("L")}Z`;
 }
 
-export function layoutAscendingFoldedRibbon(parameters, measureText, options = {}) {
+export function layoutAscendingFoldedRibbon(parameters, measureText, options = {}, localize = englishLabels) {
   const { note, stages, prefix, suffix } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -61,7 +62,7 @@ export function layoutAscendingFoldedRibbon(parameters, measureText, options = {
   const badgeBox = badgeDimensions("sm").badgeSize;
 
   const maxValue = Math.max(...stages.map((s) => s.value));
-  const formatValue = amountFormatter(stages.map((s) => s.value), { prefix: prefix ?? "", suffix: suffix ?? "" });
+  const formatValue = amountFormatter(stages.map((s) => s.value), { prefix: prefix ?? "", suffix: suffix ?? "" }, localize.language);
 
   // 1. Measure executive summary card, stage value pills, and baseline labels.
   const summaryTextW = SUMMARY.width - SUMMARY.padX * 2;
@@ -106,7 +107,7 @@ export function layoutAscendingFoldedRibbon(parameters, measureText, options = {
 
   const maxLabelH = Math.max(...measuredStages.map((s) => s.labelBlock.height));
   const labelTop = evenCeil(baseY + CHART.labelGap);
-  const footerNote = measureLines(["Peak height proportional to value"], { style: TYPE_SCALE.small, measureText });
+  const footerNote = measureLines([localize("Peak height proportional to value")], { style: TYPE_SCALE.small, measureText });
   const footerTop = evenCeil(labelTop + maxLabelH + CHART.noteGap);
   const height = evenCeil(footerTop + footerNote.height + CHART.bottomPad);
 

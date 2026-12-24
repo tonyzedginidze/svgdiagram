@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, castShadow, contactShadow, diagonalFloor, diagonalFloorPoint, evenCeil, extrusionFaces,
   isometricProjection, mixHex, paletteColor, prismFaces, roundCoordinate, shadowFootprint, styleGeometry, styleText, sumAmounts, unionParts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -108,18 +109,18 @@ function periodSolid(value, first, lost, index) {
 const shift = (points, [du, dv]) => points.map(([u, v]) => [u + du, v + dv]);
 const alongReach = (points) => [Math.min(...points.map(([u, v]) => u - v)), Math.max(...points.map(([u, v]) => u - v))];
 
-export function layoutIceCubes({ periods, valueLabel, lostLabel, prefix = "", suffix = "" }, measureText, options) {
+export function layoutIceCubes({ periods, valueLabel, lostLabel, prefix = "", suffix = "" }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
   const first = periods[0].value;
   const losses = periods.map((period) => sumAmounts([first, -period.value]));
-  const format = amountFormatter([...periods.map((period) => period.value), ...losses], { prefix, suffix });
+  const format = amountFormatter([...periods.map((period) => period.value), ...losses], { prefix, suffix }, localize.language);
   const wrap = (text, type) => wrapLines(text, { style: type, maxWidth: LABEL.maxWidth, wordCap: LABEL.wordCap, measureText });
   const values = periods.map((period) => wrap(format(period.value), style.title));
   const names = periods.map((period) => wrap(period.label, TYPE_SCALE.bodyStrong));
   const lost = losses.map((loss) => wrap(format(loss > 0 ? -loss : 0), TYPE_SCALE.small));
   const keyText = [
-    wrapLines(`Ice volume = ${valueLabel}`, { style: style.description, maxWidth: KEY.maxWidth, measureText }),
-    wrapLines(`Water area = ${lostLabel} since ${periods[0].label}`, { style: style.description, maxWidth: KEY.maxWidth, measureText }),
+    wrapLines(localize("Ice volume = {0}", [valueLabel]), { style: style.description, maxWidth: KEY.maxWidth, measureText }),
+    wrapLines(localize("Water area = {0} since {1}", [lostLabel, periods[0].label]), { style: style.description, maxWidth: KEY.maxWidth, measureText }),
   ];
 
   const ghost = periodSolid(first, first, 0, 0);

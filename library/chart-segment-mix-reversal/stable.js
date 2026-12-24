@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { SegmentMixReversalBody, layoutSegmentMixReversal } from "./chart-segment-mix-reversal.jsx";
@@ -83,8 +84,8 @@ export function validate(input) {
   return { ...presentationText(input), leftLabel, rightLabel, outcomeLabel, segments };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutSegmentMixReversal(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSegmentMixReversal(parameters, measureText, options, localize);
   return { body: React.createElement(SegmentMixReversalBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

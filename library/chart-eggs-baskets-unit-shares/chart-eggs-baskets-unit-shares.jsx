@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   TextLines, TitleBlock, TYPE_SCALE, countShareText, evenCeil, measureLines, mixHex, readableInk, roundCoordinate, scopedId, styleText,
   useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -20,7 +21,7 @@ const EGG_PATH = "M0 -10.5C4.9 -10.5 8 -3.6 8 2.4C8 7.3 4.6 10.5 0 10.5C-4.6 10.
 // The shade along its lower right and the highlight on its upper left, under the shared light.
 const EGG_SHADE = "M6.9 -2.2C8.9 4.2 5.6 10.1 -0.6 10.5C5.2 11.3 9.5 5.6 6.9 -2.2Z";
 
-export function layoutEggBaskets({ baskets, unit }, measureText, options = {}) {
+export function layoutEggBaskets({ baskets, unit }, measureText, options = {}, localize = englishLabels) {
   const total = baskets.reduce((sum, { count }) => sum + count, 0);
   const fullest = Math.max(...baskets.map(({ count }) => count));
   const rows = Math.max(BASKET.minRows, Math.ceil(fullest / EGG.perRow));
@@ -29,11 +30,11 @@ export function layoutEggBaskets({ baskets, unit }, measureText, options = {}) {
   const basketHeight = roundCoordinate((rows - 1) * EGG.rise + EGG.halfHeight * 2 + BASKET.pad + BASKET.headroom);
   const captions = baskets.map(({ label, count }) => wrapTitleBlock({
     title: label,
-    description: `${count} · ${countShareText(count, total)}`,
+    description: `${count} · ${countShareText(count, total, localize.language)}`,
   }, { measureText, style: styleText(options), maxWidth: CAPTION.maxWidth, wordCap: CAPTION.cap }));
   const pitch = evenCeil(Math.max(basketWidth + BASKET.gap, ...captions.map(({ width }) => width + 18)));
-  const key = measureLines([`One egg is ${unit}`], { measureText, style: TYPE_SCALE.small });
-  const sum = measureLines([`${total} eggs in ${baskets.length} baskets`], { measureText, style: TYPE_SCALE.smallStrong });
+  const key = measureLines([localize("One egg is {0}", [unit])], { measureText, style: TYPE_SCALE.small });
+  const sum = measureLines([localize("{0} eggs in {1} baskets", [total, baskets.length])], { measureText, style: TYPE_SCALE.smallStrong });
   const keyHeight = Math.max(key.height, EGG.halfHeight * 2);
   const rimY = keyHeight + KEY.drop + BASKET.handle;
   const floorY = rimY + basketHeight;

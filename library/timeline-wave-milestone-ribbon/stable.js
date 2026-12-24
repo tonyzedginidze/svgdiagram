@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalTimeLabel,
@@ -92,8 +93,8 @@ export function validate(value) {
   return { ...presentationText(value), milestones };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutWaveTimeline(parameters, measureText);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutWaveTimeline(parameters, measureText, localize);
   return {
     body: React.createElement(WaveTimelineBody, { layout, options }),
     width: layout.width,

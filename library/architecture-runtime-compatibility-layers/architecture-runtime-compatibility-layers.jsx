@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, boxFaces, evenCeil, isometricProjection, mixHex, readableInk,
   seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -7,14 +8,14 @@ import {
 const GRID = Object.freeze({ step:53, gap:30, depth:7, tile:6, gutter:40 });
 const CLIENTS = "ABC", ADAPTERS = "123";
 
-export function layoutRuntimeCompatibilityLayers({runtimeVersions,clientVersions,adapterVersions,supportedCombinations,selectedClient,selectedAdapter},measureText,options) {
+export function layoutRuntimeCompatibilityLayers({runtimeVersions,clientVersions,adapterVersions,supportedCombinations,selectedClient,selectedAdapter},measureText,options, localize = englishLabels) {
   const fit=(label,style=TYPE_SCALE.small,maxWidth=191)=>wrapLines(label,{measureText,style,maxWidth,wordCap:Math.max(maxWidth+31,Math.ceil(measureText(label,style)))});
   const supported=new Set(supportedCombinations.map(({runtimeVersion,clientVersion,adapterVersion})=>JSON.stringify([runtimeVersion,clientVersion,adapterVersion])));
   const request=(runtime,client,adapter)=>supported.has(JSON.stringify([runtime,client,adapter]));
   const number=runtimeVersions.filter((runtime)=>request(runtime,selectedClient,selectedAdapter)).length;
   const summary=wrapTitleBlock({
-    eyebrow:"Runtimes supporting the selected pair",
-    title:number+" of "+runtimeVersions.length,
+    eyebrow:localize("Runtimes supporting the selected pair"),
+    title:localize("{0} of {1}", [number, runtimeVersions.length]),
     description:selectedClient+" + "+selectedAdapter,
   },{measureText,style:styleText(options),maxWidth:459,wordCap:498});
   const width=clientVersions.length*GRID.step, depth=adapterVersions.length*GRID.step;
@@ -42,16 +43,16 @@ export function layoutRuntimeCompatibilityLayers({runtimeVersions,clientVersions
     const names=clientVersions.map((_,index)=>({pos:project([(index+0.5)*GRID.step,-13,0]),label:fit(CLIENTS[index],TYPE_SCALE.smallStrong)}));
     const bands=adapterVersions.map((_,index)=>({pos:project([-13,(index+0.5)*GRID.step,0]),label:fit(ADAPTERS[index],TYPE_SCALE.smallStrong)}));
     return {
-      board,cells,marker,y,xKey,status,names,bands,label:fit(runtime,TYPE_SCALE.bodyStrong), match:fit(`${trueCells} supported ${trueCells===1?"pair":"pairs"}`),
-      verdict:fit(status?"Selected pair supported":"Selected pair unsupported",TYPE_SCALE.smallStrong),
+      board,cells,marker,y,xKey,status,names,bands,label:fit(runtime,TYPE_SCALE.bodyStrong), match:fit(localize(trueCells===1 ? "{0} supported pair" : "{0} supported pairs", [trueCells])),
+      verdict:fit(status?localize("Selected pair supported"):localize("Selected pair unsupported"),TYPE_SCALE.smallStrong),
     };
   });
   const keyY=top+pitch*runtimeVersions.length+12;
   let keyX=17;
   let keyBottom=keyY;
   const axisKeys=[
-    { title:"Client axis", versions:clientVersions, codes:CLIENTS },
-    { title:"Adapter axis", versions:adapterVersions, codes:ADAPTERS },
+    { title:localize("Client axis"), versions:clientVersions, codes:CLIENTS },
+    { title:localize("Adapter axis"), versions:adapterVersions, codes:ADAPTERS },
   ].map(({title,versions,codes})=>{
     const x=keyX, heading=fit(title,TYPE_SCALE.smallStrong);
     let rowY=keyY+23;
@@ -65,9 +66,9 @@ export function layoutRuntimeCompatibilityLayers({runtimeVersions,clientVersions
     keyBottom=Math.max(keyBottom,rowY);
     return {x,heading,rows};
   });
-  const legend=[fit("Compatible"),fit("Unsupported")];
+  const legend=[fit(localize("Compatible")),fit(localize("Unsupported"))];
   const legendX=Math.max(layers[0].xKey,keyX);
-  const note=fit("Raised tiles are supported combinations · the vertical guide follows the selected pair",TYPE_SCALE.small,641);
+  const note=fit(localize("Raised tiles are supported combinations · the vertical guide follows the selected pair"),TYPE_SCALE.small,641);
   const footerY=Math.max(keyY+81,keyBottom+7);
   const layerRight=Math.max(...layers.map(({xKey,label,match,verdict})=>xKey+Math.max(label.width,match.width,verdict.width)+17));
   const legendRight=legendX+30+Math.max(...legend.map(({width})=>width));

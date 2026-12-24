@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredText,
 } from "svgdiagram-ai/kit";
 import { MembershipLensesBody, layoutMembershipLenses } from "./matrix-pairwise-membership-lenses.jsx";
@@ -62,8 +63,8 @@ export function validate(input) {
   return { ...presentationText(input), sets };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutMembershipLenses(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutMembershipLenses(parameters, measureText, options, localize);
   return { body: React.createElement(MembershipLensesBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

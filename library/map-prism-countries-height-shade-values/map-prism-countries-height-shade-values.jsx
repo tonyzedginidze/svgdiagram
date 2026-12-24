@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   ColorScale, PlotAnnotation, Surface, TYPE_SCALE, TextLines, TitleBlock, amountFormatter, evenCeil, extrudedWalls, geographicMap, measureColorScale,
   measureLines, mixHex, placePointLabels, plotAnnotationCorners, roundCoordinate, styleGeometry, useTheme, valuePosition, wrapEyebrow, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -24,11 +25,11 @@ const ringArea = (ring) => Math.abs(ring.reduce((sum, [x, y], index) => {
 }, 0)) / 2;
 const ringPath = (ring) => `${ring.map(([x, y], index) => `${index ? "L" : "M"}${x} ${y}`).join("")}Z`;
 
-export function layoutPrismMap({ valueLabel, unit, nodes }, measureText, options) {
+export function layoutPrismMap({ valueLabel, unit, nodes }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), pad = geometry.padding;
   const map = geographicMap({ width: MAP.width, projection: "azimuthalEqualArea", focus: nodes.map((node) => node.id), padding: MAP.padding });
   const values = nodes.map((node) => node.value), lowest = Math.min(...values), highest = Math.max(...values);
-  const format = amountFormatter(values), valueOf = new Map(nodes.map((node) => [node.id, node.value]));
+  const format = amountFormatter(values, undefined, localize.language), valueOf = new Map(nodes.map((node) => [node.id, node.value]));
   const heightOf = (value) => (highest > 0 ? roundCoordinate((MAP.maxHeight * value) / highest) : 0);
   const ground = ([x, y]) => [roundCoordinate(x), roundCoordinate(y * MAP.tilt)];
   // Rings keep one copy of each corner: a closing copy of the first point would add an edge without length.
@@ -71,7 +72,7 @@ export function layoutPrismMap({ valueLabel, unit, nodes }, measureText, options
   const bounds = { x: -LABEL.margin, y: -MAP.maxHeight - LABEL.margin, width: map.width + LABEL.margin * 2, height: mapHeight + MAP.maxHeight + LABEL.margin * 2 };
   const labelled = placePointLabels(solids.map((solid) => ({
     key: solid.id, x: solid.anchor[0], y: solid.anchor[1], reach: LABEL.dot + 1,
-    text: wrapTitleBlock({ title: solid.name, description: format(solid.value) }, labelStyle),
+    text: wrapTitleBlock({ title: localize(solid.name), description: format(solid.value) }, labelStyle),
   })), { bounds, gap: LABEL.gap, round: true, leader: LABEL.leader });
 
   const annotations = labelled.map((point) => plotAnnotationCorners({ x: point.label.x, y: point.label.y, width: point.text.width, height: point.text.height }));
@@ -84,7 +85,7 @@ export function layoutPrismMap({ valueLabel, unit, nodes }, measureText, options
   const keyY = roundCoordinate(bottom + dy + KEY.gap), scaleY = keyY + heading.height + KEY.headingGap;
   const ranged = lowest !== highest;
   const colorScale = ranged ? measureColorScale({ low: format(lowest), high: format(highest) }, { measureText }) : null;
-  const note = measureLines(["Height and shade are proportional to the value"], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize("Height and shade are proportional to the value")], { style: TYPE_SCALE.small, measureText });
   const scaleWidth = colorScale ? colorScale.width + KEY.noteGap : 0, scaleHeight = Math.max(colorScale?.height ?? 0, note.height);
   return {
     width: evenCeil(Math.max(right - left + pad * 2, pad * 2 + scaleWidth + note.width)),

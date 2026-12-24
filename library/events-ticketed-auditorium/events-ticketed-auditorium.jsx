@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, readableInk, roundCoordinate, scopedId,
   seriesColors, styleText, sumAmountProducts, textOn, useTheme,
 } from "svgdiagram-ai/kit";
@@ -9,9 +10,9 @@ const ROW_PITCH = 17;
 const FIRST_ROW = 51;
 const PAD = 8;
 
-export function layoutTicketedAuditorium({ unit, classes, rows }, measureText, options) {
+export function layoutTicketedAuditorium({ unit, classes, rows }, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([text], { measureText, style });
-  const format = amountFormatter(classes.map(({ price }) => price));
+  const format = amountFormatter(classes.map(({ price }) => price), undefined, localize.language);
   const classIndexes = new Map(classes.map(({ label }, i) => [label, i]));
   const seatCounts = classes.map(() => 0);
   const seatRows = rows.map(({ label, group, sideSeats, centerSeats }, index) => {
@@ -32,15 +33,15 @@ export function layoutTicketedAuditorium({ unit, classes, rows }, measureText, o
   const half = Math.max(41, ...seatRows.flatMap(({ offsets }) => offsets.map((offset) => Math.abs(offset) + 6)));
   const rowGutter = Math.max(...seatRows.map(({ name }) => name.width)) + 9;
   const cx = Math.ceil(PAD + rowGutter + half);
-  const note = line("Seat positions are schematic", TYPE_SCALE.small);
+  const note = line(localize("Seat positions are schematic"), TYPE_SCALE.small);
   const register = Math.max(cx + half + 25, PAD + note.width + 24);
-  const stage = line("Stage");
+  const stage = line(localize("Stage"));
   const stageHalf = Math.max(stage.width / 2 + 9, half * 0.48);
-  const gross = line("Gross sellout value", TYPE_SCALE.small);
+  const gross = line(localize("Gross sellout value"), TYPE_SCALE.small);
   const terms = classes.map(({ price }, i) => [price, seatCounts[i]]);
   const total = line(`${format(sumAmountProducts(terms))} ${unit}`, styleText(options).title);
   const count = seatCounts.reduce((sum, seats) => sum + seats, 0);
-  const inventory = line(`${count} ${count === 1 ? "seat" : "seats"} at face value`, TYPE_SCALE.small);
+  const inventory = line(localize(count === 1 ? "{0} seat at face value" : "{0} seats at face value", [count]), TYPE_SCALE.small);
   const entries = classes.map(({ label, price }, i) => {
     const value = line(`${format(sumAmountProducts([terms[i]]))} ${unit}`);
     const count = seatCounts[i];

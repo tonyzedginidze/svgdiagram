@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Bracket, Connector, Marker, Pill, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, evenCeil, markerExtent, measureBracket, measureLines, measurePill, mixHex,
   roundCoordinate, seriesColors, styleGeometry, styleText, textOn, useTheme, valuePosition, valueScale, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -24,7 +25,7 @@ function leafOrder(merges, rootId) {
   return walk(rootId);
 }
 
-export function layoutDendrogram({ valueLabel, columns = [], nodes, merges, groups }, measureText, options) {
+export function layoutDendrogram({ valueLabel, columns = [], nodes, merges, groups }, measureText, options, localize = englishLabels) {
   const { padding, gap } = styleGeometry(options);
   const text = styleText(options);
   const root = merges.at(-1);
@@ -44,16 +45,16 @@ export function layoutDendrogram({ valueLabel, columns = [], nodes, merges, grou
 
   // Distance axis, zero at the leaves and growing left to the root.
   const scale = valueScale([0, root.value], { ticks: TREE.ticks });
-  const tickFormat = amountFormatter(scale.ticks);
+  const tickFormat = amountFormatter(scale.ticks, undefined, localize.language);
   const ticks = scale.ticks.map((value) => ({ value, label: measureLines([tickFormat(value)], { style: TYPE_SCALE.small, measureText }) }));
   const treeLength = Math.ceil(Math.max(TREE.length, scale.minimumLength(ticks.map((tick) => tick.label.width), gap)));
   const axisName = wrapEyebrow(valueLabel, { maxWidth: treeLength, measureText });
-  const rangeFormat = amountFormatter([highestInside, lowestBetween]);
+  const rangeFormat = amountFormatter([highestInside, lowestBetween], undefined, localize.language);
   const rangePill = measurePill(`${rangeFormat(highestInside)}–${rangeFormat(lowestBetween)}`, { size: "sm", measureText });
 
   const order = leafOrder(merges, root.id);
   const leafNames = order.map((name) => wrapLines(name, { style: TYPE_SCALE.bodyStrong, maxWidth: ROW.nameWidth, wordCap: ROW.wordCap, measureText }));
-  const formats = columns.map((_, column) => amountFormatter(nodes.map((node) => node.values[column])));
+  const formats = columns.map((_, column) => amountFormatter(nodes.map((node) => node.values[column]), undefined, localize.language));
   const ranges = columns.map((_, column) => {
     const values = nodes.map((node) => node.values[column]);
     return { low: Math.min(...values), high: Math.max(...values) };

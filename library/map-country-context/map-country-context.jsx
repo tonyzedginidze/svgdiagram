@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Surface, TextFitError, TitleBlock, evenCeil, geographicMap, mixHex, readableInk, roundCoordinate, styleText, useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
@@ -10,16 +11,16 @@ const world = geographicMap({
   width: LOCATOR.width * LOCATOR.scale, height: LOCATOR.height * LOCATOR.scale, padding: LOCATOR.padding * LOCATOR.scale,
 });
 
-export function layoutCountryContext({ nodes: [node] }, measureText, options) {
+export function layoutCountryContext({ nodes: [node] }, measureText, options, localize = englishLabels) {
   const detail = geographicMap({ ...DETAIL, focus: [node.id], focusParts: "nearby" });
   const country = detail.features.find((feature) => feature.id === node.id);
   const locator = world.features.find((feature) => feature.id === node.id);
   if (!country || !locator) throw new TextFitError(`${node.id} is outside this atlas frame at the supported scale`);
   const style = styleText(options);
   const wordCap = Math.ceil(Math.max(
-    LABEL.width, measureText(country.name, style.title), node.description ? measureText(node.description, style.description) : 0,
+    LABEL.width, measureText(localize(country.name), style.title), node.description ? measureText(node.description, style.description) : 0,
   ));
-  const label = wrapTitleBlock({ eyebrow: node.id, title: country.name, description: node.description },
+  const label = wrapTitleBlock({ eyebrow: node.id, title: localize(country.name), description: node.description },
     { measureText, style, maxWidth: LABEL.width, wordCap });
   return {
     detail, country, locator, label,

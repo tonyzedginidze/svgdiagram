@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Avatar, Badge, measureBadgeLabel, Divider, Icon, StyleCard, Surface, TYPE_SCALE, TextLines, cardShadowReach, evenCeil,
   measureAvatar, flowRows, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -42,17 +43,17 @@ function twoRowKeyWidth(entries) {
 
 const counts = (tasks, roleIndex, letter) => tasks.filter((task) => task.assignments[roleIndex].includes(letter)).length;
 
-function measureKey(usedCodes, measureText) {
+function measureKey(usedCodes, measureText, localize) {
   const markSize = BADGE_SIZES[MARK.size].badgeSize;
   return usedCodes.map((code) => {
-    const term = wrapLines(CODES[code].term, { style: TYPE_SCALE.smallStrong, maxWidth: 400, measureText });
-    const meaning = CODES[code].meaning ? wrapLines(CODES[code].meaning, { style: TYPE_SCALE.small, maxWidth: 400, measureText }) : null;
+    const term = wrapLines(localize(CODES[code].term), { style: TYPE_SCALE.smallStrong, maxWidth: 400, measureText });
+    const meaning = CODES[code].meaning ? wrapLines(localize(CODES[code].meaning), { style: TYPE_SCALE.small, maxWidth: 400, measureText }) : null;
     const width = markSize + KEY.markGap + term.width + (meaning ? KEY.termGap + meaning.width : 0);
     return { code, term, meaning, width };
   });
 }
 
-export function layoutRaci({ itemLabel, roles, tasks }, measureText, options) {
+export function layoutRaci({ itemLabel, roles, tasks }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options);
   const { padding, gap, textScale } = treatment;
   const taskStyle = styleText(options).title;
@@ -69,7 +70,7 @@ export function layoutRaci({ itemLabel, roles, tasks }, measureText, options) {
   const taskBlocks = tasks.map((task) => wrapLines(task.title, { style: taskStyle, maxWidth: taskMax, wordCap: TASK.wordCap * textScale, measureText }));
   const groupBlocks = tasks.map((task, index) => task.group !== undefined && task.group !== tasks[index - 1]?.group
     ? wrapEyebrow(task.group, { maxWidth: taskMax, measureText }) : null);
-  const summaryLabels = ["A", "R"].map((code) => wrapLines(CODES[code].term, { style: TYPE_SCALE.smallStrong, maxWidth: taskMax, measureText }));
+  const summaryLabels = ["A", "R"].map((code) => wrapLines(localize(CODES[code].term), { style: TYPE_SCALE.smallStrong, maxWidth: taskMax, measureText }));
   const totals = roles.map((_, roleIndex) => ["A", "R"].map((letter) => {
     const count = counts(tasks, roleIndex, letter);
     return { count, text: wrapLines(String(count), { style: TYPE_SCALE.bodyStrong, maxWidth: ROLE.maxWidth, measureText }) };
@@ -79,7 +80,7 @@ export function layoutRaci({ itemLabel, roles, tasks }, measureText, options) {
     ...groupBlocks.map((block) => block?.width ?? 0), ...summaryLabels.map((label) => summaryBadge + SUMMARY.labelGap + label.width)));
   const firstColumn = padding + taskWidth + gap;
   const usedCodes = CODE_IDS.filter((code) => tasks.some((task) => task.assignments.includes(code)));
-  const keyEntries = measureKey(usedCodes, measureText);
+  const keyEntries = measureKey(usedCodes, measureText, localize);
   const keyRoleRoom = twoRowKeyWidth(keyEntries) + padding - firstColumn;
   const roleWidth = Math.max(nameWidth, evenCeil(keyRoleRoom / roles.length));
   const columnX = roles.map((_, index) => firstColumn + index * roleWidth);

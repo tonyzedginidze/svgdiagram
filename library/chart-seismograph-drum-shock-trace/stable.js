@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -78,8 +79,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutSeismograph(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSeismograph(parameters, measureText, options, localize);
   return { body: React.createElement(SeismographBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText({ title, subtext }) };
 }
 

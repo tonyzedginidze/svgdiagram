@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredText,
 } from "svgdiagram-ai/kit";
@@ -66,8 +67,8 @@ export function validate(input) {
   return { ...presentationText(input), levels, cars, from, to };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutLiftServiceZones(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutLiftServiceZones(parameters, measureText, options, localize);
   return { body: React.createElement(LiftServiceZonesBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Divider, Surface, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxesOverlap, evenCeil, measureLines, mixHex, rampColors,
   roundCoordinate, styleText, sumAmounts, useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -134,12 +135,12 @@ function boardCaptions({ xAxis, yAxis, rings, line, format, side, center, darts,
   return { ends: [...xAxisEnds, ...yAxisEnds], ringMarks };
 }
 
-export function layoutMissTarget({ unit, xAxis, yAxis, rings, observations }, measureText, options = {}) {
+export function layoutMissTarget({ unit, xAxis, yAxis, rings, observations }, measureText, options = {}, localize = englishLabels) {
   const outer = rings.at(-1);
   const distanceOnBoard = (distance) => (distance / outer) * BOARD.radius;
   const at = (x, y) => [roundCoordinate(distanceOnBoard(x)), roundCoordinate(-distanceOnBoard(y))];
   const xs = observations.map(({ x }) => x), ys = observations.map(({ y }) => y), count = observations.length;
-  const format = amountFormatter([...xs, ...ys, ...rings], { suffix: unit });
+  const format = amountFormatter([...xs, ...ys, ...rings], { suffix: unit }, localize.language);
   const line = (text, style = TYPE_SCALE.small) => measureLines([String(text)], { measureText, style });
 
   const tips = observations.map(({ x, y }) => at(x, y));
@@ -162,7 +163,7 @@ export function layoutMissTarget({ unit, xAxis, yAxis, rings, observations }, me
   ])) / Math.sqrt(count);
   const scatter = (scatterOnBoard / BOARD.radius) * outer;
   const rounded = (value) => Number(value.toFixed(1));
-  const roundedFormat = amountFormatter([rounded(meanX), rounded(meanY), rounded(scatter)], { suffix: unit });
+  const roundedFormat = amountFormatter([rounded(meanX), rounded(meanY), rounded(scatter)], { suffix: unit }, localize.language);
   const inside = observations.filter(({ x, y }) => Math.hypot(x, y) <= outer).length;
 
   const rawMean = at(meanX, meanY);
@@ -181,18 +182,18 @@ export function layoutMissTarget({ unit, xAxis, yAxis, rings, observations }, me
     values: [line(signed(format, observation.x)), line(signed(format, observation.y))],
   }));
   const average = {
-    label: line("Average miss, rounded", TYPE_SCALE.smallStrong),
+    label: line(localize("Average miss, rounded"), TYPE_SCALE.smallStrong),
     values: [line(signed(roundedFormat, rounded(meanX)), TYPE_SCALE.smallStrong), line(signed(roundedFormat, rounded(meanY)), TYPE_SCALE.smallStrong)],
   };
   const labelWidth = Math.max(average.label.width, ...rows.map(({ label }) => label.width));
   const valueWidths = [0, 1].map((column) => Math.max(headers[column].width, average.values[column].width, ...rows.map(({ values }) => values[column].width)));
   const ledgerWidth = evenCeil(LEDGER.key + labelWidth + valueWidths.reduce((sum, width) => sum + width + LEDGER.column, 0));
   const summary = wrapTitleBlock({
-    eyebrow: "On the board",
-    title: `${inside} of ${count} within ${format(outer)}`,
-    description: `Scatter around the average miss is ${roundedFormat(rounded(scatter))}, rounded`,
+    eyebrow: localize("On the board"),
+    title: localize("{0} of {1} within {2}", [inside, count, format(outer)]),
+    description: localize("Scatter around the average miss is {0}, rounded", [roundedFormat(rounded(scatter))]),
   }, { measureText, style: styleText(options), maxWidth: Math.max(SUMMARY.width, ledgerWidth), wordCap: Math.max(SUMMARY.width, ledgerWidth) });
-  const key = ["Average miss", "Scatter around it"].map((text) => line(text));
+  const key = [localize("Average miss"), localize("Scatter around it")].map((text) => line(text));
   const ledgerX = side + LEDGER.gap;
   const columnRight = [0, 1].map((column) => roundCoordinate(ledgerX + LEDGER.key + labelWidth + valueWidths.slice(0, column + 1).reduce((sum, width) => sum + width + LEDGER.column, 0)));
   const headerY = summary.height + SUMMARY.gap;

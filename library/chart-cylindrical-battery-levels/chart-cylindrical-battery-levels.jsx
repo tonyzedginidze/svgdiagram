@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   FONT_WEIGHTS,
   LINE_WIDTHS,
   Surface,
@@ -69,7 +70,7 @@ function frontArcPath(cx, y, rx, ry) {
   return `M${xL} ${yy}A${rx} ${ry} 0 0 0 ${xR} ${yy}`;
 }
 
-export function layoutCylindricalBattery(parameters, measureText, options = {}) {
+export function layoutCylindricalBattery(parameters, measureText, options = {}, localize = englishLabels) {
   const { bars } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -78,7 +79,7 @@ export function layoutCylindricalBattery(parameters, measureText, options = {}) 
   const descStyle = TYPE_SCALE.small;
   const colGap = LAYOUT.colGap + geom.spacing * 6;
 
-  const formatPct = amountFormatter([...bars.map((b) => b.progressPercent), ...SCALE_TICKS], { suffix: "%" });
+  const formatPct = amountFormatter([...bars.map((b) => b.progressPercent), ...SCALE_TICKS], { suffix: "%" }, localize.language);
 
   // 1. Left percentage scale gutter (0%, 25%, 50%, 75%, 100%).
   const tickBlocks = SCALE_TICKS.map((pct) => ({

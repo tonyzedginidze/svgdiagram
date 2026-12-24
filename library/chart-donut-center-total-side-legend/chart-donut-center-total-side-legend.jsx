@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem, Surface, TITLE_BLOCK_STYLE, TextLines, TitleBlock, TextFitError, amountFormatter, evenCeil, itemColors, legendColumns, measureLegendItem, rampColors,
   sharesOf, shareTexts, sectorPath, sumAmounts, styleGeometry, styleText, useTheme, wrapEyebrow, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -8,14 +9,14 @@ import {
 // total is too wide to draw. Legend labels wrap to labelWidth, widening for one whole long word.
 const DONUT = Object.freeze({ thickness: 36, emptyInner: 56, maxInner: 120, centerWidth: 150, centerWordCap: 190, separator: 2, rampFaintest: 0.5 });
 const LEGEND = Object.freeze({ labelWidth: 180, labelWordCap: 280, rowGap: 10 });
-export function layoutDonut({ segments, prefix, suffix, totalLabel }, measureText, options) {
+export function layoutDonut({ segments, prefix, suffix, totalLabel }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), scale = treatment.textScale;
   const values = segments.map((segment) => segment.value);
   const total = sumAmounts(values);
   const shares = sharesOf(values);
   const valuesAreShares = suffix === "%";
-  const format = amountFormatter([...values, total], { prefix, suffix });
-  const texts = valuesAreShares ? null : shareTexts(values);
+  const format = amountFormatter([...values, total], { prefix, suffix }, localize.language);
+  const texts = valuesAreShares ? null : shareTexts(values, localize.language);
   const center = totalLabel === undefined ? null : wrapTitleBlock(
     { title: format(total), description: totalLabel },
     { maxWidth: DONUT.centerWidth, wordCap: DONUT.centerWordCap, style: { ...TITLE_BLOCK_STYLE, title: style.title, description: style.description }, measureText },
@@ -28,7 +29,7 @@ export function layoutDonut({ segments, prefix, suffix, totalLabel }, measureTex
     { size: "sm", maxWidth: LEGEND.labelWidth * scale, measureText, style },
   ));
   const columns = legendColumns(entries);
-  const caption = texts ? wrapEyebrow("Rounded share of the total", { maxWidth: Math.max(columns.width, LEGEND.labelWidth * scale), measureText }) : null;
+  const caption = texts ? wrapEyebrow(localize("Rounded share of the total"), { maxWidth: Math.max(columns.width, LEGEND.labelWidth * scale), measureText }) : null;
   const rowHeight = evenCeil(Math.max(...entries.map((entry) => entry.height)));
   const legendHeight = (caption ? caption.height + treatment.gap : 0) + entries.length * rowHeight + (entries.length - 1) * LEGEND.rowGap;
   const legendWidth = Math.max(columns.width, caption?.width ?? 0);

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Callout,
   Connector,
   Pill,
@@ -128,7 +129,7 @@ function axisSpan(samples, labels, name) {
 const uprightReach = (block) => (block.width + block.height * SQRT3) / 2;
 const axisText = (axis) => (axis.unit ? `${axis.label} (${axis.unit})` : axis.label);
 
-export function layoutResponseSurface({ xAxis, yAxis, columns, rows, valueLabel, unit, cells }, measureText, options) {
+export function layoutResponseSurface({ xAxis, yAxis, columns, rows, valueLabel, unit, cells }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options);
   const grid = rows.map(() => columns.map(() => 0));
   cells.forEach((cell) => { grid[cell.row][cell.column] = cell.value; });
@@ -138,7 +139,7 @@ export function layoutResponseSurface({ xAxis, yAxis, columns, rows, valueLabel,
   const heightOf = (value) => valuePosition(value, scale.min, scale.max) * PLOT.height;
   const levels = scale.ticks.map(heightOf);
 
-  const formatX = amountFormatter(columns), formatY = amountFormatter(rows);
+  const formatX = amountFormatter(columns, undefined, localize.language), formatY = amountFormatter(rows, undefined, localize.language);
   const xLabels = columns.map((value, column) => tickLabel(formatX(value), column === peak.column, measureText));
   const yLabels = rows.map((value, row) => tickLabel(formatY(value), row === peak.row, measureText));
   const U = axisSpan(columns, xLabels, "Column"), V = axisSpan(rows, yLabels, "Row");
@@ -233,8 +234,8 @@ export function layoutResponseSurface({ xAxis, yAxis, columns, rows, valueLabel,
   const clearTop = (left, right) => Math.min(...solidPoints.filter(([x]) => x >= left - slack && x <= right + slack).map(([, y]) => y));
   const minX = Math.min(...solidPoints.map(([x]) => x)), maxX = Math.max(...solidPoints.map(([x]) => x));
 
-  const formatValue = amountFormatter(values, { suffix: unit });
-  const formatXUnit = amountFormatter(columns, { suffix: xAxis.unit }), formatYUnit = amountFormatter(rows, { suffix: yAxis.unit });
+  const formatValue = amountFormatter(values, { suffix: unit }, localize.language);
+  const formatXUnit = amountFormatter(columns, { suffix: xAxis.unit }, localize.language), formatYUnit = amountFormatter(rows, { suffix: yAxis.unit }, localize.language);
   const callout = measureCallout({
     title: formatValue(peak.value),
     description: `${xAxis.label} ${formatXUnit(columns[peak.column])} · ${yAxis.label} ${formatYUnit(rows[peak.row])}`,
@@ -247,7 +248,7 @@ export function layoutResponseSurface({ xAxis, yAxis, columns, rows, valueLabel,
   const calloutBox = { left: calloutLeft, top: calloutY, right: calloutLeft + callout.width, bottom: calloutY + callout.height };
 
   const keyTitle = measureLines([unit ? `${valueLabel} (${unit})` : valueLabel], { style: TYPE_SCALE.smallStrong, measureText });
-  const formatTick = amountFormatter(scale.ticks);
+  const formatTick = amountFormatter(scale.ticks, undefined, localize.language);
   const keyTicks = scale.ticks.map((tick) => measureLines([formatTick(tick)], { style: TYPE_SCALE.small, measureText }));
   const step = evenCeil(Math.max(KEY.step, ...keyTicks.map((tick) => tick.width + KEY.labelGap)));
   const barInset = Math.ceil(keyTicks[0].width / 2);

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, decimalIntegerGrid, evenCeil, measureLines, mixHex, roundCoordinate, scopedId, seededRandom,
   seriesColors, smoothPath, spreadLabels, styleGeometry, styleText, sumAmounts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -140,17 +141,17 @@ function sampleStone(x, y, half) {
   return { path: smoothPath(corners, { curve: "catmullRom", closed: true }), x, y, rx: half, ry: half * 0.78, turn: 0 };
 }
 
-export function layoutJarStones({ unit, capacity, capacityLabel, remainingLabel, layers }, measureText, options) {
+export function layoutJarStones({ unit, capacity, capacityLabel, remainingLabel, layers }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const filled = sumAmounts(layers.map((layer) => layer.value)), remaining = sumAmounts([capacity, -filled]);
   const cumulative = layers.map((_, index) => sumAmounts(layers.slice(0, index + 1).map((layer) => layer.value)));
-  const format = amountFormatter([capacity, remaining, ...cumulative, ...layers.map((layer) => layer.value)]);
+  const format = amountFormatter([capacity, remaining, ...cumulative, ...layers.map((layer) => layer.value)], undefined, localize.language);
   const line = (text, textStyle) => measureLines([text], { style: textStyle, measureText });
 
   const pebbleUnit = layers[1].value > 0 ? stoneUnit(layers[1].value, STONE.counts[1], 0) : null;
   const rockUnit = layers[0].value > 0 ? stoneUnit(layers[0].value, STONE.counts[0], pebbleUnit ? pebbleUnit * STONE.rockFactor : 0) : null;
   const units = [rockUnit, pebbleUnit];
-  const unitFormat = amountFormatter(units.filter((value) => value !== null).concat(capacity));
+  const unitFormat = amountFormatter(units.filter((value) => value !== null).concat(capacity), undefined, localize.language);
 
   const lidTop = padding + LID_RY, neckY = lidTop + LID.height - 2, capY = neckY + MOUTH.neck + MOUTH.shoulder;
   const baseY = capY + JAR.height, glassBottom = baseY + JAR.floor;
@@ -162,7 +163,7 @@ export function layoutJarStones({ unit, capacity, capacityLabel, remainingLabel,
   ];
   const capacityText = {
     title: wrapLines(capacityLabel, { style: TYPE_SCALE.smallStrong, maxWidth: 150, wordCap: Infinity, measureText }),
-    value: line(`Capacity ${format(capacity)}`, TYPE_SCALE.small),
+    value: line(localize("Capacity {0}", [format(capacity)]), TYPE_SCALE.small),
   };
   capacityText.width = Math.max(capacityText.title.width, capacityText.value.width);
   capacityText.height = capacityText.title.height + capacityText.value.height;
@@ -206,8 +207,8 @@ export function layoutJarStones({ unit, capacity, capacityLabel, remainingLabel,
   });
 
   const keyY = roundCoordinate(glassBottom + GRY + SHADOW.depth + KEY.gap);
-  const keyHeading = line(`In ${unit}:`, TYPE_SCALE.smallStrong);
-  const keyEntries = units.map((value, index) => (value === null ? null : { index, text: line(`${index ? "pebble" : "rock"} = ${unitFormat(value)}`, TYPE_SCALE.small) })).filter(Boolean);
+  const keyHeading = line(localize("In {0}:", [unit]), TYPE_SCALE.smallStrong);
+  const keyEntries = units.map((value, index) => (value === null ? null : { index, text: line(localize(index ? "pebble = {0}" : "rock = {0}", [unitFormat(value)]), TYPE_SCALE.small) })).filter(Boolean);
   const keyWidth = keyHeading.width + keyEntries.reduce((sum, entry) => sum + KEY.entryGap + KEY.stone * 2 + KEY.stoneGap + entry.text.width, 0);
   let keyX = roundCoordinate(cx - keyWidth / 2);
   const key = { heading: { x: keyX, text: keyHeading }, entries: [] };

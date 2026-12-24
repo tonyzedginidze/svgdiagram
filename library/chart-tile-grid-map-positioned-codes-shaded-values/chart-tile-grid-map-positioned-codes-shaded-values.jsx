@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   ColorScale, LegendItem, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, measureColorScale, measureLegendItem, measureLines, mixHex, roundCoordinate, styleGeometry, textOn, useTheme, valuePosition,
 } from "svgdiagram-ai/kit";
 
@@ -42,11 +43,11 @@ function emptyBlock(occupied, rowCount, columnCount, pitch, width, height) {
   return best;
 }
 
-export function layoutTileMap({ cells, prefix, suffix }, measureText, options) {
+export function layoutTileMap({ cells, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding, gap } = styleGeometry(options);
   const values = cells.filter((cell) => cell.value !== undefined).map((cell) => cell.value);
   const lowest = Math.min(...values), highest = Math.max(...values);
-  const format = amountFormatter(values), formatUnit = amountFormatter(values, { prefix, suffix });
+  const format = amountFormatter(values, undefined, localize.language), formatUnit = amountFormatter(values, { prefix, suffix }, localize.language);
   const tiles = cells.map((cell) => ({
     ...cell,
     code: measureLines([cell.id], { style: TYPE_SCALE.bodyStrong, measureText }),
@@ -65,12 +66,12 @@ export function layoutTileMap({ cells, prefix, suffix }, measureText, options) {
   const placed = tiles.map((tile) => ({ ...tile, x: padding + (tile.column - firstColumn) * pitch, y: padding + (tile.row - firstRow) * pitch }));
 
   const constant = lowest === highest;
-  const constantKey = constant ? measureLegendItem({ label: formatUnit(lowest), description: "All values" }, {
+  const constantKey = constant ? measureLegendItem({ label: formatUnit(lowest), description: localize("All values") }, {
     size: "sm", maxWidth: Math.max(160, measureLines([formatUnit(lowest)], { style: TYPE_SCALE.smallStrong, measureText }).width), measureText, style: { title: TYPE_SCALE.smallStrong, description: TYPE_SCALE.small },
   }) : null;
   const scale = constant ? null : measureColorScale({ low: formatUnit(lowest), high: formatUnit(highest) }, { measureText });
   const rangeKey = constantKey ?? scale;
-  const missingKey = values.length < cells.length ? measureLines([`${NO_DATA} No data`], { style: TYPE_SCALE.smallStrong, measureText }) : null;
+  const missingKey = values.length < cells.length ? measureLines([localize("{0} No data", [NO_DATA])], { style: TYPE_SCALE.smallStrong, measureText }) : null;
   const keyHeight = Math.max(rangeKey.height, missingKey?.height ?? 0);
   const keyWidth = rangeKey.width + (missingKey ? KEY.itemGap + missingKey.width : 0);
   const occupied = new Set(cells.map((cell) => `${cell.row - firstRow}:${cell.column - firstColumn}`));

@@ -1,15 +1,16 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TYPE_SCALE, amountFormatter, measureLines, mixHex, readableInk, styleText, sumAmountProducts, sumAmounts, useTheme,
 } from "svgdiagram-ai/kit";
 
 
-export function measure(P, measureText, options) {
+export function measure(P, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
   const accounts = [...P.rows].sort((a,b)=>b.value-a.value);
   const values=accounts.map(({value})=>value);
   const total=sumAmounts(values);
-  const format=amountFormatter([...values,total]);
+  const format=amountFormatter([...values,total], undefined, localize.language);
   const records=accounts.map((a,index)=>{
     const cumulative=sumAmounts(values.slice(0,index+1));
     return { ...a, fraction:cumulative/total, name:line(a.label), rank:line(index+1,TYPE_SCALE.small), amount:line((a.value>0?"+":"")+format(a.value)) };
@@ -22,15 +23,15 @@ export function measure(P, measureText, options) {
     ...values.map((value) => [value, shown]),
     ...values.slice(0, peakRank).map((value) => [value, -100]),
   ]) === 0;
-  const reading = shown <= 100 ? "Over 100%" : (exact ? "" : "About ") + format(shown) + "%";
-  const peakText=line(reading+" at #"+peakRank,styleText(options).title);
+  const reading = shown <= 100 ? localize("Over 100%") : (exact ? "" : localize("About ")) + format(shown) + localize.percent;
+  const peakText=line(localize("{0} at #{1}", [reading, peakRank]),styleText(options).title);
   const left=42, chartWidth=289, ledger=left+chartWidth+25;
-  const unit=line(P.unit),col=line("Ranked accounts");
+  const unit=line(P.unit),col=line(localize("Ranked accounts"));
   const ledgerWidth=Math.max(140,unit.width+col.width+20,...records.map(r=>r.name.width+r.amount.width+53));
   const height=Math.max(245,records.length*23+52);
   return {records,peak,peakRank,peakText,left,chartWidth,ledger,ledgerWidth,height,width:ledger+ledgerWidth,
-    unit,col,axis:line("Accounts, most to least profitable",TYPE_SCALE.small),
-    total:line("Net profit"),sum:line(format(total)), netLabel:line("100%",TYPE_SCALE.small),zero:line("0%",TYPE_SCALE.small)};
+    unit,col,axis:line(localize("Accounts, most to least profitable"),TYPE_SCALE.small),
+    total:line(localize("Net profit")),sum:line(format(total)), netLabel:line(localize.decimal("100%"),TYPE_SCALE.small),zero:line(localize.decimal("0%"),TYPE_SCALE.small)};
 }
 
 export function Body({ layout }) {

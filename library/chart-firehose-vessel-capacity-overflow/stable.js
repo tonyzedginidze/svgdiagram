@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber,
   requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -91,8 +92,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutFirehoseVessels(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutFirehoseVessels(parameters, measureText, options, localize);
   return { body: React.createElement(FirehoseVesselBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

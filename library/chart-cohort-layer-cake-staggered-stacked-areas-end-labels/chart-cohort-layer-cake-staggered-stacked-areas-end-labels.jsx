@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   Surface,
   TextLines,
@@ -37,7 +38,7 @@ const END_LABEL = Object.freeze({ leader: 18, swatch: 10, swatchGap: 6, maxWidth
 const RAMP = Object.freeze({ faintest: 0.78 });
 const NOTE = "Each layer is one cohort from the period it started · Totals are exact sums of the layers";
 
-export function layoutLayerCake({ valueLabel, periods, cohorts, prefix, suffix }, measureText, options) {
+export function layoutLayerCake({ valueLabel, periods, cohorts, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options);
   const style = styleText(options);
   const starts = cohorts.map((cohort) => periods.indexOf(cohort.start));
@@ -47,9 +48,9 @@ export function layoutLayerCake({ valueLabel, periods, cohorts, prefix, suffix }
   // tops[k][i] is the cumulative amount through cohort k in period i; older cohorts all began no later than k.
   const tops = cohorts.map((_, k) => periods.map((__, i) => (i >= starts[k] ? sumAmounts(cohorts.slice(0, k + 1).map((___, j) => amountAt(j, i))) : undefined)));
 
-  const format = amountFormatter([...cohorts.flatMap((cohort) => cohort.values), ...totals], { prefix, suffix });
+  const format = amountFormatter([...cohorts.flatMap((cohort) => cohort.values), ...totals], { prefix, suffix }, localize.language);
   const scale = valueScale([0, ...totals], { ticks: AXIS.ticks });
-  const tickFormat = amountFormatter(scale.ticks, { prefix, suffix });
+  const tickFormat = amountFormatter(scale.ticks, { prefix, suffix }, localize.language);
   const ticks = scale.ticks.map((value) => ({ value, text: measureLines([tickFormat(value)], { style: TYPE_SCALE.small, measureText }) }));
   const tickWidth = Math.max(...ticks.map((tick) => tick.text.width));
   const axisTitle = measureLines([valueLabel], { style: TYPE_SCALE.smallStrong, measureText });
@@ -94,7 +95,7 @@ export function layoutLayerCake({ valueLabel, periods, cohorts, prefix, suffix }
   const labelRight = Math.max(labelX + labelHead.width, ...labels.map((block) => labelX + block.width));
 
   const periodTop = bottom + gap;
-  const note = measureLines([NOTE], { style: style.description, measureText });
+  const note = measureLines([localize(NOTE)], { style: style.description, measureText });
   const noteTop = periodTop + periodHeight + gap;
   const right = Math.max(labelRight, x + note.width);
 

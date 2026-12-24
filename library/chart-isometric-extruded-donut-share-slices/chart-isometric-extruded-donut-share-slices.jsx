@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Callout,
   SolidShadow,
   StyleSolid,
@@ -96,13 +97,13 @@ function sliceAngles(shares) {
   });
 }
 
-export function layoutExtrudedDonut({ segments, prefix, suffix, totalLabel }, measureText, options) {
+export function layoutExtrudedDonut({ segments, prefix, suffix, totalLabel }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options), scale = geometry.textScale;
   const titleStyle = { ...TITLE_BLOCK_STYLE, title: style.title, description: style.description };
   const values = segments.map((segment) => segment.value);
   const total = sumAmounts(values), shares = sharesOf(values);
-  const format = amountFormatter([...values, total], { prefix, suffix });
-  const roundedShares = suffix === "%" ? null : shareTexts(values);
+  const format = amountFormatter([...values, total], { prefix, suffix }, localize.language);
+  const roundedShares = suffix === "%" ? null : shareTexts(values, localize.language);
   const callouts = segments.map((segment, index) => {
     const content = { title: segment.label, description: roundedShares ? `${format(segment.value)} · ${roundedShares[index]}` : format(segment.value) };
     const maxWidth = LABEL.maxWidth * scale;
@@ -113,7 +114,7 @@ export function layoutExtrudedDonut({ segments, prefix, suffix, totalLabel }, me
     { title: format(total), description: totalLabel },
     { maxWidth: CENTER.maxWidth * scale, wordCap: Infinity, measureText, style: titleStyle },
   );
-  const caption = roundedShares ? wrapEyebrow("Rounded share of the total", { maxWidth: LABEL.captionWidth * scale, measureText }) : null;
+  const caption = roundedShares ? wrapEyebrow(localize("Rounded share of the total"), { maxWidth: LABEL.captionWidth * scale, measureText }) : null;
   const inner = innerRadiusFor(center), outer = inner + RING.thickness;
   const angles = sliceAngles(shares);
   const draft = isometricProjection({ x: 0, y: 0, ...UNIT });

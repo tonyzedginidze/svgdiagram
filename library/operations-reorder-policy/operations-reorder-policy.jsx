@@ -1,18 +1,19 @@
 import React from "react";
 import {
+  englishLabels,
   TitleBlock, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, readableInk, styleText,
   sumAmountProducts, sumAmounts, useTheme, valuePosition, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 
-export function layoutReorderPolicy(P, measureText, options) {
+export function layoutReorderPolicy(P, measureText, options, localize = englishLabels) {
   const title = (label, description, eyebrow) => wrapTitleBlock({ title: label, description, eyebrow }, { measureText, style: styleText(options), maxWidth: 162, wordCap: 480 });
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
   const cycle=P.quantity/P.demandRate;
   const trigger=sumAmountProducts([[P.safetyStock,1],[P.demandRate,P.leadTime]]);
   const peak=sumAmounts([P.safetyStock,P.quantity]);
-  const fmt=amountFormatter([peak,trigger,P.safetyStock,P.leadTime,P.demandRate]);
-  const key=[title(fmt(trigger)+" "+P.unit,"Inventory at the order trigger","Reorder point"),title(fmt(P.safetyStock)+" "+P.unit,"Stock left just before receipt","Safety stock"),title(fmt(P.leadTime)+" days",fmt(P.demandRate)+" "+P.unit+" consumed per day","Supplier lead time")];
+  const fmt=amountFormatter([peak,trigger,P.safetyStock,P.leadTime,P.demandRate], undefined, localize.language);
+  const key=[title(fmt(trigger)+" "+P.unit,localize("Inventory at the order trigger"),localize("Reorder point")),title(fmt(P.safetyStock)+" "+P.unit,localize("Stock left just before receipt"),localize("Safety stock")),title(localize("{0} days", [fmt(P.leadTime)]),localize("{0} {1} consumed per day", [fmt(P.demandRate), P.unit]),localize("Supplier lead time"))];
   const ticks=[...new Set([peak,trigger,P.safetyStock,0])].map(value=>({value,label:line(fmt(value),TYPE_SCALE.small)}));
   const time=[0,cycle,2*cycle,3*cycle].map(d=>line(fmt(Number(d.toPrecision(6))),TYPE_SCALE.small));
   const left=Math.max(...ticks.map(({label})=>label.width))+11;
@@ -21,7 +22,7 @@ export function layoutReorderPolicy(P, measureText, options) {
   return {cycle,trigger,peak,lead:P.leadTime,reserve:P.safetyStock,key,ticks,left,right,span,legend,
     width:evenCeil(legend+Math.max(...key.map(({width})=>width))+9),
     height:evenCeil(Math.max(263,key.reduce((sum,k)=>sum+k.height+15,0)+7)),
-    stock:line("On-hand "+P.unit),order:line("Open purchase orders"),days:line("Days · ticks rounded"),time};
+    stock:line(localize("On-hand {0}", [P.unit])),order:line(localize("Open purchase orders")),days:line(localize("Days · ticks rounded")),time};
 }
 
 export function ReorderPolicyBody({ layout }) {

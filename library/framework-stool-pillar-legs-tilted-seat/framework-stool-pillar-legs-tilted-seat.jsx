@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, DASHES, LINE_WIDTHS, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, contactShadow, evenCeil, floorCirclePoint, insidePolygon, isometricProjection,
   prismFaceFills, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -148,11 +149,11 @@ function stoolAt(project, { pillars, scoreMax }, texts, goal) {
   return { frame, shadows, level, seat, goal: goalPosition, stool, labels };
 }
 
-export function layoutStool(parameters, measureText, options) {
+export function layoutStool(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const texts = parameters.pillars.map((pillar) => measureLabel(pillar, parameters, style, measureText));
   const goal = wrapLines(parameters.goal, { style: style.title, maxWidth: GOAL.width, wordCap: Infinity, measureText });
-  const note = wrapLines(`Leg heights are drawn to scale: ${parameters.valueLabel} out of ${parameters.scoreMax}. The dashed ring is level.`, { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
+  const note = wrapLines(localize("Leg heights are drawn to scale: {0} out of {1}. The dashed ring is level.", [parameters.valueLabel, parameters.scoreMax]), { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
   const extent = (stool) => {
     const front = stool.labels.find((label) => label.index === 1);
     const noteTop = front.box[3] + NOTE.gap;

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, MARKER_SIZES, Marker, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, boxFaces, contactShadow, evenCeil,
   roundCoordinate, scopedId, spreadLabels, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -82,12 +83,12 @@ function projectTier(tier, at) {
   };
 }
 
-export function layoutSpanZiggurat(parameters, measureText, options) {
+export function layoutSpanZiggurat(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const { layers, unit, valueLabel, zone } = parameters;
   const rows = Math.max(COURSE.minRows, Math.ceil(Math.max(...layers.map((layer) => layer.count)) / COURSE.maxColumns));
   const total = layers.reduce((sum, layer) => sum + layer.count, 0);
-  const format = amountFormatter([...layers.map((layer) => layer.count), total]);
+  const format = amountFormatter([...layers.map((layer) => layer.count), total], undefined, localize.language);
   const spans = layers.slice(0, -1).map((_, index) => spanOf(layers, index, zone));
   const kinds = layers.map((_, index) => (index === layers.length - 1 ? "base" : spans[index].inside ? "inside" : "outside"));
 
@@ -100,7 +101,7 @@ export function layoutSpanZiggurat(parameters, measureText, options) {
   // Layer names and headcounts beside each step, clear of every lower step they would overlap.
   const wrap = (text, textStyle, maxWidth, wordCap) => wrapLines(text, { style: textStyle, maxWidth, wordCap, measureText });
   const names = layers.map((layer, index) => {
-    const name = wrap(layer.label, style.title, LABEL.width, LABEL.wordCap), count = wrap(`${format(layer.count)} of ${format(total)} ${unit}`, TYPE_SCALE.small, LABEL.width, LABEL.wordCap);
+    const name = wrap(layer.label, style.title, LABEL.width, LABEL.wordCap), count = wrap(localize("{0} of {1} {2}", [format(layer.count), format(total), unit]), TYPE_SCALE.small, LABEL.width, LABEL.wordCap);
     return { name, count, height: name.height + count.height, width: Math.max(name.width, count.width), tier: tiers[index] };
   });
   const nameTops = spreadLabels(names.map((label) => ({ center: label.tier.center, height: label.height })), { top: -Infinity, gap: LABEL.spread });
@@ -116,7 +117,7 @@ export function layoutSpanZiggurat(parameters, measureText, options) {
   const trackRight = Math.floor(Math.min(...tiers.slice(0, -1).map((tier) => tier.extent.minX)) - GAUGE.reach);
   const trackLeft = trackRight - GAUGE.track;
   const at = (value) => roundCoordinate(trackLeft + (value / scaleEnd) * GAUGE.track);
-  const values = spans.map((span) => wrap(span.text, TYPE_SCALE.bodyStrong, LABEL.width, LABEL.wordCap));
+  const values = spans.map((span) => wrap(localize.decimal(span.text), TYPE_SCALE.bodyStrong, LABEL.width, LABEL.wordCap));
   const gaugeHeight = Math.max(TYPE_SCALE.bodyStrong.lineSpacing, MARKER_SIZES.sm.discRadius * 2, GAUGE.band);
   const gaugeTops = spreadLabels(spans.map((_, index) => ({ center: tiers[index].center, height: gaugeHeight })), { top: -Infinity, bottom: base.extent.minY - GAUGE.spread, gap: GAUGE.spread });
   const gauges = spans.map((span, index) => {
@@ -127,12 +128,12 @@ export function layoutSpanZiggurat(parameters, measureText, options) {
   const valueLeft = valueRight - Math.max(...values.map((value) => value.width));
 
   const tickStyle = TYPE_SCALE.small;
-  const startText = amountFormatter([zone.start, zone.end])(zone.start), endText = amountFormatter([zone.start, zone.end])(zone.end);
+  const startText = amountFormatter([zone.start, zone.end], undefined, localize.language)(zone.start), endText = amountFormatter([zone.start, zone.end], undefined, localize.language)(zone.end);
   const startTick = wrap(startText, tickStyle, LABEL.width, LABEL.wordCap), endTick = wrap(endText, tickStyle, LABEL.width, LABEL.wordCap);
   const bandLeft = at(zone.start), bandRight = at(zone.end);
   const ticksMeet = bandLeft + startTick.width / 2 + GAUGE.labelGap > bandRight - endTick.width / 2;
   const ticks = ticksMeet
-    ? [{ lines: wrap(`${startText} to ${endText}`, tickStyle, LABEL.wordCap, LABEL.wordCap), x: roundCoordinate((bandLeft + bandRight) / 2) }]
+    ? [{ lines: wrap(localize("{0} to {1}", [startText, endText]), tickStyle, LABEL.wordCap, LABEL.wordCap), x: roundCoordinate((bandLeft + bandRight) / 2) }]
     : [{ lines: startTick, x: bandLeft }, { lines: endTick, x: bandRight }];
   const zero = wrap("0", tickStyle, LABEL.width, LABEL.wordCap);
   const firstGaugeTop = Math.min(...gauges.map((gauge) => gauge.y - gaugeHeight / 2));
@@ -154,13 +155,13 @@ export function layoutSpanZiggurat(parameters, measureText, options) {
   };
   const brickWidth = swatchExtent.maxX - swatchExtent.minX;
   const keyEntries = [
-    entry("band", `${zone.label}: ${startText} to ${endText}`, KEY.bandWidth),
-    entry("inside", "Span inside the range", brickWidth),
-    entry("outside", "Span outside the range", brickWidth),
-    entry("base", "Base layer", brickWidth),
+    entry("band", localize("{0}: {1} to {2}", [zone.label, startText, endText]), KEY.bandWidth),
+    entry("inside", localize("Span inside the range"), brickWidth),
+    entry("outside", localize("Span outside the range"), brickWidth),
+    entry("base", localize("Base layer"), brickWidth),
   ];
   const right = Math.max(keyX - KEY.itemGap, ...labels.map((label) => label.x + label.width), solids.maxX);
-  const note = wrap(`Each brick is one of the ${format(total)} ${unit}, ${rows} rows to a layer, so width is headcount; layer height is schematic. Span = ${unit} one layer down divided by ${unit} in the layer, rounded to 0.1.`, keyStyle, (right - left) * 0.9, Infinity);
+  const note = wrap(localize("Each brick is one of the {0} {1}, {2} rows to a layer, so width is headcount; layer height is schematic. Span = {3} one layer down divided by {4} in the layer, rounded to 0.1.", [format(total), unit, rows, unit, unit]), keyStyle, (right - left) * 0.9, Infinity);
   const noteTop = keyTop + keyRow + KEY.noteGap;
   const swatchAt = (entryX) => [roundCoordinate(entryX - swatchExtent.minX), roundCoordinate(keyTop + (keyRow - (swatchExtent.maxY - swatchExtent.minY)) / 2 - swatchExtent.minY)];
 

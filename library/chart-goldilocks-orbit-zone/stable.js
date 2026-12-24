@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   NUMERIC_AXIS_SCHEMA, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText, validNumericAxis,
 } from "svgdiagram-ai/kit";
@@ -88,8 +89,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions }) {
-  const layout = layoutGoldilocks(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions, label: localize = englishLabels }) {
+  const layout = layoutGoldilocks(parameters, measureText, localize);
   return {
     body: React.createElement(GoldilocksBody, { layout, options: renderOptions }),
     width: layout.width,

@@ -1,23 +1,23 @@
 import React from "react";
-import { StyleCard, StyleShape, TextLines, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, measureLines, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, StyleCard, StyleShape, TextLines, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, measureLines, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines } from "svgdiagram-ai/kit";
 
 export const INDUSTRY_KINDS = Object.freeze(["entrants", "suppliers", "buyers", "substitutes", "rivalry"]);
 const ROLES = Object.freeze({ entrants: "Threat of new entrants", suppliers: "Bargaining power of suppliers", buyers: "Bargaining power of buyers", substitutes: "Threat of substitutes", rivalry: "Rivalry among existing competitors" });
 const INDUSTRY = Object.freeze({ sideWidth: 174, centerWidth: 280, minimumCenterHeight: 138, seam: 24, roleGap: 9, factorGap: 10, keyGap: 7, contextGap: 5, rivalryGap: 14, tongueHalf: 10, wordCap: 240, factorMin: 132 });
 
-export function layoutIndustryForces({ subject, nodes }, measureText, radius, options) {
+export function layoutIndustryForces({ subject, nodes }, measureText, radius, options, localize = englishLabels) {
   if (!Number.isFinite(radius) || radius < 0) throw new TypeError("Industry boundary layout needs the actual resolved nonnegative material radius");
   const treatment = styleGeometry(options), textStyle = styleText(options);
   const { padding, textScale } = treatment;
   const shadow = cardShadowReach(options);
   const dockHalf = radius + INDUSTRY.tongueHalf;
   const mouthHalf = dockHalf + INDUSTRY.tongueHalf;
-  const contextHeading = wrapEyebrow("Industry", { maxWidth: INDUSTRY.centerWidth - padding * 2, measureText });
+  const contextHeading = wrapEyebrow(localize("Industry"), { maxWidth: INDUSTRY.centerWidth - padding * 2, measureText });
   const context = wrapLines(subject.title, { maxWidth: INDUSTRY.centerWidth - padding * 2, wordCap: INDUSTRY.wordCap * textScale, style: textStyle.title, measureText });
-  const unknown = measureLines(["No factor supplied"], { style: TYPE_SCALE.small, measureText });
+  const unknown = measureLines([localize("No factor supplied")], { style: TYPE_SCALE.small, measureText });
   const fields = INDUSTRY_KINDS.map(kind => {
     const inner = (kind === "suppliers" || kind === "buyers" ? INDUSTRY.sideWidth : INDUSTRY.centerWidth) - padding * 2;
-    const heading = wrapLines(ROLES[kind], { maxWidth: inner, wordCap: INDUSTRY.wordCap, style: TYPE_SCALE.smallStrong, measureText });
+    const heading = wrapLines(localize(ROLES[kind]), { maxWidth: inner, wordCap: INDUSTRY.wordCap, style: TYPE_SCALE.smallStrong, measureText });
     const factors = nodes.filter(node => node.kind === kind).map(node => {
       const key = measureLines([node.id], { style: TYPE_SCALE.smallStrong, measureText });
       const title = wrapLines(node.title, { maxWidth: Math.max(INDUSTRY.factorMin, inner - key.width - INDUSTRY.keyGap), wordCap: INDUSTRY.wordCap, style: TYPE_SCALE.body, measureText });

@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, StyleCard, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, layoutColumns, measureLines, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, StyleCard, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, layoutColumns, measureLines, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 export const STRATEGY_PERSPECTIVES = Object.freeze([
   { kind: "learning-growth", label: "Learning and growth" },
@@ -9,13 +9,13 @@ export const STRATEGY_PERSPECTIVES = Object.freeze([
 ]);
 // Perspective bands hold their objectives; upward links route through the gaps between bands.
 const STRATEGY = Object.freeze({ titleInner: 220, roleInner: 136, keyGap: 8, roleGap: 18, nodeGap: 24, layerGap: 32, edgeNode: 12, link: 12, wordCap: 260 });
-export async function layoutStrategyMap({ nodes, edges }, measureText, options) {
+export async function layoutStrategyMap({ nodes, edges }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), { padding, gap, textScale } = treatment;
   const reach = cardShadowReach(options);
-  const roles = STRATEGY_PERSPECTIVES.map(perspective => ({ ...perspective, heading: wrapLines(perspective.label, { maxWidth: STRATEGY.roleInner, wordCap: STRATEGY.wordCap, style: TYPE_SCALE.smallStrong, measureText }), count: nodes.filter(node => node.kind === perspective.kind).length }));
+  const roles = STRATEGY_PERSPECTIVES.map(perspective => ({ ...perspective, heading: wrapLines(localize(perspective.label), { maxWidth: STRATEGY.roleInner, wordCap: STRATEGY.wordCap, style: TYPE_SCALE.smallStrong, measureText }), count: nodes.filter(node => node.kind === perspective.kind).length }));
   const entries = nodes.map(node => ({ ...node, key: measureLines([node.id], { style: TYPE_SCALE.smallStrong, measureText }), titleBlock: wrapTitleBlock({ title: node.title }, { maxWidth: STRATEGY.titleInner * textScale, wordCap: STRATEGY.wordCap * textScale, style, measureText }) }));
-  const unknown = measureLines(["No objective supplied"], { style: TYPE_SCALE.small, measureText });
-  const caption = measureLines([edges.length ? "Links: proposed influence hypotheses" : "No influence hypotheses supplied"], { style: TYPE_SCALE.small, measureText });
+  const unknown = measureLines([localize("No objective supplied")], { style: TYPE_SCALE.small, measureText });
+  const caption = measureLines([edges.length ? localize("Links: proposed influence hypotheses") : localize("No influence hypotheses supplied")], { style: TYPE_SCALE.small, measureText });
   const anchorWidth = evenCeil(Math.max(STRATEGY.titleInner * textScale + STRATEGY.keyGap + 16, unknown.width, ...entries.map(entry => entry.key.width + STRATEGY.keyGap + entry.titleBlock.width)) + padding * 2);
   const anchorHeight = evenCeil(Math.max(...entries.flatMap(entry => [entry.key.height, entry.titleBlock.height]), ...roles.map(role => role.heading.height), unknown.height) + padding * 2);
   const roleWidth = evenCeil(Math.max(STRATEGY.roleInner, ...roles.map(role => role.heading.width)));

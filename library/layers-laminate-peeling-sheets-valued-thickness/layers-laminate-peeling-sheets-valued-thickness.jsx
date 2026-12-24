@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Bracket, Connector, Marker, SolidShadow, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, contactShadow, evenCeil, isometricProjection,
   itemColors, markerExtent, measureBracket, measureLines, rampColors, readableInk, roundCoordinate, shareTexts, spreadLabels, styleGeometry, styleText,
   sumAmounts, useTheme, wrapTitleBlock,
@@ -89,9 +90,9 @@ function sheetFaces(project, profile) {
   };
 }
 
-export function layoutLaminate({ layers, totalLabel, prefix = "", suffix = "" }, measureText, options = {}) {
+export function layoutLaminate({ layers, totalLabel, prefix = "", suffix = "" }, measureText, options = {}, localize = englishLabels) {
   const values = layers.map(({ value }) => value), total = sumAmounts(values);
-  const format = amountFormatter([...values, total], { prefix, suffix }), shares = shareTexts(values);
+  const format = amountFormatter([...values, total], { prefix, suffix }, localize.language), shares = shareTexts(values, localize.language);
   const textStyle = styleText(options);
   const thicknesses = values.map((value) => (SHEET.height * value) / total);
   const profiles = sheetProfiles(thicknesses);
@@ -146,7 +147,7 @@ export function layoutLaminate({ layers, totalLabel, prefix = "", suffix = "" },
   const bracketY = placed.endTop[1];
   const totalX = roundCoordinate(bracketX - bracket.reach - TOTAL.labelGap);
   const totalY = roundCoordinate(bracketY + (SHEET.height - totalBlock.height) / 2);
-  const note = measureLines([NOTE.text], { measureText, style: TYPE_SCALE.small });
+  const note = measureLines([localize(NOTE.text)], { measureText, style: TYPE_SCALE.small });
   const noteY = roundCoordinate(bodyHeight + NOTE.gap);
   const width = Math.max(labelX + Math.max(...labels.map(({ width }) => width)), INK_GUTTER + note.width) + INK_GUTTER;
 

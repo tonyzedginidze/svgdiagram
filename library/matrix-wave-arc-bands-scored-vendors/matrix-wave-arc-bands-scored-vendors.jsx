@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   LegendItem,
   Marker,
@@ -62,9 +63,9 @@ export function bandIndex(node, scoreMax, bandCount) {
   return band;
 }
 
-function scoreTicks(scoreMax, measure) {
+function scoreTicks(scoreMax, measure, localize) {
   const nice = valueScale([0, scoreMax], { ticks: 6 }).ticks.filter((t) => t >= 0 && t <= scoreMax);
-  const format = amountFormatter([...nice, scoreMax]);
+  const format = amountFormatter([...nice, scoreMax], undefined, localize.language);
   const ticks = nice.map((value) => ({ value, text: measure(format(value)) }));
   if (ticks.at(-1)?.value !== scoreMax) {
     const end = { value: scoreMax, text: measure(format(scoreMax)) };
@@ -82,14 +83,14 @@ function edges(box) {
   return { left: box.x, top: box.y, right: box.x + box.width, bottom: box.y + box.height };
 }
 
-export function layoutWaveBands(params, measureText, options) {
+export function layoutWaveBands(params, measureText, options, localize = englishLabels) {
   const { xAxis, yAxis, scoreMax, rings, valueLabel, unit, nodes } = params;
   const treatment = styleGeometry(options),
     style = styleText(options),
     { padding, gap, textScale } = treatment;
   const hasPresence = nodes.every((n) => n.value !== undefined);
   const measureTick = (text) => measureLines([text], { style: style.description, measureText });
-  const ticks = scoreTicks(scoreMax, measureTick);
+  const ticks = scoreTicks(scoreMax, measureTick, localize);
   const tickWidest = Math.max(...ticks.map((t) => t.text.width)),
     tickTallest = Math.max(...ticks.map((t) => t.text.height));
   const minimumSide = Math.max(
@@ -213,8 +214,8 @@ export function layoutWaveBands(params, measureText, options) {
     plotBottom = xNameTop + xName.height;
   const plotRight = frame.x + side + overhang;
 
-  const valueFormat = amountFormatter(nodes.map((n) => n.value).filter((v) => v !== undefined).concat(hasPresence ? [] : [0])),
-    scoreFormat = amountFormatter([...nodes.flatMap((n) => [n.x, n.y]), scoreMax]);
+  const valueFormat = amountFormatter(nodes.map((n) => n.value).filter((v) => v !== undefined).concat(hasPresence ? [] : [0]), undefined, localize.language),
+    scoreFormat = amountFormatter([...nodes.flatMap((n) => [n.x, n.y]), scoreMax], undefined, localize.language);
   const header = (text) => wrapLines(text, { style: TYPE_SCALE.small, maxWidth: LEDGER.columnMax * textScale, wordCap: 200 * textScale, measureText });
   const columnHeads = [
     header(xAxis.label),
@@ -260,7 +261,7 @@ export function layoutWaveBands(params, measureText, options) {
     const group = { band: k, key: bandKeys[k], y, rows: [] };
     y += bandKeys[k].height + LEDGER.rowGap;
     if (!members.length) {
-      group.empty = measureLines(["No entries"], { style: style.description, measureText });
+      group.empty = measureLines([localize("No entries")], { style: style.description, measureText });
       group.emptyY = y;
       y += group.empty.height + LEDGER.rowGap;
     }
@@ -275,9 +276,7 @@ export function layoutWaveBands(params, measureText, options) {
   const ledgerBottom = y;
 
   const note = wrapLines(
-    `Arcs are schematic, evenly spaced by distance from the origin; a score on an arc belongs to the outer band.${
-      hasPresence ? ` Marker area: ${valueLabel}${unit ? ` (${unit})` : ""}; a zero amount has no disk.` : ""
-    }`,
+    localize("Arcs are schematic, evenly spaced by distance from the origin; a score on an arc belongs to the outer band.{0}", [hasPresence ? localize(" Marker area: {0}{1}; a zero amount has no disk.", [valueLabel, unit ? ` (${unit})` : ""]) : ""]),
     { style: style.description, maxWidth: ledgerRight - padding, wordCap: ledgerRight - padding, measureText },
   );
   const noteY = Math.max(plotBottom, ledgerBottom) + gap;

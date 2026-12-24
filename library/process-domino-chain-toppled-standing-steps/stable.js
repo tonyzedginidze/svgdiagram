@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredText,
 } from "svgdiagram-ai/kit";
 import { DominoBody, layoutDominoes } from "./process-domino-chain-toppled-standing-steps.jsx";
@@ -53,8 +54,8 @@ export function validate(value) {
   return { ...presentationText(value), doneLabel, pendingLabel, steps };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutDominoes(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutDominoes(parameters, measureText, localize);
   return {
     body: React.createElement(DominoBody, { layout, options }),
     width: layout.width,

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   LINE_WIDTHS,
   Marker,
@@ -29,15 +30,15 @@ const PLOT = Object.freeze({
   stemWeight: LINE_WIDTHS.regular,
 });
 
-export function layoutLollipop({ bars, prefix, suffix }, measureText, options) {
+export function layoutLollipop({ bars, prefix, suffix }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), scale = treatment.textScale;
   const rawValues = bars.map((bar) => bar.value);
   // Include explicit zero in scale so baseline is always represented
   const scaleValues = [...rawValues, 0];
   const axis = valueScale(scaleValues, { ticks: PLOT.ticks });
 
-  const formatValue = amountFormatter(rawValues, { prefix, suffix });
-  const formatTick = amountFormatter(axis.ticks, { prefix, suffix });
+  const formatValue = amountFormatter(rawValues, { prefix, suffix }, localize.language);
+  const formatTick = amountFormatter(axis.ticks, { prefix, suffix }, localize.language);
 
   const labels = bars.map((bar) =>
     wrapLines(bar.label, {

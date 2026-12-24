@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, legendColumns, measureLegendItem, measureLines, pieSlices,
   pointOnCircle, readableInk, roundCoordinate, sectorPath, seriesColors, shareTexts, styleText, sumAmounts, textOn, useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -9,10 +10,10 @@ const PIE = Object.freeze({ radius: 118, seam: 1.5, label: 0.64, labelPad: 6 });
 const RIM = Object.freeze({ bandGap: 5, band: 6, tickGap: 5, unit: 5, five: 8, ten: 12, numeralGap: 6, mark: 4 });
 const LEDGER = Object.freeze({ gap: 34, row: 9, maxWidth: 170, cap: 320, headGap: 18 });
 
-export function layoutRulerPie({ segments, prefix = "", suffix = "" }, measureText, options = {}) {
+export function layoutRulerPie({ segments, prefix = "", suffix = "" }, measureText, options = {}, localize = englishLabels) {
   const values = segments.map(({ value }) => value), total = sumAmounts(values);
-  const format = amountFormatter([...values, total], { prefix, suffix });
-  const shares = shareTexts(values), slices = pieSlices(values);
+  const format = amountFormatter([...values, total], { prefix, suffix }, localize.language);
+  const shares = shareTexts(values, localize.language), slices = pieSlices(values);
   const numerals = Array.from({ length: 10 }, (_, index) => measureLines([String(index * 10)], { measureText, style: TYPE_SCALE.small }));
   const bandInner = PIE.radius + RIM.bandGap, bandOuter = bandInner + RIM.band, tickInner = bandOuter + RIM.tickGap;
   const numeralRadius = tickInner + RIM.ten + RIM.numeralGap + Math.max(...numerals.map(({ width, height }) => Math.max(width, height))) / 2;
@@ -24,7 +25,7 @@ export function layoutRulerPie({ segments, prefix = "", suffix = "" }, measureTe
   });
   const items = segments.map(({ label, value }, index) => measureLegendItem({ label, value: format(value), secondary: shares[index] }, { measureText, maxWidth: LEDGER.maxWidth, wordCap: LEDGER.cap }));
   const columns = legendColumns(items);
-  const summary = wrapTitleBlock({ eyebrow: "Total", title: format(total), description: "Shares rounded to 0.1%" },
+  const summary = wrapTitleBlock({ eyebrow: localize("Total"), title: format(total), description: localize("Shares rounded to 0.1%") },
     { measureText, style: styleText(options), maxWidth: Math.max(LEDGER.maxWidth, columns.width), wordCap: Math.max(LEDGER.cap, columns.width) });
   const ledgerX = reach * 2 + LEDGER.gap;
   const ledgerHeight = summary.height + LEDGER.headGap + items.reduce((sum, item) => sum + item.height + LEDGER.row, 0) - LEDGER.row;

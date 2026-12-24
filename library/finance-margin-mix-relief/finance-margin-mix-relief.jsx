@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces,
   evenCeil, measureLegendItem, mixHex, readableInk, roundCoordinate, seriesColors, styleGeometry, styleText, sumAmountProducts,
   sumAmounts, useTheme, valueScale, wrapLines, wrapTitleBlock,
@@ -7,41 +8,41 @@ import {
 
 const SCENE = Object.freeze({ width: 442, height: 216, depth: 40, slope: 0.36, padding: 16, gap: 26 });
 
-function roundedMargin(value) {
+function roundedMargin(value, localize) {
   const rounded = Number((value * 100).toFixed(1));
-  if (value && !rounded) return value < 0 ? "Above -0.1%" : "Under 0.1%";
-  if (value > -1 && rounded === -100) return "Under -99.9%";
-  if (value < 1 && rounded === 100) return "Over 99.9%";
-  return rounded + "%";
+  if (value && !rounded) return value < 0 ? localize("Above -0.1%") : localize("Under 0.1%");
+  if (value > -1 && rounded === -100) return localize("Under -99.9%");
+  if (value < 1 && rounded === 100) return localize("Over 99.9%");
+  return localize.decimal(rounded + "%");
 }
 
-export function layoutMarginMix({ segments, unit }, measureText, options) {
+export function layoutMarginMix({ segments, unit }, measureText, options, localize = englishLabels) {
   const revenues = segments.map(({ revenue }) => revenue);
   const contributions = segments.map(({ contribution }) => contribution);
   const totalRevenue = sumAmounts(revenues);
   const totalContribution = sumAmounts(contributions);
   const margins = segments.map(({ revenue, contribution }) => contribution / revenue);
-  const format = amountFormatter([...revenues, ...contributions, totalContribution]);
+  const format = amountFormatter([...revenues, ...contributions, totalContribution], undefined, localize.language);
   const text = (value, style = TYPE_SCALE.small) => wrapLines(value, { measureText, style, maxWidth: 150, wordCap: 194 });
   const summary = wrapTitleBlock({
-    eyebrow: "Total contribution",
+    eyebrow: localize("Total contribution"),
     title: format(totalContribution) + " " + unit,
-    description: "Blended margin " + roundedMargin(totalContribution / totalRevenue),
+    description: localize("Blended margin {0}", [roundedMargin(totalContribution / totalRevenue, localize)]),
   }, { measureText, style: styleText(options), maxWidth: 230, wordCap: 340 });
   const rawRange = margins.every((margin) => Math.abs(margin) < 0.01) ? [-0.01, 0, 0.01] : [0, ...margins];
   const scale = valueScale(rawRange, { ticks: 5 });
   const ticks = scale.ticks.map((amount) => ({
-    amount, text: text(format(sumAmountProducts([[amount, 100]])) + "%"),
+    amount, text: text(format(sumAmountProducts([[amount, 100]])) + localize.percent),
   }));
-  const scaleHeading = text("Contribution margin", TYPE_SCALE.smallStrong);
-  const widthHeading = wrapLines("Revenue sets segment width · margins rounded to one decimal", {
+  const scaleHeading = wrapLines(localize("Contribution margin"), { measureText, style: TYPE_SCALE.smallStrong, maxWidth: SCENE.width });
+  const widthHeading = wrapLines(localize("Revenue sets segment width · margins rounded to one decimal"), {
     measureText, style: TYPE_SCALE.smallStrong, maxWidth: SCENE.width,
   });
-  const tableHeaders = ["Segment", "Revenue", "Margin", "Contribution"].map((value) => text(value, TYPE_SCALE.smallStrong));
+  const tableHeaders = [localize("Segment"), localize("Revenue"), localize("Margin"), localize("Contribution")].map((value) => text(value, TYPE_SCALE.smallStrong));
   const rows = segments.map(({ label, contribution, revenue }, index) => ({
     name: measureLegendItem({ label }, { measureText, maxWidth: 160, wordCap: 205, size: "md" }),
     revenue: text(format(revenue)),
-    margin: text(roundedMargin(margins[index])),
+    margin: text(roundedMargin(margins[index], localize)),
     contribution: text(format(contribution), TYPE_SCALE.smallStrong),
   }));
   const columnWidths = tableHeaders.map((heading, index) => Math.max(heading.width, ...rows.map((row) =>

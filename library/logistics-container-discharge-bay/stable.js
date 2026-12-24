@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredNumber,
 } from "svgdiagram-ai/kit";
 import { layoutContainerDischargeBay, ContainerDischargeBayBody } from "./logistics-container-discharge-bay.jsx";
@@ -66,8 +67,8 @@ export function validate(input) {
   }
   return { ...presentationText(input), stacks, tiersHigh, ports, containers };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutContainerDischargeBay(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutContainerDischargeBay(parameters, measureText, options, localize);
   return { body: React.createElement(ContainerDischargeBayBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

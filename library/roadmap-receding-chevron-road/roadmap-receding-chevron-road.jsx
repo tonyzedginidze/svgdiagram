@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, Connector, Pill, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, TitleBlock, badgeDimensions, boxesOverlap, evenCeil, intersectParts, itemColors,
   measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -139,7 +140,7 @@ function placeLabels(markers, blocks, obstacles) {
   return placed.sort((a, b) => a.index - b.index);
 }
 
-export function layoutChevronRoad({ goal, icon, milestones }, measureText, options) {
+export function layoutChevronRoad({ goal, icon, milestones }, measureText, options, localize = englishLabels) {
   const project = perspective(CAMERA);
   const pitch = PLATE.length + PLATE.gap;
   const plates = milestones.map((milestone, index) => {
@@ -188,7 +189,7 @@ export function layoutChevronRoad({ goal, icon, milestones }, measureText, optio
     ...labels.flatMap((label) => boxPolygon(label.box)),
   ];
   const content = boundsOf(ink);
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: 400, measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: 400, measureText });
   const noteBox = { left: content.left, top: content.bottom + NOTE.gap, right: content.left + note.width, bottom: content.bottom + NOTE.gap + note.height };
   const all = { ...content, right: Math.max(content.right, noteBox.right), bottom: noteBox.bottom };
   const geometry = styleGeometry(options), pad2 = geometry.padding;

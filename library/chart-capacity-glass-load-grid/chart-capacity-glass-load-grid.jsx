@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem,
   STATUS_TONES,
   SolidShadow,
@@ -69,7 +70,7 @@ const columnPrototype = () => boxFaces(obliqueProjection(0, 0), [CELL.inset, CEL
 
 const slabFaces = (project, span, thickness) => boxFaces(project, [span.start, -SHELF.back, -thickness], [span.end - span.start, CELL.depth + SHELF.back + SHELF.front, thickness]);
 
-export function layoutLoadGrid({ rows, columns, cells, unit, valueLabel, capacityLabel, excessLabel, totalLabel }, measureText, options) {
+export function layoutLoadGrid({ rows, columns, cells, unit, valueLabel, capacityLabel, excessLabel, totalLabel }, measureText, options, localize = englishLabels) {
   const pad = styleGeometry(options).padding;
   const byPlace = new Map(cells.map((cell) => [`${cell.row}:${cell.column}`, cell]));
   const cellAt = (row, column) => byPlace.get(`${row}:${column}`);
@@ -81,7 +82,7 @@ export function layoutLoadGrid({ rows, columns, cells, unit, valueLabel, capacit
     const rowCells = columns.map((__, column) => cellAt(row, column));
     return { value: sumAmounts(rowCells.map((cell) => cell.value)), capacity: sumAmounts(rowCells.map((cell) => cell.capacity)) };
   });
-  const format = amountFormatter([...cells.flatMap((cell) => [cell.value, cell.capacity]), ...[...totals, ...rowTotals].flatMap((total) => [total.value, total.capacity])]);
+  const format = amountFormatter([...cells.flatMap((cell) => [cell.value, cell.capacity]), ...[...totals, ...rowTotals].flatMap((total) => [total.value, total.capacity])], undefined, localize.language);
   const top = Math.max(...cells.flatMap((cell) => [cell.value, cell.capacity]));
   const scaled = (amount) => Math.round((amount / top) * PLOT.height);
 

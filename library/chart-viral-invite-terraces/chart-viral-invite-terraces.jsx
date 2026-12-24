@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Pill, STATUS_TONES, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, evenCeil, isometricPaintOrder, measurePill,
   roundCoordinate, scopedId, styleGeometry, styleText, unionParts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -33,29 +34,29 @@ const facePoints = (faces) => [faces.top, faces.left, faces.right].flat();
 const extentOf = (points) => ({
   minX: Math.min(...points.map(([x]) => x)), maxX: Math.max(...points.map(([x]) => x)), minY: Math.min(...points.map(([, y]) => y)), maxY: Math.max(...points.map(([, y]) => y)),
 });
-const percentText = (part, whole) => `${Math.round((part / whole) * 100)}%`;
+const percentText = (part, whole, localize) => localize.decimal(`${Math.round((part / whole) * 100)}%`);
 
 // The seed and each generation as one terrace row: its count, the cubes and tiles it holds, and the k against the row before.
-function terraceRows({ markValue, total, rounds }) {
+function terraceRows({ markValue, total, rounds }, localize) {
   return [
-    { name: "Seed", count: total, cubes: total / markValue, tiles: total / markValue, group: "grow" },
+    { name: localize("Seed"), count: total, cubes: total / markValue, tiles: total / markValue, group: "grow" },
     ...rounds.map((round, index) => {
       const k = round.value / (index ? rounds[index - 1].value : total);
       return {
-        name: `Generation ${index + 1}`, count: round.value, invites: round.inviteCount, k, cubes: round.value / markValue, tiles: round.inviteCount / markValue,
+        name: localize("Generation {0}", [index + 1]), count: round.value, invites: round.inviteCount, k, cubes: round.value / markValue, tiles: round.inviteCount / markValue,
         group: k >= 1 ? "grow" : "fade",
       };
     }),
   ];
 }
 
-function measureRowLabel(row, { unit, format, titleStyle, measureText }) {
+function measureRowLabel(row, { unit, format, titleStyle, measureText }, localize) {
   const wrap = (text, style) => wrapLines(text, { style, maxWidth: LABEL.maxWidth, wordCap: Infinity, measureText });
   const name = wrap(row.name, titleStyle);
-  const pill = row.k === undefined ? null : measurePill(`k ${row.k.toFixed(2)}`, { size: "sm", measureText });
+  const pill = row.k === undefined ? null : measurePill(`k ${localize.decimal(row.k.toFixed(2))}`, { size: "sm", measureText });
   const value = wrap(format(row.count), TYPE_SCALE.bodyStrong);
-  const units = wrap(row.k === undefined ? unit : `${unit} joined`, TYPE_SCALE.body);
-  const detail = row.invites === undefined ? null : wrap(`of ${format(row.invites)} invites, ${percentText(row.count, row.invites)} accepted`, TYPE_SCALE.small);
+  const units = wrap(row.k === undefined ? unit : localize("{0} joined", [unit]), TYPE_SCALE.body);
+  const detail = row.invites === undefined ? null : wrap(localize("of {0} invites, {1} accepted", [format(row.invites), percentText(row.count, row.invites, localize)]), TYPE_SCALE.small);
   const headHeight = Math.max(name.height, pill?.height ?? 0), countHeight = Math.max(value.height, units.height);
   const headWidth = name.width + (pill ? LABEL.pillGap + pill.width : 0), countWidth = value.width + LABEL.unitGap + units.width;
   return {
@@ -108,18 +109,18 @@ function projectScene(scene, rowLabels, project) {
   return { shadows, painted, labels, extent };
 }
 
-function measureKey(rows, { unit, markValue, format, measureText }) {
+function measureKey(rows, { unit, markValue, format, measureText }, localize) {
   const total = rows.reduce((sum, row) => sum + row.count, 0);
   const wrap = (text, style) => wrapLines(text, { style, maxWidth: 400, wordCap: Infinity, measureText });
   const swatch = extentOf(facePoints(CUBE_PROTOTYPE));
   const tile = extentOf(TILE_PROTOTYPE);
   const shrank = rows.some((row) => row.group === "fade");
   const entries = [
-    { kind: "total", value: wrap(format(total), TYPE_SCALE.title), lines: wrap(`${unit} in total`, TYPE_SCALE.body) },
-    { kind: "cube", group: "grow", swatch, lines: wrap(`= ${format(markValue)} ${unit}, generation grew or held`, TYPE_SCALE.small) },
-    ...(shrank ? [{ kind: "cube", group: "fade", swatch, lines: wrap(`= ${format(markValue)} ${unit}, generation shrank`, TYPE_SCALE.small) }] : []),
-    { kind: "tile", swatch: tile, lines: wrap(`= ${format(markValue)} invites not accepted`, TYPE_SCALE.small) },
-    { kind: "note", lines: wrap("k = joined / previous generation", TYPE_SCALE.small) },
+    { kind: "total", value: wrap(format(total), TYPE_SCALE.title), lines: wrap(localize("{0} in total", [unit]), TYPE_SCALE.body) },
+    { kind: "cube", group: "grow", swatch, lines: wrap(localize("= {0} {1}, generation grew or held", [format(markValue), unit]), TYPE_SCALE.small) },
+    ...(shrank ? [{ kind: "cube", group: "fade", swatch, lines: wrap(localize("= {0} {1}, generation shrank", [format(markValue), unit]), TYPE_SCALE.small) }] : []),
+    { kind: "tile", swatch: tile, lines: wrap(localize("= {0} invites not accepted", [format(markValue)]), TYPE_SCALE.small) },
+    { kind: "note", lines: wrap(localize("k = joined / previous generation"), TYPE_SCALE.small) },
   ];
   return entries.map((entry) => {
     const lead = entry.kind === "total" ? entry.value.width + LABEL.unitGap : entry.swatch ? entry.swatch.maxX - entry.swatch.minX + KEY.swatchGap : 0;
@@ -156,12 +157,12 @@ function placeKey(entries, left, right, top) {
   return { entries: placed, bottom: y + rowHeight };
 }
 
-export function layoutInviteTerraces(parameters, measureText, options) {
+export function layoutInviteTerraces(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), titleStyle = styleText(options).title;
   const { unit, markValue, total, rounds } = parameters;
-  const format = amountFormatter([markValue, total, ...rounds.flatMap((round) => [round.value, round.inviteCount])]);
-  const rows = terraceRows(parameters);
-  const rowLabels = rows.map((row) => measureRowLabel(row, { unit, format, titleStyle, measureText }));
+  const format = amountFormatter([markValue, total, ...rounds.flatMap((round) => [round.value, round.inviteCount])], undefined, localize.language);
+  const rows = terraceRows(parameters, localize);
+  const rowLabels = rows.map((row) => measureRowLabel(row, { unit, format, titleStyle, measureText }, localize));
   const pitch = Math.max(...rowLabels.map((label) => label.height)) + LABEL.rowGap;
   const step = Math.max(TERRACE.minStep, (pitch - TERRACE.depth * VIEW.v[1]) / VIEW.z);
   const scene = buildScene(rows, step);
@@ -169,7 +170,7 @@ export function layoutInviteTerraces(parameters, measureText, options) {
   const draft = projectScene(scene, rowLabels, viewProjection(0, 0));
   const project = viewProjection(padding - draft.extent.minX, padding - draft.extent.minY);
   const solids = projectScene(scene, rowLabels, project);
-  const key = placeKey(measureKey(rows, { unit, markValue, format, measureText }), solids.extent.minX, solids.extent.maxX, roundCoordinate(solids.extent.maxY + KEY.gap));
+  const key = placeKey(measureKey(rows, { unit, markValue, format, measureText }, localize), solids.extent.minX, solids.extent.maxX, roundCoordinate(solids.extent.maxY + KEY.gap));
   const right = Math.max(solids.extent.maxX, ...key.entries.map((entry) => entry.linesAt[0] + entry.lines.width));
   return { width: evenCeil(right + padding), height: evenCeil(key.bottom + padding), solids, key: key.entries };
 }

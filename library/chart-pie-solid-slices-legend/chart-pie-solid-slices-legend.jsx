@@ -1,12 +1,12 @@
 import React from 'react';
-import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, amountFormatter, sectorPath, sumAmounts, sharesOf, shareTexts, itemColors, useTheme } from 'svgdiagram-ai/kit';
+import { englishLabels, wrapTitleBlock, TitleBlock, styleText, styleGeometry, amountFormatter, sectorPath, sumAmounts, sharesOf, shareTexts, itemColors, useTheme } from 'svgdiagram-ai/kit';
 
-export function layoutPie(parameters, measureText, options) {
+export function layoutPie(parameters, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options), style = styleText(options);
   const total = sumAmounts(parameters.segments.map(segment => segment.value));
-  const format = amountFormatter(parameters.segments.map(segment => segment.value), parameters);
+  const format = amountFormatter(parameters.segments.map(segment => segment.value), parameters, localize.language);
   const shares = sharesOf(parameters.segments.map(segment => segment.value));
-  const texts = shareTexts(parameters.segments.map(segment => segment.value));
+  const texts = shareTexts(parameters.segments.map(segment => segment.value), localize.language);
   let y = padding;
   const entries = parameters.segments.map((segment, i) => {
     const block = wrapTitleBlock({ title: segment.label, description: parameters.suffix === "%" ? format(segment.value) : `${format(segment.value)} · ${texts[i].startsWith("<") ? "" : "~"}${texts[i]}` }, { maxWidth: 240 * textScale, wordCap: 600, measureText, style });
@@ -28,7 +28,7 @@ function PieBody({ layout: l }) {
     <TitleBlock titleBlock={entry.block} x={l.legendX} y={entry.y + l.legendOffset} />
   </g>)}</g>;
 }
-export function renderBody(parameters, { measureText, options }) {
-  const layout = layoutPie(parameters, measureText, options);
+export function renderBody(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPie(parameters, measureText, options, localize);
   return { body: <PieBody layout={layout} />, width: layout.width, height: layout.height };
 }

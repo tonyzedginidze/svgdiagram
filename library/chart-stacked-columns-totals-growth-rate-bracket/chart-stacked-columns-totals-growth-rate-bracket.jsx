@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Bracket,
   Connector,
   Pill,
@@ -37,27 +38,27 @@ const TOTAL = Object.freeze({ gap: 8 });
 const FORECAST = Object.freeze({ toSurface: 0.45, inset: 6 });
 
 // Compound growth per period between two positive totals, as a percentage rounded to one decimal.
-function growthText(first, last, steps) {
+function growthText(first, last, steps, localize) {
   if (!(first > 0)) return null;
   const rate = (last === 0 ? -1 : Math.expm1((Math.log(last) - Math.log(first)) / steps)) * 100;
   if (!Number.isFinite(rate)) throw new TextFitError("The supplied totals produce a growth rate outside finite numeric representation");
   const rounded = Math.round(rate * 10) / 10;
-  return `${rounded === 0 ? "0.0" : rounded.toFixed(1)}%`;
+  return localize.decimal(`${rounded === 0 ? "0.0" : rounded.toFixed(1)}%`);
 }
 
-export function layoutGrowthColumns({ categories, series, prefix, suffix, forecast: forecastInput, span }, measureText, options) {
+export function layoutGrowthColumns({ categories, series, prefix, suffix, forecast: forecastInput, span }, measureText, options, localize = englishLabels) {
   const forecastStart = forecastInput?.start, forecastLabel = forecastInput?.label;
   const { padding, gap, textScale } = styleGeometry(options);
   const style = styleText(options);
   const last = categories.length - 1;
   const totals = categories.map((_, i) => sumAmounts(series.map((entry) => entry.values[i])));
-  const format = amountFormatter(totals, { prefix, suffix });
+  const format = amountFormatter(totals, { prefix, suffix }, localize.language);
 
   let legendX = padding;
   const legend = series.map((entry) => {
-    const rate = growthText(entry.values[0], entry.values[last], last);
+    const rate = growthText(entry.values[0], entry.values[last], last, localize);
     const block = wrapTitleBlock(
-      { title: entry.name, description: rate === null ? "Growth n/a, starts at 0" : `Growth ${rate} / period` },
+      { title: entry.name, description: rate === null ? localize("Growth n/a, starts at 0") : localize("Growth {0} / period", [rate]) },
       { maxWidth: LEGEND.maxWidth * textScale, wordCap: 480, measureText, style },
     );
     const item = { block, x: legendX + LEGEND.swatch + LEGEND.swatchGap };
@@ -68,11 +69,11 @@ export function layoutGrowthColumns({ categories, series, prefix, suffix, foreca
   const legendBottom = padding + Math.max(...legend.map(({ block }) => block.height));
 
   const spanIndex = span && { start: categories.indexOf(span.start), end: categories.indexOf(span.end) };
-  const mainPill = measurePill(`Growth ${growthText(totals[0], totals[last], last)} / period`, { size: "md", measureText });
-  const spanPill = spanIndex && measurePill(`Growth ${growthText(totals[spanIndex.start], totals[spanIndex.end], spanIndex.end - spanIndex.start)} / period`, { size: "sm", measureText });
+  const mainPill = measurePill(localize("Growth {0} / period", [growthText(totals[0], totals[last], last, localize)]), { size: "md", measureText });
+  const spanPill = spanIndex && measurePill(localize("Growth {0} / period", [growthText(totals[spanIndex.start], totals[spanIndex.end], spanIndex.end - spanIndex.start, localize)]), { size: "sm", measureText });
   const bandTop = legendBottom + gap;
   const bandHeight = mainPill.height + (spanPill ? gap + spanPill.height : 0);
-  const plotAt = (top) => layoutCategoryPlot({
+  const plotAt = (top) => layoutCategoryPlot({ language: localize.language,
     labels: categories,
     values: totals,
     valueLabels: totals.map(format),
@@ -139,9 +140,9 @@ export function layoutGrowthColumns({ categories, series, prefix, suffix, foreca
     contentBottom = forecast.bracketY + bracket.reach;
   }
 
-  const spanNote = spanIndex ? ` and ${span.start}–${span.end}` : "";
+  const spanNote = spanIndex ? localize(" and {0}–{1}", [span.start, span.end]) : "";
   const note = wrapLines(
-    `Compound growth per period of the column totals, ${categories[0]}–${categories[last]}${spanNote} · Equal period spacing · Rates rounded`,
+    localize("Compound growth per period of the column totals, {0}–{1}{2} · Equal period spacing · Rates rounded", [categories[0], categories[last], spanNote]),
     { style: style.description, maxWidth: plot.width - plot.x - padding, measureText },
   );
   const noteTop = contentBottom + gap;

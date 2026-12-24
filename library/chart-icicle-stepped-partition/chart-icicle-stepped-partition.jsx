@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem,
   SolidShadow,
   StyleSolid,
@@ -124,7 +125,7 @@ function rowRiser(nodes, cap, least) {
   return Math.max(least, ...needs);
 }
 
-export function layoutSteppedIcicle({ nodes, prefix, suffix }, measureText, options) {
+export function layoutSteppedIcicle({ nodes, prefix, suffix }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), { padding, gap, textScale } = geometry;
   const styles = { label: styleText(options).title };
   const root = nodes.find((node) => node.parent === undefined);
@@ -133,10 +134,10 @@ export function layoutSteppedIcicle({ nodes, prefix, suffix }, measureText, opti
   const values = partNodes.map((part) => part.value);
   const groupTotals = groupNodes.map((group) => sumAmounts(partNodes.filter((part) => part.parent === group.id).map((part) => part.value)));
   const total = sumAmounts(values);
-  const format = amountFormatter([...values, ...groupTotals, total], { prefix, suffix });
+  const format = amountFormatter([...values, ...groupTotals, total], { prefix, suffix }, localize.language);
   const percentages = suffix === "%";
-  const partShareTexts = percentages ? [] : shareTexts(values);
-  const groupShareTexts = percentages ? [] : shareTexts(groupTotals);
+  const partShareTexts = percentages ? [] : shareTexts(values, localize.language);
+  const groupShareTexts = percentages ? [] : shareTexts(groupTotals, localize.language);
 
   const length = PLOT.length * textScale, depth = PLOT.depth * textScale;
   const shares = sharesOf(values);
@@ -205,18 +206,18 @@ export function layoutSteppedIcicle({ nodes, prefix, suffix }, measureText, opti
   const top = Math.min(...points.map(([, y]) => y)), bottom = Math.max(...points.map(([, y]) => y));
 
   const note = wrapLines(percentages
-    ? "Block width is exactly each percentage of the whole; height only steps the levels"
-    : `Block width is exactly proportional to amount and height only steps the levels; shares are rounded, total ${format(total)}`, {
+    ? localize("Block width is exactly each percentage of the whole; height only steps the levels")
+    : localize("Block width is exactly proportional to amount and height only steps the levels; shares are rounded, total {0}", [format(total)]), {
     style: TYPE_SCALE.small, maxWidth: NOTE.maxWidth * textScale, measureText,
   });
   const entries = keyed.map((node) => {
     const share = node.row === 0 ? undefined : node.share;
     const legend = node.value === 0
-      ? { label: node.label, value: format(0), secondary: "Not drawn" }
+      ? { label: node.label, value: format(0), secondary: localize("Not drawn") }
       : { label: node.number ? `${node.number}. ${node.label}` : node.label, value: node.amount, ...(share && { secondary: share }) };
     return { node, item: measureLegendItem(legend, { size: "sm", maxWidth: KEY.labelWidth * textScale, wordCap: Infinity, measureText }) };
   });
-  const keyCaption = entries.length ? wrapEyebrow("Keyed amounts", { maxWidth: KEY.labelWidth * textScale, measureText }) : null;
+  const keyCaption = entries.length ? wrapEyebrow(localize("Keyed amounts"), { maxWidth: KEY.labelWidth * textScale, measureText }) : null;
   const columns = entries.length ? legendColumns(entries.map((entry) => entry.item)) : null;
   const below = bottom + gap;
   let keyY = below + (keyCaption ? keyCaption.height + gap / 2 : 0);

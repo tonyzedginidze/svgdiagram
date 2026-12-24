@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, intersectParts, mixHex, prismFaceFills, roundCoordinate,
   styleGeometry, styleText, textOn, useTheme, visibleParts, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -188,12 +189,12 @@ function placeLabels(placed, texts, bodyExtent) {
   });
 }
 
-export function layoutMultitool({ tools }, measureText, options) {
+export function layoutMultitool({ tools }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter(tools.flatMap((tool) => (tool.adoptionPercent === undefined ? [] : [tool.adoptionPercent])).concat(0), { suffix: "%" });
+  const format = amountFormatter(tools.flatMap((tool) => (tool.adoptionPercent === undefined ? [] : [tool.adoptionPercent])).concat(0), { suffix: "%" }, localize.language);
   const texts = tools.map((tool) => {
     const label = wrapLines(tool.label, { style: style.title, maxWidth: LABEL.width, wordCap: Infinity, measureText });
-    const status = wrapLines(tool.adoptionPercent === undefined ? PLANNED : format(tool.adoptionPercent), { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.width, wordCap: Infinity, measureText });
+    const status = wrapLines(tool.adoptionPercent === undefined ? localize(PLANNED) : format(tool.adoptionPercent), { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.width, wordCap: Infinity, measureText });
     return { label, status, width: Math.ceil(Math.max(label.width, status.width)), height: label.height + LABEL.lineGap + status.height };
   });
   const extentAt = (origin) => {
@@ -208,7 +209,7 @@ export function layoutMultitool({ tools }, measureText, options) {
   const { drawn, labels, extent } = extentAt([padding - draft.minX, padding - draft.minY]);
 
   const keyWidth = extent.maxX - extent.minX;
-  const keyLine = wrapLines(KEY_TEXT, { style: TYPE_SCALE.small, maxWidth: keyWidth, measureText });
+  const keyLine = wrapLines(localize(KEY_TEXT), { style: TYPE_SCALE.small, maxWidth: keyWidth, measureText });
   const iconOutline = (shape) => tipOutline(shape).map(([x, y]) => [(x - (TOOL.reach - TOOL.tip)) * KEY.iconScale, y]);
   const iconWidth = TOOL.tip * KEY.iconScale;
   const keyTop = extent.maxY + KEY.gap;

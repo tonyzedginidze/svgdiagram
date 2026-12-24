@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, decimalIntegerGrid, presentationInstruction, presentationText,
   requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -54,8 +55,8 @@ export function validate(input) {
   return { ...presentationText(input), unit, groups, allocations };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutInvestmentPortfolio(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutInvestmentPortfolio(parameters, measureText, options, localize);
   return { body: React.createElement(InvestmentPortfolioBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

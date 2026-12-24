@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Pill, Surface, TYPE_SCALE, TextLines, accentTint, amountFormatter, countShareText, evenCeil, itemColors, measurePill, mixHex, prismFaceFills,
   rampColors, roundCoordinate, scopedId, styleGeometry, styleText, textOn, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -26,19 +27,19 @@ const SHADE = Object.freeze({ lit: 0.3, mid: 0.1, shaded: 0.22, glass: 0.55, mou
 
 const frontArc = (x, y, radius, toward) => `A ${radius} ${roundCoordinate(radius * TILT)} 0 0 ${toward} ${x} ${y}`;
 
-function measureRow(stage, previous, format, text, measureText) {
+function measureRow(stage, previous, format, text, measureText, localize) {
   const count = wrapLines(format(stage.count), { style: text.title, maxWidth: ROW.titleWidth, wordCap: Infinity, measureText });
   const title = wrapLines(stage.title, { style: TYPE_SCALE.body, maxWidth: ROW.titleWidth, measureText });
-  const chip = previous && measurePill(countShareText(stage.count, previous.count), { size: "sm", measureText });
+  const chip = previous && measurePill(countShareText(stage.count, previous.count, localize.language), { size: "sm", measureText });
   return { count, title, chip, width: Math.max(count.width, title.width), height: count.height + ROW.lineGap + title.height };
 }
 
-export function layoutGlassBands({ stages }, measureText, options, label) {
+export function layoutGlassBands({ stages }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options);
-  const format = amountFormatter(stages.map((stage) => stage.count));
-  const measured = stages.map((stage, index) => measureRow(stage, stages[index - 1], format, styleText(options), measureText));
-  const heading = wrapEyebrow("From previous", { maxWidth: 160, measureText });
-  const note = wrapLines(label("Schematic shape"), { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
+  const format = amountFormatter(stages.map((stage) => stage.count), undefined, localize.language);
+  const measured = stages.map((stage, index) => measureRow(stage, stages[index - 1], format, styleText(options), measureText, localize));
+  const heading = wrapEyebrow(localize("From previous"), { maxWidth: 160, measureText });
+  const note = wrapLines(localize("Schematic shape"), { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
 
   const band = evenCeil(Math.max(ROW.minHeight, ...measured.map((row) => row.height + ROW.padY * 2)));
   const pitch = band + CONE.gap;

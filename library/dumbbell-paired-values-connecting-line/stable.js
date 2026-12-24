@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredText, optionalUnit } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredText, optionalUnit } from "svgdiagram-ai/kit";
 import { DumbbellBody, layoutDumbbell } from "./dumbbell-paired-values-connecting-line.jsx";
 
 export const id = "dumbbell-paired-values-connecting-line";
@@ -48,8 +48,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), beforeLabel, afterLabel, changes };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutDumbbell(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutDumbbell(chart, measureText, options, localize);
   return { body: React.createElement(DumbbellBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredExactText,
   requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -68,8 +69,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options, theme }) {
-  const layout = layoutControlChart(parameters, measureText, options);
+export function render(parameters, { measureText, options, theme, label: localize = englishLabels }) {
+  const layout = layoutControlChart(parameters, measureText, options, localize);
   return { body: React.createElement(ControlChartBody, { layout, options, accent: options.accent ?? theme.colors.accent }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

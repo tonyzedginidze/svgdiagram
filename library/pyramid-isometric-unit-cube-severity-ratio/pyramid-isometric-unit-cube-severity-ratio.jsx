@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil, isometricPaintOrder,
   isometricProjection, rampColors, roundCoordinate, scopedId, spreadLabels, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -75,13 +76,13 @@ function measureRow(level, top, format, style, measureText) {
   };
 }
 
-export function layoutUnitCubeSeverityPyramid(parameters, measureText, options) {
+export function layoutUnitCubeSeverityPyramid(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const { unit, markValue, levels } = parameters;
-  const format = amountFormatter([...levels.map((level) => level.count), markValue]);
+  const format = amountFormatter([...levels.map((level) => level.count), markValue], undefined, localize.language);
   const pyramid = buildPyramid(parameters);
   const rows = levels.map((level) => measureRow(level, levels[0].count, format, style, measureText));
-  const header = wrapEyebrow("Ratio to top", { maxWidth: LABEL.width, wordCap: LABEL.wordCap, measureText });
+  const header = wrapEyebrow(localize("Ratio to top"), { maxWidth: LABEL.width, wordCap: LABEL.wordCap, measureText });
   const countHeader = wrapEyebrow(unit, { maxWidth: LABEL.width, wordCap: LABEL.wordCap, measureText });
   const ratioWidth = Math.ceil(Math.max(header.width, ...rows.map((row) => row.ratioLines.width)));
   const countWidth = Math.ceil(Math.max(countHeader.width, ...rows.map((row) => row.countLines.width)));
@@ -98,7 +99,7 @@ export function layoutUnitCubeSeverityPyramid(parameters, measureText, options) 
   const labels = rows.map((row, index) => ({ ...row, top: tops[index], anchor: solids.anchors[index], leaderY: roundCoordinate(tops[index] + titleMiddle) }));
 
   const keyStyle = TYPE_SCALE.small, rounded = rows.some((row) => row.ratio.rounded);
-  const keyTexts = [`= ${format(markValue)} ${unit}`, ...(rounded ? ["~ rounded to one decimal"] : [])]
+  const keyTexts = [`= ${format(markValue)} ${unit}`, ...(rounded ? [localize("~ rounded to one decimal")] : [])]
     .map((text) => wrapLines(text, { style: keyStyle, maxWidth: LABEL.wordCap, wordCap: Infinity, measureText }));
   const swatch = boxFaces(projectionAt(0, 0), [0, 0, 0], [CUBE_EDGE, CUBE_EDGE, CUBE_EDGE]), swatchExtent = extentOf(facePoints(swatch));
   const swatchHeight = swatchExtent.maxY - swatchExtent.minY, keyTop = solids.extent.maxY + KEY.gap, rowHeight = Math.max(swatchHeight, keyStyle.lineSpacing);

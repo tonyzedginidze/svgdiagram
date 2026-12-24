@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalText,
@@ -104,8 +105,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options, theme }) {
-  const layout = layoutCynefin(parameters, measureText, options);
+export function render(parameters, { measureText, options, theme, label: localize = englishLabels }) {
+  const layout = layoutCynefin(parameters, measureText, options, localize);
   return {
     body: React.createElement(DiagramBody, { layout, options, theme }),
     width: layout.width,

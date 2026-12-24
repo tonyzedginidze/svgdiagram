@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, countShareText, evenCeil, mixHex,
   roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -149,22 +150,22 @@ function railPath(treadLine, rail) {
   return `M${first[0]} ${first[1]}A${radius} ${radius} 0 0 1 ${raised[0]}L${raised.slice(1).join("L")}A${radius} ${radius} 0 0 1 ${last[0]} ${last[1]}`;
 }
 
-export function layoutAtriumEscalators(parameters, measureText, options) {
+export function layoutAtriumEscalators(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const { levels, markValue, unit, upLabel, inLabel, outLabel } = parameters;
-  const format = amountFormatter([markValue, ...levels.flatMap((level) => [level.count, level.inCount, level.outCount, level.upCount ?? 0])]);
+  const format = amountFormatter([markValue, ...levels.flatMap((level) => [level.count, level.inCount, level.outCount, level.upCount ?? 0])], undefined, localize.language);
   const countLines = (count) => wrapLines(format(count), { style: TYPE_SCALE.smallStrong, maxWidth: LEDGER.wordCap, wordCap: Infinity, measureText });
   const counts = levels.map((level) => ({ in: countLines(level.inCount), out: countLines(level.outCount), up: level.upCount === undefined ? null : countLines(level.upCount) }));
   const widest = (part) => Math.max(0, ...counts.map((count) => count[part]?.width ?? 0));
   const atrium = buildAtrium(parameters, { inWidth: widest("in"), outWidth: widest("out"), upWidth: widest("up") });
 
   const wrap = (text, textStyle, maxWidth = LEDGER.labelWidth) => wrapLines(text, { style: textStyle, maxWidth, wordCap: LEDGER.wordCap, measureText });
-  const shares = levels.map((level) => countShareText(level.upCount ?? 0, (level.upCount ?? 0) + level.inCount));
+  const shares = levels.map((level) => countShareText(level.upCount ?? 0, (level.upCount ?? 0) + level.inCount, localize.language));
   const rows = levels.map((level, index) => ({
     label: wrap(level.label, style.title), headcount: wrap(`${format(level.count)} ${unit}`, TYPE_SCALE.small, LEDGER.wordCap), share: wrap(shares[index], style.title),
     split: (level.upCount ?? 0) + level.inCount ? (level.upCount ?? 0) / ((level.upCount ?? 0) + level.inCount) : null,
   }));
-  const headers = { label: wrapEyebrow("Level", { maxWidth: LEDGER.labelWidth, wordCap: LEDGER.wordCap, measureText }), share: wrapEyebrow("Filled from inside", { maxWidth: LEDGER.wordCap, wordCap: LEDGER.wordCap, measureText }) };
+  const headers = { label: wrapEyebrow(localize("Level"), { maxWidth: LEDGER.labelWidth, wordCap: LEDGER.wordCap, measureText }), share: wrapEyebrow(localize("Filled from inside"), { maxWidth: LEDGER.wordCap, wordCap: LEDGER.wordCap, measureText }) };
   const labelWidth = Math.ceil(Math.max(headers.label.width, ...rows.flatMap((row) => [row.label.width, row.headcount.width])));
   const shareWidth = Math.ceil(Math.max(LEDGER.shareMin, LEDGER.bar, headers.share.width, ...rows.map((row) => row.share.width)));
   const rowHeight = (row) => Math.max(row.label.height + row.headcount.height, row.share.height + LEDGER.barGap + LEDGER.barHeight);
@@ -193,7 +194,7 @@ export function layoutAtriumEscalators(parameters, measureText, options) {
   const keyTop = solids.extent.maxY + KEY.gap, keyStyle = TYPE_SCALE.small;
   const keyRow = Math.max(keyStyle.lineSpacing, FIGURE.height);
   let keyX = solids.extent.minX;
-  const keyEntries = [["up", upLabel], ["in", inLabel], ["out", outLabel], [null, `${unit} per figure: ${format(markValue)}`]].map(([kind, text]) => {
+  const keyEntries = [["up", upLabel], ["in", inLabel], ["out", outLabel], [null, localize("{0} per figure: {1}", [unit, format(markValue)])]].map(([kind, text]) => {
     const lines = wrapLines(text, { style: keyStyle, maxWidth: KEY.width, wordCap: Infinity, measureText });
     let swatch = null;
     if (kind) {

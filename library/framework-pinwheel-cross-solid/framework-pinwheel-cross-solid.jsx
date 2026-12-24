@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, Marker, Pill, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, contactShadow, evenCeil, flatFaceTransform,
   intersectParts, isometricPaintOrder, isometricProjection, measurePill, prismFaces, roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, unionParts, useTheme,
   valuePosition, wrapLines,
@@ -118,7 +119,7 @@ function outerRings(polygons) {
   });
 }
 
-export function layoutPinwheelCross({ pillars, axis }, measureText, options) {
+export function layoutPinwheelCross({ pillars, axis }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const view = crossProjection(), { project } = view;
   const scored = axis !== undefined, half = CROSS.seam / 2;
@@ -152,7 +153,7 @@ export function layoutPinwheelCross({ pillars, axis }, measureText, options) {
 
   const cross = boundsOf(painted.flatMap(facesOf).flat());
   const badgeSize = BADGE_SIZES[LABEL.badge].badgeSize;
-  const format = scored && amountFormatter([...pillars.map((pillar) => pillar.value), axis.maximum]);
+  const format = scored && amountFormatter([...pillars.map((pillar) => pillar.value), axis.maximum], undefined, localize.language);
 
   const labels = pieces.map((piece) => {
     const pillar = pillars[piece.index], left = piece.anchor.side === "left";
@@ -195,7 +196,7 @@ export function layoutPinwheelCross({ pillars, axis }, measureText, options) {
 
   const shadows = contact.flat();
   const ground = boundsOf([...painted.flatMap(facesOf).flat(), ...shadows]);
-  const noteText = scored ? `Heights to scale: ${axis.label}, 0 to ${format(axis.maximum)}. The center post marks ${format(axis.maximum)}.` : "Piece sizes are schematic";
+  const noteText = scored ? localize("Heights to scale: {0}, 0 to {1}. The center post marks {2}.", [axis.label, format(axis.maximum), format(axis.maximum)]) : localize("Piece sizes are schematic");
   const note = wrapLines(noteText, { style: TYPE_SCALE.small, maxWidth: cross.right - cross.left, wordCap: Infinity, measureText });
   const noteX = roundCoordinate((cross.left + cross.right) / 2);
   const noteY = roundCoordinate(Math.max(ground.bottom, ...placed.map((label) => label.elbow[1])) + NOTE.gap);

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -76,8 +77,8 @@ export function validate(value) {
   return { ...presentationText(value), valueLabel, dropLabel, stages };
 }
 
-export function render(parameters, { measureText, options: renderOptions }) {
-  const layout = layoutSerpentineDiscs(parameters, measureText, renderOptions);
+export function render(parameters, { measureText, options: renderOptions, label: localize = englishLabels }) {
+  const layout = layoutSerpentineDiscs(parameters, measureText, renderOptions, localize);
   return {
     body: React.createElement(SerpentineDiscsBody, { layout, options: renderOptions }),
     width: layout.width,

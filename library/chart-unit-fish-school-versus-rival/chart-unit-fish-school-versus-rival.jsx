@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   TYPE_SCALE, TextLines, amountFormatter, accentTint, evenCeil, insidePolygon, mixHex, prismFaceFills, roundCoordinate, roundedPolygonPath, scopedId, seriesColors,
   styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -89,7 +90,7 @@ function schoolFormation(count) {
   throw new Error(`A school of ${count} fish does not fit the outline's growth limit`);
 }
 
-export function layoutFishSchool({ left, right }, measureText, options) {
+export function layoutFishSchool({ left, right }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const fishCount = left.count / left.markValue;
   const formation = schoolFormation(fishCount);
@@ -101,11 +102,11 @@ export function layoutFishSchool({ left, right }, measureText, options) {
   };
   const baseSchoolWidth = Math.ceil(Math.max(formationWidth, TEXT.school));
   const school = block(left, baseSchoolWidth);
-  const format = amountFormatter([left.count, left.markValue]);
+  const format = amountFormatter([left.count, left.markValue], undefined, localize.language);
   const keyInset = FISH.reach * 2 + TEXT.markGap;
   const keyWidth = baseSchoolWidth - keyInset;
-  const keyValue = wrapLines(`Each fish = ${format(left.markValue)} of ${format(left.count)} ${left.unit}`, { style: TYPE_SCALE.smallStrong, maxWidth: keyWidth, wordCap: Infinity, measureText });
-  const keyNote = wrapLines(`${fishCount} fish · schematic outline and rival size`, { style: TYPE_SCALE.small, maxWidth: keyWidth, measureText });
+  const keyValue = wrapLines(localize("Each fish = {0} of {1} {2}", [format(left.markValue), format(left.count), left.unit]), { style: TYPE_SCALE.smallStrong, maxWidth: keyWidth, wordCap: Infinity, measureText });
+  const keyNote = wrapLines(localize("{0} fish · schematic outline and rival size", [fishCount]), { style: TYPE_SCALE.small, maxWidth: keyWidth, measureText });
   const schoolColumn = Math.ceil(Math.max(baseSchoolWidth, school.width, keyInset + Math.max(keyValue.width, keyNote.width)));
   const axisY = roundCoordinate(padding + Math.max(-formation.minY, RIVAL.halfHeight));
   const offset = [roundCoordinate(padding + schoolColumn - formation.maxX), axisY];

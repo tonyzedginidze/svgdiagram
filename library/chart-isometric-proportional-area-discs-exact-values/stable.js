@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText } from "svgdiagram-ai/kit";
 import { ProportionalDiscsBody, layoutProportionalDiscs } from "./chart-isometric-proportional-area-discs-exact-values.jsx";
 
 export const id = "chart-isometric-proportional-area-discs-exact-values";
@@ -54,8 +54,8 @@ export function validate(value) {
   return { ...presentationText(value), valueLabel, ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), nodes };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutProportionalDiscs(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutProportionalDiscs(chart, measureText, options, localize);
   return { body: React.createElement(ProportionalDiscsBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

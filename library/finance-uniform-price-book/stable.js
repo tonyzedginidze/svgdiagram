@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { UniformPriceBookBody, layoutUniformPriceBook } from "./finance-uniform-price-book.jsx";
@@ -41,8 +42,8 @@ export function validate(input) {
   if (bids.reduce((sum, bid) => sum + bid.quantity, 0) <= quantity) throw new TypeError("Offered supply must be oversubscribed");
   return { ...presentationText(input), unit, quantity, bids };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutUniformPriceBook(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutUniformPriceBook(parameters, measureText, options, localize);
   return { body: React.createElement(UniformPriceBookBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

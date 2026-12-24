@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, contrastRatio, evenCeil, mixHex, pointOnCircle, readableInk, seriesColors,
   styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -7,7 +8,7 @@ import {
 const WHEEL = Object.freeze({ inner: 63, step: 25, rim: 22, padding: 29, ruler: 4, gap: 36, peakOpacity: 0.085 });
 const angle = (tick, horizon) => 360 * tick / horizon;
 
-export function layoutRecurringWorkRendezvous({ routines, horizonLength, timeUnit }, measureText, options) {
+export function layoutRecurringWorkRendezvous({ routines, horizonLength, timeUnit }, measureText, options, localize = englishLabels) {
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 192) => wrapLines(text, { measureText, style, maxWidth, wordCap: maxWidth + 38 });
   const marks = new Map();
   const rings = routines.map(({ name, firstDue, repeatEvery }, index) => {
@@ -19,29 +20,29 @@ export function layoutRecurringWorkRendezvous({ routines, horizonLength, timeUni
     const radius = WHEEL.inner + WHEEL.step * index;
     return {
       index, radius, due: values, markerRadius: Math.min(3.65, radius * Math.sin(Math.PI / horizonLength) * 0.87),
-      name: fit(name, TYPE_SCALE.smallStrong), pattern: fit("First " + firstDue + " · every " + repeatEvery + " " + timeUnit),
+      name: fit(name, TYPE_SCALE.smallStrong), pattern: fit(localize("First {0} · every {1} {2}", [firstDue, repeatEvery, timeUnit])),
     };
   });
   const days = [...marks.entries()].sort(([a], [b]) => a - b);
   const simultaneous = days.filter(([, indices]) => indices.length > 1);
   const peak = Math.max(...days.map(([, indices]) => indices.length));
   const summary = wrapTitleBlock({
-    eyebrow: "Most routines due together", title: peak + (peak === 1 ? " routine" : " routines"),
-    description: simultaneous.length + (simultaneous.length === 1 ? " shared due time" : " shared due times") + " across the supplied window",
+    eyebrow: localize("Most routines due together"), title: localize(peak === 1 ? "{0} routine" : "{0} routines", [peak]),
+    description: localize("{0} across the supplied window", [simultaneous.length + (simultaneous.length === 1 ? localize(" shared due time") : localize(" shared due times"))]),
   }, { measureText, style: styleText(options), maxWidth: 310, wordCap: 349 });
   const outer = rings.at(-1).radius + WHEEL.rim;
   const cx = outer + WHEEL.padding + 12;
   const cy = summary.height + outer + WHEEL.padding + 23;
   const side = cx + outer + WHEEL.padding + WHEEL.gap;
   const windowText = fit(horizonLength + " " + timeUnit, TYPE_SCALE.bodyStrong, 114);
-  const center = fit("Window", TYPE_SCALE.small);
+  const center = fit(localize("Window"), TYPE_SCALE.small);
   let rowY = summary.height + 28;
   const ringRows = rings.map((ring) => {
     const result = { ...ring, y: rowY };
     rowY += ring.name.height + ring.pattern.height + 10;
     return result;
   });
-  const tableHeaders = [fit("Shared due time", TYPE_SCALE.smallStrong), fit("Routines due", TYPE_SCALE.smallStrong)];
+  const tableHeaders = [fit(localize("Shared due time"), TYPE_SCALE.smallStrong), fit(localize("Routines due"), TYPE_SCALE.smallStrong)];
   const headerY = rowY + 10;
   rowY = headerY + 20;
   const sharedRows = simultaneous.map(([value, indices]) => {
@@ -55,7 +56,7 @@ export function layoutRecurringWorkRendezvous({ routines, horizonLength, timeUni
   const labels = [...new Set(Array.from({ length: tickCount }, (_, i) => Math.round(horizonLength * (i + 1) / tickCount)))];
   const spoke = (r, value) => pointOnCircle({ cx, cy, radius: r, angle: angle(value, horizonLength) });
   const ticks = Array.from({ length: horizonLength }, (_, i) => i + 1);
-  const none = simultaneous.length === 0 ? fit("No shared due times") : null;
+  const none = simultaneous.length === 0 ? fit(localize("No shared due times")) : null;
   const sideTrackX = Math.max(tableHeaders[0].width + 25, 103);
   return {
     width: evenCeil(side + Math.max(208, sideTrackX + tableHeaders[1].width + 22, ...ringRows.map((row) => row.pattern.width + 20))),

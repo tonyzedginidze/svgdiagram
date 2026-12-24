@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Surface, TYPE_SCALE, TextLines, TitleBlock, accentShade, accentTint, amountFormatter, evenCeil, layoutVoronoiTreemap, measureLines, mixHex, offsetBand,
   roundCoordinate, roundedPolygonPath, spreadLabels, styleGeometry, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -35,10 +36,10 @@ function bladeLayout(group, { height, slope, base, direction }) {
   };
 }
 
-export function layoutCellBlades({ effect, unit, categories, causes }, measureText, options) {
+export function layoutCellBlades({ effect, unit, categories, causes }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const total = sumAmounts(causes.map((cause) => cause.count));
-  const format = amountFormatter(causes.map((cause) => cause.count));
+  const format = amountFormatter(causes.map((cause) => cause.count), undefined, localize.language);
   const groups = categories.map((name) => {
     const members = causes.filter((cause) => cause.category === name).map((cause) => {
       const label = wrapLines(cause.label, { style: TYPE_SCALE.body, maxWidth: TEXT.label, wordCap: TEXT.wordCap, measureText });
@@ -84,7 +85,7 @@ export function layoutCellBlades({ effect, unit, categories, causes }, measureTe
   const headLength = Math.ceil(HEAD.padX * 2 + Math.max(effectBlock.width, totalBlock.width) + headHalf * HEAD.nose);
   const spineY = Math.round(padding + Math.max(nameHeight + BLADE.nameGap + BLADE.gap + height, headHalf));
   const width = evenCeil(headBackX + headLength + padding);
-  const note = measureLines([`Areas to scale · ${unit}`], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize("Areas to scale · {0}", [unit])], { style: TYPE_SCALE.small, measureText });
 
   const placed = blades.map((blade, index) => {
     const rootX = rootXs[Math.floor(index / 2)], { direction } = blade;

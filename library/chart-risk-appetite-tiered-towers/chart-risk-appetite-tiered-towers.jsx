@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   amountFormatter,
   boxFaces,
   Connector,
@@ -51,11 +52,11 @@ const ZONE_TONES = Object.freeze({ appetite: STATUS_TONES.positive, tolerance: S
 const ZONE_NAMES = Object.freeze({ appetite: "Appetite", tolerance: "Tolerance", capacity: "Capacity" });
 
 // Where an exposure stands against its own limits: the framework's zone it falls in, inclusive of each upper limit.
-export function exposureStatus({ appetite, tolerance, capacity, exposure }) {
-  if (exposure <= appetite) return { label: "Within appetite", tone: STATUS_TONES.positive };
-  if (exposure <= tolerance) return { label: "Within tolerance", tone: STATUS_TONES.warning };
-  if (exposure <= capacity) return { label: "Beyond tolerance", tone: STATUS_TONES.negative };
-  return { label: "Over capacity", tone: STATUS_TONES.negative };
+export function exposureStatus({ appetite, tolerance, capacity, exposure }, localize = englishLabels) {
+  if (exposure <= appetite) return { label: localize("Within appetite"), tone: STATUS_TONES.positive };
+  if (exposure <= tolerance) return { label: localize("Within tolerance"), tone: STATUS_TONES.warning };
+  if (exposure <= capacity) return { label: localize("Beyond tolerance"), tone: STATUS_TONES.negative };
+  return { label: localize("Over capacity"), tone: STATUS_TONES.negative };
 }
 
 // The solids of one tower bottom to top, split around the collar so painting in order hides what the collar encloses:
@@ -69,13 +70,13 @@ function towerPieces(levels, exposureZ) {
   return [...below.map((tier) => ({ kind: "tier", ...tier })), ...post, { kind: "collar", from: collarBase, to: exposureZ }, ...above.map((tier) => ({ kind: "tier", ...tier }))];
 }
 
-export function layoutRiskTowers({ exposureLabel, prefix, suffix, risks }, measureText, options) {
+export function layoutRiskTowers({ exposureLabel, prefix, suffix, risks }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter(risks.flatMap((risk) => [...LIMITS.map((limit) => risk[limit]), risk.exposure]), { prefix, suffix });
+  const format = amountFormatter(risks.flatMap((risk) => [...LIMITS.map((limit) => risk[limit]), risk.exposure]), { prefix, suffix }, localize.language);
   const highest = Math.max(...risks.flatMap((risk) => [risk.capacity, risk.exposure]));
   const half = TOWER.halfWidth, reach = (1 + 2 * COLLAR.margin) * half;
   const limitLabels = risks.map((risk) => LIMITS.map((limit) => wrapLines(format(risk[limit]), { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.wordCap, measureText })));
-  const statuses = risks.map(exposureStatus);
+  const statuses = risks.map((risk) => exposureStatus(risk, localize));
   const pills = risks.map((risk) => measurePill(format(risk.exposure), { size: COLUMN.pillSize, measureText }));
   const statusPills = statuses.map((status) => measurePill(status.label, { size: COLUMN.pillSize, measureText }));
   const columnWidth = Math.max(...limitLabels.flat().map((label) => label.width), ...pills.map((pill) => pill.width));
@@ -137,8 +138,8 @@ export function layoutRiskTowers({ exposureLabel, prefix, suffix, risks }, measu
 
   const keyHeading = wrapEyebrow(exposureLabel, { maxWidth: KEY.maxWidth, wordCap: KEY.maxWidth, measureText });
   const keyItems = [
-    ...LIMITS.map((limit) => ({ limit, item: measureLegendItem({ label: ZONE_NAMES[limit] }, { maxWidth: KEY.maxWidth, measureText }) })),
-    { limit: "exposure", item: measureLegendItem({ label: "Current exposure" }, { maxWidth: KEY.maxWidth, measureText }) },
+    ...LIMITS.map((limit) => ({ limit, item: measureLegendItem({ label: localize(ZONE_NAMES[limit]) }, { maxWidth: KEY.maxWidth, measureText }) })),
+    { limit: "exposure", item: measureLegendItem({ label: localize("Current exposure") }, { maxWidth: KEY.maxWidth, measureText }) },
   ];
   const keyWidth = keyHeading.width + keyItems.reduce((sum, { item }) => sum + KEY.itemGap + item.width, 0);
   const keyHeight = Math.max(keyHeading.height, ...keyItems.map(({ item }) => item.height));

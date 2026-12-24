@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredText,
 } from "svgdiagram-ai/kit";
 import { EvidenceSourceFoldsBody, layoutEvidenceSourceFolds } from "./framework-evidence-source-folds.jsx";
@@ -76,8 +77,8 @@ export function validate(input) {
   return { ...presentationText(input), evidenceRecords };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutEvidenceSourceFolds(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutEvidenceSourceFolds(parameters, measureText, options, localize);
   return { body: React.createElement(EvidenceSourceFoldsBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

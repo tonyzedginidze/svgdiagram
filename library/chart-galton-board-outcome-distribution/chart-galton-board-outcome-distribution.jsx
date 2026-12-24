@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface, TYPE_SCALE, TextFitError, TextLines, amountFormatter, centeredBaseline, evenCeil, measureLines, mixHex, roundCoordinate, scopedId, styleGeometry, styleText, sumAmounts,
   useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -67,14 +68,14 @@ function cornerBlock(lines, { edge, side, top, obstacles, measureText }) {
   return null;
 }
 
-export function layoutGaltonBoard({ label, unit, countLabel, start, binWidth, target, targetLabel, markValue, counts }, measureText, options) {
+export function layoutGaltonBoard({ label, unit, countLabel, start, binWidth, target, targetLabel, markValue, counts }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const bins = counts.length;
   const edgeValues = Array.from({ length: bins + 1 }, (_, index) => start + index * binWidth);
   const targetEdge = (target - start) / binWidth;
   const below = sumAmounts(counts.slice(0, targetEdge)), above = sumAmounts(counts.slice(targetEdge)), total = sumAmounts(counts);
-  const format = amountFormatter([...edgeValues, ...counts, markValue, total]);
-  const formatUnit = amountFormatter([...edgeValues], { suffix: unit });
+  const format = amountFormatter([...edgeValues, ...counts, markValue, total], undefined, localize.language);
+  const formatUnit = amountFormatter([...edgeValues], { suffix: unit }, localize.language);
   const line = (text, textStyle) => measureLines([text], { style: textStyle, measureText });
 
   const countTexts = counts.map((count) => line(format(count), TYPE_SCALE.smallStrong));
@@ -96,8 +97,8 @@ export function layoutGaltonBoard({ label, unit, countLabel, start, binWidth, ta
   const sides = [-1, 1];
   const cornerEdges = [innerLeft + CORNER.inset, innerRight - CORNER.inset];
   const totalLines = [
-    [[`${format(below)} ${countLabel}`, style.title], [`below ${formatUnit(target)}`, TYPE_SCALE.small]],
-    [[`${format(above)} ${countLabel}`, style.title], [`at or above ${formatUnit(target)}`, TYPE_SCALE.small]],
+    [[`${format(below)} ${countLabel}`, style.title], [localize("below {0}", [formatUnit(target)]), TYPE_SCALE.small]],
+    [[`${format(above)} ${countLabel}`, style.title], [localize("at or above {0}", [formatUnit(target)]), TYPE_SCALE.small]],
   ];
   const firstPossibleHopper = innerTop + HOPPER.top;
   const firstPossiblePeg = firstPossibleHopper + HOPPER.height + HOPPER.gap;
@@ -156,7 +157,7 @@ export function layoutGaltonBoard({ label, unit, countLabel, start, binWidth, ta
   const axis = wrapLines(`${label} (${unit})`, { style: TYPE_SCALE.smallStrong, maxWidth: innerWidth, measureText });
   const axisTop = edgeTop + TYPE_SCALE.small.lineSpacing + RULER.axisGap;
 
-  const keyTexts = [`Each ball: ${format(markValue)} of ${format(total)} ${countLabel}`, `${targetLabel}: ${formatUnit(target)}`].map((text) =>
+  const keyTexts = [localize("Each ball: {0} of {1} {2}", [format(markValue), format(total), countLabel]), `${targetLabel}: ${formatUnit(target)}`].map((text) =>
     wrapLines(text, { style: TYPE_SCALE.small, maxWidth: frameRight - frameLeft - KEY.dash - KEY.textGap, wordCap: Infinity, measureText }));
   const keyWidths = [KEY.ball + KEY.textGap + keyTexts[0].width, KEY.dash + KEY.textGap + keyTexts[1].width];
   const keyTop = axisTop + axis.height + KEY.gap;

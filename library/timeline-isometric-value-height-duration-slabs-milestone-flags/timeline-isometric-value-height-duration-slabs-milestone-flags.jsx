@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   amountFormatter,
   boxFaces,
   castShadow,
@@ -148,8 +149,8 @@ function pageScale(durations, captions, boundaryYears, span) {
   return scale;
 }
 
-function measureKey(valueLabel, measureText, style) {
-  const rows = [["Slab height", valueLabel], ["Slab length", "Years in the phase"]].map(([heading, text]) => {
+function measureKey(valueLabel, measureText, style, localize) {
+  const rows = [[localize("Slab height"), valueLabel], [localize("Slab length"), localize("Years in the phase")]].map(([heading, text]) => {
     const eyebrow = wrapEyebrow(heading, { maxWidth: KEY.maxWidth, measureText });
     const body = wrapLines(text, { style: style.description, maxWidth: KEY.maxWidth, measureText });
     return { eyebrow, body, height: eyebrow.height + KEY.lineGap + body.height };
@@ -157,11 +158,11 @@ function measureKey(valueLabel, measureText, style) {
   return { rows, width: Math.max(...rows.flatMap((row) => [row.eyebrow.width, row.body.width])), height: rows.reduce((sum, row) => sum + row.height, 0) + KEY.rowGap };
 }
 
-export function layoutValueSlabs({ valueLabel, prefix, suffix, phases, milestones }, measureText, options) {
+export function layoutValueSlabs({ valueLabel, prefix, suffix, phases, milestones }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
   const first = yearOf(phases[0].start), span = yearOf(phases.at(-1).end) - first;
   const durations = phases.map((phase) => yearOf(phase.end) - yearOf(phase.start));
-  const format = amountFormatter(phases.map((phase) => phase.value), { prefix, suffix });
+  const format = amountFormatter(phases.map((phase) => phase.value), { prefix, suffix }, localize.language);
   const captions = measureCaptions(phases, format, measureText, style, geometry.textScale);
   const boundaries = [...phases.map((phase) => phase.start), phases.at(-1).end];
   const boundaryYears = boundaries.map((year) => wrapLines(year, { style: TYPE_SCALE.bodyStrong, maxWidth: SLAB.minLength, measureText }));
@@ -172,7 +173,7 @@ export function layoutValueSlabs({ valueLabel, prefix, suffix, phases, milestone
   const heights = phases.map((phase) => roundCoordinate(valuePosition(phase.value, 0, highest) * SLAB.plotHeight));
   const plinthHeight = evenCeil(PLINTH.tick + PLINTH.tickGap + Math.max(...boundaryYears.map((year) => year.height)) + PLINTH.padding);
   const flags = measureFlags(yearGroups(milestones, phases), measureText, style, geometry.textScale);
-  const key = measureKey(valueLabel, measureText, style);
+  const key = measureKey(valueLabel, measureText, style, localize);
   const unit = { unitX: 1, unitY: SLAB.recede, unitZ: 1 };
 
   const place = (project) => {

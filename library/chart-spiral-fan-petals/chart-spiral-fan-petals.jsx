@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   StableIcon,
   LINE_WIDTHS,
@@ -135,7 +136,7 @@ function spiralAngles(scales) {
   });
 }
 
-export function layoutSpiralFanPetals(parameters, measureText, options = {}) {
+export function layoutSpiralFanPetals(parameters, measureText, options = {}, localize = englishLabels) {
   const { hub, segments, prefix, suffix } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -145,7 +146,7 @@ export function layoutSpiralFanPetals(parameters, measureText, options = {}) {
   const markerR = markerExtent("sm", "ring");
 
   const maxValue = Math.max(...segments.map((s) => s.value));
-  const formatValue = amountFormatter(segments.map((s) => s.value), { prefix: prefix ?? "", suffix: suffix ?? "" });
+  const formatValue = amountFormatter(segments.map((s) => s.value), { prefix: prefix ?? "", suffix: suffix ?? "" }, localize.language);
   const scales = segments.map((s) => Math.sqrt(s.value / maxValue));
   const angles = spiralAngles(scales);
 
@@ -215,7 +216,7 @@ export function layoutSpiralFanPetals(parameters, measureText, options = {}) {
   const midY = evenCeil(FAN.topPad + bodyH / 2);
   const cy = roundCoordinate(midY - fanCenterOffsetY);
 
-  const noteBlock = measureLines(["Petal area proportional to value"], { style: TYPE_SCALE.small, measureText });
+  const noteBlock = measureLines([localize("Petal area proportional to value")], { style: TYPE_SCALE.small, measureText });
   const contentBottom = evenCeil(midY + bodyH / 2);
   const noteTop = evenCeil(contentBottom + FAN.noteGap);
   const height = evenCeil(noteTop + noteBlock.height + FAN.bottomPad);

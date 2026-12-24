@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   StyleSolid,
   Surface,
@@ -49,9 +50,9 @@ export function cascadeLevels(stages, losses) {
 
 // A kept share of a whole as rounded text that never reads complete or empty when it is not (countShareText), worked
 // on the two amounts' exact common decimal grid.
-function shareText(part, whole) {
+function shareText(part, whole, localize) {
   const { values } = decimalIntegerGrid([part, whole]);
-  return countShareText(values[0], values[1]);
+  return countShareText(values[0], values[1], localize.language);
 }
 
 // A front-on oblique view: u runs right along the shared scale (scale pixels per unit), v from the back (0) to the front
@@ -80,11 +81,11 @@ function glyphFaces(x, y, size) {
   return { faces: boxFaces(project, [0, 0, 0], [1, 1, 2 * size]), edges: ghostEdges(project, [[0, 1]], 0, 2 * size) };
 }
 
-export function layoutLossCascade({ stages, losses, overallLabel, suffix }, measureText, options) {
+export function layoutLossCascade({ stages, losses, overallLabel, suffix }, measureText, options, localize = englishLabels) {
   const text = styleText(options), geometry = styleGeometry(options);
   const levels = cascadeLevels(stages, losses);
   const total = levels[0].amount, top = levels.at(-1).amount;
-  const format = amountFormatter([...levels.map((level) => level.amount), ...losses.map((loss) => loss.value)], { suffix });
+  const format = amountFormatter([...levels.map((level) => level.amount), ...losses.map((loss) => loss.value)], { suffix }, localize.language);
   const wrap = (content, style, maxWidth) => wrapLines(content, { style, maxWidth, wordCap: Infinity, measureText });
   const scaled = (width) => width * geometry.textScale;
 
@@ -95,8 +96,8 @@ export function layoutLossCascade({ stages, losses, overallLabel, suffix }, meas
     const name = wrap(loss.label, text.description, scaled(TAG.maxWidth)), value = wrap(format(loss.value), text.title, scaled(TAG.maxWidth));
     return { loss, name, value, width: Math.max(name.width, value.width), height: name.height + TAG.lineGap + value.height };
   }));
-  const rates = levels.map((level, index) => index ? { name: wrap(stages[index].rateLabel, text.description, scaled(160)), value: wrap(shareText(level.amount, levels[index - 1].amount), text.title, scaled(160)) } : null);
-  const overall = { name: wrap(overallLabel, text.description, scaled(160)), value: wrap(shareText(top, total), TYPE_SCALE.display, scaled(160)) };
+  const rates = levels.map((level, index) => index ? { name: wrap(stages[index].rateLabel, text.description, scaled(160)), value: wrap(shareText(level.amount, levels[index - 1].amount, localize), text.title, scaled(160)) } : null);
+  const overall = { name: wrap(overallLabel, text.description, scaled(160)), value: wrap(shareText(top, total, localize), TYPE_SCALE.display, scaled(160)) };
 
   // One scale for every length: wide enough for the starting total's plot width and for each level's name and amount
   // on its own kept front face.
@@ -108,7 +109,7 @@ export function layoutLossCascade({ stages, losses, overallLabel, suffix }, meas
   const height = evenCeil(Math.max(...faces.map((face) => faceHeight(face) + 2 * SLAB.facePadding), tagHeight + TAG.leaderGap + TAG.clearance, rateHeight + 2 * RATE.lineGap));
   const D = SLAB.depth;
   const rateTextWidth = Math.max(overall.name.width, overall.value.width, ...rates.filter(Boolean).map((rate) => Math.max(rate.name.width, rate.value.width)));
-  const keyTexts = ["Solid layer: amount kept", "Dashed block: one loss, cut away", "Every length on one scale"].map((entry) => wrap(entry, text.description, scaled(KEY.textWidth)));
+  const keyTexts = [localize("Solid layer: amount kept"), localize("Dashed block: one loss, cut away"), localize("Every length on one scale")].map((entry) => wrap(entry, text.description, scaled(KEY.textWidth)));
   const colorOf = (index) => index - 1;
 
   const place = (x, y) => {

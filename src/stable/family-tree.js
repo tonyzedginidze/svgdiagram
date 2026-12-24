@@ -225,10 +225,10 @@ export function requireEveryPerson(family, reached, view) {
 }
 
 // A lifespan as written in family trees: 1932–2011, 1985– for a living person, –1944 when only the death is known.
-export function lifespanText(person, { explicitYears = false } = {}) {
+export function lifespanText(person, { explicitYears = false } = {}, localize = text => text) {
   const [birth, death] = familyYearFields(explicitYears);
   const { [birth]: start, [death]: end, vitalStatus } = person;
   const dates = start === undefined && end === undefined ? undefined : `${start ?? "?"}–${end ?? (vitalStatus === "living" ? "" : "?")}`;
-  const status = vitalStatus === "living" ? "Living" : vitalStatus === "deceased" && end === undefined ? "Deceased" : undefined;
+  const status = vitalStatus === "living" ? localize("Living") : vitalStatus === "deceased" && end === undefined ? localize("Deceased") : undefined;
   return [dates, status].filter(Boolean).join(" · ") || undefined;
 }

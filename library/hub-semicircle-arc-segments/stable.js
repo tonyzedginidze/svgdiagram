@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredIcon, requiredText,
 } from "svgdiagram-ai/kit";
@@ -82,8 +83,8 @@ export function validate(value) {
   return { ...presentationText(value), hub, segments };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutSemicircleFan(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSemicircleFan(parameters, measureText, options, localize);
   return { body: React.createElement(SemicircleFanBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

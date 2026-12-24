@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   presentationText,
   presentationInstruction,
@@ -82,8 +83,8 @@ export function validate(value) {
     changes,
   };
 }
-export function render(parameters, { measureText }) {
-  const layout = layoutDiagram(parameters, measureText);
+export function render(parameters, { measureText, label: localize = englishLabels }) {
+  const layout = layoutDiagram(parameters, measureText, localize);
   return {
     body: React.createElement(DiagramBody, { layout }),
     width: layout.width,

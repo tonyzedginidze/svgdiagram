@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   TextLines,
@@ -29,10 +30,10 @@ const KEY = Object.freeze({ maxWidth: 200, gap: 4 });
 // The panel's padding around everything drawn.
 const PANEL = Object.freeze({ padding: 24 });
 
-export function layoutGrowthRings({ valueLabel, changeLabel, periods, prefix, suffix }, measureText) {
+export function layoutGrowthRings({ valueLabel, changeLabel, periods, prefix, suffix }, measureText, localize = englishLabels) {
   const totals = periods.map((period) => period.value);
   const added = totals.map((total, index) => (index ? sumAmounts([total, -totals[index - 1]]) : undefined));
-  const format = amountFormatter([...totals, ...added.slice(1)], { prefix, suffix });
+  const format = amountFormatter([...totals, ...added.slice(1)], { prefix, suffix }, localize.language);
   const line = (text, style) => wrapLines(text, { style, maxWidth: LEDGER.maxWidth, measureText });
   const cx = PANEL.padding + TRUNK.radius;
   const cy = PANEL.padding + TRUNK.radius;
@@ -59,9 +60,9 @@ export function layoutGrowthRings({ valueLabel, changeLabel, periods, prefix, su
   const keyLine = (text, style) => wrapLines(text, { style, maxWidth: KEY.maxWidth, measureText });
   let keyTop = PANEL.padding;
   const key = [
-    { block: keyLine(`Radius = ${valueLabel}`, TYPE_SCALE.smallStrong), role: "strong" },
-    { block: keyLine(`Ring thickness = ${changeLabel}`, TYPE_SCALE.small), role: "body" },
-    { block: keyLine("Areas are not to scale", TYPE_SCALE.small), role: "muted" },
+    { block: keyLine(localize("Radius = {0}", [valueLabel]), TYPE_SCALE.smallStrong), role: "strong" },
+    { block: keyLine(localize("Ring thickness = {0}", [changeLabel]), TYPE_SCALE.small), role: "body" },
+    { block: keyLine(localize("Areas are not to scale"), TYPE_SCALE.small), role: "muted" },
   ].map((entry) => {
     const top = keyTop;
     keyTop += entry.block.height + KEY.gap;

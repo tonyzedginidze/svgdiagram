@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, DASHES, LegendItem, Marker, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil,
   intersectAmountLines, markerExtent, measureLegendItem, mixHex, readableInk, roundCoordinate, seriesColors, styleText, useTheme,
   valueScale, wrapLines, wrapTitleBlock,
@@ -56,7 +57,7 @@ function cheapestIntervals(profiles) {
   return result;
 }
 
-export function layoutGraduatedPricingCrossover({ plans, bands: priceBands, unit, priceUnit }, measureText, options) {
+export function layoutGraduatedPricingCrossover({ plans, bands: priceBands, unit, priceUnit }, measureText, options, localize = englishLabels) {
   const profiles = plans.map((plan) => tariffLines({ ...plan, bands: priceBands.filter(({ group }) => group === plan.name) }));
   const width = profiles[0].at(-1).end;
   const costs = profiles.flatMap((lines) => [at(lines[0], 0), ...lines.map((line) => at(line, line.end))]);
@@ -64,7 +65,7 @@ export function layoutGraduatedPricingCrossover({ plans, bands: priceBands, unit
   const yScale = valueScale([0, Math.max(...costs, 1)], { ticks: 5 });
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 145) => wrapLines(text, { measureText, style, maxWidth, wordCap: Math.max(310, maxWidth) });
   const labels = [xScale, yScale].map(({ ticks }) => {
-    const format = amountFormatter(ticks);
+    const format = amountFormatter(ticks, undefined, localize.language);
     return ticks.map((tick) => fit(format(tick)));
   });
   const names = plans.map(({ name }) => measureLegendItem({ label: name },
@@ -81,10 +82,10 @@ export function layoutGraduatedPricingCrossover({ plans, bands: priceBands, unit
   if (span > VIEW.maxWidth) throw new TextFitError("Adjacent rate breaks or cheapest-interval boundaries cannot be drawn distinctly on the shared usage scale");
   const changes = intervals.length - 1;
   const summary = wrapTitleBlock({
-    eyebrow: "Changes in lowest-cost options", title: String(changes),
-    description: "Shading shows the gap to the next-lowest quote",
+    eyebrow: localize("Changes in lowest-cost options"), title: String(changes),
+    description: localize("Shading shows the gap to the next-lowest quote"),
   }, { measureText, style: styleText(options), maxWidth: 235, wordCap: 285 });
-  const titles = ["Usage (" + unit + ")", "Total charge (" + priceUnit + ")", "Cheapest intervals"].map((text) => fit(text, TYPE_SCALE.smallStrong, 200));
+  const titles = [localize("Usage ({0})", [unit]), localize("Total charge ({0})", [priceUnit]), localize("Cheapest intervals")].map((text) => fit(text, TYPE_SCALE.smallStrong, 200));
   const legendX = left + Math.max(summary.width + 26, 235);
   const legendY = Math.max(0, summary.height - Math.max(...names.map(({ height }) => height)));
   const legendEnd = legendX + names.reduce((sum, item) => sum + item.width, 0) + (names.length - 1) * VIEW.legendGap;
@@ -95,7 +96,7 @@ export function layoutGraduatedPricingCrossover({ plans, bands: priceBands, unit
   let rowY = top + titles[2].height + 11;
   let decimals = 2;
   while (new Set(boundaries.map((value) => value.toFixed(decimals))).size < boundaries.length) decimals++;
-  const formatRange = amountFormatter(boundaries);
+  const formatRange = amountFormatter(boundaries, undefined, localize.language);
   const displayBoundary = (value) => formatRange(Number(value.toFixed(decimals)));
   const bands = intervals.map(({ from, to, winners, samples }, i) => {
     const row = {
@@ -112,7 +113,7 @@ export function layoutGraduatedPricingCrossover({ plans, bands: priceBands, unit
     return row;
   });
   const roundedBounds = intervals.some(({ from, to }) => !Number.isInteger(from) || !Number.isInteger(to));
-  const note = roundedBounds ? fit("Fractional boundaries rounded to " + decimals + " decimal places", TYPE_SCALE.small, 294) : null;
+  const note = roundedBounds ? fit(localize("Fractional boundaries rounded to {0} decimal places", [decimals]), TYPE_SCALE.small, 294) : null;
   const axis = left + span;
   const ledgerX = axis + VIEW.ledgerGap;
   const detailX = ledgerX + Math.max(...bands.map(({ tag }) => tag.width)) + 10;

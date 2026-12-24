@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   DESIGN_STYLE_OPTIONS,
   presentationText,
@@ -127,8 +128,8 @@ export function validate(v) {
   return { ...presentationText(v), timeUnit, valueLabel, countLabel, atRiskTimes, groups, observations };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutSurvival(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSurvival(parameters, measureText, options, localize);
   return {
     body: React.createElement(SurvivalBody, { layout, options }),
     width: layout.width,

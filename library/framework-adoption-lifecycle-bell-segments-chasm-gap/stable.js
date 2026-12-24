@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { ADOPTER_SEGMENTS, AdoptionCurveBody, layoutAdoptionCurve } from "./framework-adoption-lifecycle-bell-segments-chasm-gap.jsx";
 
 export const id = "framework-adoption-lifecycle-bell-segments-chasm-gap";
@@ -66,8 +66,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(segments && { segments }), ...(chasm !== undefined && { chasm }), ...(highlight && { highlight }) };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutAdoptionCurve(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutAdoptionCurve(parameters, measureText, options, localize);
   return { body: React.createElement(AdoptionCurveBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

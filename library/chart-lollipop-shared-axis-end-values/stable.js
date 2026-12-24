@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -67,8 +68,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), bars };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutLollipop(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutLollipop(chart, measureText, options, localize);
   return {
     body: React.createElement(LollipopBody, { layout, options }),
     width: layout.width,

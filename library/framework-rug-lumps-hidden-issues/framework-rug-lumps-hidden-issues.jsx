@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, evenCeil, extrusionFaces, isometricProjection,
   mixHex, prismFaceFills, roundCoordinate, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -30,7 +31,7 @@ const SHADING = Object.freeze({ highlight: 0.7, shadow: 0.85 });
 
 const radiusOf = (months) => LUMP.spread * Math.sqrt(months);
 const bump = (height, radius, distance) => (distance >= radius ? 0 : (height * (1 + Math.cos((Math.PI * distance) / radius))) / 2);
-const monthsText = (months) => `${months} ${months === 1 ? "month" : "months"}`;
+const monthsText = (months, localize) => localize(months === 1 ? "{0} month" : "{0} months", [months]);
 
 // Lumps along the rug in the supplied order, alternating back and front rows, each as close to the last as lets
 // neighbouring footprints merge while no lump's tail reaches past share of another's height at that one's crest, so
@@ -145,12 +146,12 @@ function extentOf(geometry) {
   return { minX: Math.min(...points.map(([x]) => x)), maxX: Math.max(...points.map(([x]) => x)), minY: Math.min(...points.map(([, y]) => y)), maxY: Math.max(...points.map(([, y]) => y)) };
 }
 
-export function layoutRugLumps({ issues, valueLabel, unit }, measureText, options) {
+export function layoutRugLumps({ issues, valueLabel, unit }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter(issues.map((issue) => issue.value), { suffix: unit });
+  const format = amountFormatter(issues.map((issue) => issue.value), { suffix: unit }, localize.language);
   const texts = issues.map((issue) => {
     const title = wrapLines(issue.label, { style: style.title, maxWidth: LABEL.width, wordCap: Infinity, measureText });
-    const detail = wrapLines(`${format(issue.value)} · ${monthsText(issue.ageMonths)}`, { style: TYPE_SCALE.small, maxWidth: LABEL.width, wordCap: Infinity, measureText });
+    const detail = wrapLines(`${format(issue.value)} · ${monthsText(issue.ageMonths, localize)}`, { style: TYPE_SCALE.small, maxWidth: LABEL.width, wordCap: Infinity, measureText });
     return { title, detail, width: Math.ceil(Math.max(title.width, detail.width)), height: title.height + LABEL.titleGap + detail.height };
   });
   const placed = placeLumps(issues, Math.max(...issues.map((issue) => issue.value)));
@@ -177,7 +178,7 @@ export function layoutRugLumps({ issues, valueLabel, unit }, measureText, option
       };
     });
   });
-  const key = wrapLines(`Lump height: ${valueLabel} (${unit}) · Footprint area: months hidden · Placement: list order`, {
+  const key = wrapLines(localize("Lump height: {0} ({1}) · Footprint area: months hidden · Placement: list order", [valueLabel, unit]), {
     style: TYPE_SCALE.small, maxWidth: extent.maxX - extent.minX, measureText,
   });
   const contentBottom = Math.max(extent.maxY, ...labels.map((label) => label.top + label.text.height));

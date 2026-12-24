@@ -1,17 +1,18 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, readableInk,
   styleText, sumAmounts, useTheme, valuePosition, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
-export function layoutFundCashRealization({ unit, periods }, measureText, options) {
+export function layoutFundCashRealization({ unit, periods }, measureText, options, localize = englishLabels) {
   const title = (label, description, eyebrow) => wrapTitleBlock({ title: label, description, eyebrow }, {
     measureText, style: styleText(options), maxWidth: 177, wordCap: 260,
   });
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([text], { measureText, style });
   const allAmounts = periods.flatMap(({ capitalCall, distribution, netAssetValue }) => [capitalCall, distribution, netAssetValue]);
-  const format = amountFormatter(allAmounts);
-  const withDollar = unit.startsWith("$") && amountFormatter(allAmounts, { prefix: "$", suffix: unit.slice(1) });
+  const format = amountFormatter(allAmounts, undefined, localize.language);
+  const withDollar = unit.startsWith("$") && amountFormatter(allAmounts, { prefix: "$", suffix: unit.slice(1) }, localize.language);
   const money = (value) => withDollar ? withDollar(value) : format(value) + " " + unit;
   const rows = periods.map((period, i) => ({
     ...period,
@@ -23,18 +24,18 @@ export function layoutFundCashRealization({ unit, periods }, measureText, option
   const returned = sumAmounts(rows.map(({ distribution }) => distribution));
   const nav = rows.at(-1).netAssetValue;
   const totalValue = sumAmounts([...rows.map(({ distribution }) => distribution), nav]);
-  const multiple = (value) => value > 0 && value < 0.01 ? "Under 0.01×" : format(Number(value.toFixed(2))) + "×";
+  const multiple = (value) => value > 0 && value < 0.01 ? localize("Under 0.01×") : format(Number(value.toFixed(2))) + "×";
   const measures = [
-    title(multiple(returned / paid), money(returned) + " distributed", "DPI"),
-    title(multiple(nav / paid), money(nav) + " closing NAV", "RVPI"),
-    title(multiple(totalValue / paid), money(paid) + " paid in", "TVPI"),
+    title(multiple(returned / paid), localize("{0} distributed", [money(returned)]), "DPI"),
+    title(multiple(nav / paid), localize("{0} closing NAV", [money(nav)]), "RVPI"),
+    title(multiple(totalValue / paid), localize("{0} paid in", [money(paid)]), "TVPI"),
   ];
-  const notes = line("Multiples rounded to two decimals", TYPE_SCALE.small);
+  const notes = line(localize("Multiples rounded to two decimals"), TYPE_SCALE.small);
   const hi = Math.max(0, ...rows.flatMap(({ net, distribution }) => [net, distribution]));
   const lo = Math.min(0, ...rows.flatMap(({ net, capitalCall }) => [net, -capitalCall]));
   const ticks = [...new Set([lo, 0, hi])].map((value) => ({ value, text: line(format(value), TYPE_SCALE.small) }));
   const unitLabel = line(unit);
-  const legend = ["Calls", "Distributions", "Net cash to date"].map((label) => line(label, TYPE_SCALE.small));
+  const legend = [localize("Calls"), localize("Distributions"), localize("Net cash to date")].map((label) => line(label, TYPE_SCALE.small));
   const left = Math.max(36, ...ticks.map(({ text }) => text.width + 10));
   const legendStart = Math.max(left, unitLabel.width + 25);
   const headerEnd = legendStart + legend.reduce((sum, { width }) => sum + width + 26, 0);
@@ -49,7 +50,7 @@ export function layoutFundCashRealization({ unit, periods }, measureText, option
   return {
     rows: cells, measures, notes, left, right, side, top, bottom, zero: y(0), step: settledPitch, legendStart, legend,
     ticks: ticks.map(({ value, text }) => ({ value, text, y: y(value) })), unit: unitLabel,
-    navLabel: line("Closing NAV (" + unit + ")"), width: evenCeil(side + 16 + Math.max(notes.width, ...measures.map(({ width }) => width))),
+    navLabel: line(localize("Closing NAV ({0})", [unit])), width: evenCeil(side + 16 + Math.max(notes.width, ...measures.map(({ width }) => width))),
     height: evenCeil(Math.max(bottom + 87, measures.reduce((sum, block) => sum + block.height + 15, 0) + notes.height + 15)),
   };
 }

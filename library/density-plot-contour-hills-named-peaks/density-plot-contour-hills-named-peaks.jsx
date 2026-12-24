@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   Marker,
@@ -90,7 +91,7 @@ function placePeakLabels(peaks, { bounds, isLowland }) {
   return placed.sort((a, b) => a.index - b.index);
 }
 
-export function layoutContourDensity({ xAxis, yAxis, countLabel, groups }, measureText) {
+export function layoutContourDensity({ xAxis, yAxis, countLabel, groups }, measureText, localize = englishLabels) {
   const block = (text, style = TYPE_SCALE.small, maxWidth = KEY.maxWidth) => wrapLines(text, { style, maxWidth, measureText });
   const xLow = Math.min(...groups.map((group) => group.x - PLOT.spreads * group.width)), xHigh = Math.max(...groups.map((group) => group.x + PLOT.spreads * group.width));
   const yLow = Math.min(...groups.map((group) => group.y - PLOT.spreads * group.height)), yHigh = Math.max(...groups.map((group) => group.y + PLOT.spreads * group.height));
@@ -102,7 +103,7 @@ export function layoutContourDensity({ xAxis, yAxis, countLabel, groups }, measu
   const total = sumAmounts(counts);
   const levels = enclosingLevels(grid, { cellArea: ((xHigh - xLow) / columns) * ((yHigh - yLow) / rows), total, shares: ENCLOSED_PERCENTS.map((percent) => percent / 100) });
 
-  const xTicks = axisTicks(xLow, xHigh, amountFormatter([xLow, xHigh])), yTicks = axisTicks(yLow, yHigh, amountFormatter([yLow, yHigh]));
+  const xTicks = axisTicks(xLow, xHigh, amountFormatter([xLow, xHigh], undefined, localize.language)), yTicks = axisTicks(yLow, yHigh, amountFormatter([yLow, yHigh], undefined, localize.language));
   const xTickBlocks = xTicks.map((tick) => block(tick.text)), yTickBlocks = yTicks.map((tick) => block(tick.text));
   const axisTitle = (axis) => block(axis.label + (axis.unit ? ` (${axis.unit})` : ""), TYPE_SCALE.smallStrong, PLOT.width);
   const xTitle = axisTitle(xAxis), yTitle = axisTitle(yAxis);
@@ -116,8 +117,8 @@ export function layoutContourDensity({ xAxis, yAxis, countLabel, groups }, measu
   const bands = levels.map((level) => traceContours(grid, level)
     .map((loop) => `${loop.map(([column, row], index) => `${index ? "L" : "M"}${tenth(left + column * PLOT.cell)} ${tenth(top + row * PLOT.cell)}`).join("")}Z`).join(""));
 
-  const format = amountFormatter([...counts, total]);
-  const shares = shareTexts(counts);
+  const format = amountFormatter([...counts, total], undefined, localize.language);
+  const shares = shareTexts(counts, localize.language);
   const peaks = groups.map((group, index) => {
     const name = block(group.name, TYPE_SCALE.smallStrong), share = block(shares[index], TYPE_SCALE.smallStrong), count = block(format(group.count));
     return {
@@ -169,11 +170,11 @@ export function layoutContourDensity({ xAxis, yAxis, countLabel, groups }, measu
 
   const keyX = right + PROFILE.gap + PROFILE.depth + KEY.gap;
   const countHead = block(countLabel), totalText = block(format(total), TYPE_SCALE.title);
-  const bandHead = block("Share inside each contour");
-  const bandLabels = [...ENCLOSED_PERCENTS].reverse().map((percent, index) => (index % KEY_LABEL_EVERY ? undefined : block(`${percent}%`)));
-  const markLabel = block("Group center");
-  const profileLabel = block("Each measure on its own");
-  const note = block("Density modelled from each group's center, spread and count");
+  const bandHead = block(localize("Share inside each contour"));
+  const bandLabels = [...ENCLOSED_PERCENTS].reverse().map((percent, index) => (index % KEY_LABEL_EVERY ? undefined : block(localize.decimal(`${percent}%`))));
+  const markLabel = block(localize("Group center"));
+  const profileLabel = block(localize("Each measure on its own"));
+  const note = block(localize("Density modelled from each group's center, spread and count"));
   const swatchesHeight = ENCLOSED_PERCENTS.length * KEY.swatchHeight;
   const markRow = Math.max(markLabel.height, PEAK.markerReach * 2);
   const keyHeight = countHead.height + totalText.height + KEY.blockGap + bandHead.height + KEY.headGap + swatchesHeight + KEY.markGap + markRow * 2 + KEY.rowGap + KEY.noteGap + note.height;

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   SolidShadow,
   StyleSolid,
@@ -60,7 +61,7 @@ function measureStats(group, labels, style, measureText) {
   return { links, numbers, numberWidth, rowHeight, width: numberWidth + TEXT.labelGap + labelWidth, height: rowHeight * 2 };
 }
 
-export function layoutCompleteGraphPlatforms({ countLabel, edgeLabel, groups }, measureText, options) {
+export function layoutCompleteGraphPlatforms({ countLabel, edgeLabel, groups }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
   const labels = [countLabel, edgeLabel].map((label) => measureLines([label], { style: TYPE_SCALE.small, measureText }));
   const blocks = groups.map((group) => {
@@ -80,7 +81,7 @@ export function layoutCompleteGraphPlatforms({ countLabel, edgeLabel, groups }, 
   });
   const pegRadius = PEG.halfWidth / Math.SQRT2;
   const blockHeight = Math.max(...blocks.map((block) => block.height));
-  const note = measureLines([NOTE.text], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize(NOTE.text)], { style: TYPE_SCALE.small, measureText });
 
   const place = (project) => {
     const frontY = project([...diagonalFloorPoint([0, 0]), 0])[1];

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText,
   requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -62,8 +63,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutTrackItemStacks(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTrackItemStacks(parameters, measureText, options, localize);
   return { body: React.createElement(TrackItemStacksBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

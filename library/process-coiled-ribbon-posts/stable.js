@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -79,8 +80,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(durationUnit !== undefined && { durationUnit }), steps };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutCoiledRibbon(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCoiledRibbon(parameters, measureText, options, localize);
   return {
     body: React.createElement(CoiledRibbonBody, { layout, options }),
     width: layout.width,

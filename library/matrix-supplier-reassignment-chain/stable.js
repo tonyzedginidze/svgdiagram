@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredText,
 } from "svgdiagram-ai/kit";
 import { SupplierReassignmentChainBody, layoutSupplierReassignmentChain } from "./matrix-supplier-reassignment-chain.jsx";
@@ -133,8 +134,8 @@ export function validate(input) {
   return { ...presentationText(input), tasks, suppliers, edges, failedSupplierId };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutSupplierReassignmentChain(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSupplierReassignmentChain(parameters, measureText, options, localize);
   return { body: React.createElement(SupplierReassignmentChainBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

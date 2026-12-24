@@ -6,15 +6,15 @@ import { TitleBlock } from '../primitives/text-lines.jsx';
 import { itemColors } from '../color/palette.js';
 import { useTheme } from '../themes/theme-context.js';
 
-export function layoutSeriesPlot(parameters, measureText, options, mode) {
+export function layoutSeriesPlot(parameters, measureText, options, mode, language) {
   const { categories, series, prefix, suffix } = parameters;
   const stacked = mode.startsWith('stacked');
   const horizontal = mode === 'stacked-horizontal';
   const totals = stacked ? categories.map((_, i) => sumAmounts(series.map(s => s.values[i]))) : [];
   const values = stacked ? totals : series.flatMap(s => s.values);
-  const format = amountFormatter(values, { prefix, suffix });
+  const format = amountFormatter(values, { prefix, suffix }, language);
   const legend = measureChartLegend(series.map(s => s.name + (prefix || suffix ? ` (${[prefix, suffix].filter(Boolean).join(' ')})` : '')), measureText, options);
-  const plot = layoutCategoryPlot({ labels: categories, values, valueLabels: totals.map(format), horizontal, top: legend.height, minimumWidth: Math.max(620, legend.width), measureText, options });
+  const plot = layoutCategoryPlot({ language, labels: categories, values, valueLabels: totals.map(format), horizontal, top: legend.height, minimumWidth: Math.max(620, legend.width), measureText, options });
   const starts = stacked ? categories.map((_, i) => series.map((_, j) => j ? sumAmounts(series.slice(0, j).map(s => s.values[i])) : 0)) : [];
   const positions = series.map((s, j) => s.values.map((value, i) => {
     const start = stacked ? starts[i][j] : 0, end = stacked ? sumAmounts([start, value]) : value;

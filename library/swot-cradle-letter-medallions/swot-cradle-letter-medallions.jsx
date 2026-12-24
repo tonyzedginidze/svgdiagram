@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BULLET_GEOMETRY,
   Badge,
   Bullet,
@@ -133,7 +134,7 @@ function cradleAccentArc({ col, row, cx, cy, cradleRadius }) {
   };
 }
 
-export function layoutSwotCradle(parts, measureText) {
+export function layoutSwotCradle(parts, measureText, localize = englishLabels) {
   const cradleRadius = SWOT.hubRadius + SWOT.cradleGap;
   const headerBadgeDim = badgeDimensions(SWOT.headerBadgeSize).badgeSize;
   const bulletW = BULLET_GEOMETRY.dot.width;
@@ -143,7 +144,7 @@ export function layoutSwotCradle(parts, measureText) {
   const measured = QUADRANTS.map((quad) => {
     const spec = SWOT_PARTS.find((part) => part.key === quad.key);
     const data = parts[quad.key];
-    const headingText = data.label ?? spec.label;
+    const headingText = data.label ?? localize(spec.label);
     const letter = [...headingText.trim()][0].toUpperCase();
     const heading = wrapLines(headingText, {
       style: HEADER_STYLE,
@@ -254,7 +255,7 @@ export function layoutSwotCradle(parts, measureText) {
     };
   });
 
-  const hubLabel = measureLines(["SWOT"], { style: HUB_TEXT_STYLE, measureText });
+  const hubLabel = measureLines([localize("SWOT")], { style: HUB_TEXT_STYLE, measureText });
   const width = Math.ceil(rightQuadX + quadWidth + overhang);
   const height = Math.ceil(bottomQuadY + quadHeight + Math.max(overhang, SWOT.shadowDy));
 

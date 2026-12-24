@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, DASHES, LegendItem, Marker, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, contactShadow, evenCeil,
   extrusionFaces, markerExtent, measureLegendItem, measureLines, mixHex, prismFaceFills, roundCoordinate, scopedId, styleGeometry, styleText, sumAmounts, useTheme, valueScale, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -47,20 +48,20 @@ function hull(points) {
   return [...chain(sorted).slice(0, -1), ...chain([...sorted].reverse()).slice(0, -1)];
 }
 
-function marginText(margin, format) {
-  if (margin > 0) return `Cleared by ${format(margin)}`;
-  if (margin < 0) return `Missed by ${format(-margin)}`;
-  return "Level with the bar";
+function marginText(margin, format, localize) {
+  if (margin > 0) return localize("Cleared by {0}", [format(margin)]);
+  if (margin < 0) return localize("Missed by {0}", [format(-margin)]);
+  return localize("Level with the bar");
 }
 
-export function layoutHighJump({ periods, targetLabel, valueLabel, prefix, suffix }, measureText, options) {
+export function layoutHighJump({ periods, targetLabel, valueLabel, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const style = styleText(options);
   const amounts = periods.flatMap((period) => [period.target, period.value]);
   const margins = periods.map((period) => sumAmounts([period.value, -period.target]));
-  const format = amountFormatter([...amounts, ...margins], { prefix, suffix });
+  const format = amountFormatter([...amounts, ...margins], { prefix, suffix }, localize.language);
   const scale = valueScale(amounts, { ticks: SCALE.ticks });
-  const tickFormat = amountFormatter(scale.ticks, { prefix, suffix });
+  const tickFormat = amountFormatter(scale.ticks, { prefix, suffix }, localize.language);
   const tickTexts = scale.ticks.map((tick) => measureLines([tickFormat(tick)], { style: TYPE_SCALE.small, measureText }));
   const plot = Math.ceil(Math.max(SCALE.plot, scale.minimumLength(tickTexts.map((text) => text.height), SCALE.tickGap)));
   const zOf = (amount) => SCALE.lift + scale.position(amount) * plot;
@@ -73,7 +74,7 @@ export function layoutHighJump({ periods, targetLabel, valueLabel, prefix, suffi
     const blocks = [
       { block: wrap(format(period.value), style.title), role: "value" },
       { block: wrap(`${targetLabel} ${format(period.target)}`, TYPE_SCALE.small), role: "target" },
-      { block: wrap(marginText(margins[index], format), TYPE_SCALE.smallStrong), role: margins[index] < 0 ? "missed" : "cleared" },
+      { block: wrap(marginText(margins[index], format, localize), TYPE_SCALE.smallStrong), role: margins[index] < 0 ? "missed" : "cleared" },
     ];
     return {
       blocks, width: Math.max(COLUMN.width, ...blocks.map(({ block }) => block.width)),

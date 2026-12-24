@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, mixHex, readableInk, scopedId,
   seriesColors, styleText, useTheme, valuePosition, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -12,7 +13,7 @@ function intervals(values) {
   return bounds.slice(1).map((to, i) => [bounds[i], to]);
 }
 
-export function layoutPolicyRuleOverlapRegions({ xAxis, yAxis, ruleRegions }, measureText, options) {
+export function layoutPolicyRuleOverlapRegions({ xAxis, yAxis, ruleRegions }, measureText, options, localize = englishLabels) {
   const xs = intervals([xAxis.minimum, xAxis.maximum, ...ruleRegions.flatMap(({ xLower, xUpper }) => [xLower, xUpper])]);
   const ys = intervals([yAxis.minimum, yAxis.maximum, ...ruleRegions.flatMap(({ yLower, yUpper }) => [yLower, yUpper])]);
   const space = (xAxis.maximum - xAxis.minimum) * (yAxis.maximum - yAxis.minimum);
@@ -26,13 +27,13 @@ export function layoutPolicyRuleOverlapRegions({ xAxis, yAxis, ruleRegions }, me
   }));
   const share = (area) => {
     const value = Number((100 * area / space).toFixed(1));
-    return !area || area === space ? value + "%" : !value ? "<0.1%" : value === 100 ? ">99.9%" : value + "%";
+    return !area || area === space ? localize.decimal(value + "%") : !value ? localize.decimal("<0.1%") : value === 100 ? localize.decimal(">99.9%") : localize.decimal(value + "%");
   };
-  const format = amountFormatter([xAxis.minimum, xAxis.maximum, yAxis.minimum, yAxis.maximum]);
+  const format = amountFormatter([xAxis.minimum, xAxis.maximum, yAxis.minimum, yAxis.maximum], undefined, localize.language);
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 194) => wrapLines(text, { measureText, style, maxWidth, wordCap: maxWidth + 27 });
   const summary = wrapTitleBlock({
-    eyebrow: "Input space covered by multiple rules", title: share(areas[2]),
-    description: share(areas[0]) + " matches no rule · shares describe geometric area",
+    eyebrow: localize("Input space covered by multiple rules"), title: share(areas[2]),
+    description: localize("{0} matches no rule · shares describe geometric area", [share(areas[0])]),
   }, { measureText, style: styleText(options), maxWidth: 431, wordCap: 465 });
   const makeTicks = (axis) => [...new Set(Array.from({ length: 6 }, (_, i) => Math.round(axis.minimum + (axis.maximum - axis.minimum) * i / 5)))]
     .map((value) => ({ value, note: fit(format(value)) }));
@@ -55,20 +56,20 @@ export function layoutPolicyRuleOverlapRegions({ xAxis, yAxis, ruleRegions }, me
       overlapLabels.set(key, { x: tile.x + tile.width / 2, y: tile.y + tile.height / 2, text, area });
     }
   }
-  const titles = [fit(xAxis.label, TYPE_SCALE.smallStrong), fit(yAxis.label, TYPE_SCALE.smallStrong), fit("Supplied rules", TYPE_SCALE.smallStrong)];
+  const titles = [fit(xAxis.label, TYPE_SCALE.smallStrong), fit(yAxis.label, TYPE_SCALE.smallStrong), fit(localize("Supplied rules"), TYPE_SCALE.smallStrong)];
   let rowY = top + 21;
   const rules = ruleRegions.map(({ label, xLower, xUpper, yLower, yUpper }, i) => {
     const details = [
       fit(codes[i] + "  " + label, TYPE_SCALE.smallStrong),
-      fit("X · " + format(xLower) + " to " + format(xUpper)),
-      fit("Y · " + format(yLower) + " to " + format(yUpper)),
+      fit(localize("X · {0} to {1}", [format(xLower), format(xUpper)])),
+      fit(localize("Y · {0} to {1}", [format(yLower), format(yUpper)])),
     ];
     const row = rowY;
     rowY += details.reduce((sum, entry) => sum + entry.height, 0) + 17;
     return { x: x(xLower), y: y(yUpper), width: x(xUpper) - x(xLower), height: y(yLower) - y(yUpper), row, details };
   });
-  const note = fit("Intervals include the lower bound and exclude the upper bound · no rule priority is assumed", TYPE_SCALE.small, 660);
-  const key = ["No rule", "One rule", "Multiple rules"].map((label) => fit(label));
+  const note = fit(localize("Intervals include the lower bound and exclude the upper bound · no rule priority is assumed"), TYPE_SCALE.small, 660);
+  const key = [localize("No rule"), localize("One rule"), localize("Multiple rules")].map((label) => fit(label));
   const right = left + width, side = right + VIEW.gap;
   return {
     width: evenCeil(side + VIEW.side), height: evenCeil(Math.max(bottom + 125 + note.height, rowY + 21)),

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BULLET, BULLET_GEOMETRY, Bullet, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, diagonalFloor, diagonalFloorPoint, evenCeil, extrusionFaces, floorCirclePoint,
   isometricProjection, measureBulletNumber, mixHex, paletteColor, prismFaces, roundCoordinate, shadowFootprint, styleGeometry, styleText, unionParts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -239,14 +240,14 @@ function arrowOutline(start) {
   return [[start, -ARROW.shaft], [neck, -ARROW.shaft], [neck, -ARROW.headHalf], [tip, 0], [neck, ARROW.headHalf], [neck, ARROW.shaft], [start, ARROW.shaft]];
 }
 
-export function layoutLewinIce({ stages, stageNames = LEWIN_STAGES }, measureText, options) {
+export function layoutLewinIce({ stages, stageNames }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options);
   const reachPerHeight = (() => {
     const probe = shadowFootprint(isometricProjection({ x: 0, y: 0, unitX: VIEW.unitX, unitZ }), [[0, 0], [1, 0], [1, 1], [0, 1]], 1);
     return -Math.min(...probe.map(([, v]) => v));
   })();
   const parts = phaseParts(reachPerHeight);
-  const columns = measureColumns(stages, stageNames, measureText, options);
+  const columns = measureColumns(stages, stageNames ?? LEWIN_STAGES.map((name) => localize(name)), measureText, options);
   const columnWidth = Math.ceil(Math.max(...columns.map((column) => column.width)));
   const reaches = parts.map((part) => alongReach([...standingPoints(part), ...part.shadow.flat()]));
   const pitch = Math.max(
@@ -277,7 +278,7 @@ export function layoutLewinIce({ stages, stageNames = LEWIN_STAGES }, measureTex
   const columnEnds = slots.flatMap((_, index) => [-1, 1].map((side) => diagonalFloorPoint([pitch * index + (side * columnWidth) / 2 / VIEW.unitX, front])));
   const floorOutline = diagonalFloor([...standing, ...arrows.flat(), ...columnEnds], slots.flatMap((slot) => slot.shadow.flat()), FLOOR.margin);
   const band = evenCeil(Math.max(...columns.map((column) => column.height)) + FLOOR.labelPadding * 2);
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: COLUMN.maxWidth, measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: COLUMN.maxWidth, measureText });
 
   const place = (project) => {
     const floor = prismFaces(project, floorOutline, -band / unitZ, band / unitZ);

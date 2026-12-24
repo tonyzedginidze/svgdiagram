@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, matrixAxisSchema, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText, validateMatrixAxis,
 } from "svgdiagram-ai/kit";
@@ -58,8 +59,8 @@ export function validate(value) {
   return { ...presentationText(value), axis, entries };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutPendulum(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPendulum(parameters, measureText, options, localize);
   return { body: React.createElement(PendulumBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

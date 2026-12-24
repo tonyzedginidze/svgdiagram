@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Pill, STATUS_TONES, SolidShadow, StableIcon, StyleSolid, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, boxFaces, castShadow,
   contactShadow, evenCeil, extrusionFaces, measureLines, measurePill, mixHex, prismFaceFills, roundCoordinate, scopedId, seededRandom, shadowFootprint,
   styleGeometry, styleText, useTheme, wrapLines,
@@ -80,9 +81,9 @@ function stackBundles(index, value, unitValue) {
   });
 }
 
-export function layoutPaperStacks({ unit, unitValue, referenceLine, bars }, measureText, options) {
+export function layoutPaperStacks({ unit, unitValue, referenceLine, bars }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter([unitValue, referenceLine.value, ...bars.map((bar) => bar.value)]);
+  const format = amountFormatter([unitValue, referenceLine.value, ...bars.map((bar) => bar.value)], undefined, localize.language);
   const iconRun = NOTE.icon + NOTE.iconGap;
 
   const items = bars.map((bar, index) => {
@@ -155,7 +156,7 @@ export function layoutPaperStacks({ unit, unitValue, referenceLine, bars }, meas
 
   const [swatchW, swatchH] = KEY.swatch;
   const entries = [referenceLine.belowLabel, referenceLine.aboveLabel].map((label) => wrapLines(label, { style: TYPE_SCALE.small, maxWidth: KEY.label, wordCap: Infinity, measureText }));
-  const unitText = measureLines([`1 bundle = ${format(unitValue)} ${unit}`], { style: TYPE_SCALE.smallStrong, measureText });
+  const unitText = measureLines([localize("1 bundle = {0} {1}", [format(unitValue), unit])], { style: TYPE_SCALE.smallStrong, measureText });
   const keyHeight = Math.max(swatchH, unitText.height, ...entries.map((entry) => entry.height));
   const keyMiddle = padding + keyHeight / 2;
   let keyX = padding;

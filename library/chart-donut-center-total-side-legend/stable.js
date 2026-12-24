@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText, requirePercentageTotal, sumAmounts } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText, requirePercentageTotal, sumAmounts } from "svgdiagram-ai/kit";
 import { DonutBody, layoutDonut } from "./chart-donut-center-total-side-legend.jsx";
 
 export const id = "chart-donut-center-total-side-legend";
@@ -57,8 +57,8 @@ export function validate(value) {
   return { ...presentationText(value), ...fields, segments };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutDonut(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutDonut(chart, measureText, options, localize);
   return { body: React.createElement(DonutBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

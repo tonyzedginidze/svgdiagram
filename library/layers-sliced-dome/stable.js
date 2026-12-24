@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, SEGMENT_LIMITS, STABLE_RESPONSE_PROPERTIES, decimalIntegerGrid, presentationInstruction, presentationText, requireKnownFields, requiredText,
   segmentsInstruction, segmentsSchema, validSegments,
 } from "svgdiagram-ai/kit";
@@ -32,8 +33,8 @@ export function validate(input) {
   return { ...presentationText(input), totalLabel, ...content };
 }
 
-export function render(parameters, { measureText, options: chosen }) {
-  const layout = layoutSlicedDome(parameters, measureText, chosen);
+export function render(parameters, { measureText, options: chosen, label: localize = englishLabels }) {
+  const layout = layoutSlicedDome(parameters, measureText, chosen, localize);
   return { body: React.createElement(SlicedDomeBody, { layout, options: chosen }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

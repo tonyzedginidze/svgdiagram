@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -72,8 +73,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutPdcaSlope(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPdcaSlope(parameters, measureText, options, localize);
   return { body: React.createElement(PdcaSlopeBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

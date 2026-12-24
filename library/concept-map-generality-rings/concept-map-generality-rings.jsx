@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, DASHES, Surface, TYPE_SCALE, TextFitError, TextLines, connectorLabelDimensions, evenCeil, measureLines, rampColors, roundCoordinate, scopedId,
   styleGeometry, styleText, textOn, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -199,7 +200,7 @@ function settle({ nodes, edges, ring, parent, spokes, angle, sizes, cuts, root, 
   return { radii, boxes, outer, spokeLinks: shafted, crossLinks, coreBox: boxes.get(root) };
 }
 
-export function layoutRingConceptMap({ nodes, edges }, measureText, options) {
+export function layoutRingConceptMap({ nodes, edges }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), text = styleText(options);
   const { ring, parent } = conceptRings(nodes, edges);
   const root = nodes[0].id, depth = Math.max(...ring.values());
@@ -236,8 +237,8 @@ export function layoutRingConceptMap({ nodes, edges }, measureText, options) {
     };
   };
 
-  const keyTexts = ["Shortest way out", "Cross-link"].map((entry) => measureLines([entry], { style: TYPE_SCALE.small, measureText }));
-  const note = measureLines(["Core: most general. Rim: most specific."], { style: TYPE_SCALE.small, measureText });
+  const keyTexts = [localize("Shortest way out"), localize("Cross-link")].map((entry) => measureLines([entry], { style: TYPE_SCALE.small, measureText }));
+  const note = measureLines([localize("Core: most general. Rim: most specific.")], { style: TYPE_SCALE.small, measureText });
   const keyY = pad + outer * 2 + KEY.gap, rowHeight = keyTexts[0].height + 4;
   const entries = [{ cross: false, textLines: keyTexts[0] }, ...(crossLinks.length ? [{ cross: true, textLines: keyTexts[1] }] : [])];
   const entryWidth = (entry) => KEY.sample + KEY.textGap + Math.ceil(entry.textLines.width);

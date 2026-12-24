@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireKnownFields, scheduleTasksSchema, validateScheduleTasks,
 } from "svgdiagram-ai/kit";
@@ -20,8 +21,8 @@ export function validate(value) {
   return { ...presentationText(value), tasks: validateScheduleTasks(value.tasks, responseSchema.properties.tasks) };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = measure(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = measure(parameters, measureText, options, localize);
   return { body: React.createElement(Body, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

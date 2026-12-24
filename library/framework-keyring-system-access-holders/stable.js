@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -56,8 +57,8 @@ export function validate(value) {
   return { ...presentationText(value), systems };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutKeyring(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutKeyring(parameters, measureText, options, localize);
   return { body: React.createElement(KeyringBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

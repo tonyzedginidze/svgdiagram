@@ -1,19 +1,20 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TYPE_SCALE, amountFormatter, evenCeil, layoutBeeswarm, mixHex, readableInk, seriesColors,
   styleText, useTheme, valueScale, wrapLines,
 } from "svgdiagram-ai/kit";
 
 const CHART = Object.freeze({ span: 265, inset: 13, gap: 28, minRow: 42, dotRadius: 4, dotStroke: 0.9 });
 
-export function layoutOpportunityAge({ stages, rows }, measureText, options) {
+export function layoutOpportunityAge({ stages, rows }, measureText, options, localize = englishLabels) {
   const scale = valueScale([0, ...rows.map(({ days }) => days), ...stages.map(({ target }) => target)], { ticks: 5 });
-  const format = amountFormatter([...scale.ticks, ...rows.map(({ days }) => days), ...stages.map(({ target }) => target)]);
+  const format = amountFormatter([...scale.ticks, ...rows.map(({ days }) => days), ...stages.map(({ target }) => target)], undefined, localize.language);
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 176) => wrapLines(text, { measureText, style, maxWidth, wordCap: Math.max(maxWidth, 370) });
-  const thresholdKey = fit("Beyond stage target");
-  const oldestKey = fit("Oldest opportunity", styleText(options).title);
+  const thresholdKey = fit(localize("Beyond stage target"));
+  const oldestKey = fit(localize("Oldest opportunity"), styleText(options).title);
   const names = stages.map(({ label }) => fit(label, TYPE_SCALE.smallStrong));
-  const targets = stages.map(({ target }) => fit("Target " + format(target) + " days"));
+  const targets = stages.map(({ target }) => fit(localize("Target {0} days", [format(target)])));
   const tickText = scale.ticks.map((value) => fit(format(value)));
   const span = evenCeil(Math.max(CHART.span, scale.minimumLength(tickText.map(({ width }) => width), 14), thresholdKey.width + 25));
   const left = Math.max(...[...names, ...targets].map(({ width }) => width + CHART.inset + 10), tickText[0].width / 2 + CHART.inset);
@@ -29,9 +30,9 @@ export function layoutOpportunityAge({ stages, rows }, measureText, options) {
     const head = oldestDeals[0];
     const late = deals.filter(({ days }) => days > target).length;
     const details = head ? [
-      fit(head.label + (oldestDeals.length > 1 ? " +" + (oldestDeals.length - 1) + " tied" : "") + " · " + format(oldest) + " days", TYPE_SCALE.smallStrong, 205),
-      fit(format(late) + " of " + format(deals.length) + " over target"),
-    ] : [fit("No open opportunities", TYPE_SCALE.smallStrong)];
+      fit(localize("{0} · {1} days", [head.label + (oldestDeals.length > 1 ? localize(" +{0} tied", [oldestDeals.length - 1]) : ""), format(oldest)]), TYPE_SCALE.smallStrong, 205),
+      fit(localize("{0} of {1} over target", [format(late), format(deals.length)])),
+    ] : [fit(localize("No open opportunities"), TYPE_SCALE.smallStrong)];
     const targetText = targets[index];
     const swarm = deals.length ? layoutBeeswarm({ points: deals.map(({ label, days }) => ({ id: label, position: x(days), radius: reach })), gap: 1 }) : null;
     const detailHeight = details.reduce((sum, { height }) => sum + height, 0);
@@ -46,7 +47,7 @@ export function layoutOpportunityAge({ stages, rows }, measureText, options) {
     next = band.bottom + 8;
     return band;
   });
-  const axisTitle = fit("Age in current stage (days)", TYPE_SCALE.smallStrong);
+  const axisTitle = fit(localize("Age in current stage (days)"), TYPE_SCALE.smallStrong);
   const tickY = next + 5;
   const axisY = tickY + Math.max(...tickText.map(({ height }) => height)) + 7;
   const detailWidth = Math.max(oldestKey.width, ...bands.flatMap(({ details }) => details.map(({ width }) => width)));
@@ -57,7 +58,7 @@ export function layoutOpportunityAge({ stages, rows }, measureText, options) {
   };
 }
 
-export function OpportunityAgeBody({ layout }) {
+export function OpportunityAgeBody({ layout, localize = englishLabels }) {
   const theme = useTheme();
   const { colors } = theme;
   const { bands, left, right, detailX, detailWidth, thresholdKey, oldestKey, tickY, axisY, axisTitle, ticks } = layout;
@@ -81,7 +82,7 @@ export function OpportunityAgeBody({ layout }) {
         <TextLines x={left - 9} y={labelY} textLines={name} anchor="end" textColor={colors.strong} />
         <TextLines x={left - 9} y={labelY + name.height} textLines={targetText} anchor="end" textColor={colors.muted} />
         {deals.map(({ label, days, over, x, y }) => <circle key={label} cx={x} cy={y} r={CHART.dotRadius} fill={over ? beyondInk : currentInk} stroke={colors.surface} strokeWidth={CHART.dotStroke}>
-          <title>{label + " · " + days + " days"}</title>
+          <title>{localize("{0} · {1} days", [label, days])}</title>
         </circle>)}
         {details.map((text, i) => {
           const y = detailY;

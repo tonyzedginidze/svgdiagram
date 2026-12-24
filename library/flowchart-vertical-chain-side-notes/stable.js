@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireChoice, requireList, requireObject,
   requiredIcon, requiredText,
 } from "svgdiagram-ai/kit";
@@ -73,8 +74,8 @@ export function validate(value) {
   return { ...presentationText(value), steps };
 }
 
-export function render({ title, subtext, steps }, { measureText, options }) {
-  const layout = layoutChain(steps, measureText, options);
+export function render({ title, subtext, steps }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutChain(steps, measureText, options, localize);
   return {
     body: React.createElement(ChainBody, { steps, layout, options }),
     width: layout.width,

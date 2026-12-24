@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   Marker,
@@ -20,7 +21,7 @@ const PLOT = Object.freeze({
   wordCap: 480,
   reach: 8,
 });
-export function layoutTernary({ poles, nodes }, measureText, options) {
+export function layoutTernary({ poles, nodes }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options),
     style = styleText(options),
     { padding, gap, textScale } = treatment;
@@ -47,7 +48,7 @@ export function layoutTernary({ poles, nodes }, measureText, options) {
     x: left + side * (a / 200 + c / 100),
     y: top + h * (b / 100 + c / 100),
   });
-  const format = amountFormatter(nodes.flatMap((n) => n.values));
+  const format = amountFormatter(nodes.flatMap((n) => n.values), undefined, localize.language);
   const rows = nodes.map((n, i) => ({
     name: wrapLines(`${i + 1}. ${n.label}`, {
       style: style.title,
@@ -56,7 +57,7 @@ export function layoutTernary({ poles, nodes }, measureText, options) {
       measureText,
     }),
     value: measureLines(
-      n.values.map((v, j) => `${poles[j]}: ${format(v)}%`),
+      n.values.map((v, j) => `${poles[j]}: ${format(v)}${localize.percent}`),
       { style: style.description, measureText },
     ),
   }));
@@ -103,7 +104,7 @@ export function layoutTernary({ poles, nodes }, measureText, options) {
   }
   const keyLeft = left + side + margin + gap;
   const note = wrapLines(
-    "Percentages follow the corner order: top, left, right. Each composition totals 100%.",
+    localize("Percentages follow the corner order: top, left, right. Each composition totals 100%."),
     {
       style: style.description,
       maxWidth: side + margin * 2,

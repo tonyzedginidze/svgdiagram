@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, STATUS_TONES, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, contactShadow, cylinderFaces, evenCeil, extrusionFaces,
   isometricProjection, measureLines, mixHex, paletteColor, prismFaceFills, prismFaces, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -150,9 +151,9 @@ function tagPoints(x, y, width, height) {
   return [[x, y + TAG.chamfer], [x + TAG.chamfer, y], [x + width - TAG.chamfer, y], [x + width, y + TAG.chamfer], [x + width, y + height], [x, y + height]];
 }
 
-export function layoutTubeRack({ prefix, suffix, valueLabel, targetLabel, concludedLabel, tubes }, measureText, options) {
+export function layoutTubeRack({ prefix, suffix, valueLabel, targetLabel, concludedLabel, tubes }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter(tubes.flatMap((tube) => [tube.value, tube.target]), { prefix, suffix });
+  const format = amountFormatter(tubes.flatMap((tube) => [tube.value, tube.target]), { prefix, suffix }, localize.language);
   const wrap = (text, textStyle) => wrapLines(text, { style: textStyle, maxWidth: TAG.maxWidth, wordCap: TAG.wordCap, measureText });
   const texts = tubes.map((tube) => ({
     name: wrap(tube.label, style.title),
@@ -168,7 +169,7 @@ export function layoutTubeRack({ prefix, suffix, valueLabel, targetLabel, conclu
   const baseLeft = frameLeft - RACK.post - RACK.overhang, baseRight = frameRight + RACK.post + RACK.overhang;
   const baseFront = RACK.depth / 2 + RACK.overhang;
   const keyWidth = baseRight - baseLeft - RACK.keyPadX * 2;
-  const segments = [`Liquid: ${valueLabel}`, `Top mark: ${targetLabel}`, ...(concludedLabel ? [`Stopper: ${concludedLabel}`] : [])];
+  const segments = [localize("Liquid: {0}", [valueLabel]), localize("Top mark: {0}", [targetLabel]), ...(concludedLabel ? [localize("Stopper: {0}", [concludedLabel])] : [])];
   const keyLines = segments.reduce((lines, segment) => {
     const joined = lines.length ? `${lines.at(-1)}${KEY_SEPARATOR}${segment}` : segment;
     if (lines.length && measureLines([joined], { style: TYPE_SCALE.small, measureText }).width <= keyWidth) lines[lines.length - 1] = joined;

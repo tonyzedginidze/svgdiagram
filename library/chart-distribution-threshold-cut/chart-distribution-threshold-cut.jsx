@@ -1,28 +1,29 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, Surface, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, countShareText, evenCeil,
   markerExtent, mixHex, readableInk, roundCoordinate, styleText, useTheme, valueScale, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const PLOT = Object.freeze({ minimumPitch: 60, rise: 102, fall: 117, labelGap: 16, edge: 12, seamGap: 32 });
 
-export function layoutDistributionCut({ label, unit, start, binWidth, threshold, counts }, measureText, options) {
+export function layoutDistributionCut({ label, unit, start, binWidth, threshold, counts }, measureText, options, localize = englishLabels) {
   const sample = counts.reduce((sum, count) => sum + count, 0);
   const cut = (threshold - start) / binWidth;
   const below = counts.slice(0, cut).reduce((sum, count) => sum + count, 0);
-  const format = amountFormatter([sample, start, threshold]);
+  const format = amountFormatter([sample, start, threshold], undefined, localize.language);
   const fit = (text, style = TYPE_SCALE.small) => wrapLines(text, { measureText, style, maxWidth: 210, wordCap: 266 });
   const summaries = [
-    { eyebrow: "Below threshold", title: countShareText(below, sample), description: `${format(below)} of ${format(sample)} ${sample === 1 ? "observation" : "observations"}` },
-    { eyebrow: "Threshold", title: format(threshold) + " " + unit, description: "Exactly at threshold counts in the upper group" },
+    { eyebrow: localize("Below threshold"), title: countShareText(below, sample, localize.language), description: localize(sample === 1 ? "{0} of {1} observation" : "{0} of {1} observations", [format(below), format(sample)]) },
+    { eyebrow: localize("Threshold"), title: format(threshold) + " " + unit, description: localize("Exactly at threshold counts in the upper group") },
   ].map((block) => wrapTitleBlock(block, { measureText, style: styleText(options), maxWidth: 230, wordCap: 300 }));
   const summaryX = Math.max(216, summaries[0].width + 34);
-  const labels = ["Cumulative share at interval edges", "Count per interval", `${label} (${unit})`].map((value) => fit(value, TYPE_SCALE.smallStrong));
+  const labels = [localize("Cumulative share at interval edges"), localize("Count per interval"), `${label} (${unit})`].map((value) => fit(value, TYPE_SCALE.smallStrong));
   const checkpoints = Array.from({ length: counts.length + 1 }, (_, i) => fit(format(start + binWidth * i)));
   const sizes = counts.map((count) => fit(format(count), TYPE_SCALE.smallStrong));
   const countScale = valueScale([0, ...counts], { ticks: 4 });
   const countTicks = countScale.ticks.slice(1).map((count) => ({ position: countScale.position(count), text: fit(format(count)) }));
-  const shareTicks = [25, 50, 75, 100].map((share) => ({ position: share / 100, text: fit(share + "%") }));
+  const shareTicks = [25, 50, 75, 100].map((share) => ({ position: share / 100, text: fit(localize.decimal(share + "%")) }));
   const footerWidth = labels[1].width + labels[2].width + 16;
   const pitch = evenCeil(Math.max(PLOT.minimumPitch, footerWidth / counts.length,
     ...checkpoints.map(({ width }) => width + 12), ...sizes.map(({ width }) => width + 8)));

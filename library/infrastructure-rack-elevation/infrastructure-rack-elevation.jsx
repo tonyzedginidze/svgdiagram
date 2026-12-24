@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, Connector, STATUS_TONES, TextLines, TYPE_SCALE, amountFormatter, badgeDimensions, evenCeil,
   measureBadgeLabel, measureLines, mixHex, readableInk, seriesColors, styleText, sumAmounts, useTheme, valuePosition,
 } from "svgdiagram-ai/kit";
@@ -16,9 +17,9 @@ const FACES = {
   switch: { count: 16, slotWidth: 4 },
 };
 
-export function layoutRackElevation({ capacity, powerBudget, devices }, measureText, options) {
+export function layoutRackElevation({ capacity, powerBudget, devices }, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([text], { measureText, style });
-  const format = amountFormatter([powerBudget, ...devices.map(({ watts }) => watts)]);
+  const format = amountFormatter([powerBudget, ...devices.map(({ watts }) => watts)], undefined, localize.language);
   const formatWatts = (value) => `${format(value)} W`;
   const rows = [...devices].sort((a, b) => b.start - a.start).map((device, index) => {
     const end = device.start + device.quantity - 1;
@@ -42,12 +43,12 @@ export function layoutRackElevation({ capacity, powerBudget, devices }, measureT
   const headroomWatts = sumAmounts([powerBudget, ...loads.map((watts) => -watts)]);
   const maxWatts = Math.max(loadWatts, powerBudget);
   const overBudget = headroomWatts < 0;
-  const space = line(`${slots.filter((used) => !used).length} U available`, styleText(options).title);
-  const largest = line(`${longest} U contiguous`);
-  const headroom = line(overBudget ? `${formatWatts(-headroomWatts)} over budget` : `${formatWatts(headroomWatts)} headroom`);
-  const power = line(`${formatWatts(loadWatts)} planned · ${formatWatts(powerBudget)} budget`, TYPE_SCALE.small);
-  const empty = line("No installed devices", TYPE_SCALE.small);
-  const note = line("Equipment faces are schematic · the power tick marks the budget", TYPE_SCALE.small);
+  const space = line(localize("{0} U available", [slots.filter((used) => !used).length]), styleText(options).title);
+  const largest = line(localize("{0} U contiguous", [longest]));
+  const headroom = line(overBudget ? localize("{0} over budget", [formatWatts(-headroomWatts)]) : localize("{0} headroom", [formatWatts(headroomWatts)]));
+  const power = line(localize("{0} planned · {1} budget", [formatWatts(loadWatts), formatWatts(powerBudget)]), TYPE_SCALE.small);
+  const empty = line(localize("No installed devices"), TYPE_SCALE.small);
+  const note = line(localize("Equipment faces are schematic · the power tick marks the budget"), TYPE_SCALE.small);
   const upperSlot = line(`U${capacity}`, TYPE_SCALE.small);
   const lowerSlot = line("U1", TYPE_SCALE.small);
   const rackX = evenCeil(Math.max(upperSlot.width, lowerSlot.width) + 12);

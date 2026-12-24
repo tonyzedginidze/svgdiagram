@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleSolid, TextFitError, TextLines, TitleBlock, TYPE_SCALE, boxFaces, contactShadow, evenCeil,
   isometricProjection, measureLines, mixHex, roundCoordinate, styleGeometry, styleText, uprightFaceTransform, useTheme,
   wrapLines, wrapTitleBlock,
@@ -19,14 +20,14 @@ const PADDING = 8;
 
 const boxOf = (x, y, width, height) => ({ left: x, top: y, right: x + width, bottom: y + height });
 
-export function layoutCoverageTower({ layers }, measureText, options = {}) {
+export function layoutCoverageTower({ layers }, measureText, options = {}, localize = englishLabels) {
   const count = layers.length;
   const span = BLOCK.slots;
   // The first supplied layer is the top of the tower, so the base is the last.
   const levels = layers.map((layer, index) => {
     const level = count - 1 - index, crosswise = level % 2 === 1, slots = SLOTS[layer.holders.length];
     const name = measureLines([layer.label], { measureText, style: TYPE_SCALE.bodyStrong });
-    const held = measureLines([`Held by ${layer.holders.length}`], { measureText, style: TYPE_SCALE.small });
+    const held = measureLines([localize("Held by {0}", [layer.holders.length])], { measureText, style: TYPE_SCALE.small });
     const holders = layer.holders.map((holder) => {
       const text = wrapLines(holder, {
         measureText, style: TYPE_SCALE.small, maxWidth: BLOCK.unit - BLOCK.inset * 2, wordCap: BLOCK.holderWordCap,
@@ -63,11 +64,11 @@ export function layoutCoverageTower({ layers }, measureText, options = {}) {
 
   const soleCount = levels.filter(({ sole }) => sole).length;
   const summary = wrapTitleBlock({
-    eyebrow: "Held by one",
-    title: `${soleCount} of ${count} layers`,
-    description: soleCount ? "rest on a single block" : "every layer has a second block",
+    eyebrow: localize("Held by one"),
+    title: localize("{0} of {1} layers", [soleCount, count]),
+    description: soleCount ? localize("rest on a single block") : localize("every layer has a second block"),
   }, { measureText, style: styleText(options), maxWidth: SUMMARY.width, wordCap: SUMMARY.cap });
-  const key = ["Sole holder", "Shared with others"].map((text) => measureLines([text], { measureText, style: TYPE_SCALE.small }));
+  const key = [localize("Sole holder"), localize("Shared with others")].map((text) => measureLines([text], { measureText, style: TYPE_SCALE.small }));
   const keyWidth = KEY.swatch + KEY.gap + Math.max(...key.map(({ width }) => width));
   const keyHeight = key.reduce((sum, line) => sum + line.height, 0) + KEY.row;
 

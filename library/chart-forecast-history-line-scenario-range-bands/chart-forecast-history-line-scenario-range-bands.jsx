@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   Marker,
@@ -34,7 +35,7 @@ const POINT = Object.freeze({ size: "sm", labelGap: 6 });
 
 const segments = (points) => points.slice(1).map((point, index) => [points[index], point]);
 
-export function layoutForecast({ categories, values, valueLabel, forecastLabel, scenarios, prefix, suffix }, measureText, options) {
+export function layoutForecast({ categories, values, valueLabel, forecastLabel, scenarios, prefix, suffix }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options),
     style = styleText(options),
     { padding, gap, textScale } = treatment;
@@ -42,8 +43,8 @@ export function layoutForecast({ categories, values, valueLabel, forecastLabel, 
     forecastCount = categories.length - actualCount;
   const amounts = [...values, ...scenarios.flatMap((scenario) => scenario.values)];
   const scale = valueScale(amounts, { ticks: 5 });
-  const tickFormat = amountFormatter(scale.ticks, { prefix, suffix }),
-    format = amountFormatter(amounts, { prefix, suffix });
+  const tickFormat = amountFormatter(scale.ticks, { prefix, suffix }, localize.language),
+    format = amountFormatter(amounts, { prefix, suffix }, localize.language);
   const ticks = scale.ticks.map((value) => ({ value, text: measureLines([tickFormat(value)], { style: style.description, measureText }) }));
   const periods = categories.map((label) =>
     wrapLines(label, { style: style.description, maxWidth: PLOT.periodWidth * textScale, wordCap: 200 * textScale, measureText }),

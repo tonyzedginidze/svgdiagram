@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, LOCATED_NODE_TEXT, LOCATED_VALUE_PROPERTIES, STABLE_RESPONSE_PROPERTIES, locatedNodesInstruction, locatedNodesSchema, presentationInstruction,
   presentationText, requireDistinctText, requireKnownFields, requiredNumber, requiredText, validLocatedNodes, validLocatedValueLabels,
 } from "svgdiagram-ai/kit";
@@ -51,8 +52,8 @@ export function validate(value) {
   return { ...presentationText(value), ...validLocatedValueLabels(value), hub, nodes };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutFlowMap(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutFlowMap(parameters, measureText, options, localize);
   return {
     body: React.createElement(FlowMapBody, { layout, options }),
     width: layout.width,

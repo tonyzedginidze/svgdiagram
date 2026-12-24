@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -85,8 +86,8 @@ export function validate(value) {
   return { ...presentationText(value), rows, columns, cells, unit: requiredText(value.unit, "unit", { max: LIMITS.unit }), ...headings };
 }
 
-export function render({ title, subtext, ...grid }, { measureText, options }) {
-  const layout = layoutLoadGrid(grid, measureText, options);
+export function render({ title, subtext, ...grid }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutLoadGrid(grid, measureText, options, localize);
   return { body: React.createElement(LoadGridBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

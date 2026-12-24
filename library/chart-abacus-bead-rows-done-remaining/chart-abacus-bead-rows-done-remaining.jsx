@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   LegendItem, Surface, TextLines, TYPE_SCALE, evenCeil, measureLegendItem, mixHex, roundCoordinate, roundedPolygonPath, scopedId, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -19,7 +20,7 @@ const BEAD_OUTLINE = (() => {
   ], BEAD.radius);
 })();
 
-export function layoutAbacus({ rows, unit, valueLabel, remainingLabel }, measureText) {
+export function layoutAbacus({ rows, unit, valueLabel, remainingLabel }, measureText, localize = englishLabels) {
   const title = (text) => wrapLines(text, { style: TYPE_SCALE.title, maxWidth: LABEL.maxWidth, wordCap: Infinity, measureText });
   const labels = rows.map((row) => title(row.label));
   const counts = rows.map((row) => title(`${row.value} / ${row.denominator}`));
@@ -46,7 +47,7 @@ export function layoutAbacus({ rows, unit, valueLabel, remainingLabel }, measure
     { tone: "done", item: measureLegendItem({ label: valueLabel }, { size: "sm", maxWidth: KEY.maxWidth, measureText }) },
     { tone: "rest", item: measureLegendItem({ label: remainingLabel }, { size: "sm", maxWidth: KEY.maxWidth, measureText }) },
   ];
-  const note = wrapLines(`${unit ? `Counted in ${unit}, one bead each` : "One bead per unit"}. Every fifth bead on a rod is darker.`, { style: TYPE_SCALE.small, maxWidth: KEY.noteWidth, measureText });
+  const note = wrapLines(localize("{0}. Every fifth bead on a rod is darker.", [unit ? localize("Counted in {0}, one bead each", [unit]) : localize("One bead per unit")]), { style: TYPE_SCALE.small, maxWidth: KEY.noteWidth, measureText });
   const keyHeight = Math.max(note.height, ...legend.map(({ item }) => item.height));
   const keyTop = frame.y + frame.height + KEY.top;
   let cursor = frame.x;

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Avatar, BADGE_SIZES, DASHES, TitleBlock, accentTint, ancestorTree, contrastRatio, evenCeil, itemColors, lifespanText, measureAvatar, roundCoordinate,
   sectorPath, styleGeometry, styleShapeFills, styleText, textOn, useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -23,7 +24,7 @@ const flatSlots = (tree, generations) => Array.from({ length: generations + 1 },
   return row;
 });
 
-export function layoutAncestorFan(family, measureText, options) {
+export function layoutAncestorFan(family, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), textStyle = styleText(options);
   const subject = family.people[0];
   const tree = ancestorTree(family, subject.id);
@@ -31,14 +32,14 @@ export function layoutAncestorFan(family, measureText, options) {
   const rings = flatSlots(tree, generations).slice(1).map((slots, index) => {
     const depth = index + 1, radial = slots.length >= RADIAL_FROM;
     const maxWidth = (radial ? CAPTION.along : CAPTION.across[depth]) * treatment.textScale;
-    const cells = slots.map((entry) => entry && wrapTitleBlock(personText(entry.person), { maxWidth, wordCap: CAPTION.wordCap, measureText, style: textStyle }));
+    const cells = slots.map((entry) => entry && wrapTitleBlock(personText(entry.person, localize), { maxWidth, wordCap: CAPTION.wordCap, measureText, style: textStyle }));
     const drawn = cells.filter(Boolean);
     const across = Math.max(...drawn.map((block) => (radial ? block.width : block.height)));
     return { depth, radial, slots, cells, thickness: evenCeil(across + WEDGE.pad * 4), half: FAN.sweep / slots.length / 2 };
   });
   const avatar = measureAvatar({ name: subject.name }, { size: SUBJECT.avatar, measureText });
   const avatarSize = BADGE_SIZES[SUBJECT.avatar].badgeSize;
-  const caption = wrapTitleBlock(personText(subject), { maxWidth: CAPTION.across[1] * treatment.textScale, wordCap: CAPTION.wordCap, measureText, style: textStyle });
+  const caption = wrapTitleBlock(personText(subject, localize), { maxWidth: CAPTION.across[1] * treatment.textScale, wordCap: CAPTION.wordCap, measureText, style: textStyle });
   const subjectHeight = avatarSize + SUBJECT.gap + caption.height;
   const hinge = evenCeil(Math.hypot(Math.max(avatarSize, caption.width) / 2, subjectHeight) + SUBJECT.pad);
   let radius = hinge;
@@ -86,8 +87,8 @@ function depthOf(entry) {
   return entry ? Math.max(entry.depth, ...entry.parents.map(depthOf)) : 0;
 }
 
-function personText(person) {
-  const lifespan = lifespanText(person);
+function personText(person, localize) {
+  const lifespan = lifespanText(person, undefined, localize);
   return { title: person.name, ...(lifespan && { description: lifespan }) };
 }
 

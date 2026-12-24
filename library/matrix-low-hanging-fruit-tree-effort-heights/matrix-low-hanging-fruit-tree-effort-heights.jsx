@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, DASHES, PlotAnnotation, Surface, TYPE_SCALE, TextLines, TitleBlock, amountFormatter, evenCeil, measureLines, mixHex,
   placePointLabels, plotAnnotationCorners, roundCoordinate, seededRandom, styleGeometry, useTheme, valueScale, wrapEyebrow, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -23,13 +24,13 @@ const LABEL = Object.freeze({ maxWidth: 118, wordCap: Infinity, gap: 5, leader: 
 const REACH = Object.freeze({ opacity: 0.1 });
 const KEY = Object.freeze({ gap: 16, headingGap: 8, textGap: 8, itemGap: 26, sample: 7 });
 
-export function layoutFruitTree({ yAxis, valueLabel, unit, entries, capacity, capacityLabel }, measureText, options) {
+export function layoutFruitTree({ yAxis, valueLabel, unit, entries, capacity, capacityLabel }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), pad = geometry.padding;
   const efforts = entries.map((entry) => entry.y), payoffs = entries.map((entry) => entry.value);
   const scale = valueScale([0, ...efforts, ...(capacity === undefined ? [] : [capacity])], { ticks: SCALE.ticks });
   const heightOf = (effort) => -(SCALE.base + SCALE.length * scale.position(effort));
   const largest = Math.max(...payoffs), radiusOf = (value) => roundCoordinate(FRUIT.maxRadius * Math.sqrt(value / largest));
-  const formatPayoff = amountFormatter(payoffs, { suffix: unit }), formatAmount = amountFormatter([...efforts, ...(capacity === undefined ? [] : [capacity])]);
+  const formatPayoff = amountFormatter(payoffs, { suffix: unit }, localize.language), formatAmount = amountFormatter([...efforts, ...(capacity === undefined ? [] : [capacity])], undefined, localize.language);
   // A unit is never inflected to match a count (1 weeks): the effort is written as the unit's name and its number.
   const effortName = yAxis.unit ?? yAxis.label;
   const labels = entries.map((entry) => wrapTitleBlock({ title: entry.label, description: `${formatPayoff(entry.value)}, ${effortName}: ${formatAmount(entry.y)}` }, { style: LABEL.style, maxWidth: LABEL.maxWidth, wordCap: LABEL.wordCap, measureText }));
@@ -63,7 +64,7 @@ export function layoutFruitTree({ yAxis, valueLabel, unit, entries, capacity, ca
 
   const left = -halfWidth - LABEL.margin, right = halfWidth + LABEL.margin, top = crownTop - 6;
   const reach = capacity === undefined ? null : (() => {
-    const text = wrapTitleBlock({ title: capacityLabel, description: `${yAxis.label} up to ${formatAmount(capacity)}` }, { style: LABEL.style, maxWidth: 170, measureText });
+    const text = wrapTitleBlock({ title: capacityLabel, description: localize("{0} up to {1}", [yAxis.label, formatAmount(capacity)]) }, { style: LABEL.style, maxWidth: 170, measureText });
     const y = roundCoordinate(heightOf(capacity));
     return { y, text, x: roundCoordinate(right - text.width - 4), textY: roundCoordinate(y - text.height - 5) };
   })();
@@ -78,7 +79,7 @@ export function layoutFruitTree({ yAxis, valueLabel, unit, entries, capacity, ca
     text: labels[index],
   })), { bounds: { x: left, y: underside, width: right - left, height: -underside - 2 }, gap: LABEL.gap, round: true, leader: LABEL.leader, obstacles, avoid: stems });
 
-  const formatTick = amountFormatter(scale.ticks);
+  const formatTick = amountFormatter(scale.ticks, undefined, localize.language);
   const ticks = scale.ticks.map((tick) => ({ y: roundCoordinate(heightOf(tick)), textLines: measureLines([formatTick(tick)], { style: TYPE_SCALE.small, measureText }) }));
   const tickWidth = Math.max(...ticks.map((tick) => tick.textLines.width));
   const axisX = left - SCALE.gutter;
@@ -90,7 +91,7 @@ export function layoutFruitTree({ yAxis, valueLabel, unit, entries, capacity, ca
   const drawn = [...new Set(payoffs)].sort((first, second) => second - first), samples = drawn.length > 1 ? [drawn[0], drawn.at(-1)] : drawn;
   const heading = wrapEyebrow(`${valueLabel} (${unit})`, { maxWidth: 300, measureText });
   const keyY = dy + KEY.gap, rowY = keyY + heading.height + KEY.headingGap, rowHeight = radiusOf(samples[0]) * 2;
-  const formatSample = amountFormatter(payoffs);
+  const formatSample = amountFormatter(payoffs, undefined, localize.language);
   let keyX = pad;
   const keyCircles = samples.map((value) => {
     const radius = radiusOf(value), amount = measureLines([formatSample(value)], { style: TYPE_SCALE.smallStrong, measureText });
@@ -98,13 +99,13 @@ export function layoutFruitTree({ yAxis, valueLabel, unit, entries, capacity, ca
     keyX += radius * 2 + KEY.textGap + Math.ceil(amount.width) + KEY.itemGap;
     return circle;
   });
-  const states = capacity === undefined ? [] : [{ within: true, text: capacityLabel }, { within: false, text: "Above the line" }].map((state) => {
+  const states = capacity === undefined ? [] : [{ within: true, text: capacityLabel }, { within: false, text: localize("Above the line") }].map((state) => {
     const textLines = measureLines([state.text], { style: TYPE_SCALE.small, measureText });
     const entry = { ...state, textLines, cx: keyX + KEY.sample, cy: roundCoordinate(rowY + rowHeight - KEY.sample - 1), textX: keyX + KEY.sample * 2 + KEY.textGap, textY: roundCoordinate(rowY + rowHeight - KEY.sample - 1 - textLines.height / 2) };
     keyX += KEY.sample * 2 + KEY.textGap + Math.ceil(textLines.width) + KEY.itemGap;
     return entry;
   });
-  const note = measureLines(["Fruit area is proportional to the payoff"], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize("Fruit area is proportional to the payoff")], { style: TYPE_SCALE.small, measureText });
   const noteBelow = keyX + note.width + pad > right + dx + pad;
   return {
     width: evenCeil(Math.max(right + dx + pad, keyX - KEY.itemGap + pad, noteBelow ? pad * 2 + note.width : keyX + note.width + pad)),

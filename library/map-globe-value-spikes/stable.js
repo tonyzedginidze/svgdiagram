@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, LOCATED_VALUE_PROPERTIES, STABLE_RESPONSE_PROPERTIES, locatedNodesInstruction, locatedNodesSchema, presentationInstruction, presentationText,
   requireKnownFields, validLocatedNodes, validLocatedValueLabels,
 } from "svgdiagram-ai/kit";
@@ -29,8 +30,8 @@ export function validate(value) {
   return { ...presentationText(value), ...validLocatedValueLabels(value), nodes: validLocatedNodes(value.nodes, LIMITS) };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutSpikeGlobe(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSpikeGlobe(parameters, measureText, options, localize);
   return {
     body: React.createElement(SpikeGlobeBody, { layout, options }),
     width: layout.width,

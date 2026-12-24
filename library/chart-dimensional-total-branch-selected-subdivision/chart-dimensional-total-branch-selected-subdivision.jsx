@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   SOLID_FACE_RADIUS,
   StyleShape,
@@ -40,11 +41,11 @@ const boundary = (startX, endX, fromY, toY) => Array.from({ length: BODY.steps +
   return [startX + (endX - startX) * t, fromY + (toY - fromY) * smooth(t)];
 });
 
-export function layoutBudgetTree({ totalLabel, segments, breakdownOf, breakdown, prefix, suffix }, measureText, options) {
+export function layoutBudgetTree({ totalLabel, segments, breakdownOf, breakdown, prefix, suffix }, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
   const total = sumAmounts(segments.map(part => part.value));
   const scale = value => valuePosition(value, 0, total) * BODY.height;
-  const format = amountFormatter([total, ...segments.map(part => part.value), ...breakdown.map(part => part.value)], { prefix, suffix });
+  const format = amountFormatter([total, ...segments.map(part => part.value), ...breakdown.map(part => part.value)], { prefix, suffix }, localize.language);
   const measurePart = part => measureLines([`${part.label}  ${format(part.value)}`], { style: textStyle.title, measureText });
   const segmentTexts = segments.map(measurePart), childTexts = breakdown.map(measurePart);
   const rootTitle = wrapLines(totalLabel, { style: textStyle.title, maxWidth: BODY.root - CLEARANCE * 2,

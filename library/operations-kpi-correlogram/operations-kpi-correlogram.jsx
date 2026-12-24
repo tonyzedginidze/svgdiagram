@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TYPE_SCALE, decimalIntegerGrid, evenCeil, measureLines, mixHex, readableInk, roundCoordinate,
   seriesColors, styleText, useTheme, valuePosition,
 } from "svgdiagram-ai/kit";
@@ -27,7 +28,7 @@ function correlation(first, second) {
   return { direction, perfect, magnitude };
 }
 
-export function layoutKpiCorrelogram({ metrics, periods, observations }, measureText, options) {
+export function layoutKpiCorrelogram({ metrics, periods, observations }, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([text], { measureText, style });
   const table = new Map(metrics.map(({ label }) => [label, new Map()]));
   for (const { metric, period, value } of observations) table.get(metric).set(period, value);
@@ -44,7 +45,7 @@ export function layoutKpiCorrelogram({ metrics, periods, observations }, measure
   const pairs = measured.flatMap((first, row) => measured.slice(row + 1).map((second, index) => {
     const { direction, perfect, magnitude } = correlation(first, second);
     const sign = direction > 0 ? "+" : direction < 0 ? "-" : "";
-    return { row, column: row + index + 1, direction, perfect, magnitude, text: line(sign + magnitude.toFixed(2)) };
+    return { row, column: row + index + 1, direction, perfect, magnitude, text: line(sign + localize.decimal(magnitude.toFixed(2))) };
   }));
   const nameWidth = Math.max(...measured.map(({ name }) => name.width));
   const gutter = evenCeil(nameWidth + 15);
@@ -52,8 +53,8 @@ export function layoutKpiCorrelogram({ metrics, periods, observations }, measure
   const header = Math.max(...measured.map(({ name }) => name.height)) + 14;
   const graphRight = gutter + cell * measured.length;
   const footerY = header + measured.length * ROW_HEIGHT + 10;
-  const diagonal = line("Diagonal · each metric on its own scale", TYPE_SCALE.small);
-  const rounding = line("Pearson coefficients rounded to two decimals", TYPE_SCALE.small);
+  const diagonal = line(localize("Diagonal · each metric on its own scale"), TYPE_SCALE.small);
+  const rounding = line(localize("Pearson coefficients rounded to two decimals"), TYPE_SCALE.small);
   const period = line(`${periods[0].label} – ${periods.at(-1).label}`, TYPE_SCALE.small);
   return {
     pairs, measured, gutter, cell, header, footerY, diagonal, rounding, period,

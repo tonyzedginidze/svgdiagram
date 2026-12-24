@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber,
   requiredText,
 } from "svgdiagram-ai/kit";
@@ -51,8 +52,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(unit !== undefined && { unit }), sides };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutSeesaw(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSeesaw(parameters, measureText, options, localize);
   return { body: React.createElement(SeesawBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

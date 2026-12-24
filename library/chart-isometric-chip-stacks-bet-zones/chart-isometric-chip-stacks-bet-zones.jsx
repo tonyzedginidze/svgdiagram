@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil, measureLines, mixHex,
   prismFaceFills, roundCoordinate, roundedPolygonPath, scopedId, shadowFootprint, shareTexts, styleGeometry, styleText, sumAmounts, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -82,15 +83,15 @@ const PROTOTYPE_EXTENT = (() => {
   return { minX: Math.min(...points.map(([x]) => x)), maxX: Math.max(...points.map(([x]) => x)), minY: Math.min(...points.map(([, y]) => y)), maxY: Math.max(...points.map(([, y]) => y)) };
 })();
 
-export function layoutChipStackZones({ prefix, suffix, unitValue, levelLabel, levelNames, groups, allocations }, measureText, options) {
+export function layoutChipStackZones({ prefix, suffix, unitValue, levelLabel, levelNames, groups, allocations }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const R = CHIP.radius, slantPerPx = VIEW.shear / VIEW.squash;
   const totals = groups.map((group) => {
     const values = allocations.filter((allocation) => allocation.group === group.name).map((allocation) => allocation.value);
     return values.length ? sumAmounts(values) : 0;
   });
-  const shares = shareTexts(totals);
-  const format = amountFormatter([unitValue, ...allocations.map((allocation) => allocation.value), ...totals], { prefix, suffix });
+  const shares = shareTexts(totals, localize.language);
+  const format = amountFormatter([unitValue, ...allocations.map((allocation) => allocation.value), ...totals], { prefix, suffix }, localize.language);
 
   const items = allocations.map((allocation, index) => {
     const name = wrapLines(allocation.label, { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.width, wordCap: Infinity, measureText });
@@ -167,7 +168,7 @@ export function layoutChipStackZones({ prefix, suffix, unitValue, levelLabel, le
   const chipWidth = PROTOTYPE_EXTENT.maxX - PROTOTYPE_EXTENT.minX, chipHeight = PROTOTYPE_EXTENT.maxY - PROTOTYPE_EXTENT.minY;
   const heading = measureLines([levelLabel], { style: TYPE_SCALE.smallStrong, measureText });
   const levels = levelNames.map((name) => wrapLines(name, { style: TYPE_SCALE.small, maxWidth: KEY.name, wordCap: Infinity, measureText }));
-  const unit = measureLines([`1 chip = ${format(unitValue)}`], { style: TYPE_SCALE.smallStrong, measureText });
+  const unit = measureLines([localize("1 chip = {0}", [format(unitValue)])], { style: TYPE_SCALE.smallStrong, measureText });
   const keyHeight = Math.max(chipHeight, heading.height, unit.height, ...levels.map((level) => level.height));
   const keyMiddle = padding + keyHeight / 2;
   let keyX = padding;

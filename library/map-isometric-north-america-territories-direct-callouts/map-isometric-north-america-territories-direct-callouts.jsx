@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   CALLOUT,
   Callout,
   PlotAnnotation,
@@ -51,12 +52,12 @@ function compoundPath(polygons) {
   }).join(" ");
 }
 
-export function layoutTerritoryMap(parameters, measureText, options) {
+export function layoutTerritoryMap(parameters, measureText, options, localize = englishLabels) {
   const textStyle = styleText(options);
   const captionStyle = { title: textStyle.title, description: TYPE_SCALE.body, gap: 5 };
   const captions = MAP_COUNTRIES.map((country) => {
     const entry = parameters.entries.find(({ id }) => id === country.id);
-    const content = { title: country.name, description: entry.description };
+    const content = { title: localize(country.name), description: entry.description };
     const wordCap = Math.max(...Object.entries(content).map(([part, text]) => wordFitWidth(text, captionStyle[part], { maxWidth: MAP.labelWidth, wordCap: Infinity, measureText })));
     return measureCallout(content, { maxWidth: MAP.labelWidth, wordCap, measureText, style: captionStyle });
   });

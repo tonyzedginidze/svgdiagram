@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, markerExtent,
   mixHex, placePointLabels, roundCoordinate, seriesColors, styleText, useTheme, valueScale, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -17,12 +18,12 @@ function segment(from, to, margin) {
   };
 }
 
-export function layoutProjectBuffer({ unit, buffer, thresholds, checkpoints }, measureText, options) {
+export function layoutProjectBuffer({ unit, buffer, thresholds, checkpoints }, measureText, options, localize = englishLabels) {
   const yScale = valueScale([0, 100, ...thresholds.flatMap(({ startPercent, endPercent }) => [startPercent, endPercent]), ...checkpoints.map(({ bufferUsed }) => bufferUsed / buffer * 100)], { ticks: 5 });
-  const format = amountFormatter([buffer, ...checkpoints.map(({ bufferUsed }) => bufferUsed)]);
+  const format = amountFormatter([buffer, ...checkpoints.map(({ bufferUsed }) => bufferUsed)], undefined, localize.language);
   const fit = (value, style = TYPE_SCALE.small, maxWidth = 154) => wrapLines(value, { style, measureText, maxWidth, wordCap: maxWidth + 30 });
   const limitAt = ({ startPercent, endPercent }, progressPercent) => (startPercent * (100 - progressPercent) + endPercent * progressPercent) / 100;
-  const bands = ["Below " + thresholds[0].label, ...thresholds.map(({ label }) => label)];
+  const bands = [localize("Below {0}", [thresholds[0].label]), ...thresholds.map(({ label }) => label)];
   const labelMatches = checkpoints.map(({ label, progressPercent, bufferUsed }, i) => {
     const usage = bufferUsed / buffer * 100;
     const rank = thresholds.filter((threshold) => usage >= limitAt(threshold, progressPercent)).length;
@@ -30,10 +31,10 @@ export function layoutProjectBuffer({ unit, buffer, thresholds, checkpoints }, m
   });
   const latest = labelMatches.at(-1);
   const summary = wrapTitleBlock({
-    eyebrow: "Latest checkpoint", title: latest.label + " · " + bands[latest.rank],
-    description: format(latest.bufferUsed) + " of " + format(buffer) + " used · " + unit,
+    eyebrow: localize("Latest checkpoint"), title: latest.label + " · " + bands[latest.rank],
+    description: localize("{0} of {1} used · {2}", [format(latest.bufferUsed), format(buffer), unit]),
   }, { measureText, style: styleText(options), maxWidth: 267, wordCap: 325 });
-  const yTicks = yScale.ticks.map((value) => fit(format(value) + "%"));
+  const yTicks = yScale.ticks.map((value) => fit(format(value) + localize.percent));
   const left = evenCeil(Math.max(...yTicks.map(({ width }) => width)) + PLOT.margin + 7);
   const top = summary.height + PLOT.topGap;
   const right = left + PLOT.width;
@@ -59,17 +60,17 @@ export function layoutProjectBuffer({ unit, buffer, thresholds, checkpoints }, m
     obstacles: segments.map(({ x1, y1, x2, y2 }) => ({ first: [x1, y1], last: [x2, y2] })),
     avoid: thresholdEdges.map(([first, last]) => ({ first, last })),
   });
-  const header = ["Checkpoint", "Complete", "Used (" + unit + ")", "Band"].map((value) => wrapLines(value, {
+  const header = [localize("Checkpoint"), localize("Complete"), localize("Used ({0})", [unit]), localize("Band")].map((value) => wrapLines(value, {
     measureText, style: TYPE_SCALE.smallStrong, maxWidth: 110, wordCap: Math.ceil(measureText(value, TYPE_SCALE.smallStrong)),
   }));
   const rows = labelMatches.map(({ code, label, progressPercent, bufferUsed, rank }) => ({
     rank,
-    texts: [fit(code + "  " + label, TYPE_SCALE.smallStrong), fit(format(progressPercent) + "%"), fit(format(bufferUsed)), fit(bands[rank], TYPE_SCALE.smallStrong)],
+    texts: [fit(code + "  " + label, TYPE_SCALE.smallStrong), fit(format(progressPercent) + localize.percent), fit(format(bufferUsed)), fit(bands[rank], TYPE_SCALE.smallStrong)],
   }));
   const sizes = header.map(({ width }, i) => Math.max(width, ...rows.map(({ texts }) => texts[i].width)));
   const columns = sizes.map((width, i) => right + PLOT.columnGap + sizes.slice(0, i).reduce((sum, width) => sum + width + 14, 0) + (i ? width : 0) + (i === 3 ? 12 : 0));
   const step = Math.max(PLOT.row, ...rows.flatMap(({ texts }) => texts.map(({ height }) => height + 10)));
-  const plotLabels = [fit("Buffer used (%)", TYPE_SCALE.smallStrong), fit("Work complete (%)", TYPE_SCALE.smallStrong)];
+  const plotLabels = [fit(localize("Buffer used (%)"), TYPE_SCALE.smallStrong), fit(localize("Work complete (%)"), TYPE_SCALE.smallStrong)];
   const key = bands.map((label) => fit(label));
   const keyWidth = key.reduce((sum, item) => sum + item.width + 27, 0);
   const keyStart = Math.max(left + summary.width + 21, right + PLOT.columnGap);

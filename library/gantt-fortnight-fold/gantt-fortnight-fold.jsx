@@ -1,10 +1,10 @@
 import React from "react";
-import { Surface, TextLines, TYPE_SCALE, measureLines, mixHex, readableInk, styleText, textOn, useTheme, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, Surface, TextLines, TYPE_SCALE, measureLines, mixHex, readableInk, styleText, textOn, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
-export function measure({ tasks }, measureText, options) {
+export function measure({ tasks }, measureText, options, localize = englishLabels) {
   const entries = tasks.map(t => ({ ...t, block: wrapLines(t.label, { measureText, style: styleText(options).title, maxWidth: 150, wordCap: 500 }) }));
   const days = Array.from({ length: 14 }, (_, i) => measureLines([String(i + 1)], { measureText, style: TYPE_SCALE.smallStrong }));
-  const weeks = [1, 2].map(n => measureLines([`Week ${n}`], { measureText, style: TYPE_SCALE.bodyStrong }));
+  const weeks = [1, 2].map(n => measureLines([localize("Week {0}", [n])], { measureText, style: TYPE_SCALE.bodyStrong }));
   const left = Math.max(...entries.map(e => e.block.width), ...weeks.map(w => w.width)) + 28;
   const row = Math.max(...entries.map(e => e.block.height)) + 14, panel = 34 + row * entries.length + 8;
   return { entries, days, weeks, left, row, panel, width: left + 7 * 46 + 12, height: panel * 2 + 13 };

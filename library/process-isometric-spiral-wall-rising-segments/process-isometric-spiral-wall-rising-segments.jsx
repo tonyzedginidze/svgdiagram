@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, BADGE_SIZES, Connector, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, floorCirclePoint, interiorLabelPoint,
   isometricProjection, measureBadgeLabel, mixHex, roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, textOn, useTheme, visibleParts, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -77,11 +78,11 @@ function extentOf(points) {
   };
 }
 
-export function layoutSpiralWall({ stages, valueLabel, unit, durationUnit }, measureText, options) {
+export function layoutSpiralWall({ stages, valueLabel, unit, durationUnit }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const badgeSize = BADGE_SIZES[LABEL.badge].badgeSize;
-  const valueText = amountFormatter(stages.map((stage) => stage.value), { suffix: unit });
-  const durationText = amountFormatter(stages.map((stage) => stage.duration), { suffix: durationUnit });
+  const valueText = amountFormatter(stages.map((stage) => stage.value), { suffix: unit }, localize.language);
+  const durationText = amountFormatter(stages.map((stage) => stage.duration), { suffix: durationUnit }, localize.language);
   const texts = stages.map((stage, index) => {
     const title = wrapLines(stage.title, { style: style.title, maxWidth: LABEL.text, wordCap: Infinity, measureText });
     const figures = wrapLines(`${valueText(stage.value)} · ${durationText(stage.duration)}`, { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.text, wordCap: Infinity, measureText });
@@ -135,7 +136,7 @@ export function layoutSpiralWall({ stages, valueLabel, unit, durationUnit }, mea
   });
 
   const width = evenCeil(spiral.maxX + rightWidth + padding);
-  const key = wrapLines(`Wall height: ${valueLabel}, drawn from zero · Length along the spiral: ${durationUnit}`, { style: TYPE_SCALE.small, maxWidth: width - 2 * padding, measureText });
+  const key = wrapLines(localize("Wall height: {0}, drawn from zero · Length along the spiral: {1}", [valueLabel, durationUnit]), { style: TYPE_SCALE.small, maxWidth: width - 2 * padding, measureText });
   const keyY = roundCoordinate(Math.max(spiral.maxY, ...labels.map((label) => label.bottom)) + LABEL.keyGap);
   return {
     width, height: evenCeil(keyY + key.height + padding),

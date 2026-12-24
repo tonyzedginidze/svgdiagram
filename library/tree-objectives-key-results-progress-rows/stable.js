@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   LINE_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
@@ -117,8 +118,8 @@ export function validate(value) {
   return { ...presentationText(value), ...(goal !== undefined && { goal }), objectives, keyResults };
 }
 
-export function render({ title, subtext, ...okrs }, { measureText, options }) {
-  const layout = layoutOkrTree(okrs, measureText, options);
+export function render({ title, subtext, ...okrs }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutOkrTree(okrs, measureText, options, localize);
   return {
     body: React.createElement(OkrTreeBody, { layout, options }),
     width: layout.width,

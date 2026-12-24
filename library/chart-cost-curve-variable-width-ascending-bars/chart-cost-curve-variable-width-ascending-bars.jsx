@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   LegendItem,
   Pill,
@@ -94,9 +95,9 @@ function labelPlacement(label, { top, bottom, referenceY }) {
 }
 
 // Interior ticks along the exact cumulative domain, kept only when their labels clear the reserved endpoint labels.
-function quantityTicks(total, plotWidth, gap, measureText) {
+function quantityTicks(total, plotWidth, gap, measureText, localize) {
   const candidates = valueScale([0, total], { ticks: TICK.count }).ticks.filter((tick) => tick > 0 && tick < total);
-  const format = amountFormatter([0, total, ...candidates]);
+  const format = amountFormatter([0, total, ...candidates], undefined, localize.language);
   const tick = (value) => {
     const text = measureLines([format(value)], { style: TYPE_SCALE.small, measureText });
     return { value, text, x: valuePosition(value, 0, total) * plotWidth };
@@ -111,7 +112,7 @@ function quantityTicks(total, plotWidth, gap, measureText) {
   return [...kept, end];
 }
 
-export function layoutCostCurve({ xAxis, yAxis, bars, referenceLine: reference }, measureText, options) {
+export function layoutCostCurve({ xAxis, yAxis, bars, referenceLine: reference }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options);
   const nameStyle = styleText(options).title;
   const plotWidth = evenCeil(PLOT.width * textScale), plotHeight = evenCeil(PLOT.height * textScale);
@@ -122,10 +123,10 @@ export function layoutCostCurve({ xAxis, yAxis, bars, referenceLine: reference }
   const hasReference = reference !== undefined;
   const referenceValue = reference?.value;
 
-  const formatValue = amountFormatter([...sorted.map((bar) => bar.value), ...(hasReference ? [referenceValue] : [])], { suffix: yAxis.unit });
-  const formatWidth = amountFormatter(widths, { suffix: xAxis.unit });
+  const formatValue = amountFormatter([...sorted.map((bar) => bar.value), ...(hasReference ? [referenceValue] : [])], { suffix: yAxis.unit }, localize.language);
+  const formatWidth = amountFormatter(widths, { suffix: xAxis.unit }, localize.language);
   const scale = valueScale([0, ...sorted.map((bar) => bar.value), ...(hasReference ? [referenceValue] : [])], { ticks: 5 });
-  const formatTick = amountFormatter(scale.ticks);
+  const formatTick = amountFormatter(scale.ticks, undefined, localize.language);
   const yTicks = scale.ticks.map((value) => ({ value, text: measureLines([formatTick(value)], { style: TYPE_SCALE.small, measureText }) }));
   const tickWidth = Math.max(...yTicks.map((tick) => tick.text.width));
 
@@ -182,7 +183,7 @@ export function layoutCostCurve({ xAxis, yAxis, bars, referenceLine: reference }
       })()
     : null;
 
-  const xTicks = quantityTicks(total, plotWidth, gap, measureText);
+  const xTicks = quantityTicks(total, plotWidth, gap, measureText, localize);
   const xTickTop = plotBottom + TICK.length + 2;
   const xTitle = measureLines([axisTitle(xAxis)], { style: TYPE_SCALE.bodyStrong, measureText });
   const xTitleTop = xTickTop + Math.max(...xTicks.map((tick) => tick.text.height)) + 4;
@@ -221,7 +222,7 @@ export function layoutCostCurve({ xAxis, yAxis, bars, referenceLine: reference }
     keyX += key.item.width + gap * 2;
   });
   const keyHeight = Math.max(0, ...keys.map((key) => key.item.height));
-  const note = measureLines([NOTE], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize(NOTE)], { style: TYPE_SCALE.small, measureText });
   const noteBeside = keys.length && keyX + note.width <= plotRight;
   const noteX = noteBeside ? keyX : padding;
   const noteY = noteBeside || !keys.length ? keyTop + Math.max(0, keyHeight - note.height) / 2 : keyTop + keyHeight + gap / 2;

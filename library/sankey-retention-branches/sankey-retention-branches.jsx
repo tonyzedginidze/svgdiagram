@@ -1,7 +1,7 @@
 import React from "react";
-import { Surface, TitleBlock, layoutSankey, mixHex, readableInk, seriesColors, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, Surface, TitleBlock, layoutSankey, mixHex, readableInk, seriesColors, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
-export function measure({ stages, count, remainingLabel, unit }, measureText, options) {
+export function measure({ stages, count, remainingLabel, unit }, measureText, options, localize = englishLabels) {
   const nodes = [{ id: "input" }], links = [];
   let retained = count, previous = "input";
   const labels = [];
@@ -15,7 +15,7 @@ export function measure({ stages, count, remainingLabel, unit }, measureText, op
     previous = through;
   }
   labels.push(label(remainingLabel, retained));
-  const input = label("Intake", count);
+  const input = label(localize("Intake"), count);
   const slot = Math.max(...labels.map(b => b.width + 22), 113);
   const chart = layoutSankey({ nodes, links, width: slot * stages.length + 20, height: 170, nodeWidth: 12, nodeGap: 22, align: "left" });
   const graphLeft = input.width + 30;

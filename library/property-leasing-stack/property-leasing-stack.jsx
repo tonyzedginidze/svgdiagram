@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, seriesColors,
   styleText, sumAmounts, useTheme, valuePosition,
 } from "svgdiagram-ai/kit";
@@ -10,9 +11,9 @@ export function floorAvailableArea(area, leases) {
   return sumAmounts([area, ...leases.map(({ area }) => -area)]);
 }
 
-export function layoutPropertyLeasingStack({ floors: sourceFloors, leases: sourceLeases }, measureText, options) {
+export function layoutPropertyLeasingStack({ floors: sourceFloors, leases: sourceLeases }, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
-  const format = amountFormatter([...sourceFloors, ...sourceLeases].map(({ area }) => area));
+  const format = amountFormatter([...sourceFloors, ...sourceLeases].map(({ area }) => area), undefined, localize.language);
   const leases = sourceLeases.map((lease, i) => ({
     ...lease, i, code: line(String.fromCharCode(65 + i)), name: line(lease.label), year: line(lease.expiryYear, TYPE_SCALE.small),
     areaText: line(format(lease.area), TYPE_SCALE.small), floorText: line(lease.floor, TYPE_SCALE.small),
@@ -21,9 +22,9 @@ export function layoutPropertyLeasingStack({ floors: sourceFloors, leases: sourc
   const occupied = sumAmounts([0, ...leases.map(({ area }) => area)]);
   const vacancy = sumAmounts([...sourceFloors.map(({ area }) => area), ...leases.map(({ area }) => -area)]);
   const rounded = Number((occupied / total * 100).toFixed(1));
-  const shareText = rounded === 0 && occupied > 0 ? "Under 0.1%" : rounded === 100 && vacancy > 0 ? "Over 99.9%" : format(rounded) + "%";
-  const occupancy = line(shareText + " leased", styleText(options).title);
-  const vacant = line(format(vacancy) + " m² vacant");
+  const shareText = rounded === 0 && occupied > 0 ? localize("Under 0.1%") : rounded === 100 && vacancy > 0 ? localize("Over 99.9%") : format(rounded) + localize.percent;
+  const occupancy = line(localize("{0} leased", [shareText]), styleText(options).title);
+  const vacant = line(localize("{0} m² vacant", [format(vacancy)]));
   const floors = sourceFloors.map(({ label, area }) => {
     const tenants = leases.filter(({ floor }) => floor === label);
     return { label, area, name: line(label, TYPE_SCALE.small), tenants, available: floorAvailableArea(area, tenants) };
@@ -31,14 +32,14 @@ export function layoutPropertyLeasingStack({ floors: sourceFloors, leases: sourc
   const left = Math.max(...floors.map(({ name }) => name.width)) + 13;
   const face = Math.max(FLOOR.face, occupancy.width + vacant.width + 23);
   const register = left + face + 37, base = 50 + floors.length * FLOOR.pitch;
-  const headers = ["Rent roll", "Floor", "m²", "Expiry"].map((label) => line(label));
+  const headers = [localize("Rent roll"), localize("Floor"), "m²", localize("Expiry")].map((label) => line(label));
   const widths = headers.map(({ width }, i) => Math.max(width,
     ...leases.map(({ name, floorText, areaText, year }) => [name.width + 23, floorText.width, areaText.width, year.width][i])));
   const columns = widths.map((width, i) => register + (i ? sumAmounts(widths.slice(0, i + 1)) + i * 16 : 0));
   return {
     floors, leases, occupancy, vacant, left, register, face, base, headers, columns, maxArea: Math.max(...floors.map(({ area }) => area)),
     width: evenCeil(columns.at(-1) + 4), height: evenCeil(Math.max(base + 42, 32 + leases.length * 24)),
-    available: line("Available space", TYPE_SCALE.small), empty: line("No leases", TYPE_SCALE.small),
+    available: line(localize("Available space"), TYPE_SCALE.small), empty: line(localize("No leases"), TYPE_SCALE.small),
   };
 }
 

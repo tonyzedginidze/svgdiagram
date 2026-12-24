@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, StyleSolid, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, evenCeil, markerExtent, mixHex, placePointLabels,
   readableInk, roundCoordinate, seriesColors, styleGeometry, styleText, sumAmounts, useTheme, valueScale, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -14,17 +15,17 @@ const split = (loss, retention, limit) => {
   return [retained, covered, above];
 };
 
-export function layoutLossCoverage({ unit, retention, limit, claims }, measureText, options) {
+export function layoutLossCoverage({ unit, retention, limit, claims }, measureText, options, localize = englishLabels) {
   const cutoff = sumAmounts([retention, limit]);
-  const fmt = amountFormatter([retention, limit, cutoff, ...claims.map(({ lossAmount }) => lossAmount)]);
+  const fmt = amountFormatter([retention, limit, cutoff, ...claims.map(({ lossAmount }) => lossAmount)], undefined, localize.language);
   const fit = (value, style = TYPE_SCALE.small, maxWidth = 166) => wrapLines(value, { style, measureText, maxWidth, wordCap: Math.max(maxWidth, 320) });
   const summary = wrapTitleBlock({
-    eyebrow: "Per-event coverage",
-    title: fmt(limit) + " " + unit + " maximum",
-    description: "After " + fmt(retention) + " " + unit + " retained per event",
+    eyebrow: localize("Per-event coverage"),
+    title: localize("{0} {1} maximum", [fmt(limit), unit]),
+    description: localize("After {0} {1} retained per event", [fmt(retention), unit]),
   }, { measureText, style: styleText(options), maxWidth: 240, wordCap: 500 });
-  const statuses = ["Retained", "Covered", "Above limit"].map((label) => fit(label, TYPE_SCALE.smallStrong));
-  const keys = ["Total event loss (" + unit + ")", "Covered portion (" + unit + ")", "Loss cases by portion"].map((label) => fit(label, TYPE_SCALE.smallStrong, 223));
+  const statuses = [localize("Retained"), localize("Covered"), localize("Above limit")].map((label) => fit(label, TYPE_SCALE.smallStrong));
+  const keys = [localize("Total event loss ({0})", [unit]), localize("Covered portion ({0})", [unit]), localize("Loss cases by portion")].map((label) => fit(label, TYPE_SCALE.smallStrong, 223));
   const lossScale = valueScale([0, cutoff, ...claims.map(({ lossAmount }) => lossAmount)], { ticks: 6 });
   const covScale = valueScale([0, limit], { ticks: 4 });
   const yTicks = covScale.ticks.map((value) => fit(fmt(value)));
@@ -85,7 +86,7 @@ export function layoutLossCoverage({ unit, retention, limit, claims }, measureTe
   const xTitleY = bottom + 8 + Math.max(...xTicks.map(({ height }) => height)) + 8;
   const valueY = bottom + 9 + Math.max(...names.map(({ title }) => title.height)) + 4;
   const noteY = valueY + Math.max(...names.map(({ amount }) => amount.height)) + 10;
-  const note = fit("Stack height shows total loss on a common scale", TYPE_SCALE.small, Math.min(296, railW - 18));
+  const note = fit(localize("Stack height shows total loss on a common scale"), TYPE_SCALE.small, Math.min(296, railW - 18));
   return {
     summary, statuses, keys, left, right, top, headY, bottom, pier, plinth, marks, plotted, railX, railW, valueY, note, width, xTitleY, noteY,
     height: evenCeil(Math.max(noteY + note.height, xTitleY + keys[0].height) + PLOT.pad),

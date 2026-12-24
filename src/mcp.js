@@ -3,11 +3,11 @@ import { dirname, resolve } from "node:path";
 import { McpServer } from "@modelcontextprotocol/server";
 import { StdioServerTransport } from "@modelcontextprotocol/server/stdio";
 import { z } from "zod";
+import { diagnostic, messages, repairWarnings } from "../bin/messages/index.mjs";
 import {
   APPEARANCE_IDS,
   DESIGN_CATEGORY_IDS,
-  FALLBACK_ICON,
-  textRepairNotice,
+  DIAGRAM_LANGUAGES,
   FONT_IDS,
   LANGUAGE_TAGS,
   STYLE_IDS,
@@ -17,12 +17,13 @@ import {
   searchIcons,
 } from "./sdk.js";
 
+const searchLanguages = LANGUAGE_TAGS.map(tag => `${DIAGRAM_LANGUAGES[tag]} (${tag})`).join(", ");
 const MCP_INSTRUCTIONS = [
-  "When the user asks for a diagram, use list_diagram_designs to find a layout: without arguments it offers 25 reliable starting layouts, and with a query or category it searches every published layout, best match first.",
+  "When the user asks for a diagram, use list_diagram_designs to search by query or category, or browse all layouts 25 at a time with featured layouts first.",
   "Search by the shape of the content (steps, hierarchy, comparison, timeline, architecture), not only its topic, and choose by each layout's usageNote.",
   "Then call get_diagram_design to get its exact parameterSchema, design options, and example content, and call render_diagram with the user's real facts (do not invent numbers, names, or extra items to fill slots).",
   "Use find_diagram_icons for icon fields; never invent icon IDs.",
-  "Use the same language tag in search, design and render for localized examples, fixed labels and regional glyphs. Preserve Latin, Simplified Chinese and Japanese labels and punctuation, respect maxLength and keep schema keys and IDs unchanged. Search in Chinese, Japanese, English, German, Spanish, French or Portuguese. For Japanese labels without kana, pass language ja.",
+  `Use the same language tag in search, design and render for localized examples, fixed labels and regional glyphs. Preserve Latin, Simplified Chinese and Japanese labels and punctuation, respect maxLength and keep schema keys and IDs unchanged. Search supports ${searchLanguages}. For Japanese labels without kana, pass language ja.`,
   "Use appearance \"dark\" or background \"transparent\" when the diagram targets dark docs or slides.",
   "Pass outPath (a descriptive kebab-case .svg path, such as docs/architecture.svg) to render_diagram whenever saving a file so the SVG is written directly to disk instead of filling context.",
   "If render_diagram returns an error, fix only what the error names and call render_diagram again with the same design (up to two retries). Everything renders 100% locally with no network access or API key.",
@@ -52,7 +53,7 @@ const resultOf = (data, text = JSON.stringify(data)) => ({
 
 export function createLocalMcpServer({ libraryDirectory } = {}) {
   const server = new McpServer(
-    { name: "svgdiagram", version: "0.2.0" },
+    { name: "svgdiagram", version: "0.3.0" },
     { instructions: MCP_INSTRUCTIONS },
   );
   const readOnly = { readOnlyHint: true, destructiveHint: false, openWorldHint: false };
@@ -62,12 +63,12 @@ export function createLocalMcpServer({ libraryDirectory } = {}) {
     "list_diagram_designs",
     {
       title: "Find diagram layouts",
-      description: "Find published layouts for flowcharts, timelines, comparisons, cycles, organizations and other diagrams. Without arguments it returns 25 reliable starting layouts. With a query it searches every published layout and returns the 25 best matches first, with the total match count: describe the shape of the content in a few plain words (\"customer journey\", \"team structure\", \"pros and cons\", \"steps in a process\"), not its topic. A category narrows the search, or lists that category when given alone. Pass offset 25, 50 and so on for further matches. Read each usageNote to choose, and compare two or three candidates.",
+      description: "Find published layouts for flowcharts, timelines, comparisons, cycles, organizations and other diagrams. Returns up to 25 layouts and the total count. Omit query and category to browse the full library, featured layouts first. Search by shape (customer journey, team structure, pros and cons) for the best matches. A category filters the search or lists that category alone. Keep the same filters and language and pass offset 25, 50 and so on to continue. Read each usageNote to choose, and compare two or three candidates.",
       inputSchema: z.object({
         query: z.string().trim().max(80).optional(),
         language,
         category: z.enum(DESIGN_CATEGORY_IDS).optional(),
-        offset: z.number().int().min(0).max(2000).optional(),
+        offset: z.number().int().min(0).optional(),
       }).strict(),
       annotations: readOnly,
     },
@@ -85,7 +86,13 @@ export function createLocalMcpServer({ libraryDirectory } = {}) {
       }).strict(),
       annotations: readOnly,
     },
-    async ({ design, language }) => resultOf(await getDesign(design, { libraryDirectory, language })),
+    async ({ design, language }) => {
+      try {
+        return resultOf(await getDesign(design, { libraryDirectory, language }));
+      } catch (error) {
+        return { isError: true, content: [{ type: "text", text: diagnostic(messages(language), error) }] };
+      }
+    },
   );
 
   server.registerTool(
@@ -110,15 +117,12 @@ export function createLocalMcpServer({ libraryDirectory } = {}) {
       annotations: renderAnnotations,
     },
     async (input) => {
+      const t = messages(input.language);
       try {
         const { outPath, ...renderInput } = input;
         const output = await renderDiagram(renderInput, { libraryDirectory });
-        const fallbackIcons = output.repairs.filter((repair) => repair.to === FALLBACK_ICON);
-        const iconNotice = fallbackIcons.length
-          ? ` Note: unknown icon(s) ${fallbackIcons.slice(0, 5).map(({ path, from }) => `${path} (${from})`).join(", ")} were replaced with ${FALLBACK_ICON}; call find_diagram_icons for exact IDs.`
-          : "";
-        const notice = textRepairNotice(output.repairs);
-        const warnings = iconNotice + (notice ? " " + notice : "");
+        const warnings = repairWarnings(t, output.repairs);
+        const suffix = warnings ? "\n" + warnings : "";
         if (outPath) {
           const file = resolve(outPath);
           await mkdir(dirname(file), { recursive: true });
@@ -133,17 +137,16 @@ export function createLocalMcpServer({ libraryDirectory } = {}) {
             bytes,
             repairs: output.repairs,
           };
-          return resultOf(data, `Saved ${file} (${output.width} x ${output.height}, ${bytes} bytes).${warnings}`);
+          return resultOf(data, t("saved", { ...data, file }) + suffix);
         }
         return resultOf(
           output,
-          `Rendered ${output.design} at ${output.width} x ${output.height}.${warnings}\n\n${output.svg}`,
+          t("rendered", output) + suffix + "\n\n" + output.svg,
         );
       } catch (error) {
-        const hint = /^Unknown option\b/.test(error.message)
-          ? "Fix the option and call render_diagram again with the same design."
-          : "Fix only this in the parameters and call render_diagram again with the same design. If the content cannot fit this design, call get_diagram_design for another design from list_diagram_designs.";
-        const message = error.code === "unknown_design" ? error.message : `${error.message}\n${hint}`;
+        const message = error.code === "unknown_design"
+          ? diagnostic(t, error)
+          : diagnostic(t, error) + "\n" + t("renderHint");
         return { isError: true, content: [{ type: "text", text: message }] };
       }
     },

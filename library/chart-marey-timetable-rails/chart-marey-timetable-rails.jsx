@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, Pill, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, boxFaces, evenCeil, extrudedWalls, markerExtent, measureLines, measurePill, prismFaceFills,
   roundCoordinate, segmentBoxRange, seriesColors, spreadLabels, styleGeometry, styleText, useTheme,
 } from "svgdiagram-ai/kit";
@@ -77,14 +78,14 @@ function pillRow(pills, anchors, { left, right, top }) {
   return pills.map((pill, index) => ({ pill, x: starts[index], y: top, center: roundCoordinate(starts[index] + pill.width / 2) }));
 }
 
-export function layoutMareyTimetable({ distanceUnit, stations, services }, measureText, options) {
+export function layoutMareyTimetable({ distanceUnit, stations, services }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const runs = services.map((service) => service.stops.map(stopTimes));
   const times = runs.flat().flatMap((stop) => [stop.arrival, stop.departure]);
   const clock = clockWindow(Math.min(...times), Math.max(...times), measureText);
   const tickHeight = TYPE_SCALE.small.lineSpacing;
 
-  const format = amountFormatter(stations.map((station) => station.value), { suffix: distanceUnit });
+  const format = amountFormatter(stations.map((station) => station.value), { suffix: distanceUnit }, localize.language);
   const names = stations.map((station) => measureLines([station.name], { style: style.title, measureText }));
   const distances = stations.map((station) => measureLines([format(station.value)], { style: TYPE_SCALE.small, measureText }));
   const headWidth = evenCeil(HEAD.padX * 2 + Math.max(...names.map((name) => name.width)) + HEAD.gap + Math.max(...distances.map((distance) => distance.width)));
@@ -96,7 +97,7 @@ export function layoutMareyTimetable({ distanceUnit, stations, services }, measu
   const perUnit = Math.max(PLOT.height / route, (headHeight + DEPTH.y + HEAD.clear) / smallestGap);
 
   const startPills = services.map((service, index) => measurePill(`${service.name} · ${clockText(runs[index][0].departure)}`, { measureText }));
-  const endPills = runs.map((stops) => measurePill(`${clockText(stops.at(-1).arrival)} · ${stops.at(-1).arrival - stops[0].departure} min`, { measureText }));
+  const endPills = runs.map((stops) => measurePill(localize("{0} · {1} min", [clockText(stops.at(-1).arrival), stops.at(-1).arrival - stops[0].departure]), { measureText }));
   const pillHeight = startPills[0].height, reach = markerExtent(MARKER_SIZE);
 
   const tickTop = padding, startTop = tickTop + tickHeight + ROW.gap;
@@ -146,7 +147,7 @@ export function layoutMareyTimetable({ distanceUnit, stations, services }, measu
   const dwells = [];
   runs.forEach((stops, index) => stops.forEach((stop, at) => {
     if (stop.departure === stop.arrival) return;
-    const pill = measurePill(`${stop.departure - stop.arrival} min`, { size: DWELL_PILL, measureText });
+    const pill = measurePill(localize("{0} min", [stop.departure - stop.arrival]), { size: DWELL_PILL, measureText });
     const from = timeX(stop.arrival), to = timeX(stop.departure), y = stationY[at];
     if (pill.width > (to - from) * 2) return;
     const rows = [y + RAIL.height / 2 + DWELL.gap, y - RAIL.height / 2 - DEPTH.y - DWELL.gap - pill.height];

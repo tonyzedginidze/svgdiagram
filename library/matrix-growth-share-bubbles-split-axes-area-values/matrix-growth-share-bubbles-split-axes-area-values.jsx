@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   Marker,
@@ -74,17 +75,17 @@ function sizeKeyValue(maxValue) {
   return valueScale([0, target], { ticks: 3 }).ticks.filter((t) => t > 0 && t <= target).at(-1) ?? target;
 }
 
-export function layoutGrowthShareBubbles(params, measureText, options) {
+export function layoutGrowthShareBubbles(params, measureText, options, localize = englishLabels) {
   const { xAxis, yAxis, xSplit, ySplit, xReversed = false, quadrants, valueLabel, prefix, suffix, nodes } = params;
   const treatment = styleGeometry(options),
     style = styleText(options),
     { padding, gap, textScale } = treatment;
   const xs = valueScale([...nodes.map((n) => n.x), xSplit], { ticks: 5 }),
     ys = valueScale([...nodes.map((n) => n.y), ySplit], { ticks: 5 });
-  const xf = amountFormatter(xs.ticks),
-    yf = amountFormatter(ys.ticks),
+  const xf = amountFormatter(xs.ticks, undefined, localize.language),
+    yf = amountFormatter(ys.ticks, undefined, localize.language),
     maxValue = Math.max(...nodes.map((n) => n.value)),
-    vf = amountFormatter(nodes.map((n) => n.value), { prefix, suffix });
+    vf = amountFormatter(nodes.map((n) => n.value), { prefix, suffix }, localize.language);
   const tickText = (text) => measureLines([text], { style: style.description, measureText });
   const xt = xs.ticks.map((v) => tickText(xf(v))),
     yt = ys.ticks.map((v) => tickText(yf(v)));

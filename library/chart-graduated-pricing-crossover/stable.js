@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { GraduatedPricingCrossoverBody, layoutGraduatedPricingCrossover } from "./chart-graduated-pricing-crossover.jsx";
@@ -79,8 +80,8 @@ export function validate(input) {
   return { ...presentationText(input), unit, priceUnit, plans, bands };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutGraduatedPricingCrossover(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutGraduatedPricingCrossover(parameters, measureText, options, localize);
   return { body: React.createElement(GraduatedPricingCrossoverBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

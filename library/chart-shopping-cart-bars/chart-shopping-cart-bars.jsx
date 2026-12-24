@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, measureLines, mixHex,
   roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, useTheme, valueScale, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -81,31 +82,31 @@ const PREFIX_UNITS = new Set(["$", "€", "£", "¥"]);
 const lerp = (a, b, t) => a + (b - a) * t;
 const pt = (x, y) => `${roundCoordinate(x)} ${roundCoordinate(y)}`;
 
-function buildFormatters(values, tickValues, unit) {
+function buildFormatters(values, tickValues, unit, localize) {
   if (!unit) {
     return {
-      formatValue: amountFormatter(values),
-      formatTick: amountFormatter(tickValues),
+      formatValue: amountFormatter(values, undefined, localize.language),
+      formatTick: amountFormatter(tickValues, undefined, localize.language),
       axisUnit: null,
     };
   }
   if (PREFIX_UNITS.has(unit)) {
     return {
-      formatValue: amountFormatter(values, { prefix: unit }),
-      formatTick: amountFormatter(tickValues, { prefix: unit }),
+      formatValue: amountFormatter(values, { prefix: unit }, localize.language),
+      formatTick: amountFormatter(tickValues, { prefix: unit }, localize.language),
       axisUnit: null,
     };
   }
   if (unit.length === 1) {
     return {
-      formatValue: amountFormatter(values, { suffix: unit }),
-      formatTick: amountFormatter(tickValues, { suffix: unit }),
+      formatValue: amountFormatter(values, { suffix: unit }, localize.language),
+      formatTick: amountFormatter(tickValues, { suffix: unit }, localize.language),
       axisUnit: null,
     };
   }
   return {
-    formatValue: amountFormatter(values, { suffix: unit }),
-    formatTick: amountFormatter(tickValues),
+    formatValue: amountFormatter(values, { suffix: unit }, localize.language),
+    formatTick: amountFormatter(tickValues, undefined, localize.language),
     axisUnit: unit,
   };
 }
@@ -208,7 +209,7 @@ function buildCartGeometry() {
   };
 }
 
-export function layoutShoppingCartBars({ bars, unit }, measureText, rawOptions = {}) {
+export function layoutShoppingCartBars({ bars, unit }, measureText, rawOptions = {}, localize = englishLabels) {
   const resolved = { spacing: "balanced", typography: "balanced", ...rawOptions };
   const { padding, spacing, textScale } = styleGeometry(resolved);
   const style = styleText(resolved);
@@ -217,7 +218,7 @@ export function layoutShoppingCartBars({ bars, unit }, measureText, rawOptions =
   const values = bars.map((bar) => bar.value);
   const maxVal = Math.max(...values);
   const scale = valueScale(maxVal > 0 ? [0, ...values] : [0, 1], { ticks: PLOT.ticks });
-  const { formatValue, formatTick, axisUnit } = buildFormatters(values, scale.ticks, unit);
+  const { formatValue, formatTick, axisUnit } = buildFormatters(values, scale.ticks, unit, localize);
 
   const tickTexts = scale.ticks.map((tick) => measureLines([formatTick(tick)], { style: TYPE_SCALE.small, measureText }));
   const unitText = axisUnit ? measureLines([axisUnit], { style: TYPE_SCALE.small, measureText }) : null;

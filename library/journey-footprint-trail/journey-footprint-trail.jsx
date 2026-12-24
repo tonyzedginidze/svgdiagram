@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, BADGE_SIZES, Connector, Surface, TYPE_SCALE, TextLines, anyBoxesOverlap, evenCeil, measureBadgeLabel, pointAlongPath, rampColors, roundCoordinate,
   styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -90,7 +91,7 @@ function arrange(labels, scale, radius) {
   return { clear, pairs, badges, placed, obstacles };
 }
 
-export function layoutFootprintTrail({ steps }, measureText, options) {
+export function layoutFootprintTrail({ steps }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const radius = BADGE_SIZES[BADGE.size].badgeSize / 2;
   const labels = steps.map((step, index) => {
@@ -105,7 +106,7 @@ export function layoutFootprintTrail({ steps }, measureText, options) {
     if (scale > CURVE.maxScale) throw new Error("Footprint trail labels never clear the prints");
     scene = arrange(labels, scale, radius);
   }
-  const note = wrapLines(SCHEMATIC_NOTE, { style: TYPE_SCALE.small, maxWidth: LABEL.width * 3, measureText });
+  const note = wrapLines(localize(SCHEMATIC_NOTE), { style: TYPE_SCALE.small, maxWidth: LABEL.width * 3, measureText });
   const painted = [...scene.obstacles, ...scene.placed.flatMap(({ box }) => [[box.left, box.top], [box.right, box.bottom]])];
   const [left, top] = [0, 1].map((axis) => Math.min(...painted.map((point) => point[axis])));
   const [right, bottom] = [0, 1].map((axis) => Math.max(...painted.map((point) => point[axis])));

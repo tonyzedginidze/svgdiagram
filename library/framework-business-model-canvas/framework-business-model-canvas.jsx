@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BULLET,
   BULLET_GEOMETRY,
   Badge,
@@ -68,7 +69,7 @@ const BLOCK = Object.freeze({
   minBottomHeight: 112,
 });
 
-function measureBlockContent(entry, { width, twoColumns, measureText, titleStyle }) {
+function measureBlockContent(entry, { width, twoColumns, measureText, titleStyle }, localize) {
   const badgeSize = badgeDimensions("sm").badgeSize;
   const headerTextWidth = width - BLOCK.headerPadX * 2 - badgeSize - BLOCK.iconGap;
   const titleLines = wrapLines(entry.title, {
@@ -83,7 +84,7 @@ function measureBlockContent(entry, { width, twoColumns, measureText, titleStyle
   const innerWidth = width - BLOCK.padX * 2;
 
   if (!entry.points.length) {
-    const emptyText = wrapLines("Not specified", {
+    const emptyText = wrapLines(localize("Not specified"), {
       style: TYPE_SCALE.small,
       maxWidth: innerWidth,
       measureText,
@@ -134,7 +135,7 @@ function measureBlockContent(entry, { width, twoColumns, measureText, titleStyle
   };
 }
 
-export function layout(parameters, measureText, options = {}) {
+export function layout(parameters, measureText, options = {}, localize = englishLabels) {
   const geometry = styleGeometry(options);
   const spacing = geometry.spacing ?? 1;
   const scale = Math.min(1.18, geometry.textScale);
@@ -152,8 +153,13 @@ export function layout(parameters, measureText, options = {}) {
   const pointPadding = BLOCK.padX * 2 + BULLET_GEOMETRY.dot.width + BULLET.gap;
   const headerPadding = BLOCK.headerPadX * 2 + badgeWidth + BLOCK.iconGap;
   const minColumnWidth = CANVAS.colWidth * scale;
-  const measuredWidths = parameters.blocks.flatMap(({ title, points, block }) => {
-    const titleWidth = title === undefined ? 0 : wordFitWidth(title, titleStyle, { maxWidth: 0, wordCap: Infinity, measureText }) + headerPadding;
+  const suppliedById = new Map(parameters.blocks.map(item => [item.block, item]));
+  const blocks = BMC_BLOCKS.map(spec => {
+    const supplied = suppliedById.get(spec.id);
+    return { ...spec, title: supplied.title ?? localize(spec.title), points: supplied.points };
+  });
+  const measuredWidths = blocks.flatMap(({ title, points, id: block }) => {
+    const titleWidth = wordFitWidth(title, titleStyle, { maxWidth: 0, wordCap: Infinity, measureText }) + headerPadding;
     const pointWidth = Math.max(0, ...points.map((point) => wordFitWidth(point, TYPE_SCALE.small, { maxWidth: 0, wordCap: Infinity, measureText })));
     const bottom = block === "cost-structure" || block === "revenue-streams";
     const requiredWidth = bottom && points.length > 1
@@ -165,24 +171,17 @@ export function layout(parameters, measureText, options = {}) {
   const innerWidth = colWidth * 5 + colGap * 4;
   const halfWidth = roundCoordinate((innerWidth - colGap) / 2);
 
-  const suppliedById = new Map(parameters.blocks.map((item) => [item.block, item]));
   const measured = new Map();
-  for (const spec of BMC_BLOCKS) {
-    const supplied = suppliedById.get(spec.id);
-    const entry = {
-      ...spec,
-      title: supplied.title ?? spec.title,
-      points: supplied.points,
-    };
-    const isBottom = spec.id === "cost-structure" || spec.id === "revenue-streams";
+  for (const entry of blocks) {
+    const isBottom = entry.id === "cost-structure" || entry.id === "revenue-streams";
     measured.set(
-      spec.id,
+      entry.id,
       measureBlockContent(entry, {
         width: isBottom ? halfWidth : colWidth,
         twoColumns: isBottom,
         measureText,
         titleStyle,
-      }),
+      }, localize),
     );
   }
 

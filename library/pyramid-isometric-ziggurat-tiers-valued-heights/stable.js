@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -66,8 +67,8 @@ export function validate(input) {
   return { ...presentationText(input), levels, valueLabel, ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }) };
 }
 
-export function render(parameters, { measureText, options: chosen = {} }) {
-  const layout = layoutZiggurat(parameters, measureText, chosen);
+export function render(parameters, { measureText, options: chosen = {}, label: localize = englishLabels }) {
+  const layout = layoutZiggurat(parameters, measureText, chosen, localize);
   return { body: React.createElement(ZigguratBody, { layout, options: chosen }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

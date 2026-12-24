@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, contactShadow, evenCeil, extrusionFaces, isometricProjection, mixHex, paletteColor,
   roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -68,20 +69,20 @@ function springAt(index, resource) {
   };
 }
 
-export function layoutCoilSprings({ resources, unit }, measureText, options) {
+export function layoutCoilSprings({ resources, unit }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const wrap = (text, textStyle) => wrapLines(text, { style: textStyle, maxWidth: LABEL.width, wordCap: LABEL.wordCap, measureText });
   const springs = resources.map((resource, index) => springAt(index, resource));
   const solidPoints = springs.flatMap((spring) => [...spring.contact, ...spring.weight.top, ...spring.base.sides.flatMap((side) => side.points)]);
   const solids = extentOf(solidPoints);
-  const format = amountFormatter(resources.flatMap((resource) => [resource.value, resource.capacity]));
+  const format = amountFormatter(resources.flatMap((resource) => [resource.value, resource.capacity]), undefined, localize.language);
   const labelTop = Math.ceil(solids.maxY + LABEL.gap);
   const labels = springs.map((spring) => {
     const { label, value, capacity } = spring.resource;
     const parts = [
-      { lines: wrap(`${Math.round((value / capacity) * 100)}%`, style.title), tone: spring.over ? "over" : "strong" },
+      { lines: wrap(localize.decimal(`${Math.round((value / capacity) * 100)}%`), style.title), tone: spring.over ? "over" : "strong" },
       { lines: wrap(label, TYPE_SCALE.bodyStrong), tone: "strong" },
-      { lines: wrap(`${format(value)} of ${format(capacity)} ${unit}`, TYPE_SCALE.small), tone: "muted" },
+      { lines: wrap(localize("{0} of {1} {2}", [format(value), format(capacity), unit]), TYPE_SCALE.small), tone: "muted" },
     ];
     let y = labelTop;
     parts.forEach((part) => {
@@ -93,7 +94,7 @@ export function layoutCoilSprings({ resources, unit }, measureText, options) {
   const rowLeft = springs[0].foot[0] - PLATE.radius * GRID.unitX * Math.SQRT2, rowRight = springs.at(-1).foot[0] + PLATE.radius * GRID.unitX * Math.SQRT2;
   const guides = [[0, SPRING.free], [1, SOLID_LENGTH]].map(([share, length]) => {
     const y = project([WEIGHT.size / 2, WEIGHT.size / 2, PLATE.thickness * 2 + length])[1];
-    const text = wrap(`${share * 100}%`, TYPE_SCALE.small);
+    const text = wrap(localize.decimal(`${share * 100}%`), TYPE_SCALE.small);
     return { y, text, x1: rowLeft, x2: rowRight, labelX: rowLeft - LABEL.guideGap, labelY: roundCoordinate(y - text.height / 2) };
   });
   const bounds = extentOf([

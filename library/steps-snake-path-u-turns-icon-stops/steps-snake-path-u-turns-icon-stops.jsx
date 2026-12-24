@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, StyleCard, TextLines, TitleBlock, TYPE_SCALE, evenCeil,
   itemColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach,
 } from "svgdiagram-ai/kit";
@@ -7,7 +8,7 @@ import {
 const COLUMN = Object.freeze({ minWidth: 144, textWidth: 176, wordCap: 360 });
 const PATH = Object.freeze({ gutter: 28, clearance: 4, radius: 20 });
 
-export function layoutSnake(steps, measureText, options) {
+export function layoutSnake(steps, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options);
   const style = styleText(options);
   const columns = options.columns;
@@ -17,7 +18,7 @@ export function layoutSnake(steps, measureText, options) {
     maxWidth: COLUMN.textWidth * treatment.textScale, wordCap: COLUMN.wordCap * treatment.textScale,
     measureText, style,
   }));
-  const labels = steps.map((_, index) => wrapLines(`Step ${index + 1}`, {
+  const labels = steps.map((_, index) => wrapLines(localize("Step {0}", [index + 1]), {
     maxWidth: COLUMN.minWidth, measureText, style: TYPE_SCALE.smallStrong,
   }));
   const columnWidth = evenCeil(Math.max(COLUMN.minWidth, ...captions.map((caption) => caption.width), ...labels.map((label) => label.width)));

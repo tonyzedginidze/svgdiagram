@@ -1,15 +1,16 @@
 import React from "react";
 import {
+  englishLabels,
   TitleBlock, descendantTree, flattenTree, foundingUnion, lifespanText, mixHex, prismFaceFills, styleText, textOn, useTheme, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
-export function measure(family, measureText, options, limits) {
+export function measure(family, measureText, options, limits, localize = englishLabels) {
   const root = descendantTree(family, foundingUnion(family));
   const entries = flattenTree(root);
   const depth = 12;
   const gap = depth + 4;
   for (const entry of entries) {
-    entry.blocks = entry.people.map(person => wrapTitleBlock({ title: person.name, description: lifespanText(person, limits) },
+    entry.blocks = entry.people.map(person => wrapTitleBlock({ title: person.name, description: lifespanText(person, limits, localize) },
       { maxWidth: 130, wordCap: 600, measureText, style: styleText(options) }));
     entry.minimum = entry.blocks.reduce((sum, block) => sum + block.width + 24, 0);
   }

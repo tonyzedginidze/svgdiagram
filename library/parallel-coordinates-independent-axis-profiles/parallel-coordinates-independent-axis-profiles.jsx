@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   Marker,
@@ -19,7 +20,7 @@ const DASHES = Object.freeze([undefined, "7 4", "2 4"]);
 export function layoutParallelCoordinates(
   { axes, series },
   measureText,
-  options,
+  options, localize = englishLabels,
 ) {
   const treatment = styleGeometry(options),
     style = styleText(options),
@@ -29,7 +30,7 @@ export function layoutParallelCoordinates(
         a.start,
         a.end,
         ...series.map((s) => s.values[axes.indexOf(a)]),
-      ]),
+      ], undefined, localize.language),
       ticks = [...new Set([a.start, a.start / 2 + a.end / 2, a.end])].map(
         (v) => ({
           value: v,
@@ -102,7 +103,7 @@ export function layoutParallelCoordinates(
     y += r.name.height + 6 + r.detail.height + gap;
   }
   const note = wrapLines(
-    "Each vertical axis has its own supplied range and unit, increasing upward. Lines connect one profile in dimension order; shape is not an overall score.",
+    localize("Each vertical axis has its own supplied range and unit, increasing upward. Lines connect one profile in dimension order; shape is not an overall score."),
     {
       style: style.description,
       maxWidth: width - padding * 2,

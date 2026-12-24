@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, STATUS_TONES, TYPE_SCALE, boxFaces, evenCeil, mixHex, prismFaceFills, readableInk, scopedId, seriesColors,
   styleGeometry, styleText, textOn, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -7,19 +8,19 @@ import {
 const pad=19,minimumPanel=113,panelGap=18,span=51;
 const points=(coords)=>coords.map(([x,y])=>x+","+y).join(" ");
 
-export function layoutReleaseReadinessDecks({workstreams,stages,requirements},measureText,options) {
+export function layoutReleaseReadinessDecks({workstreams,stages,requirements},measureText,options, localize = englishLabels) {
   const fit=(text,style=TYPE_SCALE.small,maxWidth=125)=>wrapLines(text,{measureText,style,maxWidth,wordCap:Math.max(236,maxWidth)});
   const checked=(stage,workstreamId)=>requirements.find((item)=>item.stage===stage&&item.workstreamId===workstreamId).status;
   const byStage=stages.map(({id,name})=>({name,statuses:workstreams.map((workstream)=>checked(id,workstream.id))}));
   const stop=byStage.findIndex(({statuses})=>statuses.some((status)=>status!=="confirmed"));
   const cleared=stop<0?stages.length:stop;
   const title=wrapTitleBlock({
-    eyebrow:"Release gates",title:cleared===stages.length?"All "+cleared+" gates cleared in order":"First uncleared gate  ·  "+byStage[cleared].name,
-    description:cleared+" of "+stages.length+" gates cleared in sequence",
+    eyebrow:localize("Release gates"),title:cleared===stages.length?localize("All {0} gates cleared in order", [cleared]):localize("First uncleared gate  ·  {0}", [byStage[cleared].name]),
+    description:localize("{0} of {1} gates cleared in sequence", [cleared, stages.length]),
   },{measureText,style:styleText(options),maxWidth:632,wordCap:656});
   const names=workstreams.map(({name})=>fit(name,TYPE_SCALE.smallStrong,138));
   const gateLabels=byStage.map(({name,statuses},i)=>{
-    const state=i<cleared?"Cleared":i===cleared?"First uncleared":statuses.every((status)=>status==="confirmed")?"Checks confirmed":"Open checks";
+    const state=i<cleared?localize("Cleared"):i===cleared?localize("First uncleared"):statuses.every((status)=>status==="confirmed")?localize("Checks confirmed"):localize("Open checks");
     return {name:fit(name,TYPE_SCALE.bodyStrong,minimumPanel-3),state:fit(state,TYPE_SCALE.smallStrong,minimumPanel-3)};
   });
   const panel=evenCeil(Math.max(minimumPanel,...gateLabels.flatMap(({name,state})=>[name.width+18,state.width+18])));
@@ -39,7 +40,7 @@ export function layoutReleaseReadinessDecks({workstreams,stages,requirements},me
       const from=-((statuses.length-1-j)*span+span);
       const faces=boxFaces(project,[u,from,0],[panel,span-4,status==="confirmed"?11:0]);
       const [x,y]=project([u+panel/2,from+(span-4)*0.5,status==="confirmed"?11:0]);
-      const words={confirmed:"Confirmed",pending:"Pending",blocked:"Blocked"};
+      const words={confirmed:localize("Confirmed"),pending:localize("Pending"),blocked:localize("Blocked")};
       return {status,faces,x,y,label:fit(words[status],TYPE_SCALE.smallStrong),lane:j};
     });
     const [x]=project([u+panel/2,0,0]);
@@ -47,7 +48,7 @@ export function layoutReleaseReadinessDecks({workstreams,stages,requirements},me
   });
   const railY=base+38;
   const foot=railY+86+Math.max(...decks.map(({name,state})=>name.height+state.height));
-  const note=fit("The release rail advances only across consecutive gates with every check confirmed",TYPE_SCALE.small,676);
+  const note=fit(localize("The release rail advances only across consecutive gates with every check confirmed"),TYPE_SCALE.small,676);
   return {
     title,lanes,decks,frame,cleared,left,base,railY,foot,note,panel,
     width:evenCeil(left+colStep*(stages.length-1)+panel+span*3*0.25+35),height:evenCeil(foot+note.height+17),

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, boxFaces, castShadow, contactShadow, countShareText, evenCeil,
   extrusionFaces, isometricProjection, mixHex, paletteColor, prismFaceFills, roundCoordinate, seededRandom, styleGeometry, styleText, unionParts, useTheme, wrapEyebrow,
   wrapLines,
@@ -168,8 +169,8 @@ function projectTray(project, plan, found) {
 }
 
 // A whole count's share of another, marked "~" when the tenth of a percent it shows is rounded.
-function rateText(part, whole) {
-  const text = countShareText(part, whole), exact = (BigInt(part) * 1000n) % BigInt(whole) === 0n;
+function rateText(part, whole, localize) {
+  const text = countShareText(part, whole, localize.language), exact = (BigInt(part) * 1000n) % BigInt(whole) === 0n;
   return { text: exact || /^[<>]/.test(text) ? text : `~${text}`, rounded: !exact && !/^[<>]/.test(text) };
 }
 
@@ -178,11 +179,11 @@ const swatchNeedle = (x, y, length) => {
   return placedNeedle(([u, v]) => [roundCoordinate(x + u * scale), roundCoordinate(y + v * scale)], NEEDLE.trayLength, [0, 0, 0], [1, 0, 0], [0, 1, 0]);
 };
 
-export function layoutHaystackNeedles(parameters, measureText, options) {
+export function layoutHaystackNeedles(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const { totalCount, relevantCount, foundCount, markValue, unit, stackLabel, foundLabel, hiddenLabel } = parameters;
   const hiddenCount = relevantCount - foundCount;
-  const format = amountFormatter([totalCount, relevantCount, foundCount, hiddenCount, markValue]);
+  const format = amountFormatter([totalCount, relevantCount, foundCount, hiddenCount, markValue], undefined, localize.language);
   const wrap = (text, textStyle, maxWidth = LABEL.width) => wrapLines(text, { style: textStyle, maxWidth, wordCap: LABEL.wordCap, measureText });
 
   const stack = projectStack(projectionAt(0, 0), sectionNeedles(hiddenCount / markValue));
@@ -211,9 +212,9 @@ export function layoutHaystackNeedles(parameters, measureText, options) {
   });
   const legendCountRight = tray.extent.minX + LABEL.swatch + LABEL.swatchGap + countWidth, legendLabelLeft = legendCountRight + LABEL.countGap;
 
-  const rates = [["Hit rate", relevantCount, totalCount], ["Find rate", foundCount, relevantCount]].map(([heading, part, whole]) => {
-    const rate = rateText(part, whole);
-    const lines = { heading: wrapEyebrow(heading, { maxWidth: LABEL.width, wordCap: LABEL.wordCap, measureText }), value: wrap(rate.text, style.title), detail: wrap(`${format(part)} of ${format(whole)}`, TYPE_SCALE.small) };
+  const rates = [[localize("Hit rate"), relevantCount, totalCount], [localize("Find rate"), foundCount, relevantCount]].map(([heading, part, whole]) => {
+    const rate = rateText(part, whole, localize);
+    const lines = { heading: wrapEyebrow(heading, { maxWidth: LABEL.width, wordCap: LABEL.wordCap, measureText }), value: wrap(rate.text, style.title), detail: wrap(localize("{0} of {1}", [format(part), format(whole)]), TYPE_SCALE.small) };
     return { ...lines, rounded: rate.rounded, width: Math.ceil(Math.max(lines.heading.width, lines.value.width, lines.detail.width)), height: lines.heading.height + lines.value.height + lines.detail.height };
   });
   const ratesTop = Math.ceil(tray.extent.maxY + LABEL.gap);
@@ -224,7 +225,7 @@ export function layoutHaystackNeedles(parameters, measureText, options) {
     return placed;
   });
 
-  const keyTexts = [`1 needle = ${format(markValue)} of the ${unit}`, "Stack size and needle positions are schematic", ...(rates.some((rate) => rate.rounded) ? ["~ rounded to one decimal"] : [])];
+  const keyTexts = [localize("1 needle = {0} of the {1}", [format(markValue), unit]), localize("Stack size and needle positions are schematic"), ...(rates.some((rate) => rate.rounded) ? [localize("~ rounded to one decimal")] : [])];
   const keyTop = Math.ceil(Math.max(stack.extent.maxY, ratesTop + Math.max(...rates.map((rate) => rate.height))) + LABEL.keyGap);
   let keyY = keyTop;
   const key = keyTexts.map((text, index) => {

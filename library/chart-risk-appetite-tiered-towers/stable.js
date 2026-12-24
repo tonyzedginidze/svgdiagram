@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { RiskTowersBody, layoutRiskTowers } from "./chart-risk-appetite-tiered-towers.jsx";
 
 export const id = "chart-risk-appetite-tiered-towers";
@@ -61,8 +61,8 @@ export function validate(value) {
   return { ...presentationText(value), exposureLabel, ...(prefix !== undefined && { prefix }), ...(suffix !== undefined && { suffix }), risks };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutRiskTowers(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRiskTowers(chart, measureText, options, localize);
   return { body: React.createElement(RiskTowersBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, segmentsInstruction,
   segmentsSchema, validSegments,
 } from "svgdiagram-ai/kit";
@@ -24,8 +25,8 @@ export function validate(input) {
   return { ...presentationText(input), ...validSegments(input, SEGMENTS) };
 }
 
-export function render(parameters, { measureText, options: chosen, theme }) {
-  const layout = layoutRulerPie(parameters, measureText, chosen, theme);
+export function render(parameters, { measureText, options: chosen, label: localize = englishLabels }) {
+  const layout = layoutRulerPie(parameters, measureText, chosen, localize);
   return { body: React.createElement(RulerPieBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

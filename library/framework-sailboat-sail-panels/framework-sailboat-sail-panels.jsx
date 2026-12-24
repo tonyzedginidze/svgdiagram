@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, Marker, Pill, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, measurePill, mixHex, roundCoordinate, roundedPolygonPath,
   scopedId, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -104,7 +105,7 @@ function sailPanels(sail, count, badgeSize) {
   });
 }
 
-export function layoutSailboat({ parts, drivingLabel }, measureText, options) {
+export function layoutSailboat({ parts, drivingLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const badgeSize = BADGE_SIZES[CALLOUT.badge].badgeSize, markerReach = markerExtent(CALLOUT.marker);
   const blocks = parts.map((part) => {
@@ -156,7 +157,7 @@ export function layoutSailboat({ parts, drivingLabel }, measureText, options) {
 
   const leftWidth = Math.max(0, wind ? wind.width : 0, ...labels.filter((label) => label.anchor === "end").map((label) => label.block.width));
   const rightWidth = Math.max(0, ...labels.filter((label) => label.anchor === "start").map((label) => label.block.width));
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: CALLOUT.text, measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: CALLOUT.text, measureText });
   const noteY = waterY + (waterY - Math.min(...sheer.map(([, y]) => y))) * WATER.reflect + NOTE.gap;
   const left = leftEdge - leftWidth, right = rightEdge + rightWidth;
   const top = Math.min(mastTop, ...labels.map((label) => label.titleY));

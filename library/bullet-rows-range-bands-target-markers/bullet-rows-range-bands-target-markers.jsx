@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   TextLines,
@@ -15,11 +16,11 @@ import {
   evenCeil,
 } from "svgdiagram-ai/kit";
 const PLOT = Object.freeze({ labelWidth: 180, wordCap: 440, height: 24 });
-export function layoutBullet({ axis, bands, bars }, measureText, options) {
+export function layoutBullet({ axis, bands, bars }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options),
     style = styleText(options),
     { padding, gap, textScale } = treatment;
-  const numeric = measureNumericAxis([0, ...bands.map((b) => b.end)], {
+  const numeric = measureNumericAxis([0, ...bands.map((b) => b.end)], { language: localize.language,
       measureText,
       options,
     }),
@@ -27,7 +28,7 @@ export function layoutBullet({ axis, bands, bars }, measureText, options) {
       0,
       ...bands.map((b) => b.end),
       ...bars.flatMap((b) => [b.value, b.target]),
-    ]);
+    ], undefined, localize.language);
   const names = bars.map((b) =>
     wrapLines(b.label, {
       style: style.title,
@@ -44,7 +45,7 @@ export function layoutBullet({ axis, bands, bars }, measureText, options) {
     name: names[i],
     value: at(b.value),
     target: at(b.target),
-    detail: wrapLines(`Actual ${format(b.value)}; target ${format(b.target)}`, {
+    detail: wrapLines(localize("Actual {0}; target {1}", [format(b.value), format(b.target)]), {
       style: style.description,
       maxWidth: numeric.length,
       wordCap: PLOT.wordCap * textScale,
@@ -70,7 +71,7 @@ export function layoutBullet({ axis, bands, bars }, measureText, options) {
     bands
       .map(
         (b, i) =>
-          `${b.label}: ${format(i ? bands[i - 1].end : 0)} to ${format(b.end)}`,
+          localize("{0}: {1} to {2}", [b.label, format(i ? bands[i - 1].end : 0), format(b.end)]),
       )
       .join("; "),
     {

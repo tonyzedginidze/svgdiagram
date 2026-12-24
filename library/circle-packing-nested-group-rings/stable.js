@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   PLOT_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -97,8 +98,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options: chosen }) {
-  const layout = layoutCirclePacking(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, options: chosen, label: localize = englishLabels }) {
+  const layout = layoutCirclePacking(parameters, measureText, localize);
   return {
     body: React.createElement(CirclePackingBody, { layout, options: chosen }),
     width: layout.width,

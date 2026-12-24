@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   PlotAnnotation,
   plotAnnotationCorners,
   amountFormatter,
@@ -48,9 +49,9 @@ function circleFootprint(center, radius) {
   return Array.from({ length: 360 / DISC.footprintStep }, (_, index) => floorCirclePoint(center, radius, index * DISC.footprintStep));
 }
 
-export function layoutProportionalDiscs({ valueLabel, prefix, suffix, nodes }, measureText, options) {
+export function layoutProportionalDiscs({ valueLabel, prefix, suffix, nodes }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter(nodes.map((node) => node.value), { prefix, suffix });
+  const format = amountFormatter(nodes.map((node) => node.value), { prefix, suffix }, localize.language);
   const values = nodes.map((node) => measureLines([format(node.value)], { style: style.title, measureText }));
   const labels = nodes.map((node) => wrapLines(node.label, { style: style.description, maxWidth: LABEL.maxWidth * geometry.textScale, wordCap: Infinity, measureText }));
   const largest = Math.max(...nodes.map((node) => node.value));
@@ -83,7 +84,7 @@ export function layoutProportionalDiscs({ valueLabel, prefix, suffix, nodes }, m
   const labelHeight = Math.max(...labels.map((label) => label.height));
   const bandHeight = evenCeil(labelHeight + FLOOR.labelPadding * 2);
   const name = measureLines([valueLabel], { style: TYPE_SCALE.smallStrong, measureText });
-  const note = measureLines([NOTE.text], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize(NOTE.text)], { style: TYPE_SCALE.small, measureText });
 
   const place = (project) => {
     const floor = prismFaces(project, floorOutline, -bandHeight, bandHeight);

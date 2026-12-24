@@ -1,16 +1,16 @@
 import React from "react";
-import { Connector, Surface, TextLines, TitleBlock, amountFormatter, evenCeil, measureLines, styleGeometry, styleText, useTheme, valuePosition, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, Surface, TextLines, TitleBlock, amountFormatter, evenCeil, measureLines, styleGeometry, styleText, useTheme, valuePosition, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 const PLOT = Object.freeze({ height: 200, binWidth: 64, boundaryWidth: 96, wordCap: 280, tick: 5, labelGap: 8 });
 
-export function layoutHistogram({ bins, label, prefix, suffix }, measureText, options) {
+export function layoutHistogram({ bins, label, prefix, suffix }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options);
   const edges = [bins[0].start, ...bins.map(bin => bin.end)];
-  const formatBoundary = amountFormatter(edges);
-  const formatCount = amountFormatter(bins.map(bin => bin.count));
+  const formatBoundary = amountFormatter(edges, undefined, localize.language);
+  const formatCount = amountFormatter(bins.map(bin => bin.count), undefined, localize.language);
   const boundaries = edges.map(edge => wrapLines(formatBoundary(edge), { style: style.description, maxWidth: PLOT.boundaryWidth * treatment.textScale, wordCap: PLOT.wordCap * treatment.textScale, measureText }));
   const counts = bins.map(bin => measureLines([formatCount(bin.count)], { style: style.title, measureText }));
-  const countLabel = measureLines(["Count"], { style: style.description, measureText });
+  const countLabel = measureLines([localize("Count")], { style: style.description, measureText });
   const axisLabel = wrapTitleBlock({ title: label, description: [prefix, suffix].filter(Boolean).join(" ") || undefined }, { style, maxWidth: 320 * treatment.textScale, wordCap: 480 * treatment.textScale, measureText });
   const binWidth = evenCeil(Math.max(PLOT.binWidth, ...counts.map(count => count.width + treatment.gap), ...boundaries.slice(1).map((boundary, index) => (boundaries[index].width + boundary.width) / 2 + treatment.gap), axisLabel.width / bins.length));
   const plotLeft = evenCeil(treatment.padding + boundaries[0].width / 2);

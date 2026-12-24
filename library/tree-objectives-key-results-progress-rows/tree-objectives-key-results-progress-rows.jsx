@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, PROGRESS_BAR_SIZES, Pill, ProgressBar, STATUS_TONES, StyleCard, Surface, TYPE_SCALE, TextLines,
   TitleBlock, amountFormatter, cardShadowReach, evenCeil, itemColors, measureBadgeLabel, measureLines, measurePill, measureProgressLabel,
   styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
@@ -22,15 +23,15 @@ const NOTE = "Progress runs from start to target, rounded; bars stop at 0% and 1
 const progressOf = result => (result.value - result.start) / (result.target - result.start);
 const clampShare = share => Math.min(1, Math.max(0, share));
 
-function percentText(share) {
+function percentText(share, localize) {
   const percent = Math.round(share * 100);
-  if (share > 0 && percent === 0) return "<1%";
-  if (share < 1 && percent >= 100) return ">99%";
-  return `${percent === 0 ? 0 : percent}%`;
+  if (share > 0 && percent === 0) return localize.decimal("<1%");
+  if (share < 1 && percent >= 100) return localize.decimal(">99%");
+  return localize.decimal(`${percent === 0 ? 0 : percent}%`);
 }
 
-function measureResult(result, measureText, labelStyle) {
-  const format = amountFormatter([result.start, result.value, result.target], { prefix: result.prefix, suffix: result.suffix });
+function measureResult(result, measureText, labelStyle, localize) {
+  const format = amountFormatter([result.start, result.value, result.target], { prefix: result.prefix, suffix: result.suffix }, localize.language);
   const progress = progressOf(result);
   const muted = TYPE_SCALE.small;
   return {
@@ -39,18 +40,18 @@ function measureResult(result, measureText, labelStyle) {
     current: measureLines([format(result.value)], { style: TYPE_SCALE.bodyStrong, measureText }),
     start: measureLines([format(result.start)], { style: muted, measureText }),
     target: measureLines([format(result.target)], { style: muted, measureText }),
-    percent: measureProgressLabel(percentText(progress), { measureText }),
+    percent: measureProgressLabel(percentText(progress, localize), { measureText }),
     pill: result.status ? measurePill(result.status, { dot: true, measureText }) : null,
   };
 }
 
-export function layoutOkrTree({ goal, objectives, keyResults }, measureText, options) {
+export function layoutOkrTree({ goal, objectives, keyResults }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), text = styleText(options), shadow = cardShadowReach(options);
   const { padding, gap } = treatment;
   const rowPadding = Math.max(RESULT.inset, padding - RESULT.inset);
   const badgeSize = BADGE_SIZES[OBJECTIVE.badge].badgeSize, thickness = PROGRESS_BAR_SIZES[BAR.size].thickness;
 
-  const results = keyResults.map(result => measureResult(result, measureText, TYPE_SCALE.body));
+  const results = keyResults.map(result => measureResult(result, measureText, TYPE_SCALE.body, localize));
   const labelWidth = evenCeil(Math.max(RESULT.labelMin, ...results.map(row => row.label.width)));
   const valueWidth = evenCeil(Math.max(...results.map(row => row.current.width)));
   const barLength = evenCeil(Math.max(BAR.minLength, ...results.map(row => row.start.width + row.target.width + BAR.endGap)));
@@ -68,7 +69,7 @@ export function layoutOkrTree({ goal, objectives, keyResults }, measureText, opt
     const members = results.filter(row => row.result.group === objective.title);
     const average = members.reduce((sum, row) => sum + clampShare(row.progress), 0) / members.length;
     const block = wrapTitleBlock({ title: objective.title }, { maxWidth: OBJECTIVE.maxTextWidth, wordCap: OBJECTIVE.wordCap * treatment.textScale, measureText, style: text });
-    return { objective, members, average, block, badge: measureBadgeLabel(`O${index + 1}`, { size: OBJECTIVE.badge, measureText }), percent: measureProgressLabel(percentText(average), { measureText }) };
+    return { objective, members, average, block, badge: measureBadgeLabel(`O${index + 1}`, { size: OBJECTIVE.badge, measureText }), percent: measureProgressLabel(percentText(average, localize), { measureText }) };
   });
   const objectivePercent = evenCeil(Math.max(...groups.map(group => group.percent.width)));
   const objectiveText = evenCeil(Math.max(OBJECTIVE.minTextWidth, ...groups.map(group => group.block.width), objectivePercent + BAR.minLength / 2));
@@ -104,7 +105,7 @@ export function layoutOkrTree({ goal, objectives, keyResults }, measureText, opt
   };
 
   const width = Math.max(resultX + rowWidth, padding + goalWidth) + padding;
-  const note = wrapLines(NOTE, { style: TYPE_SCALE.small, maxWidth: width - padding * 2, measureText });
+  const note = wrapLines(localize(NOTE), { style: TYPE_SCALE.small, maxWidth: width - padding * 2, measureText });
   const noteY = cursor - RESULT.groupGap + gap;
   return {
     width, height: evenCeil(noteY + note.height + padding), treatment, shadow, badgeSize, thickness, objectiveBar,

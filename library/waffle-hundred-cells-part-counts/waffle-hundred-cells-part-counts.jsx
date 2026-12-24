@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   TextLines,
   Marker,
@@ -19,12 +20,12 @@ const PLOT = Object.freeze({
   cell: 22,
   cellGap: 3,
 });
-export function layoutWaffle({ segments, unit }, measureText, options) {
+export function layoutWaffle({ segments, unit }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options),
     style = styleText(options),
     { padding, gap, textScale } = treatment,
     values = segments.map((s) => s.count),
-    format = amountFormatter(values);
+    format = amountFormatter(values, undefined, localize.language);
   const plotWidth = 10 * (PLOT.cell * textScale + PLOT.cellGap) - PLOT.cellGap,
     plotHeight = plotWidth,
     keyLeft = padding + plotWidth + gap;
@@ -35,7 +36,7 @@ export function layoutWaffle({ segments, unit }, measureText, options) {
       wordCap: PLOT.wordCap * textScale,
       measureText,
     }),
-    value: measureLines([`${format(s.count)} / 100 (${format(s.count)}%)`], {
+    value: measureLines([`${format(s.count)} / 100 (${format(s.count)}${localize.percent})`], {
       style: style.description,
       measureText,
     }),
@@ -46,7 +47,7 @@ export function layoutWaffle({ segments, unit }, measureText, options) {
     y += r.name.height + 6 + r.value.height + gap;
   }
   const note = wrapLines(
-    `Each cell = 1 unit (1% of the whole).${unit ? ` Unit: ${unit}.` : ""} Numbered cells start nonzero parts; read left to right, top to bottom.`,
+    localize("Each cell = 1 unit (1% of the whole).{0} Numbered cells start nonzero parts; read left to right, top to bottom.", [unit ? localize(" Unit: {0}.", [unit]) : ""]),
     {
       style: style.description,
       maxWidth: plotWidth,

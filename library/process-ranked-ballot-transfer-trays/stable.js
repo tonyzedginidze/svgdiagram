@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredNumber,
 } from "svgdiagram-ai/kit";
 import { RankedBallotTransferTraysBody, firstChoiceTallies, layoutRankedBallotTransferTrays } from "./process-ranked-ballot-transfer-trays.jsx";
@@ -99,8 +100,8 @@ export function validate(input) {
   return { ...presentationText(input), candidates, ballots };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutRankedBallotTransferTrays(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRankedBallotTransferTrays(parameters, measureText, options, localize);
   return { body: React.createElement(RankedBallotTransferTraysBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

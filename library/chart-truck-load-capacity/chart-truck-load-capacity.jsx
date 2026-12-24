@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TITLE_BLOCK_STYLE, TYPE_SCALE, TextLines, TitleBlock, accentShade, amountFormatter, countShareText, evenCeil, itemColors, measureLines, mixHex, roundCoordinate, roundedPolygonPath,
   roundedRectPath, scopedId, styleGeometry, styleText, useTheme, valueScale, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -73,15 +74,15 @@ function holdCells(capacity, load, step, x, top, unitLength) {
   }).filter(Boolean);
 }
 
-export function layoutTruckLoads({ unit, metrics }, measureText, options) {
+export function layoutTruckLoads({ unit, metrics }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const blockStyle = { ...TITLE_BLOCK_STYLE, title: style.title };
   const largest = Math.max(...metrics.map((metric) => metric.capacity));
   const step = cellStep(largest), unitLength = HOLD.length / largest;
-  const format = amountFormatter(metrics.flatMap((metric) => [metric.capacity, metric.value, step]));
+  const format = amountFormatter(metrics.flatMap((metric) => [metric.capacity, metric.value, step]), undefined, localize.language);
   const blocks = metrics.map((metric) => wrapTitleBlock(metric, { maxWidth: TEXT.width, wordCap: TEXT.wordCap, measureText, style: blockStyle }));
-  const shares = metrics.map((metric) => measureLines([countShareText(metric.value, metric.capacity)], { style: TYPE_SCALE.display, measureText }));
-  const loads = metrics.map((metric) => measureLines([`${format(metric.value)} of ${format(metric.capacity)} ${unit}`], { style: TYPE_SCALE.small, measureText }));
+  const shares = metrics.map((metric) => measureLines([countShareText(metric.value, metric.capacity, localize.language)], { style: TYPE_SCALE.display, measureText }));
+  const loads = metrics.map((metric) => measureLines([localize("{0} of {1} {2}", [format(metric.value), format(metric.capacity), unit])], { style: TYPE_SCALE.small, measureText }));
 
   const truckX = padding + Math.max(...blocks.map((block) => block.width)) + TEXT.truckGap;
   const cf = truckX + CAB.mirror, boxX = cf + CAB.width + CAB.gap, holdX = boxX + BOX.front;
@@ -118,7 +119,7 @@ export function layoutTruckLoads({ unit, metrics }, measureText, options) {
   });
 
   const keyY = top - TEXT.rowGap + TEXT.keyGap;
-  const keyTexts = [`Loaded ${unit}, ${format(step)} per cell`, "Unused capacity; hold length is to scale"].map((text) => measureLines([text], { style: TYPE_SCALE.small, measureText }));
+  const keyTexts = [localize("Loaded {0}, {1} per cell", [unit, format(step)]), localize("Unused capacity; hold length is to scale")].map((text) => measureLines([text], { style: TYPE_SCALE.small, measureText }));
   let keyX = holdX;
   const key = keyTexts.map((text, index) => {
     const item = { index, text, swatchX: keyX, textX: keyX + TEXT.keySwatch + TEXT.keyTextGap };

@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { HORIZONS, ThreeHorizonsBody, layoutThreeHorizons } from "./framework-three-horizons-overlapping-curves-initiatives.jsx";
 
 export const id = "framework-three-horizons-overlapping-curves-initiatives";
@@ -48,8 +48,8 @@ export function validate(value) {
   return { ...presentationText(value), horizons };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options }) {
-  const layout = layoutThreeHorizons(parameters, measureText, options);
+export function render({ title, subtext, ...parameters }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutThreeHorizons(parameters, measureText, options, localize);
   return { body: React.createElement(ThreeHorizonsBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

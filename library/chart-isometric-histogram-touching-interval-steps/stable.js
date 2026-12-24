@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   equalAmountSums,
@@ -87,8 +88,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutHistogramSteps(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutHistogramSteps(parameters, measureText, options, localize);
   return {
     body: React.createElement(HistogramStepsBody, { layout, options }),
     width: layout.width,

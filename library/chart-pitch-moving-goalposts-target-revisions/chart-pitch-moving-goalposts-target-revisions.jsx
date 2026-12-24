@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   CONNECTOR_LABEL, Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, measureLines, mixHex, prismFaceFills,
   roundCoordinate, scopedId, spreadLabels, styleGeometry, styleText, sumAmounts, useTheme, valueScale, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -83,17 +84,17 @@ function goalGeometry(project, u0) {
 
 const facePoints = (faces) => [faces.top, ...faces.sides.map((side) => side.points)].flat();
 
-export function layoutGoalpostPitch({ revisions, value, currentLabel, prefix, suffix }, measureText, options) {
+export function layoutGoalpostPitch({ revisions, value, currentLabel, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const style = styleText(options);
   const targets = revisions.map((revision) => revision.target);
   const { scale, length: goalLength } = pitchScale(targets, value);
   const shifts = targets.slice(1).map((target, index) => sumAmounts([target, -targets[index]]));
   const current = targets.at(-1), gap = sumAmounts([current, -value]);
-  const format = amountFormatter([...targets, value, ...shifts, gap], { prefix, suffix });
+  const format = amountFormatter([...targets, value, ...shifts, gap], { prefix, suffix }, localize.language);
   const signed = (amount) => (amount > 0 ? `+${format(amount)}` : format(amount));
 
-  const tickFormat = amountFormatter(scale.ticks, { prefix, suffix });
+  const tickFormat = amountFormatter(scale.ticks, { prefix, suffix }, localize.language);
   const tickTexts = scale.ticks.map((tick) => measureLines([tickFormat(tick)], { style: TYPE_SCALE.smallStrong, measureText }));
   const tickWidth = Math.max(...tickTexts.map((text) => text.width));
   const length = Math.ceil(Math.max(goalLength, scale.minimumLength(tickTexts.map((text) => text.width), PITCH.tickGap)));
@@ -108,7 +109,7 @@ export function layoutGoalpostPitch({ revisions, value, currentLabel, prefix, su
       height: blocks.reduce((sum, block) => sum + block.height, 0) + COLUMN.textGap * (blocks.length - 1),
     };
   };
-  const relation = gap > 0 ? `${format(gap)} below current target` : gap < 0 ? `${format(-gap)} above current target` : "On current target";
+  const relation = gap > 0 ? localize("{0} below current target", [format(gap)]) : gap < 0 ? localize("{0} above current target", [format(-gap)]) : localize("On current target");
   const columns = [
     ...revisions.map((revision, index) => ({
       key: `revision-${index}`, u: at(revision.target), current: index === revisions.length - 1,

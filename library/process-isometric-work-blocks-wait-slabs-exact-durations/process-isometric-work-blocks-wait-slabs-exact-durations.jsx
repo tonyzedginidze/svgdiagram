@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   PlotAnnotation,
   plotAnnotationCorners,
   amountFormatter,
@@ -57,10 +58,10 @@ export function processTotals(stages) {
   return { work: sumAmounts(work), waiting: sumAmounts(waits), lead: sumAmounts([...work, ...waits]) };
 }
 
-export function layoutWorkWaitBlocks({ stages, suffix }, measureText, options) {
+export function layoutWorkWaitBlocks({ stages, suffix }, measureText, options, localize = englishLabels) {
   const text = styleText(options), geometry = styleGeometry(options);
   const totals = processTotals(stages);
-  const format = amountFormatter([...stages.flatMap((stage) => [stage.duration, stage.wait ?? 0]), ...Object.values(totals)], { suffix });
+  const format = amountFormatter([...stages.flatMap((stage) => [stage.duration, stage.wait ?? 0]), ...Object.values(totals)], { suffix }, localize.language);
   const wrap = (content, style, maxWidth = LABEL.maxWidth * geometry.textScale) => wrapLines(content, { style, maxWidth, wordCap: Infinity, measureText });
   const names = stages.map((stage) => wrap(stage.label, text.description));
   const values = stages.map((stage) => wrap(format(stage.duration), text.title));
@@ -102,9 +103,9 @@ export function layoutWorkWaitBlocks({ stages, suffix }, measureText, options) {
   const frontY = Math.max(...frontEdge.map(([, y]) => y));
   const frontXs = frontEdge.filter(([, y]) => y === frontY).map(([x]) => x);
   const frontWidth = Math.max(...frontXs) - Math.min(...frontXs);
-  const lead = wrap(`Lead time ${format(totals.lead)} = work ${format(totals.work)} + waiting ${format(totals.waiting)}`, text.description, frontWidth - FLOOR.labelPadding * 2);
+  const lead = wrap(localize("Lead time {0} = work {1} + waiting {2}", [format(totals.lead), format(totals.work), format(totals.waiting)]), text.description, frontWidth - FLOOR.labelPadding * 2);
   const band = evenCeil(lead.height + FLOOR.labelPadding * 2);
-  const keyTexts = ["Block height: work time", "Gap length: waiting time, separate scale"].map((entry) => wrap(entry, text.description, Math.max(KEY.textWidth * geometry.textScale, frontWidth - 2 * KEY.unitX - KEY.glyphGap)));
+  const keyTexts = [localize("Block height: work time"), localize("Gap length: waiting time, separate scale")].map((entry) => wrap(entry, text.description, Math.max(KEY.textWidth * geometry.textScale, frontWidth - 2 * KEY.unitX - KEY.glyphGap)));
 
   const place = (project) => {
     const floor = prismFaces(project, floorOutline, -band, band);

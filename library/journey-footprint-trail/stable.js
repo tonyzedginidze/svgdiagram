@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
 } from "svgdiagram-ai/kit";
 import { FootprintTrailBody, layoutFootprintTrail } from "./journey-footprint-trail.jsx";
@@ -48,8 +49,8 @@ export function validate(value) {
   return { ...presentationText(value), steps };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutFootprintTrail(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutFootprintTrail(parameters, measureText, options, localize);
   return { body: React.createElement(FootprintTrailBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

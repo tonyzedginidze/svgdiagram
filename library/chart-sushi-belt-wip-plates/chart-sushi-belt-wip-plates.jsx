@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   ColorScale, DASHES, LegendItem, STATUS_TONES, SolidShadow, StyleSolid, TITLE_BLOCK_STYLE, TYPE_SCALE, TextLines, contactShadow, evenCeil, extrusionFaces,
   measureColorScale, measureLegendItem, measureLines, mixHex, paletteColor, prismFaceFills, roundCoordinate, scopedId, styleGeometry, sumAmounts, textOn,
   useTheme,
@@ -100,17 +101,17 @@ function buildPlate(withRolls) {
   };
 }
 
-const days = (count) => `${count} ${count === 1 ? "day" : "days"}`;
+const days = (count, localize) => localize(count === 1 ? "{0} day" : "{0} days", [count]);
 
 // The mean of whole days, exact to one decimal or marked as rounded.
-function averageText(ages) {
-  if (!ages.length) return "No work in progress";
+function averageText(ages, localize) {
+  if (!ages.length) return localize("No work in progress");
   const total = sumAmounts(ages), tenths = (total * 10) / ages.length;
   const shown = Math.round(tenths) / 10;
-  return `${Number.isInteger(tenths) ? "Average age" : "Average age about"} ${shown} days`;
+  return localize(Number.isInteger(tenths) ? "Average age {0} days" : "Average age about {0} days", [shown]);
 }
 
-export function layoutSushiBelt({ capacity, threshold, ages, completed }, measureText, options) {
+export function layoutSushiBelt({ capacity, threshold, ages, completed }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const straight = Math.max(BELT.minStraight, (capacity * BELT.minPitch - 2 * Math.PI * BELT.radius) / 2);
   const pitch = (2 * straight + 2 * Math.PI * BELT.radius) / capacity;
@@ -128,8 +129,8 @@ export function layoutSushiBelt({ capacity, threshold, ages, completed }, measur
 
   const stale = ages.filter((age) => age > threshold).length;
   const line = (text) => measureLines([text], { style: TYPE_SCALE.bodyStrong, measureText });
-  const readouts = [`${ages.length} of ${capacity} slots filled`, `${stale} over ${days(threshold)}`, averageText(ages)].map(line);
-  const done = line(`${completed} done today`);
+  const readouts = [localize("{0} of {1} slots filled", [ages.length, capacity]), localize("{0} over {1}", [stale, days(threshold, localize)]), averageText(ages, localize)].map(line);
+  const done = line(localize("{0} done today", [completed]));
   const readoutWidth = readouts.reduce((sum, block) => sum + block.width, 0) + READOUT.gap * readouts.length + done.width;
 
   const stackCount = Math.max(1, Math.ceil(completed / STACK.size));
@@ -170,8 +171,8 @@ export function layoutSushiBelt({ capacity, threshold, ages, completed }, measur
 
   const keyStyle = { ...TITLE_BLOCK_STYLE, title: TYPE_SCALE.smallStrong };
   const legend = (label) => measureLegendItem({ label }, { size: "sm", shape: "circle", maxWidth: KEY.labelWidth, measureText, style: keyStyle });
-  const scale = measureColorScale({ low: "0 days", high: days(threshold) }, { measureText });
-  const keyEntries = [{ kind: "scale", measured: scale }, { kind: "stale", measured: legend(`Over ${days(threshold)}`) }, { kind: "open", measured: legend("Open slot") }];
+  const scale = measureColorScale({ low: localize("0 days"), high: days(threshold, localize) }, { measureText });
+  const keyEntries = [{ kind: "scale", measured: scale }, { kind: "stale", measured: legend(localize("Over {0}", [days(threshold, localize)])) }, { kind: "open", measured: legend(localize("Open slot")) }];
   const keyHeight = Math.max(...keyEntries.map((entry) => entry.measured.height));
   const keyTop = maxY + offset[1] + KEY.gap;
   let keyX = padding;

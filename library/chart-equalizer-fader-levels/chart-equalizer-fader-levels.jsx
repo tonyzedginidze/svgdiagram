@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   CONNECTOR_HEAD,
   Connector,
   LINE_WIDTHS,
@@ -103,15 +104,15 @@ function pointerPoints(x, y) {
   return [[x, y], [x + LANE.length, y - LANE.half], [x + LANE.length, y + LANE.half]].map((point) => point.map(roundCoordinate));
 }
 
-export function layoutFaderLevels({ bars, unit, valueLabel, beforeLabel }, measureText) {
+export function layoutFaderLevels({ bars, unit, valueLabel, beforeLabel }, measureText, localize = englishLabels) {
   const hasBefore = bars[0].before !== undefined;
   const levels = bars.flatMap((bar) => (hasBefore ? [bar.value, bar.before] : [bar.value]));
   const scale = valueScale([0, ...levels], { ticks: SCALE.ticks });
-  const tickFormat = amountFormatter(scale.ticks);
+  const tickFormat = amountFormatter(scale.ticks, undefined, localize.language);
   const tickTexts = scale.ticks.map((value) => measureLines([tickFormat(value)], { style: TICK_STYLE, measureText }));
   const travel = evenCeil(Math.max(SLOT.travel, scale.minimumLength(tickTexts.map((text) => text.height), SCALE.labelGap)));
   const changes = hasBefore ? bars.map((bar) => sumAmounts([bar.value, -bar.before])) : [];
-  const format = amountFormatter([...levels, ...changes], { suffix: unit ?? "" });
+  const format = amountFormatter([...levels, ...changes], { suffix: unit ?? "" }, localize.language);
 
   const strips = bars.map((bar, index) => {
     const change = hasBefore ? changes[index] : undefined;

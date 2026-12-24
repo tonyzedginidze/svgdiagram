@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, evenCeil, mixHex, readableInk, seriesColors, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
@@ -17,11 +18,11 @@ function rail(stops) {
   }, `M${stops[0].x} ${stops[0].y}`);
 }
 
-export function layoutStationTravelerRoutes({stations,routes}, measureText, options) {
+export function layoutStationTravelerRoutes({stations,routes}, measureText, options, localize = englishLabels) {
   const fit = (text,style=TYPE_SCALE.small,maxWidth=152) => wrapLines(text,{measureText,style,maxWidth,wordCap:maxWidth+34});
   const title = wrapTitleBlock({
-    eyebrow:"Station travelers", title:"Follow the visits across each job",
-    description:"Numbered stops belong to one traveler · position across the page shows visit order",
+    eyebrow:localize("Station travelers"), title:localize("Follow the visits across each job"),
+    description:localize("Numbered stops belong to one traveler · position across the page shows visit order"),
   }, {measureText,style:styleText(options),maxWidth:654,wordCap:682});
   const labels = stations.map((name)=>fit(name,TYPE_SCALE.smallStrong,139));
   const left = evenCeil(Math.max(127,pad + Math.max(...labels.map(({width})=>width)) + 25));
@@ -36,10 +37,10 @@ export function layoutStationTravelerRoutes({stations,routes}, measureText, opti
       return {x:x+27+j*step,y:top+index*stationGap,returning:entries.slice(0,j).includes(station), label:fit(String(j+1),TYPE_SCALE.smallStrong)};
     });
     const repeats = marks.filter(({returning})=>returning).length;
-    return {x, name:fit(name,TYPE_SCALE.bodyStrong,breadth-23), detail:fit(entries.length+" visits · "+repeats+" repeats",TYPE_SCALE.small,breadth-23), marks,path:rail(marks)};
+    return {x, name:fit(name,TYPE_SCALE.bodyStrong,breadth-23), detail:fit(localize("{0} visits · {1} repeats", [entries.length, repeats]),TYPE_SCALE.small,breadth-23), marks,path:rail(marks)};
   });
   const bottom = top+(stations.length-1)*stationGap;
-  const note = fit("A double ring marks a return to an earlier station on the same traveler", TYPE_SCALE.small, 615);
+  const note = fit(localize("A double ring marks a return to an earlier station on the same traveler"), TYPE_SCALE.small, 615);
   return { width:evenCeil(left+2*breadth+gap+pad), height:evenCeil(bottom+59+note.height), title,labels,panes,breadth,top,bottom,note,left };
 }
 

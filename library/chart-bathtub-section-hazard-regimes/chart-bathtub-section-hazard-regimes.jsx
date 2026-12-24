@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Bracket, Connector, Marker, SolidShadow, StyleShape, StyleSolid, SOLID_FACE_RADIUS, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, intersectParts,
   measureBracket, measureLines, mixHex, monotoneTangents, prismFaceFills, roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, unionParts, useTheme, valueScale,
   wrapLines,
@@ -141,9 +142,9 @@ function openSpans(interior, b) {
   return Array.from({ length: Math.floor(crossings.length / 2) }, (_, index) => [crossings[index * 2], crossings[index * 2 + 1]]);
 }
 
-export function layoutBathtubSection({ periods, phases, periodLabel, valueLabel }, measureText, options) {
+export function layoutBathtubSection({ periods, phases, periodLabel, valueLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const format = amountFormatter(periods.map((period) => period.value));
+  const format = amountFormatter(periods.map((period) => period.value), undefined, localize.language);
   const periodTexts = periods.map((period) => measureLines([period.label], { style: TYPE_SCALE.small, measureText }));
   const valueTexts = periods.map((period) => measureLines([format(period.value)], { style: TYPE_SCALE.smallStrong, measureText }));
   const pitch = Math.max(PERIOD.pitch, evenCeil(Math.max(...periodTexts.map((text) => text.width), ...valueTexts.map((text) => text.width)) + PERIOD.gap));
@@ -158,7 +159,7 @@ export function layoutBathtubSection({ periods, phases, periodLabel, valueLabel 
   }));
   const section = tubSection(points, pitch);
 
-  const tickFormat = amountFormatter(scale.ticks);
+  const tickFormat = amountFormatter(scale.ticks, undefined, localize.language);
   const ticks = scale.ticks.map((value) => ({ value, b: heightOf(value), text: measureLines([tickFormat(value)], { style: TYPE_SCALE.small, measureText }) }));
   const headings = {
     period: wrapLines(periodLabel, { style: TYPE_SCALE.smallStrong, maxWidth: AXIS.heading, wordCap: Infinity, measureText }),

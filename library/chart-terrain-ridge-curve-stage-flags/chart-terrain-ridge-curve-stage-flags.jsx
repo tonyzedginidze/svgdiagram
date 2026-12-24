@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, SOLID_FACE_RADIUS, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, measureLines, mixHex, monotoneTangents,
   prismFaceFills, roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wordFitWidth, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -46,7 +47,7 @@ function sampleExperiences(stages, phases, across) {
 
 const phaseOf = (phases, x) => phases.findIndex((phase) => x <= phase.end);
 
-export function layoutTerrainRidge({ stages, phases, xAxis, yAxis }, measureText, options) {
+export function layoutTerrainRidge({ stages, phases, xAxis, yAxis }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const depthX = TERRAIN.depth * VIEW.shear, depthY = TERRAIN.depth * VIEW.squash;
 
@@ -71,7 +72,7 @@ export function layoutTerrainRidge({ stages, phases, xAxis, yAxis }, measureText
   const tickTexts = AXIS.ticks.map((tick) => measureLines([String(tick)], { style: TYPE_SCALE.small, measureText }));
   const yLabel = wrapEyebrow(yAxis.label, { maxWidth: AXIS.eyebrow, wordCap: Infinity, measureText });
   const xLabel = wrapEyebrow(xAxis.label, { maxWidth: plotWidth / 2, wordCap: Infinity, measureText });
-  const note = measureLines([NOTE], { style: TYPE_SCALE.small, measureText });
+  const note = measureLines([localize(NOTE)], { style: TYPE_SCALE.small, measureText });
   const leftWidth = Math.ceil(Math.max(yLabel.width, ...tickTexts.map((text) => text.width)));
 
   const originX = padding + leftWidth + AXIS.gap;

@@ -1,25 +1,26 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, evenCeil,
   mixHex, readableInk, roundCoordinate, seriesColors, styleGeometry, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const SLOT = Object.freeze({ width: 416, depth: 28, slope: 0.48, lip: 5, piece: 23, wall: 8, row: 98, pad: 13, gap: 35 });
 
-export function layoutAssemblyClearance({ unit, opening, parts }, measureText, options) {
+export function layoutAssemblyClearance({ unit, opening, parts }, measureText, options, localize = englishLabels) {
   const specs = [
-    ["Tight limit", opening.minimum, "maximum"], ["Nominal", opening.nominal, "nominal"], ["Loose limit", opening.maximum, "minimum"],
+    [localize("Tight limit"), opening.minimum, "maximum"], [localize("Nominal"), opening.nominal, "nominal"], [localize("Loose limit"), opening.maximum, "minimum"],
   ];
   const available = specs.map(([title, slot, basis]) => {
     const lengths = parts.map((part) => part[basis]);
     return { title, slot, lengths, total: sumAmounts(lengths), clearance: sumAmounts([slot, ...lengths.map((value) => -value)]) };
   });
-  const fmt = amountFormatter(available.flatMap(({ slot, total, clearance }) => [slot, total, clearance]));
+  const fmt = amountFormatter(available.flatMap(({ slot, total, clearance }) => [slot, total, clearance]), undefined, localize.language);
   const fit = (value, style = TYPE_SCALE.small, maxWidth = 166) => wrapLines(value, { style, measureText, maxWidth, wordCap: maxWidth + 35 });
   const summary = wrapTitleBlock({
-    eyebrow: "Minimum clearance",
-    title: (available[0].clearance < 0 ? fmt(-available[0].clearance) + " " + unit + " interference" : fmt(available[0].clearance) + " " + unit),
-    description: "Smallest opening with the largest parts",
+    eyebrow: localize("Minimum clearance"),
+    title: (available[0].clearance < 0 ? localize("{0} {1} interference", [fmt(-available[0].clearance), unit]) : fmt(available[0].clearance) + " " + unit),
+    description: localize("Smallest opening with the largest parts"),
   }, { measureText, style: styleText(options), maxWidth: 274, wordCap: 335 });
   const labels = available.map(({ title }) => fit(title, TYPE_SCALE.bodyStrong));
   const keys = parts.map(({ label }) => fit(label, TYPE_SCALE.smallStrong));
@@ -43,16 +44,16 @@ export function layoutAssemblyClearance({ unit, opening, parts }, measureText, o
     });
     const endFace = project([x(slot), SLOT.depth, 0]);
     const lastPart = project([x(total), SLOT.depth, 0]);
-    const status = clearance === 0 ? "Flush fit" : fmt(Math.abs(clearance)) + " " + unit + (clearance > 0 ? " clearance" : " interference");
+    const status = clearance === 0 ? localize("Flush fit") : localize(clearance > 0 ? "{0} {1} clearance" : "{0} {1} interference", [fmt(Math.abs(clearance)), unit]);
     return {
       pieces, deck, left, right, endFace, lastPart, paintGap: clearance,
       title: labels[i], pointsY: baseY + 10,
       status: fit(status, TYPE_SCALE.bodyStrong, 220),
-      detail: fit("Opening " + fmt(slot) + " · parts " + fmt(total), TYPE_SCALE.small, 218),
+      detail: fit(localize("Opening {0} · parts {1}", [fmt(slot), fmt(total)]), TYPE_SCALE.small, 218),
     };
   });
   const keyWidth = keys.reduce((sum, { width }) => sum + width + 27, 0);
-  const footer = fit("Same scale in all three views · stated limits combined", TYPE_SCALE.small, 428);
+  const footer = fit(localize("Same scale in all three views · stated limits combined"), TYPE_SCALE.small, 428);
   const width = evenCeil(Math.max(sideX + Math.max(...boxes.flatMap(({ status, detail }) => [status.width, detail.width])) + SLOT.pad, origin + keyWidth));
   const bottom = boxes.at(-1).pointsY + 41;
   return { summary, keys, boxes, origin, sideX, bottom, footer, width, height: evenCeil(bottom + footer.height + 5) };

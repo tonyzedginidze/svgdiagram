@@ -1,13 +1,13 @@
 import React from "react";
-import { TYPE_SCALE, styleText, Marker, TextLines, TitleBlock, ColorScale, wrapLines, wrapTitleBlock, measureMarkerLabel, measureColorScale, amountFormatter, useTheme, mixHex, evenCeil } from "svgdiagram-ai/kit";
+import { englishLabels, TYPE_SCALE, styleText, Marker, TextLines, TitleBlock, ColorScale, wrapLines, wrapTitleBlock, measureMarkerLabel, measureColorScale, amountFormatter, useTheme, mixHex, evenCeil } from "svgdiagram-ai/kit";
 import { COUNTRIES, MAP_SIZE } from "./geography.js";
 
 const MAP=Object.freeze({margin:18,ledgerGap:30,keyGap:12,rowGap:14,headingGap:22,scaleGap:20});
-export function layoutCountryValues(parameters,measureText, options = {}){
- const known=parameters.nodes.filter(node=>node.value!==null).map(node=>node.value),low=known.length?Math.min(...known):null,high=known.length?Math.max(...known):null,format=amountFormatter(known.length?known:[0]);
+export function layoutCountryValues(parameters,measureText, options = {}, localize = englishLabels){
+ const known=parameters.nodes.filter(node=>node.value!==null).map(node=>node.value),low=known.length?Math.min(...known):null,high=known.length?Math.max(...known):null,format=amountFormatter(known.length?known:[0], undefined, localize.language);
  const wrap=(text,style,width)=>wrapLines(text,{style,maxWidth:width,wordCap:Infinity,measureText});
  const heading=wrapTitleBlock({title:parameters.valueLabel,description:parameters.unit},{maxWidth:260,wordCap:Infinity,measureText,style:{title:styleText(options).title,description:TYPE_SCALE.small,gap:6}});
- const rows=parameters.nodes.map(node=>{const country=COUNTRIES.find(country=>country.id===node.id);return{...node,country,name:wrap(country.name,TYPE_SCALE.bodyStrong,160),valueText:wrap(node.value===null?parameters.label:format(node.value),styleText(options).title,150)};});
+ const rows=parameters.nodes.map(node=>{const country=COUNTRIES.find(country=>country.id===node.id);return{...node,country,name:wrap(localize(country.name),TYPE_SCALE.bodyStrong,160),valueText:wrap(node.value===null?parameters.label:format(node.value),styleText(options).title,150)};});
  const keyLabels=COUNTRIES.map(country=>measureMarkerLabel(country.key,{size:'lg',measureText}));
  const label=wrap(parameters.label,TYPE_SCALE.small,220),colorScale=low!==null&&low!==high?measureColorScale({low:format(low),high:format(high)},{measureText}):null,constant=low!==null&&low===high?wrap(format(low),TYPE_SCALE.smallStrong,180):null;
  const rowHeight=Math.max(...rows.map(row=>Math.max(row.name.height,row.valueText.height)))+MAP.rowGap;

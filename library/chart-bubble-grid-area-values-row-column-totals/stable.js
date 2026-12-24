@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalUnit,
@@ -98,8 +99,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...grid }, { measureText, options }) {
-  const layout = layoutBubbleGrid(grid, measureText, options);
+export function render({ title, subtext, ...grid }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutBubbleGrid(grid, measureText, options, localize);
   return { body: React.createElement(BubbleGridBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

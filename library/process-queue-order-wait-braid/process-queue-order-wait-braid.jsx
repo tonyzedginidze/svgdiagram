@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, mixHex, readableInk, seriesColors, styleText,
   sumAmounts, useTheme, valueScale, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -13,21 +14,21 @@ function schedule(tasks) {
   }));
 }
 
-export function layoutQueueOrderWaitBraid({timeUnit,jobs},measureText,options) {
+export function layoutQueueOrderWaitBraid({timeUnit,jobs},measureText,options, localize = englishLabels) {
   const fit=(text,style=TYPE_SCALE.small,maxWidth=150)=>wrapLines(text,{measureText,style,maxWidth,wordCap:maxWidth+22});
   const sequence=jobs.map((job,index)=>({...job,index}));
   const original=schedule(sequence);
   const shortest=schedule([...sequence].sort((a,b)=>a.duration-b.duration));
   const total=original.at(-1).end;
   const mean=[original,shortest].map((track)=>sumAmounts(track.map(({start})=>start))/track.length);
-  const fmt=amountFormatter([total,...sequence.map(({duration})=>duration)]);
+  const fmt=amountFormatter([total,...sequence.map(({duration})=>duration)], undefined, localize.language);
   const read=(value)=>{
     const rounded=Number(value.toPrecision(7));
-    return (rounded===value?"":"about ")+fmt(rounded);
+    return localize(rounded===value ? "{0}" : "about {0}", [fmt(rounded)]);
   };
   const title=wrapTitleBlock({
-    eyebrow:"Queue order",title:"Average wait  "+read(mean[0])+" to "+read(mean[1])+" "+timeUnit,
-    description:"Both orders finish in "+fmt(total)+" "+timeUnit+" · all jobs are ready at time zero",
+    eyebrow:localize("Queue order"),title:localize("Average wait  {0} to {1} {2}", [read(mean[0]), read(mean[1]), timeUnit]),
+    description:localize("Both orders finish in {0} {1} · all jobs are ready at time zero", [fmt(total), timeUnit]),
   },{measureText,style:styleText(options),maxWidth:654,wordCap:674});
   const domain=valueScale([0,total],{ticks:7});
   const ticks=domain.ticks.map((mark)=>fit(fmt(mark)));
@@ -37,7 +38,7 @@ export function layoutQueueOrderWaitBraid({timeUnit,jobs},measureText,options) {
   const top=title.height+98,bottom=top+142;
   const keys=sequence.map(({index})=>fit(String.fromCharCode(65+index),TYPE_SCALE.smallStrong));
   const pair=[original,shortest].map((schedule,i)=>({
-    name:fit(i?"Shortest first":"Supplied order",TYPE_SCALE.bodyStrong),
+    name:fit(i?localize("Shortest first"):localize("Supplied order"),TYPE_SCALE.bodyStrong),
     at:i?bottom:top,segments:schedule.map(({index,start,end})=>({index,start,end,left:x(start),right:x(end),key:keys[index]})),
   }));
   const links=pair[0].segments.map(({index,left,right})=>{
@@ -55,14 +56,14 @@ export function layoutQueueOrderWaitBraid({timeUnit,jobs},measureText,options) {
     rowY+=Math.max(label.height,...row.readings.map(({height})=>height))+10;
     return row;
   });
-  const allTitles=["JOB","RUN TIME","WAIT · SUPPLIED","WAIT · SHORTEST","WAIT CHANGE"].map((label)=>fit(label,TYPE_SCALE.smallStrong,178));
+  const allTitles=[localize("JOB"),localize("RUN TIME"),localize("WAIT · SUPPLIED"),localize("WAIT · SHORTEST"),localize("WAIT CHANGE")].map((label)=>fit(label,TYPE_SCALE.smallStrong,260));
   const offsets=allTitles.slice(1).map((label,i)=>Math.max(label.width,...rows.map((row)=>row.readings[i].width))+28);
   const columns=[pad+20,...offsets.map((_,i)=>pad+20+Math.max(204,...rows.map(({label})=>label.width+22))+
     offsets.slice(0,i+1).reduce((sum,offset)=>sum+offset,0))];
-  const note=fit("Ribbon width follows run time · links track the same job through both orders",TYPE_SCALE.small,712);
+  const note=fit(localize("Ribbon width follows run time · links track the same job through both orders"),TYPE_SCALE.small,712);
   const foot=rowY+17,right=x(domain.max);
   return {title,pair,links,rows,columns,headY,allTitles,note,foot,right,left,top,bottom,total,mean,
-    ticks:domain.ticks.map((value,i)=>({at:x(value),label:ticks[i]})),axis:fit("Elapsed time ("+timeUnit+")",TYPE_SCALE.smallStrong),
+    ticks:domain.ticks.map((value,i)=>({at:x(value),label:ticks[i]})),axis:fit(localize("Elapsed time ({0})", [timeUnit]),TYPE_SCALE.smallStrong),
     width:evenCeil(Math.max(right+ticks.at(-1).width/2+pad,columns.at(-1)+pad,note.width+pad*2,title.width+pad*2)),height:evenCeil(foot+note.height+19)};
 }
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   amountFormatter,
   castShadow,
   contactShadow,
@@ -42,9 +43,9 @@ const FLOOR = Object.freeze({ band: 12, margin: { back: 12, front: 18, side: 18 
 const floorPoint = ([station, back]) => [station / 2, -station / 2 - back];
 const stationPoint = ([u, v]) => [2 * u, -v - u];
 
-export function layoutFoldedRibbons({ bars, prefix, suffix }, measureText, options) {
+export function layoutFoldedRibbons({ bars, prefix, suffix }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options), scale = geometry.textScale;
-  const format = amountFormatter(bars.map((bar) => bar.value), { prefix, suffix });
+  const format = amountFormatter(bars.map((bar) => bar.value), { prefix, suffix }, localize.language);
   const values = bars.map((bar) => wrapLines(format(bar.value), { style: style.title, maxWidth: PLATE.wordCap * scale, wordCap: PLATE.wordCap * scale, measureText }));
   const labels = bars.map((bar) => wrapLines(bar.label, { style: style.description, maxWidth: PLATE.maxWidth * scale, wordCap: PLATE.wordCap * scale, measureText }));
 

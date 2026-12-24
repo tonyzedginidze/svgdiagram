@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, Connector, TextLines, TYPE_SCALE, amountFormatter, badgeDimensions, evenCeil, measureBadgeLabel, measureLines,
   roundCoordinate, styleText, sumAmountProducts, useTheme,
 } from "svgdiagram-ai/kit";
@@ -10,7 +11,7 @@ const AISLE_LABEL_Y = 3;
 const BADGE_SIZE = badgeDimensions("xs").badgeSize;
 const RECORD_PITCH = BADGE_SIZE + 5;
 
-export function layoutWarehousePickPath({ aisles, bays, aisleSpacing, baySpacing, stops }, measureText, options) {
+export function layoutWarehousePickPath({ aisles, bays, aisleSpacing, baySpacing, stops }, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([text], { measureText, style });
   const route = [[0, 0]];
   let previousAisle = 0, previousBay = 0;
@@ -27,9 +28,9 @@ export function layoutWarehousePickPath({ aisles, bays, aisleSpacing, baySpacing
   const meters = sumAmountProducts(route.slice(1).flatMap(([aisle, bay], index) => [
     [Math.abs(aisle - route[index][0]), aisleSpacing], [Math.abs(bay - route[index][1]), baySpacing],
   ]));
-  const format = amountFormatter([meters, aisleSpacing, baySpacing]);
-  const distance = line(`${format(meters)} m round trip`, styleText(options).title);
-  const spacing = line(`${format(aisleSpacing)} m between aisles · ${format(baySpacing)} m between bays`, TYPE_SCALE.small);
+  const format = amountFormatter([meters, aisleSpacing, baySpacing], undefined, localize.language);
+  const distance = line(localize("{0} m round trip", [format(meters)]), styleText(options).title);
+  const spacing = line(localize("{0} m between aisles · {1} m between bays", [format(aisleSpacing), format(baySpacing)]), TYPE_SCALE.small);
   const scale = Math.min(274 / (aisles * aisleSpacing), 180 / (bays * baySpacing));
   const dx = aisleSpacing * scale, dy = baySpacing * scale;
   const rackRise = dy * 0.41;
@@ -40,7 +41,7 @@ export function layoutWarehousePickPath({ aisles, bays, aisleSpacing, baySpacing
   const top = Math.max(TOP, Math.ceil(labelBottom + 3 + Math.max(rackRise + rackStroke / 2, BADGE_SIZE / 2)));
   const x = (aisle) => roundCoordinate(LEFT + aisle * dx);
   const y = (bay) => roundCoordinate(top + (bays - bay) * dy);
-  const dispatch = line("Dispatch", TYPE_SCALE.small);
+  const dispatch = line(localize("Dispatch"), TYPE_SCALE.small);
   const points = stops.map(({ aisle, bay }) => ({ x: x(aisle), y: y(bay) }));
   const records = stops.map(({ label, aisle, bay }, index) => {
     const point = points[index];
@@ -53,7 +54,7 @@ export function layoutWarehousePickPath({ aisles, bays, aisleSpacing, baySpacing
     };
   });
   const floorNote = records.some(({ numberOnFloor }) => !numberOnFloor)
-    ? line("Close or repeated stops use points and the numbered list", TYPE_SCALE.small)
+    ? line(localize("Close or repeated stops use points and the numbered list"), TYPE_SCALE.small)
     : null;
   const register = Math.ceil(Math.max(
     x(aisles) + dx * 0.4 + 26, LEFT + spacing.width + 24, LEFT + (floorNote?.width ?? 0) + 24,

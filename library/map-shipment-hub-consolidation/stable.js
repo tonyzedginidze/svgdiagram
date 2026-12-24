@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { ShipmentHubConsolidationBody, layoutShipmentHubConsolidation, projectShipmentSite } from "./map-shipment-hub-consolidation.jsx";
@@ -156,8 +157,8 @@ export function validate(input) {
   return { ...presentationText(input), unit, distanceUnit, origins, hub, deliverySite, onwardDistance };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutShipmentHubConsolidation(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutShipmentHubConsolidation(parameters, measureText, options, localize);
   return { body: React.createElement(ShipmentHubConsolidationBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleSolid, TYPE_SCALE, TextLines, boxFaces, evenCeil, mixHex, paletteColor, roundCoordinate, seriesColors, spreadLabels, styleGeometry, useTheme,
   wrapLines,
 } from "svgdiagram-ai/kit";
@@ -64,7 +65,7 @@ function gorgeParts() {
   };
 }
 
-export function layoutCantileverBridge({ milestones, leftLabel, rightLabel }, measureText, options) {
+export function layoutCantileverBridge({ milestones, leftLabel, rightLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options);
   const wrap = (text, textStyle) => wrapLines(text, { style: textStyle, maxWidth: LABEL.width, wordCap: LABEL.wordCap, measureText });
   const half = GORGE.gap / 2, gorge = gorgeParts();
@@ -94,7 +95,7 @@ export function layoutCantileverBridge({ milestones, leftLabel, rightLabel }, me
     });
   });
   const headers = sides.map((side, index) => {
-    const lines = [wrap(index === 0 ? leftLabel : rightLabel, TYPE_SCALE.bodyStrong), wrap(`${side.done} of ${side.total} done`, TYPE_SCALE.small)];
+    const lines = [wrap(index === 0 ? leftLabel : rightLabel, TYPE_SCALE.bodyStrong), wrap(localize("{0} of {1} done", [side.done, side.total]), TYPE_SCALE.small)];
     return { lines, x: gorge.bankTops[index][0], y: Math.ceil(solids.maxY + LABEL.headerGap), width: Math.ceil(Math.max(...lines.map((line) => line.width))) };
   });
   const bounds = extentOf([

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requirePercentageTotal, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -64,8 +65,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutExtrudedDonut(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutExtrudedDonut(chart, measureText, options, localize);
   return { body: React.createElement(ExtrudedDonutBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

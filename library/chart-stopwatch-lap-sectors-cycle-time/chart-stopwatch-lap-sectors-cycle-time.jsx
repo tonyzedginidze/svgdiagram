@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces,
   measureLegendItem, mixHex, paletteColor, pieCallouts, prismFaceFills, roundCoordinate, styleGeometry, styleText, sumAmounts, textOn, useTheme, valueScale,
   wrapLines,
@@ -65,13 +66,13 @@ function roundWall(project, radius, z, height, hole = false) {
   };
 }
 
-export function layoutStopwatchLaps(parameters, measureText, options) {
+export function layoutStopwatchLaps(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const { stages, maximum, target, durationUnit } = parameters;
   const angleOf = (value) => (value / maximum) * 360;
   const total = sumAmounts(stages.map((stage) => stage.duration));
   const overs = stages.map((stage) => sumAmounts([stage.duration, -target]));
-  const format = amountFormatter([...stages.map((stage) => stage.duration), ...overs, target, maximum, total], { suffix: durationUnit });
+  const format = amountFormatter([...stages.map((stage) => stage.duration), ...overs, target, maximum, total], { suffix: durationUnit }, localize.language);
 
   // Laps clockwise from zero, each split at its target where it runs over.
   let elapsed = 0;
@@ -92,7 +93,7 @@ export function layoutStopwatchLaps(parameters, measureText, options) {
   for (let part = 1; part * (tickStep / SCALE.minorParts) < maximum; part++) {
     if (part % SCALE.minorParts) minors.push(angleOf((part * tickStep) / SCALE.minorParts));
   }
-  const tickFormat = amountFormatter(ticks);
+  const tickFormat = amountFormatter(ticks, undefined, localize.language);
   const numbers = ticks
     .filter((tick) => tick === 0 || 360 - angleOf(tick) >= SCALE.labelClear)
     .map((tick) => ({ angle: angleOf(tick), text: wrapLines(tickFormat(tick), { style: TYPE_SCALE.smallStrong, maxWidth: WATCH.bezel * 2, measureText }) }));

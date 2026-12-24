@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalUnit,
@@ -67,8 +68,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutRingCrown(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutRingCrown(parameters, measureText, options, localize);
   return { body: React.createElement(RingCrownBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

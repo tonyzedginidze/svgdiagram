@@ -1,20 +1,21 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, mixHex, readableInk, seriesColors, styleText, textOn,
   useTheme, valueScale, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
 const pad=19;
 
-export function layoutDispatchCutoffSorts({timeUnit,dispatches,orders},measureText,options) {
+export function layoutDispatchCutoffSorts({timeUnit,dispatches,orders},measureText,options, localize = englishLabels) {
   const fit=(text,style=TYPE_SCALE.small,maxWidth=151)=>wrapLines(text,{measureText,style,maxWidth,wordCap:maxWidth+23});
   const assigned=orders.map(({name,arrival},i)=>({name,arrival,i,group:dispatches.findIndex(({cutoff})=>arrival<=cutoff)}));
   const count=assigned.filter(({group})=>group<0).length;
-  const fmt=amountFormatter([...orders.map(({arrival})=>arrival),...dispatches.map(({departure})=>departure)]);
+  const fmt=amountFormatter([...orders.map(({arrival})=>arrival),...dispatches.map(({departure})=>departure)], undefined, localize.language);
   const reading=(value)=>fmt(value)+" "+timeUnit;
   const title=wrapTitleBlock({
-    eyebrow:"Dispatch assignment",title:(orders.length-count)+" of "+orders.length+" orders make a listed pickup",
-    description:count+" after the final cutoff · an order ready at the cutoff is included",
+    eyebrow:localize("Dispatch assignment"),title:localize("{0} of {1} orders make a listed pickup", [orders.length-count, orders.length]),
+    description:localize("{0} after the final cutoff · an order ready at the cutoff is included", [count]),
   },{measureText,style:styleText(options),maxWidth:637,wordCap:663});
   const domain=valueScale([0,...orders.map(({arrival})=>arrival),...dispatches.map(({departure})=>departure)],{ticks:7});
   const ticks=domain.ticks.map((value)=>fit(fmt(value)));
@@ -44,11 +45,11 @@ export function layoutDispatchCutoffSorts({timeUnit,dispatches,orders},measureTe
   });
   const axisY=baseline+(departureTiers.length-1)*25;
   let listY=top-19;
-  const list=[...cuts,{name:"After final cutoff",key:fit("—",TYPE_SCALE.smallStrong)}].map((batch,i)=>{
+  const list=[...cuts,{name:localize("After final cutoff"),key:fit("—",TYPE_SCALE.smallStrong)}].map((batch,i)=>{
     const group=i===cuts.length?-1:i;
     const items=assigned.filter((item)=>item.group===group);
     const name=fit(batch.name+"  ·  "+items.length,TYPE_SCALE.bodyStrong);
-    const detail="cutoff" in batch?fit("Cutoff "+reading(batch.cutoff)+" · departs "+reading(batch.departure),TYPE_SCALE.small,190):null;
+    const detail="cutoff" in batch?fit(localize("Cutoff {0} · departs {1}", [reading(batch.cutoff), reading(batch.departure)]),TYPE_SCALE.small,190):null;
     const labelY=listY;
     listY+=name.height+(detail?detail.height+3:0)+5;
     const itemRows=items.map((item)=>{
@@ -61,9 +62,9 @@ export function layoutDispatchCutoffSorts({timeUnit,dispatches,orders},measureTe
   });
   const right=x(domain.max);
   const foot=Math.max(axisY+88,listY+10);
-  const note=fit("Numbered tickets sit at readiness times · lettered endpoints mark dispatch departures",TYPE_SCALE.small,689);
+  const note=fit(localize("Numbered tickets sit at readiness times · lettered endpoints mark dispatch departures"),TYPE_SCALE.small,689);
   return {title,cuts,stamps,list,y,baseline,axisY,left,right,side:right+36,foot,note,count,assigned,ticks:domain.ticks.map((value,i)=>({at:x(value),label:ticks[i]})),
-    axis:fit("Elapsed time ("+timeUnit+")",TYPE_SCALE.smallStrong),ready:fit("ORDER READY",TYPE_SCALE.smallStrong),depart:fit("DISPATCH DEPARTURE",TYPE_SCALE.smallStrong),
+    axis:fit(localize("Elapsed time ({0})", [timeUnit]),TYPE_SCALE.smallStrong),ready:fit(localize("ORDER READY"),TYPE_SCALE.smallStrong),depart:fit(localize("DISPATCH DEPARTURE"),TYPE_SCALE.smallStrong),
     width:evenCeil(Math.max(right+267,note.width+2*pad)),height:evenCeil(foot+note.height+17)};
 }
 

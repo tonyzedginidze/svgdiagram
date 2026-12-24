@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalText,
@@ -94,8 +95,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...window }, { measureText, options }) {
-  const layout = layoutJohariWindow(window, measureText, options);
+export function render({ title, subtext, ...window }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutJohariWindow(window, measureText, options, localize);
   return { body: React.createElement(JohariWindowBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

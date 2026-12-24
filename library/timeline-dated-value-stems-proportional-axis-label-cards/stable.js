@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   calendarDay,
@@ -96,8 +97,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutValueStems(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutValueStems(chart, measureText, options, localize);
   return {
     body: React.createElement(ValueStemsBody, { layout, options }),
     width: layout.width,

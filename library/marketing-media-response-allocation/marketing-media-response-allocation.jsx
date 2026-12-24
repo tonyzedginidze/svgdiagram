@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, arcPath, evenCeil, readableInk, roundCoordinate, sectorPath, seriesColors,
   styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -44,7 +45,7 @@ function responseGain({ ceiling, responseScale, spend }, proposed) {
   return Math.sign(change) * ceiling * Math.exp(-base / responseScale) * -Math.expm1(-Math.abs(change) / responseScale);
 }
 
-export function layoutMediaAllocation({ channels, unit, outcomeLabel }, measureText, options) {
+export function layoutMediaAllocation({ channels, unit, outcomeLabel }, measureText, options, localize = englishLabels) {
   const budget = sumAmounts(channels.map(({ spend }) => spend));
   const allocation = allocate(channels, budget);
   const lift = sumAmounts(channels.map((channel, index) => responseGain(channel, allocation[index])));
@@ -53,21 +54,21 @@ export function layoutMediaAllocation({ channels, unit, outcomeLabel }, measureT
   const maxX = Math.max(...channels.map(({ spend }) => spend), ...allocation) * 1.13;
   const maxY = Math.max(...channels.map((channel) => response(channel, maxX)));
   if (!maxY) throw new TextFitError("The modeled response is too small to represent at the supplied spend");
-  const format = amountFormatter([...channels.map(({ spend }) => spend), ...allocation, budget, lift, maxX, maxY]);
+  const format = amountFormatter([...channels.map(({ spend }) => spend), ...allocation, budget, lift, maxX, maxY], undefined, localize.language);
   const writtenModel = (value) => format(Number(value.toPrecision(4)));
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 165) => wrapLines(text, {
     measureText, style, maxWidth, wordCap: Math.max(maxWidth, 380),
   });
   const summary = wrapTitleBlock({
-    eyebrow: "Modeled response gain", title: (lift > 0 ? "+" : "") + writtenModel(Math.max(0, lift)),
-    description: outcomeLabel + " · fixed budget " + format(budget) + " " + unit,
+    eyebrow: localize("Modeled response gain"), title: (lift > 0 ? "+" : "") + writtenModel(Math.max(0, lift)),
+    description: localize("{0} · fixed budget {1} {2}", [outcomeLabel, format(budget), unit]),
   }, { measureText, style: styleText(options), maxWidth: 245, wordCap: 390 });
   const names = channels.map((channel, index) => ({
     label: fit(channel.label, TYPE_SCALE.smallStrong), current: fit(format(channel.spend)), proposed: fit(writtenModel(allocation[index]), TYPE_SCALE.smallStrong),
   }));
-  const heads = [fit("Current"), fit("Model")];
+  const heads = [fit(localize("Current")), fit(localize("Model"))];
   const axis = {
-    xTitle: fit("Channel spend (" + unit + ")", TYPE_SCALE.smallStrong, 200),
+    xTitle: fit(localize("Channel spend ({0})", [unit]), TYPE_SCALE.smallStrong, 200),
     yTitle: fit(outcomeLabel, TYPE_SCALE.smallStrong),
     cap: fit(writtenModel(maxY)), range: fit(writtenModel(maxX)), zero: fit("0"),
   };
@@ -88,7 +89,7 @@ export function layoutMediaAllocation({ channels, unit, outcomeLabel }, measureT
     rowY += Math.max(entry.label.height, entry.current.height, entry.proposed.height) + 11;
     return row;
   });
-  const foot = fit("Model values and axis endpoints are rounded", TYPE_SCALE.small, 240);
+  const foot = fit(localize("Model values and axis endpoints are rounded"), TYPE_SCALE.small, 240);
   const curveKeys = channels.map(({ ceiling, responseScale }) => [ceiling, responseScale].join(":"));
   return {
     width: evenCeil(Math.max(modelX, ledgerX + summary.width, ledgerX + foot.width) + CHART.inset),
@@ -115,7 +116,13 @@ export function layoutMediaAllocation({ channels, unit, outcomeLabel }, measureT
 function SpendMarkers({ curves, field, palette, surface }) {
   const current = field === "current";
   const radius = current ? CHART.currentRadius : CHART.proposedRadius;
-  const markers = Map.groupBy(curves.map((curve, index) => ({ point: curve[field], index })), ({ point }) => point.join(","));
+  const markers = new Map();
+  curves.forEach((curve, index) => {
+    const point = curve[field];
+    const key = point.join(",");
+    if (!markers.has(key)) markers.set(key, []);
+    markers.get(key).push({ point, index });
+  });
   return [...markers].map(([key, entries]) => {
     const [{ point: [cx, cy], index }] = entries;
     if (entries.length === 1) {

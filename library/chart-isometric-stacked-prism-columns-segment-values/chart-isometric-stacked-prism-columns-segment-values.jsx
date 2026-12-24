@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   PlotAnnotation,
   plotAnnotationCorners,
   amountFormatter,
@@ -72,12 +73,12 @@ function columnSegments(categories, series, totals, format, measureText) {
   });
 }
 
-export function layoutStackedPrismColumns({ categories, series, prefix, suffix }, measureText, options) {
+export function layoutStackedPrismColumns({ categories, series, prefix, suffix }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
   const sums = categories.map((_, index) => sumAmounts(series.map((entry) => entry.values[index])));
   const amounts = [...series.flatMap((entry) => entry.values), ...sums];
-  const formatTotal = amountFormatter(amounts, { prefix, suffix });
-  const columns = columnSegments(categories, series, sums, amountFormatter(amounts), measureText).map((column) => ({
+  const formatTotal = amountFormatter(amounts, { prefix, suffix }, localize.language);
+  const columns = columnSegments(categories, series, sums, amountFormatter(amounts, undefined, localize.language), measureText).map((column) => ({
     ...column,
     sides: column.segments.filter((segment) => !segment.onFace).map((segment) => ({
       ...segment,

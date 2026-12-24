@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   CALLOUT, Callout, SolidShadow, StyleShape, StyleSolid, Surface, TITLE_BLOCK_STYLE, TYPE_SCALE, TextLines, contactShadow, cylinderFaces, evenCeil, isometricProjection, measureCallout, mixHex,
   prismFaceFills, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -39,7 +40,7 @@ function hoopFaces(project, z) {
   return { outer, opening, innerWall, clip: holeClip({ left: box.left - 1, top: box.top - 1, right: box.right + 1, bottom: box.bottom + 1 }, opening) };
 }
 
-export function layoutStackedHoops({ layers }, measureText, options) {
+export function layoutStackedHoops({ layers }, measureText, options, localize = englishLabels) {
   const { padding, gap } = styleGeometry(options), text = styleText(options);
   const style = { ...TITLE_BLOCK_STYLE, title: text.title };
   const callouts = layers.map((layer) => {
@@ -77,7 +78,7 @@ export function layoutStackedHoops({ layers }, measureText, options) {
   const shadowBox = boundsOf(shadow);
   const shadowClip = holeClip({ left: shadowBox.left - 1, top: shadowBox.top - 1, right: shadowBox.right + 1, bottom: shadowBox.bottom + 1 }, ringPoints(project, HOOP.radius - HOOP.band - HOOP.shadowSpread, 0, allSteps));
 
-  const note = wrapLines(NOTE.text, { measureText, style: TYPE_SCALE.small, maxWidth: HOOP.radius * 2 });
+  const note = wrapLines(localize(NOTE.text), { measureText, style: TYPE_SCALE.small, maxWidth: HOOP.radius * 2 });
   const noteY = roundCoordinate(shadowBox.bottom + NOTE.gap);
   const topEdge = Math.min(hoops[0].outer.top.reduce((top, [, y]) => Math.min(top, y), Infinity), ...hoops.map((hoop) => hoop.y));
   const shift = Math.max(0, padding - topEdge);

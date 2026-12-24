@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireKnownFields, requireList, requireDistinctText, requiredExactText, requiredText,
 } from "svgdiagram-ai/kit";
 import { ClaimChallengeBridgeBody, layoutClaimChallengeBridge } from "./framework-claim-challenge-bridge.jsx";
@@ -110,8 +111,8 @@ export function validate(input) {
   return { ...presentationText(input), claim, reasons, challenges };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutClaimChallengeBridge(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutClaimChallengeBridge(parameters, measureText, options, localize);
   return { body: React.createElement(ClaimChallengeBridgeBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

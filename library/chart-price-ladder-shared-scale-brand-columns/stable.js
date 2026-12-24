@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   DESIGN_STYLE_OPTIONS,
   presentationText,
@@ -263,8 +264,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...value }, { measureText, options }) {
-  const layout = layoutPriceLadder(value, measureText, options);
+export function render({ title, subtext, ...value }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPriceLadder(value, measureText, options, localize);
   return {
     body: React.createElement(PriceLadderBody, { layout, options }),
     width: layout.width,

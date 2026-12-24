@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, SOLID_FACE_RADIUS, StyleShape, Surface, TYPE_SCALE, TextLines, anyBoxesOverlap, badgeDimensions, evenCeil, insidePolygon, interiorLabelPoint,
   measureLines, mixHex, offsetBand, prismFaceFills, rampColors, roundCoordinate, segmentBoxRange, styleGeometry, styleText, useTheme, wordFitWidth, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -107,7 +108,7 @@ function piece({ from, to, path, sweep, arrow }) {
   return { face, lip, ends, walls, front, tilt: 1 - 1 / Math.hypot(1, middle) };
 }
 
-export function layoutExtrudedRisingArrow({ steps }, measureText, options) {
+export function layoutExtrudedRisingArrow({ steps }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), titleStyle = styleText(options).title;
   const column = Math.max(LABEL.width, ...steps.flatMap((step) => [
     wordFitWidth(step.title, titleStyle, { maxWidth: LABEL.width, wordCap: Infinity, measureText }),
@@ -144,7 +145,7 @@ export function layoutExtrudedRisingArrow({ steps }, measureText, options) {
 
   const ink = [...polygons.flat(), ...labels.flatMap(({ box, badge: mark }) => [[box.left, box.top], [box.right, box.bottom], [mark.left, mark.top], [mark.right, mark.bottom]])];
   const right = Math.max(...ink.map((point) => point[0]));
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: column * 3, measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: column * 3, measureText });
   const noteLeft = right - note.width;
   const noteTop = Math.max(inkRange(polygons, noteLeft, right).bottom, ...labels.filter(({ box }) => box.right > noteLeft).map(({ box }) => box.bottom)) + NOTE.gap;
   const noteBox = { left: noteLeft, right, top: noteTop, bottom: noteTop + note.height };

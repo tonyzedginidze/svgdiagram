@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, CONNECTOR_HEAD, Connector, STATUS_TONES, StyleCard, Surface, TitleBlock, evenCeil, itemColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
+import { englishLabels, BADGE_SIZES, Badge, CONNECTOR_HEAD, Connector, STATUS_TONES, StyleCard, Surface, TitleBlock, evenCeil, itemColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
 
 export const NOTE_TONES = Object.freeze({
   info: Object.freeze({ label: "Info", icon: "tabler:info-circle", color: STATUS_TONES.neutral }),
@@ -14,14 +14,14 @@ const NOTE = Object.freeze({ minTextWidth: 160, textWidth: 208, wordCap: 340, ic
 // Leaders and arrow tips stay outside card paint and offset shadows.
 const EDGE = Object.freeze({ clearance: 4, minGap: 32 });
 
-export function layoutChain(steps, measureText, options) {
+export function layoutChain(steps, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options);
   const style = styleText(options);
   const shadow = cardShadowReach(options);
   const iconSize = BADGE_SIZES[treatment.icon].badgeSize;
   const noteIconSize = BADGE_SIZES[NOTE.icon].badgeSize;
   const blocks = steps.map((step) => wrapTitleBlock(step, { maxWidth: CARD.textWidth, wordCap: CARD.wordCap * treatment.textScale, measureText, style }));
-  const notes = steps.map((step) => step.note ? wrapTitleBlock({ title: NOTE_TONES[step.note.tone].label, description: step.note.text }, { maxWidth: NOTE.textWidth, wordCap: NOTE.wordCap * treatment.textScale, measureText, style }) : null);
+  const notes = steps.map((step) => step.note ? wrapTitleBlock({ title: localize(NOTE_TONES[step.note.tone].label), description: step.note.text }, { maxWidth: NOTE.textWidth, wordCap: NOTE.wordCap * treatment.textScale, measureText, style }) : null);
   const textWidth = evenCeil(Math.max(CARD.minTextWidth, ...blocks.map((block) => block.width)));
   const noteTextWidth = evenCeil(Math.max(NOTE.minTextWidth, ...notes.filter(Boolean).map((note) => note.width)));
   const cardWidth = evenCeil(treatment.padding * 2 + iconSize + treatment.gap + textWidth + shadow);

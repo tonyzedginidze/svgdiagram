@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   AmountLabel,
   Connector,
   FONT_WEIGHTS,
@@ -71,7 +72,7 @@ function polyPath(points, ox, oy) {
   return `M${points.map(([x, y]) => `${roundCoordinate(ox + x)} ${roundCoordinate(oy + y)}`).join("L")}Z`;
 }
 
-export function layoutNested3DShells(parameters, measureText, options = {}, label) {
+export function layoutNested3DShells(parameters, measureText, options = {}, localize = englishLabels) {
   const { levels, unit } = parameters;
   const count = levels.length;
   const geom = styleGeometry(options);
@@ -86,7 +87,7 @@ export function layoutNested3DShells(parameters, measureText, options = {}, labe
   const markerR = markerExtent("sm", "ring");
 
   const hasValues = levels[0].value !== undefined;
-  const fmt = hasValues ? amountFormatter(levels.map((lvl) => lvl.value)) : null;
+  const fmt = hasValues ? amountFormatter(levels.map((lvl) => lvl.value), undefined, localize.language) : null;
 
   // 1. Measure flanking Surface cards uniformly.
   const pills = levels.map((_, index) => measurePill(String(index + 1).padStart(2, "0"), { measureText, size: "sm" }));
@@ -235,7 +236,7 @@ export function layoutNested3DShells(parameters, measureText, options = {}, labe
   const leftColH = leftItems.length * uniformCardH + (leftItems.length - 1) * rowGap;
   const rightColH = rightItems.length * uniformCardH + (rightItems.length - 1) * rowGap;
 
-  const noteBlock = measureLines([label(SCHEMATIC_NOTE)], { style: TYPE_SCALE.small, measureText });
+  const noteBlock = measureLines([localize(SCHEMATIC_NOTE)], { style: TYPE_SCALE.small, measureText });
   const contentH = Math.max(assemblyH, leftColH, rightColH);
 
   const sideGap = CARD.sideGap + geom.spacing * 4;

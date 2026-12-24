@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -117,8 +118,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...cascade }, { measureText, options }) {
-  const layout = layoutLossCascade(cascade, measureText, options);
+export function render({ title, subtext, ...cascade }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutLossCascade(cascade, measureText, options, localize);
   return { body: React.createElement(LossCascadeBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

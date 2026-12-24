@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   layoutScatter,
   ScatterBody,
   Connector,
@@ -13,17 +14,17 @@ import {
 export function quadrantIndex(node, xSplit, ySplit) {
   return (node.y >= ySplit ? 0 : 2) + (node.x >= xSplit ? 1 : 0);
 }
-export function layoutNumericQuadrants(params, measureText, options) {
-  const l = layoutScatter(params, measureText, options, {
+export function layoutNumericQuadrants(params, measureText, options, localize = englishLabels) {
+  const l = layoutScatter(params, measureText, options, { language: localize.language,
       xValues: [params.xSplit],
       yValues: [params.ySplit],
       details: params.nodes.map(
         (n) => params.quadrants[quadrantIndex(n, params.xSplit, params.ySplit)],
       ),
     }),
-    format = amountFormatter([params.xSplit, params.ySplit]),
+    format = amountFormatter([params.xSplit, params.ySplit], undefined, localize.language),
     note = wrapLines(
-      `Dividers: X = ${format(params.xSplit)}; Y = ${format(params.ySplit)}. At X divider, points belong right; at Y divider, above. Quadrant names: upper left / upper right / lower left / lower right = ${params.quadrants.join(" / ")}.`,
+      localize("Dividers: X = {0}; Y = {1}. At X divider, points belong right; at Y divider, above. Quadrant names: upper left / upper right / lower left / lower right = {2}.", [format(params.xSplit), format(params.ySplit), params.quadrants.join(" / ")]),
       {
         style: styleText(options).description,
         maxWidth: l.width - l.treatment.padding * 2,

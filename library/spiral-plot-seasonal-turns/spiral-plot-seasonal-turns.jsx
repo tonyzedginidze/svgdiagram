@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Surface,
   Connector,
   Pill,
@@ -51,14 +52,14 @@ function spiralBarPath(from, to, length) {
   return `${polyline([...inner, ...outer])}Z`;
 }
 
-export function layoutSpiralPlot({ valueLabel, categories, series, prefix, suffix }, measureText) {
+export function layoutSpiralPlot({ valueLabel, categories, series, prefix, suffix }, measureText, localize = englishLabels) {
   const turns = series.length;
   const perTurn = categories.length;
   const amounts = series.flatMap((entry) => entry.values);
   const totals = series.map((entry) => sumAmounts(entry.values));
   const scale = valueScale([0, ...amounts], { ticks: SCALE.ticks });
   const barLength = (amount) => roundCoordinate(SPIRAL.bar * scale.position(amount));
-  const format = amountFormatter([...amounts, ...totals, ...scale.ticks], { prefix, suffix });
+  const format = amountFormatter([...amounts, ...totals, ...scale.ticks], { prefix, suffix }, localize.language);
   const small = (text, style = TYPE_SCALE.small) => wrapLines(text, { style, maxWidth: LEDGER.maxWidth, measureText });
 
   const bars = series.flatMap((entry, turn) => entry.values.map((amount, position) => ({
@@ -117,7 +118,7 @@ export function layoutSpiralPlot({ valueLabel, categories, series, prefix, suffi
     const highest = Math.max(...entry.values);
     return `${categories.filter((_, position) => entry.values[position] === highest).join(", ")} ${format(highest)}`;
   });
-  const head = { label: small("Turn", TYPE_SCALE.smallStrong), total: small("Total", TYPE_SCALE.smallStrong), peak: small("Peak", TYPE_SCALE.smallStrong) };
+  const head = { label: small(localize("Turn"), TYPE_SCALE.smallStrong), total: small(localize("Total"), TYPE_SCALE.smallStrong), peak: small(localize("Peak"), TYPE_SCALE.smallStrong) };
   const cells = series.map((entry, turn) => ({
     label: small(entry.label, TYPE_SCALE.smallStrong), total: small(format(totals[turn])), peak: small(peaks[turn]),
   }));
@@ -126,7 +127,7 @@ export function layoutSpiralPlot({ valueLabel, categories, series, prefix, suffi
   const labelX = ledgerX + LEDGER.swatch + LEDGER.swatchGap;
   const totalRight = labelX + columnWidth("label") + LEDGER.columnGap + columnWidth("total");
   const peakX = totalRight + LEDGER.columnGap;
-  const key = small(`Bar length = ${valueLabel}`);
+  const key = small(localize("Bar length = {0}", [valueLabel]));
   const rowHeight = head.label.height;
   const ledgerHeight = key.height + LEDGER.keyGap + rowHeight + LEDGER.headGap + turns * rowHeight + (turns - 1) * LEDGER.rowGap;
   const ledgerTop = roundCoordinate(PANEL.padding + (chartHeight - ledgerHeight) / 2);

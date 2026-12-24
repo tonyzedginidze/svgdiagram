@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireConnectedGraph, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredText, validEdges,
 } from "svgdiagram-ai/kit";
@@ -94,8 +95,8 @@ export function validate(value) {
   return { ...presentationText(value), layers, nodes, edges };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutCubeLattice(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCubeLattice(parameters, measureText, options, localize);
   return { body: React.createElement(CubeLatticeBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

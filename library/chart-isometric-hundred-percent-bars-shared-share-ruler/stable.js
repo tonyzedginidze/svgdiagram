@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -52,8 +53,8 @@ export function validate(value) {
   return { ...presentationText(value), ...chart };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutHundredPercentBars(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutHundredPercentBars(parameters, measureText, options, localize);
   return {
     body: React.createElement(HundredPercentBarsBody, { layout, options }),
     width: layout.width,

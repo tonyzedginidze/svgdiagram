@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, SOLID_FACE_RADIUS, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces,
   contrastRatio, evenCeil, isometricProjection, mixHex, prismFaceFills, readableInk, roundedPolygonPath,
   styleGeometry, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
@@ -8,13 +9,13 @@ import {
 const STAIR = Object.freeze({ height: 152, depth: 0.44, frontSlope: 16, footing: 9, inset: 12 });
 const LABEL = Object.freeze({ width: 132, maximum: 175, gap: 4, drop: 24, stop: 10 });
 
-export function layoutDebtRunoff({ periods, unit }, measureText, options) {
+export function layoutDebtRunoff({ periods, unit }, measureText, options, localize = englishLabels) {
   const amounts = periods.map(({ maturity }) => maturity);
   const principal = sumAmounts(amounts);
-  const format = amountFormatter([principal, ...amounts]);
+  const format = amountFormatter([principal, ...amounts], undefined, localize.language);
   const line = (text, style) => wrapLines(text, { measureText, style, maxWidth: LABEL.width, wordCap: LABEL.maximum });
   const summary = wrapTitleBlock({
-    eyebrow: "Opening principal",
+    eyebrow: localize("Opening principal"),
     title: format(principal),
     description: unit,
   }, { measureText, style: styleText(options), maxWidth: LABEL.width, wordCap: LABEL.maximum });
@@ -22,7 +23,7 @@ export function layoutDebtRunoff({ periods, unit }, measureText, options) {
     name: line(label, TYPE_SCALE.small),
     amount: line(format(maturity), TYPE_SCALE.bodyStrong),
   }));
-  const key = ["Maturing in period", "Remaining after period"].map((text) =>
+  const key = [localize("Maturing in period"), localize("Remaining after period")].map((text) =>
     wrapLines(text, { measureText, style: TYPE_SCALE.small, maxWidth: 205, maxLines: 1 }));
   const pitch = evenCeil(Math.max(106, ...labels.flatMap(({ name, amount }) => [name.width, amount.width]).map((width) => width + 18)));
   const start = Math.max(summary.width, ...key.map(({ width }) => width + 17)) + STAIR.depth * pitch + 21;

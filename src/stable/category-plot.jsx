@@ -42,10 +42,10 @@ export function PlotAnnotation({ x, y, width, height, children }) {
   </g>;
 }
 
-export function layoutCategoryPlot({ labels, values, valueLabels = [], horizontal = false, top = 24, minimumWidth = 600, measureText, options }) {
+export function layoutCategoryPlot({ language, labels, values, valueLabels = [], horizontal = false, top = 24, minimumWidth = 600, measureText, options }) {
   const { padding, gap, textScale } = styleGeometry(options), style = styleText(options);
   const scale = valueScale(values.every(value => value === 0) ? [0, 1] : [0, ...values], { ticks: 5 });
-  const format = amountFormatter(scale.ticks);
+  const format = amountFormatter(scale.ticks, undefined, language);
   const ticks = scale.ticks.map(value => ({ value, position: scale.position(value), text: measureLines([format(value)], { style: style.description, measureText }) }));
   const categories = measureChartLabels(labels, measureText, options);
   const annotations = measureChartLabels(valueLabels, measureText, options, 200);

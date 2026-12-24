@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, geographicMap, mixHex, placePointLabels,
   readableInk, seriesColors, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -13,16 +14,16 @@ export function projectVarianceSite({ longitude, latitude }) {
   return point && point[0] >= 0 && point[0] <= VIEW.mapWidth && point[1] >= 0 && point[1] <= VIEW.mapHeight ? point : null;
 }
 
-export function layoutSitePlanVarianceDiscs({ sites, unit }, measureText, options) {
+export function layoutSitePlanVarianceDiscs({ sites, unit }, measureText, options, localize = englishLabels) {
   const planned = sites.reduce((sum, item) => sum + item.plannedCount, 0);
   const actual = sites.reduce((sum, item) => sum + item.actualCount, 0);
   const delta = actual - planned;
-  const format = amountFormatter([planned, actual]);
+  const format = amountFormatter([planned, actual], undefined, localize.language);
   const signed = (value) => (value > 0 ? "+" : "") + format(value);
   const fit = (label, style = TYPE_SCALE.small, maxWidth = 164) => wrapLines(label, { measureText, style, maxWidth, wordCap: Math.max(maxWidth + 30, Math.ceil(measureText(label, style))) });
   const summary = wrapTitleBlock({
-    eyebrow: "All supplied sites · actual minus plan", title: signed(delta) + " " + unit,
-    description: format(actual) + " actual · " + format(planned) + " planned",
+    eyebrow: localize("All supplied sites · actual minus plan"), title: signed(delta) + " " + unit,
+    description: localize("{0} actual · {1} planned", [format(actual), format(planned)]),
   }, { measureText, style: styleText(options), maxWidth: 421, wordCap: 452 });
   const maximum = Math.max(...sites.flatMap(({ actualCount, plannedCount }) => [actualCount, plannedCount]));
   const radius = (volume) => maximum === 0 ? 0 : VIEW.radius * Math.sqrt(volume / maximum);
@@ -51,13 +52,13 @@ export function layoutSitePlanVarianceDiscs({ sites, unit }, measureText, option
     places = placePointLabels(prepared.map((site) => ({ ...site, text: fit(site.code, TYPE_SCALE.smallStrong) })), labelOptions);
   }
   const top = summary.height + VIEW.radius + 9;
-  const key = ["Plan", "Actual above plan", "Actual below plan", "Actual equals plan"].map((item) => fit(item));
+  const key = [localize("Plan"), localize("Actual above plan"), localize("Actual below plan"), localize("Actual equals plan")].map((item) => fit(item));
   const keyWidth = key.reduce((sum, entry) => sum + entry.width + 36, 0);
   const mapKey = overlapping.size
-    ? `Disc area shows ${unit} on one scale · outlined labels flag overlap`
-    : `Disc area represents ${unit} on one shared scale · center dots mark sites`;
-  const note = fit(mapKey + (keyed ? " · letters key crowded sites" : ""), TYPE_SCALE.small, 450);
-  const headers = ["Site", "Plan", "Actual", "Change"].map((item) => fit(item, TYPE_SCALE.smallStrong));
+    ? localize("Disc area shows {0} on one scale · outlined labels flag overlap", [unit])
+    : localize("Disc area represents {0} on one shared scale · center dots mark sites", [unit]);
+  const note = fit(localize(keyed ? "{0} · letters key crowded sites" : "{0}", [mapKey]), TYPE_SCALE.small, 450);
+  const headers = [localize("Site"), localize("Plan"), localize("Actual"), localize("Change")].map((item) => fit(item, TYPE_SCALE.smallStrong));
   let rowY = top + 22 + Math.max(...headers.map(({ height }) => height));
   const rows = prepared.map(({ label, code, plannedCount, actualCount, delta, index }) => {
     const text = [fit(keyed ? `${code} · ${label}` : label, TYPE_SCALE.smallStrong, 156), fit(format(plannedCount)),

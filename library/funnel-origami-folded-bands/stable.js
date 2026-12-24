@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredIcon, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -67,8 +68,8 @@ export function validate(value) {
   return { ...presentationText(value), stages, ...Object.fromEntries(HEADINGS.map((field, index) => [field, headings[index]])) };
 }
 
-export function render(parameters, { measureText, options, label }) {
-  const layout = layoutOrigamiFunnel(parameters, measureText, options, label);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutOrigamiFunnel(parameters, measureText, options, localize);
   return {
     body: React.createElement(OrigamiFunnelBody, { layout, options, icons: parameters.stages.map((stage) => stage.icon) }),
     width: layout.width,

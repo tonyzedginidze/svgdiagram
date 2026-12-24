@@ -221,20 +221,25 @@ function designWeightForStem(indexed, stem) {
 
 // Avoid normalizing the whole localized catalog on each keystroke.
 const normalizedTitles = new WeakMap();
-function normalizedTitle(design) {
-  if (!design.localizedTitle) return "";
+function names(design) {
+  const { localizedTitle, exampleTitle } = design;
   const cached = normalizedTitles.get(design);
-  if (cached?.title === design.localizedTitle) return cached.normalized;
-  const normalized = foldSearchText(design.localizedTitle);
-  normalizedTitles.set(design, { title: design.localizedTitle, normalized });
-  return normalized;
+  if (cached && cached.localizedTitle === localizedTitle && cached.exampleTitle === exampleTitle) return cached;
+  const entry = {
+    localizedTitle, exampleTitle,
+    title: localizedTitle ? foldSearchText(localizedTitle) : "",
+    example: exampleTitle ? foldSearchText(exampleTitle) : "",
+  };
+  normalizedTitles.set(design, entry);
+  return entry;
 }
 
 // Check the local title before falling back to the original, positive English fields.
 export function designMatchesQuery(design, query) {
   if (!query?.trim()) return true;
   const { categories, normalized, text } = searchTerms(query);
-  if (normalized && normalizedTitle(design).includes(normalized)) return true;
+  const { title, example } = names(design);
+  if (normalized && (title.includes(normalized) || example.includes(normalized))) return true;
   if (categories.size && !design.categories?.some((id) => categories.has(id))) return false;
   const words = tokenize(text);
   if (!words.length) return categories.size > 0;
@@ -268,14 +273,18 @@ export function rankDesigns(designs, query) {
   const stems = queryStems(text);
   const englishCategory = englishCategoryNames.get(normalized);
   const categoryOnly = (categories.size && !stems.length) || englishCategory;
-  const exact = [], partial = [], candidates = [];
+  const exact = [], examples = [], partial = [], candidates = [];
   for (const design of designs) {
-    const title = normalized ? normalizedTitle(design) : "";
+    const { title, example } = names(design);
     if (title && title === normalized) {
       exact.push(design);
       continue;
     }
-    if (title && title.includes(normalized)) {
+    if (example && example === normalized) {
+      examples.push(design);
+      continue;
+    }
+    if (normalized && (title.includes(normalized) || example.includes(normalized))) {
       partial.push(design);
       if (!categoryOnly) continue;
     }
@@ -292,8 +301,8 @@ export function rankDesigns(designs, query) {
     const belongs = design => design.categories?.includes(englishCategory);
     matches = [...matches.filter(belongs), ...matches.filter(design => !belongs(design))];
   }
-  if (categoryOnly && partial.length) return [...exact, ...new Set([...matches, ...partial])];
-  return [...exact, ...partial, ...matches];
+  if (categoryOnly && partial.length) return [...exact, ...examples, ...new Set([...matches, ...partial])];
+  return [...exact, ...examples, ...partial, ...matches];
 }
 
 // A word counts by its strongest field plus a small bonus for repeating in others, weighted by rarity and how many

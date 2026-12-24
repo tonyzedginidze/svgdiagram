@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   optionalText,
@@ -104,8 +105,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...chart }, { measureText, options }) {
-  const layout = layoutSmallMultipleDonuts(chart, measureText, options);
+export function render({ title, subtext, ...chart }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutSmallMultipleDonuts(chart, measureText, options, localize);
   return { body: React.createElement(SmallMultipleDonutsBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, Connector, Marker, TextLines, TitleBlock, TYPE_SCALE, badgeDimensions, evenCeil, geographicMap, markerExtent, measureBadgeLabel, mixHex,
   placePointLabels, readableInk, scopedId, segmentBoxRange, seriesColors, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -20,26 +21,26 @@ function attachLabel({ x, y, reach, label }) {
   };
 }
 
-export function layoutTerritoryReassignment({ beforeLabel, afterLabel, groups, regions }, measureText, options) {
+export function layoutTerritoryReassignment({ beforeLabel, afterLabel, groups, regions }, measureText, options, localize = englishLabels) {
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 175) => wrapLines(text, {
     measureText, style, maxWidth, wordCap: Math.max(maxWidth + 29, Math.ceil(measureText(text, style))),
   });
   const indexed = new Map(groups.map(({ id, label }, i) => [id, { i, label }]));
   const listed = new Map(regions.map(({ stateCode, before, after }) => [stateCode, [indexed.get(before).i, indexed.get(after).i]]));
   const shifted = regions.filter(({ before, after }) => before !== after).map(({ stateCode, before, after }, i) => ({
-    ...features.get(stateCode),
+    ...features.get(stateCode), name: localize(features.get(stateCode).name),
     key: String.fromCharCode(65 + i), before: indexed.get(before), after: indexed.get(after),
   }));
   const smallUnchanged = regions.flatMap(({ stateCode, before, after }) => {
     const feature = features.get(stateCode);
     return before === after && feature.clearance < DOT_REACH
-      ? [{ ...feature, key: stateCode, territory: indexed.get(before) }]
+      ? [{ ...feature, name: localize(feature.name), key: stateCode, territory: indexed.get(before) }]
       : [];
   });
   const annotated = [...shifted, ...smallUnchanged];
   const summary = wrapTitleBlock({
-    eyebrow: "Reassigned areas", title: shifted.length + " of " + regions.length,
-    description: "Across all supplied territory assignments",
+    eyebrow: localize("Reassigned areas"), title: localize("{0} of {1}", [shifted.length, regions.length]),
+    description: localize("Across all supplied territory assignments"),
   }, { measureText, style: styleText(options), maxWidth: 230, wordCap: 272 });
   const names = [beforeLabel, afterLabel].map((label) => fit(label, TYPE_SCALE.bodyStrong));
   const points = annotated.map(({ anchor: [x, y], key, territory, name }, index) => {
@@ -65,20 +66,20 @@ export function layoutTerritoryReassignment({ beforeLabel, afterLabel, groups, r
   }).map((point) => ({ ...point, link: attachLabel(point) }));
   const legend = groups.map(({ id, label }) => ({
     label: fit(label, TYPE_SCALE.smallStrong),
-    count: fit(regions.filter(({ before }) => before === id).length + " to " + regions.filter(({ after }) => after === id).length),
+    count: fit(localize("{0} to {1}", [regions.filter(({ before }) => before === id).length, regions.filter(({ after }) => after === id).length])),
   }));
   const legendWidth = legend.reduce((sum, { label, count }) => sum + label.width + count.width + 32, 0);
   const legendHeight = Math.max(...legend.map(({ label, count }) => Math.max(label.height, count.height)));
   const topHeight = Math.max(summary.height, legendHeight);
   const mapY = topHeight + Math.max(...names.map(({ height }) => height)) + 32;
-  const note = fit("Neutral areas sit outside the supplied plan", TYPE_SCALE.small, 283);
-  const smallKey = smallUnchanged.length ? fit("State codes mark small unchanged assignments", TYPE_SCALE.small, 283) : null;
-  const noChanges = shifted.length ? null : fit("No reassignments", TYPE_SCALE.smallStrong);
+  const note = fit(localize("Neutral areas sit outside the supplied plan"), TYPE_SCALE.small, 283);
+  const smallKey = smallUnchanged.length ? fit(localize("State codes mark small unchanged assignments"), TYPE_SCALE.small, 283) : null;
+  const noChanges = shifted.length ? null : fit(localize("No reassignments"), TYPE_SCALE.smallStrong);
   const rowText = shifted.map(({ key, name, before, after }) => ({
     who: fit(`${key}  ${name}`, TYPE_SCALE.smallStrong), before: fit(before.label), after: fit(after.label, TYPE_SCALE.smallStrong),
     source: before.i, target: after.i,
   }));
-  const axisTicks = [fit("Reassigned area", TYPE_SCALE.smallStrong), ...names];
+  const axisTicks = [fit(localize("Reassigned area"), TYPE_SCALE.smallStrong), ...names];
   const rows = [axisTicks, ...rowText.map(({ who, before, after }) => [who, before, after])];
   const colWidths = axisTicks.map((_, index) => Math.max(...rows.map((cells) => cells[index].width)));
   const tableWidth = colWidths.reduce((sum, width) => sum + width, 0) + MAP.pad * 2 + 68;
@@ -99,7 +100,7 @@ export function layoutTerritoryReassignment({ beforeLabel, afterLabel, groups, r
   };
 }
 
-export function TerritoryReassignmentBody({ layout }) {
+export function TerritoryReassignmentBody({ layout, localize = englishLabels }) {
   const theme = useTheme();
   const { colors } = theme;
   const { listed, marks, summary, names, colX, deck, mapX, mapY, rowY, rowPitch, axisTicks, legend, note, smallKey, rowText, keyX, legendY, noChanges } = layout;
@@ -138,7 +139,7 @@ export function TerritoryReassignmentBody({ layout }) {
           {marks.map(({ key, x, y, close, territory, name, label, badge }) => {
             const ink = territory ? swatches[territory.i] : colors.strong;
             return <g key={key}>
-              {territory && <title>{name + " · unchanged in " + territory.label}</title>}
+              {territory && <title>{localize("{0} · unchanged in {1}", [name, territory.label])}</title>}
               {close || territory
                 ? <circle cx={x} cy={y} r={DOT_REACH} fill={ink} stroke={territory ? colors.surface : undefined} />
                 : <Marker x={x} y={y} size="sm" color={ink} />}

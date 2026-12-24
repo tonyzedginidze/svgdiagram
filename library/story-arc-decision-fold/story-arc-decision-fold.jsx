@@ -1,8 +1,8 @@
 import React from "react";
-import { TitleBlock, mixHex, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, TitleBlock, mixHex, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
-export function measure({ stages }, measureText, options) {
-  const roles = ["Before", "Decision", "After"];
+export function measure({ stages }, measureText, options, localize = englishLabels) {
+  const roles = [localize("Before"), localize("Decision"), localize("After")];
   const blocks = stages.map((stage, i) => wrapTitleBlock({ eyebrow: roles[i], title: stage.label, description: stage.description },
     { measureText, style: styleText(options), maxWidth: 145, wordCap: 510 }));
   const widths = blocks.map(block => Math.max(153, block.width + 36));

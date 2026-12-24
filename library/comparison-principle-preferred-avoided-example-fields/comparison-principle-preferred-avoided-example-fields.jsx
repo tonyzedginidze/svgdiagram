@@ -1,18 +1,18 @@
 import React from "react";
-import { Connector, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, measureLines, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, Connector, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, measureLines, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // Padding and gaps grow by SPACING_STEP per spacing step beyond compact.
 const PAIRS = Object.freeze({ padding: 18, fieldInner: 272, principleInner: 128, seam: 44, rowGap: 14, minimumRow: 72, headerGap: 14, notch: 10, notchHalf: 14, linkGap: 6, wordCap: 300 });
 const SPACING_STEP = 4;
 const PRINCIPLE_HEADING = "Principle";
 
-export function layoutPairedExamples({ subject, doLabel, dontLabel, rows }, measureText, options) {
+export function layoutPairedExamples({ subject, doLabel, dontLabel, rows }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry({ ...options, cardFill: "tinted" });
   const text = styleText(options);
   const step = geometry.spacing * SPACING_STEP;
   const padding = PAIRS.padding + step, rowGap = PAIRS.rowGap + step, shadow = cardShadowReach(options);
   const subjectBlock = wrapTitleBlock(subject, { maxWidth: PAIRS.fieldInner * 2, wordCap: PAIRS.wordCap * geometry.textScale, measureText, style: { title: text.title, description: TYPE_SCALE.small, gap: 5 } });
-  const headings = [doLabel, PRINCIPLE_HEADING, dontLabel].map(label => wrapEyebrow(label, { maxWidth: PAIRS.fieldInner, measureText }));
+  const headings = [doLabel, localize(PRINCIPLE_HEADING), dontLabel].map(label => wrapEyebrow(label, { maxWidth: PAIRS.fieldInner, measureText }));
   const pairs = rows.map(row => ({ ...row, leftBlock: measureLines(row.left.text.split("\n"), { style: text.description, measureText }), rightBlock: measureLines(row.right.text.split("\n"), { style: text.description, measureText }), principle: wrapLines(row.label, { maxWidth: PAIRS.principleInner * geometry.textScale, wordCap: PAIRS.wordCap * geometry.textScale, style: text.title, measureText }) }));
   const leftX = padding;
   const leftWidth = evenCeil(Math.max(PAIRS.fieldInner, headings[0].width, ...pairs.map(pair => pair.leftBlock.width)) + padding * 2);

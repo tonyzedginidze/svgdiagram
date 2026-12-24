@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   DASHES,
   Icon,
@@ -84,7 +85,7 @@ const clockText = (minute) => {
   return `${String(Math.floor(time / 60)).padStart(2, "0")}:${String(time % 60).padStart(2, "0")}`;
 };
 const rangeText = ({ start, length }, shift = 0) => `${clockText(start + shift)}–${clockText(start + length + shift)}`;
-const durationText = (length) => [Math.floor(length / 60) && `${Math.floor(length / 60)} h`, length % 60 && `${length % 60} min`].filter(Boolean).join(" ");
+const durationText = (length, localize) => [Math.floor(length / 60) && localize("{0} h", [Math.floor(length / 60)]), length % 60 && localize("{0} min", [length % 60])].filter(Boolean).join(" ");
 function offsetText(timeReference, offset) {
   const [hours, minutes] = [Math.floor(Math.abs(offset) / 60), Math.abs(offset) % 60];
   return `${timeReference}${offset < 0 ? "-" : "+"}${hours}${minutes ? `:${String(minutes).padStart(2, "0")}` : ""}`;
@@ -151,7 +152,7 @@ function labelBlock(title, rows, measureText) {
 const runMiddle = ({ start, length }) => start + length / 2;
 const longestRun = (runs) => runs.reduce((longest, run) => (run.length > longest.length ? run : longest));
 
-export function layoutCoverageClock({ rings, timeReference, overlapLabel, gapLabel, footnote }, measureText) {
+export function layoutCoverageClock({ rings, timeReference, overlapLabel, gapLabel, footnote }, measureText, localize = englishLabels) {
   const coverage = coverageOf(rings);
   const { spans, active, overlaps, gaps, solos } = coverage;
   const tracks = rings.map((ring, index) => {
@@ -207,9 +208,9 @@ export function layoutCoverageClock({ rings, timeReference, overlapLabel, gapLab
     ...overlaps.map((overlap) => ({
       angle: angleOf(runMiddle(overlap)),
       markOuter: tracks[Math.max(overlap.first, overlap.second)].outer,
-      block: labelBlock(overlapLabel, [durationText(overlap.length), referenceRange(overlap)], measureText),
+      block: labelBlock(overlapLabel, [durationText(overlap.length, localize), referenceRange(overlap)], measureText),
     })),
-    ...gaps.map((gap) => ({ angle: angleOf(runMiddle(gap)), markOuter: dialOuter, block: labelBlock(gapLabel, [durationText(gap.length), referenceRange(gap)], measureText) })),
+    ...gaps.map((gap) => ({ angle: angleOf(runMiddle(gap)), markOuter: dialOuter, block: labelBlock(gapLabel, [durationText(gap.length, localize), referenceRange(gap)], measureText) })),
   ].map((callout) => {
     const [x, y] = pointOnCircle({ cx: 0, cy: 0, radius: dialOuter + LEADER.reach, angle: callout.angle });
     const [fromX, fromY] = pointOnCircle({ cx: 0, cy: 0, radius: callout.markOuter + LEADER.clear, angle: callout.angle });

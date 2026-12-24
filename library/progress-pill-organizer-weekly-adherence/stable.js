@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList, requiredText,
 } from "svgdiagram-ai/kit";
 import { DOSE_KINDS, PillOrganizerBody, layoutPillOrganizer } from "./progress-pill-organizer-weekly-adherence.jsx";
@@ -55,8 +56,8 @@ export function validate(value) {
   return { ...presentationText(value), periods, slots };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutPillOrganizer(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPillOrganizer(parameters, measureText, options, localize);
   return { body: React.createElement(PillOrganizerBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

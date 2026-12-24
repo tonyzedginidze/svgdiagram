@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, calendarDay, optionalText, presentationInstruction, presentationText, requireChoice, requireDistinctText,
   requireKnownFields, requireObject, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
@@ -83,8 +84,8 @@ export function validate(value) {
   return result;
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutCandle(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutCandle(parameters, measureText, options, localize);
   return { body: React.createElement(CandleBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

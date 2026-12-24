@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   StyleSolid, TYPE_SCALE, TextFitError, TextLines, TitleBlock, amountFormatter, boxFaces, evenCeil, extrusionFaces, intersectParts, isometricPaintOrder, measureLines, mixHex,
   prismFaceFills, readableInk, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, visibleParts, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -20,11 +21,11 @@ const FADE = Object.freeze({ plinth: 0.44, column: 0.62, unfocused: 0.28 });
 
 // A rounded whole percentage as drawn: a positive share that rounds to 0 reads "<1%" and an incomplete one that rounds
 // to 100 reads ">99%", so rounding never shows a loss or retention that did not happen.
-function shareText(retained, count) {
+function shareText(retained, count, localize) {
   const rounded = Number((200n * BigInt(retained) + BigInt(count)) / (2n * BigInt(count)));
-  if (retained > 0 && rounded === 0) return "<1%";
-  if (retained < count && rounded === 100) return ">99%";
-  return `${rounded}%`;
+  if (retained > 0 && rounded === 0) return localize.decimal("<1%");
+  if (retained < count && rounded === 100) return localize.decimal(">99%");
+  return localize.decimal(`${rounded}%`);
 }
 
 const rectangle = ({ left, top, right, bottom }) => [[left, top], [right, top], [right, bottom], [left, bottom]];
@@ -46,7 +47,7 @@ function plinthRing(lengths, gap, margin) {
   });
 }
 
-export function layoutRetentionTerrain({ periods, countLabel, focus, cohorts }, measureText, options) {
+export function layoutRetentionTerrain({ periods, countLabel, focus, cohorts }, measureText, options, localize = englishLabels) {
   const text = styleText(options);
   const measure = (label, style) => measureLines([label], { style, measureText });
   const focusColumn = focus === undefined ? -1 : periods.indexOf(focus);
@@ -59,7 +60,7 @@ export function layoutRetentionTerrain({ periods, countLabel, focus, cohorts }, 
   // The first cohort stands at the front (the deepest row index), each later one a row further back.
   const cells = cohorts.flatMap(({ name, count, values }, index) => values.map((retained, column) => ({
     cohort: name, period: periods[column], column, row: rows - 1 - index, focus: column === focusColumn,
-    label: measure(shareText(retained, count), TYPE_SCALE.smallStrong),
+    label: measure(shareText(retained, count, localize), TYPE_SCALE.smallStrong),
     at: [column, rows - 1 - index, 0], size: [1, depth, (VIEW.full * retained) / count],
   })));
   const ordered = isometricPaintOrder(cells).map((cell) => ({
@@ -85,7 +86,7 @@ export function layoutRetentionTerrain({ periods, countLabel, focus, cohorts }, 
   const plinthPolygons = [plinth.top, ...plinth.sides.map(({ points }) => points)];
 
   // Cohort labels: a staircase left of the terraces at the 100% level, the count heading one step behind the back row.
-  const format = amountFormatter(cohorts.map(({ count }) => count));
+  const format = amountFormatter(cohorts.map(({ count }) => count), undefined, localize.language);
   const names = cohorts.map(({ name }) => measure(name, TYPE_SCALE.smallStrong));
   const counts = cohorts.map(({ count }) => measure(format(count), TYPE_SCALE.small));
   const heading = measure(countLabel, TYPE_SCALE.small);
@@ -114,7 +115,7 @@ export function layoutRetentionTerrain({ periods, countLabel, focus, cohorts }, 
   const ticks = axis.map((label, column) => ({ label, x: project([column + 0.5, front, -VIEW.base])[0], y: axisY, focus: column === focusColumn }));
   const axisHeight = Math.max(...axis.map(({ height }) => height));
   const footLeft = project([-VIEW.margin, front, -VIEW.base])[0];
-  const foot = wrapLines("Column height is the share of each cohort's starting members still retained, rounded · each terrace ends at its latest period", {
+  const foot = wrapLines(localize("Column height is the share of each cohort's starting members still retained, rounded · each terrace ends at its latest period"), {
     measureText, style: TYPE_SCALE.small, maxWidth: AXIS.footWidth,
   });
   const footY = axisY + axisHeight + AXIS.footGap;
@@ -135,8 +136,8 @@ export function layoutRetentionTerrain({ periods, countLabel, focus, cohorts }, 
     const [first, last] = [reached[0], reached.at(-1)];
     const block = wrapTitleBlock({
       eyebrow: focus,
-      title: `${shareText(first.values[focusColumn], first.count)} to ${shareText(last.values[focusColumn], last.count)}`,
-      description: `${first.name} to ${last.name}`,
+      title: localize("{0} to {1}", [shareText(first.values[focusColumn], first.count, localize), shareText(last.values[focusColumn], last.count, localize)]),
+      description: localize("{0} to {1}", [first.name, last.name]),
     }, { measureText, style: text, maxWidth: AXIS.summaryWidth, wordCap: AXIS.summaryWidth });
     const left = terrainRight - block.width;
     const clearOf = (top) => !overlapsAny({ left: left - AXIS.clear, right: terrainRight + AXIS.clear, top: top - AXIS.clear, bottom: top + block.height + AXIS.clear }, allSolid);

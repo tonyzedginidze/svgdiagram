@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -64,8 +65,8 @@ export function validate(value) {
   return { ...presentationText(value), rows };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutConcentricProgress(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutConcentricProgress(parameters, measureText, options, localize);
   return {
     body: React.createElement(ConcentricProgressBody, { layout, options }),
     width: layout.width,

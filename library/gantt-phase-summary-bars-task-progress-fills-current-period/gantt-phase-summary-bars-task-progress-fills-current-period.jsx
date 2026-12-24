@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Pill, Surface, TextLines, TYPE_SCALE, accentTint, amountFormatter, evenCeil, measureLines, measurePill,
   rampColors, roundCoordinate, seriesColors, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -32,9 +33,9 @@ export function taskPhases(tasks) {
   }, []);
 }
 
-export function layoutGanttPhases(p, measure) {
+export function layoutGanttPhases(p, measure, localize = englishLabels) {
   const { padding } = FRAME;
-  const format = amountFormatter(p.tasks.map((task) => task.value), { suffix: "%" });
+  const format = amountFormatter(p.tasks.map((task) => task.value), { suffix: "%" }, localize.language);
   const phases = taskPhases(p.tasks);
   const wrap = (value, style, maxWidth = GUTTER.maxText) => wrapLines(value, { style, maxWidth, wordCap: GUTTER.wordCap, measureText: measure });
   const itemHeading = wrap(p.itemLabel, TYPE_SCALE.smallStrong);
@@ -82,7 +83,7 @@ export function layoutGanttPhases(p, measure) {
   });
   const rowsBottom = cursor;
   const highlight = p.highlight ? { pill, left: gridLeft + p.periods.indexOf(p.highlight.position) * columnWidth } : null;
-  const note = wrapLines(READING, { style: TYPE_SCALE.small, maxWidth: width - padding * 2, measureText: measure });
+  const note = wrapLines(localize(READING), { style: TYPE_SCALE.small, maxWidth: width - padding * 2, measureText: measure });
   const noteTop = rowsBottom + NOTE.gap;
   return {
     width, height: evenCeil(noteTop + note.height + padding), padding, gridLeft, gridRight, columnWidth, headerTop, headerHeight,

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
@@ -93,8 +94,8 @@ export function validate(value) {
   return { ...presentationText(value), unit, capacity, markValue, series, groups };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutMarbleJars(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutMarbleJars(parameters, measureText, options, localize);
   return { body: React.createElement(MarbleJarsBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

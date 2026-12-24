@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LegendItem, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, legendColumns, measureLegendItem, measureLines, mixHex, roundCoordinate, scopedId, seriesColors,
   styleGeometry, styleText, sumAmounts, textOn, useTheme, valuePosition, valueScale, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -79,14 +80,14 @@ function placeOutside(labels) {
   });
 }
 
-export function layoutBottleFills({ unit, maximum, categories, series }, measureText, options) {
+export function layoutBottleFills({ unit, maximum, categories, series }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const totals = categories.map((_, index) => sumAmounts(series.map((entry) => entry.values[index])));
   const small = (text) => measureLines([text], { style: TYPE_SCALE.small, measureText });
   const unitText = wrapLines(unit, { style: TYPE_SCALE.smallStrong, maxWidth: TEXT.unitWidth, wordCap: TEXT.unitWidth, measureText });
   const lineHeight = small("0").height;
   const ticks = scaleValues(maximum, lineHeight + SCALE.gap);
-  const format = amountFormatter([...ticks, ...totals, ...series.flatMap((entry) => entry.values)]);
+  const format = amountFormatter([...ticks, ...totals, ...series.flatMap((entry) => entry.values)], undefined, localize.language);
 
   const capTop = padding + unitText.height + TEXT.unitGap + CAP_RY;
   const ringTop = capTop + CAP.height, neckTop = ringTop + RING.height;
@@ -110,7 +111,7 @@ export function layoutBottleFills({ unit, maximum, categories, series }, measure
     const filled = layers.filter((layer) => layer.amount > 0);
     const outside = placeOutside(layers.filter((layer) => !layer.inside).map((layer) => ({ ...layer, level: (layer.top + layer.bottom) / 2 })));
     const name = wrapLines(category, { style: style.title, maxWidth: TEXT.width, wordCap: TEXT.wordCap, measureText });
-    return { index, layers, outside, surface: filled.at(-1) ?? null, name, total: small(`Total ${format(totals[index])}`) };
+    return { index, layers, outside, surface: filled.at(-1) ?? null, name, total: small(localize("Total {0}", [format(totals[index])])) };
   });
 
   const outsideWidth = Math.max(0, ...bottles.flatMap((bottle) => bottle.outside.map((label) => LABEL.wall + LABEL.leader + LABEL.gap + label.text.width)));

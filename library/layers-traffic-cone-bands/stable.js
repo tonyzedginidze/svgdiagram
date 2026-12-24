@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredIcon, requiredText,
 } from "svgdiagram-ai/kit";
 import { TrafficConeBody, layoutTrafficCone } from "./layers-traffic-cone-bands.jsx";
@@ -58,8 +59,8 @@ export function validate(value) {
   return { ...presentationText(value), layers };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutTrafficCone(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTrafficCone(parameters, measureText, options, localize);
   return { body: React.createElement(TrafficConeBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

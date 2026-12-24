@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Badge, SOLID_FACE_RADIUS, SolidShadow, StyleShape, Surface, TYPE_SCALE, TextFitError, TextLines, amountFormatter, anyBoxesOverlap, badgeDimensions, evenCeil,
   extrudedWalls, insidePolygon, itemColors, measureLines, prismFaceFills, rampColors, roundCoordinate, segmentBoxRange, styleGeometry, styleText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -105,10 +106,10 @@ function boxInside(box, polygon) {
     && polygon.every((point, index) => !segmentBoxRange(point, polygon[(index + 1) % polygon.length], rect));
 }
 
-export function layoutNestedShellBands({ stages, unit: valueUnit, valueLabel }, measureText, options) {
+export function layoutNestedShellBands({ stages, unit: valueUnit, valueLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), titleStyle = styleText(options).title;
   const count = stages.length, scaled = stages[0].value !== undefined;
-  const format = scaled ? amountFormatter(stages.map((stage) => stage.value), { suffix: valueUnit }) : undefined;
+  const format = scaled ? amountFormatter(stages.map((stage) => stage.value), { suffix: valueUnit }, localize.language) : undefined;
   const largest = scaled ? Math.max(...stages.map((stage) => stage.value)) : undefined;
   const reaches = stages.map((stage, index) => (scaled ? REACH.max * stage.value / largest : REACH.min + (REACH.max - REACH.min) * index / (count - 1)));
   if (reaches.some((reach) => reach < REACH.min)) throw new TextFitError("A stage value is too small beside the largest for its tab to hold its number");
@@ -160,7 +161,7 @@ export function layoutNestedShellBands({ stages, unit: valueUnit, valueLabel }, 
   const hubClearance = { left: hub.left - HUB.gap, right: hub.right + HUB.gap, top: hub.top - HUB.gap, bottom: hub.bottom };
   if (solids.some((polygon) => boxHitsPolygon(hubClearance, polygon))) throw new Error("The root badge does not fit under the innermost band");
 
-  const noteLines = scaled ? [valueLabel, NOTE.scaled] : [NOTE.schematic];
+  const noteLines = scaled ? [valueLabel, localize(NOTE.scaled)] : [localize(NOTE.schematic)];
   const note = noteLines.map((line, index) => wrapLines(line, { style: scaled && index === 0 ? TYPE_SCALE.smallStrong : TYPE_SCALE.small, maxWidth: LABEL.description, wordCap: Infinity, measureText }));
   const noteHeight = note.reduce((sum, block) => sum + block.height, 0);
   const noteLeft = labels[0].left;

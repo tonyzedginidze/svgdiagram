@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Bracket, Connector, Marker, SOLID_FACE_RADIUS, SolidShadow, StyleShape, TITLE_BLOCK_STYLE,
   TYPE_SCALE, TitleBlock, castShadow, contactShadow, evenCeil, isometricProjection, itemColors,
   markerExtent, measureBracket, measureMarkerLabel, mixHex, prismFaceFills, roundCoordinate,
@@ -81,7 +82,7 @@ function segmentGeometry(project, seg) {
   return { frontFace, rightFace, roofFaces, cast, contact, crest, rimPoints };
 }
 
-export function layoutFreytagRidge(parameters, measureText, options = {}) {
+export function layoutFreytagRidge(parameters, measureText, options = {}, localize = englishLabels) {
   const { stages } = parameters;
   const treatment = styleGeometry(options);
   const spacingScale = treatment.spacingScale ?? 1;
@@ -158,7 +159,7 @@ export function layoutFreytagRidge(parameters, measureText, options = {}) {
     node.boxY = roundCoordinate(node.markerY - markerReach - CALLOUT_BOX.markerGap - node.height);
   });
 
-  const bracketLabel = wrapEyebrow("Narrative progression · schematic tension", { maxWidth: 320, measureText });
+  const bracketLabel = wrapEyebrow(localize("Narrative progression · schematic tension"), { maxWidth: 320, measureText });
   const ridgeSpanX = roundCoordinate(ridgeMaxX - ridgeMinX);
   const bracket = measureBracket({ label: bracketLabel }, { length: Math.max(260, ridgeSpanX * 0.78), shape: "square", side: "bottom" });
 

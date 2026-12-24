@@ -1,7 +1,7 @@
 import React from 'react';
-import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, cardShadowReach, StyleCard, Connector, sectorPath, pointOnCircle, placeRadialLabel, radialBounds, anyBoxesOverlap, itemColors, styleShapeFills, useTheme } from 'svgdiagram-ai/kit';
+import { englishLabels, wrapTitleBlock, TitleBlock, styleText, styleGeometry, cardShadowReach, StyleCard, Connector, sectorPath, pointOnCircle, placeRadialLabel, radialBounds, anyBoxesOverlap, itemColors, styleShapeFills, useTheme } from 'svgdiagram-ai/kit';
 
-export function layoutPillars(parameters, measureText, options) {
+export function layoutPillars(parameters, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), { padding, gap, textScale } = treatment;
   const blocks = parameters.pillars.map(entry => wrapTitleBlock({ title: entry.label, description: entry.description }, { maxWidth: 174 * textScale, wordCap: 480, measureText, style: styleText(options) }));
   const foundation = wrapTitleBlock({ title: parameters.foundation.label, description: parameters.foundation.description }, { maxWidth: 180 * textScale, wordCap: 480, measureText, style: styleText(options) });
@@ -17,7 +17,7 @@ export function layoutPillars(parameters, measureText, options) {
   }
   const bounds = radialBounds(labels, [{ x: 0, y: 0, radius }]);
   const cx = padding - bounds.left, cy = padding - bounds.top;
-  const note = wrapTitleBlock({ title: 'Equal peer concepts' }, { maxWidth: 260, measureText, style: { title: styleText(options).description } });
+  const note = wrapTitleBlock({ title: localize("Equal peer concepts") }, { maxWidth: 260, measureText, style: { title: styleText(options).description } });
   return { note, treatment, blocks, foundation, cardWidth, cardHeight, inner, radius, labels, ports, cx, cy,
     width: bounds.right - bounds.left + padding * 2 + cardShadowReach(options), height: cy + padding + cardShadowReach(options) };
 }
@@ -35,7 +35,7 @@ function PillarsBody({ layout: l }) {
     </StyleCard>
   </g>;
 }
-export function renderBody(parameters, { measureText, options }) {
-  const layout = layoutPillars(parameters, measureText, options);
+export function renderBody(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutPillars(parameters, measureText, options, localize);
   return { body: <g><PillarsBody layout={layout} /><TitleBlock titleBlock={layout.note} x={layout.width / 2} y={layout.height + layout.treatment.gap} anchor="middle" /></g>, width: layout.width, height: layout.height + layout.treatment.gap + layout.note.height + layout.treatment.padding };
 }

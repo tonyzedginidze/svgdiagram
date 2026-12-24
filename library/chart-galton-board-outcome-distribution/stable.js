@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { GaltonBoardBody, layoutGaltonBoard } from "./chart-galton-board-outcome-distribution.jsx";
@@ -61,8 +62,8 @@ export function validate(value) {
   return { ...presentationText(value), label, unit, countLabel, start, binWidth, target, targetLabel, markValue, counts };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutGaltonBoard(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutGaltonBoard(parameters, measureText, options, localize);
   return { body: React.createElement(GaltonBoardBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

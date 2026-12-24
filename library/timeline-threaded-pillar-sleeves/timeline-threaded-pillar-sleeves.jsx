@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, LINE_WIDTHS, Marker, PlotAnnotation, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, boxFaces, contactShadow, evenCeil,
   isometricProjection, itemColors, markerExtent, measureLines, mixHex, plotAnnotationCorners, rampColors, roundCoordinate, styleGeometry,
   uprightFaceTransform, useTheme, wordFitWidth, wrapLines,
@@ -70,7 +71,7 @@ function pillarParts(project, { side, core, height, gap, count }) {
   };
 }
 
-export function layoutThreadedPillar({ milestones }, measureText) {
+export function layoutThreadedPillar({ milestones }, measureText, localize = englishLabels) {
   const count = milestones.length;
   const dates = milestones.map(({ date }) => measureLines([date], { style: DATE_STYLE, measureText }));
   const side = evenCeil(Math.max(SLEEVE.minSide, ...dates.map(({ width }) => width + SLEEVE.datePad * 2)));
@@ -107,7 +108,7 @@ export function layoutThreadedPillar({ milestones }, measureText) {
       y: roundCoordinate(anchor.y - blocks[index].height / 2),
     }));
   };
-  const note = measureLines([NOTE.text], { style: DESCRIPTION_STYLE, measureText });
+  const note = measureLines([localize(NOTE.text)], { style: DESCRIPTION_STYLE, measureText });
   const bounds = (parts, cards) => {
     const noteY = Math.max(...cards.map((card) => card.y + card.height)) + NOTE.gap;
     const noteCorners = plotAnnotationCorners({ x: cards[0].x, y: noteY, width: note.width, height: note.height });

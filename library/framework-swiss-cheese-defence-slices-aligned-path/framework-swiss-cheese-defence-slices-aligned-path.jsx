@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Surface, TextLines, TYPE_SCALE, evenCeil, mixHex, roundCoordinate, useTheme, wrapLines, wrapTitleBlock, TitleBlock,
 } from "svgdiagram-ai/kit";
 
@@ -21,7 +22,7 @@ const NOTE = Object.freeze({ top: 14, maxWidth: SLICE.pitch - 18, wordCap: SLICE
 const KEY = Object.freeze({ top: 16, maxWidth: 520 });
 const PADDING = 24;
 
-export function layoutCheese({ threat, loss, layers }, measureText) {
+export function layoutCheese({ threat, loss, layers }, measureText, localize = englishLabels) {
   const endCard = (text) => {
     const lines = wrapLines(text, { style: TYPE_SCALE.title, maxWidth: END.maxWidth, wordCap: END.maxWidth + 40, measureText });
     return { lines, width: evenCeil(lines.width + 2 * END.paddingX), height: evenCeil(lines.height + 2 * END.paddingY) };
@@ -40,7 +41,7 @@ export function layoutCheese({ threat, loss, layers }, measureText) {
   const lossX = last.right + END.gap + 8;
   const notesTop = baseY + NOTE.top;
   const notesBottom = notesTop + Math.max(...notes.map((note) => note.height));
-  const key = wrapLines("Each slice is a safeguard. The aligned path shows a route past them; the holes are schematic, not a count of weaknesses.", { style: TYPE_SCALE.small, maxWidth: KEY.maxWidth, measureText });
+  const key = wrapLines(localize("Each slice is a safeguard. The aligned path shows a route past them; the holes are schematic, not a count of weaknesses."), { style: TYPE_SCALE.small, maxWidth: KEY.maxWidth, measureText });
   const keyY = notesBottom + KEY.top;
 
   return {

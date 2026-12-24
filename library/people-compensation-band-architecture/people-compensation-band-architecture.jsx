@@ -1,10 +1,11 @@
 import React from "react";
 import {
+  englishLabels,
   TextLines, TYPE_SCALE, STATUS_TONES, amountFormatter, layoutBeeswarm, measureLines, mixHex, readableInk, styleText, useTheme, valuePosition,
 } from "svgdiagram-ai/kit";
 
 
-export function measure(P, measureText, options) {
+export function measure(P, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
   const lo=Math.min(...P.grades.map(g=>g.minimum),...P.observations.map(o=>o.value)),hi=Math.max(...P.grades.map(g=>g.maximum),...P.observations.map(o=>o.value));
   const pos=v=>161*valuePosition(v,lo,hi);
@@ -12,13 +13,13 @@ export function measure(P, measureText, options) {
   const grades=P.grades.map(g=>{const obs=P.observations.filter(o=>o.grade===g.label);
     const swarm=layoutBeeswarm({points:obs.map(o=>({id:o.id,position:pos(o.value),radius:3.5})),gap:.7});
     return {...g,name:line(g.label),width:Math.max(72,line(g.label).width+12,2*Math.max(swarm.above,swarm.below)+26),points:obs.map((o,i)=>{if(o.value<g.minimum)below++;if(o.value>g.maximum)above++;return {value:o.value,dx:swarm.points[i].offset,out:o.value<g.minimum||o.value>g.maximum};})};});
-  const format=amountFormatter([lo,hi]);
+  const format=amountFormatter([lo,hi], undefined, localize.language);
   const ticks=[lo,(lo+hi)/2,hi].map(value=>({value,label:line(format(value),TYPE_SCALE.small)}));
   const gutter=Math.max(49,...ticks.map(({label})=>label.width+18));
   let left=gutter;for(const g of grades){g.x=left;left+=g.width;}
-  const unit=line("Annual pay · "+P.unit,styleText(options).title);
-  const summary=line(below+" below range  ·  "+above+" above range");
-  const mid=line("Policy midpoint",TYPE_SCALE.small);
+  const unit=line(localize("Annual pay · {0}", [P.unit]),styleText(options).title);
+  const summary=line(localize("{0} below range  ·  {1} above range", [below, above]));
+  const mid=line(localize("Policy midpoint"),TYPE_SCALE.small);
   const width=Math.max(left+6,unit.width+mid.width+33,summary.width+21);
   const top=Math.max(unit.height,mid.height)+15;
   return {grades,pos,width,height:top+226,ticks,gutter,unit,summary,mid,top};

@@ -1,28 +1,29 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, Surface, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, measureLines,
   mixHex, readableInk, styleText, sumAmountProducts, sumAmounts, useTheme, valuePosition, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
-export function layoutBreakEvenFrontier({ unit, fixedCost, variableCost, price, quantity }, measureText, options) {
+export function layoutBreakEvenFrontier({ unit, fixedCost, variableCost, price, quantity }, measureText, options, localize = englishLabels) {
   const margin = sumAmounts([price, -variableCost]);
   const crossing = fixedCost / margin;
   const shownCrossing = Number(crossing.toPrecision(8));
   const exactCrossing = sumAmountProducts([[margin, shownCrossing], [-fixedCost, 1]]) === 0;
   const revenue = sumAmountProducts([[quantity, price]]);
   const finalCost = sumAmountProducts([[quantity, variableCost], [fixedCost, 1]]);
-  const format = amountFormatter([fixedCost, variableCost, price, quantity, revenue]);
+  const format = amountFormatter([fixedCost, variableCost, price, quantity, revenue], undefined, localize.language);
   const blocks = [
-    { eyebrow: "Break-even volume", title: (exactCrossing ? "" : "About ") + format(shownCrossing) + " units",
+    { eyebrow: localize("Break-even volume"), title: localize("{0} units", [(exactCrossing ? "" : localize("About ")) + format(shownCrossing)]),
       description: format(fixedCost) + " ÷ " + format(margin) },
-    { title: "Fixed cost", description: format(fixedCost) + " " + unit },
-    { title: "Contribution per unit", description: format(price) + " − " + format(variableCost) + " = " + format(margin) + " " + unit },
+    { title: localize("Fixed cost"), description: format(fixedCost) + " " + unit },
+    { title: localize("Contribution per unit"), description: format(price) + " − " + format(variableCost) + " = " + format(margin) + " " + unit },
   ].map((values) => wrapTitleBlock(values, { measureText, style: styleText(options), maxWidth: 192, wordCap: 281 }));
   const line = (text, style = TYPE_SCALE.small) => measureLines([text], { measureText, style });
-  const legend = ["Revenue", "Total cost"].map((label) => line(label, TYPE_SCALE.smallStrong));
+  const legend = [localize("Revenue"), localize("Total cost")].map((label) => line(label, TYPE_SCALE.smallStrong));
   const xt = [0, quantity].map((value) => line(format(value)));
   const yt = [0, revenue / 2, revenue].map((value) => line(format(value)));
-  const axes = [unit, "Units sold"].map((label) => line(label, TYPE_SCALE.smallStrong));
+  const axes = [unit, localize("Units sold")].map((label) => line(label, TYPE_SCALE.smallStrong));
   const left = Math.max(...yt.map(({ width }) => width)) + 14;
   const plot = Math.max(264, axes[0].width + legend[0].width + legend[1].width + 89);
   const right = left + plot;

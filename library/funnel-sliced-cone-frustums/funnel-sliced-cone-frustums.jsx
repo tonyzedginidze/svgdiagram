@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, Marker, Pill, SOLID_FACE_RADIUS, StyleShape, Surface, TYPE_SCALE, TextLines, amountFormatter, countShareText, evenCeil, intersectParts,
   isometricProjection, itemColors, markerExtent, measurePill, mixHex, prismFaceFills, rampColors, roundCoordinate, scopedId, styleGeometry, styleText,
   useTheme, wrapLines,
@@ -50,10 +51,10 @@ function facingLight(theta, inward) {
   return normal.reduce((sum, value, index) => sum + value * LIGHT[index], 0) / norm;
 }
 
-function measureLabel(stage, previous, format, text, measureText) {
+function measureLabel(stage, previous, format, text, measureText, localize) {
   const wrap = (value, style, maxWidth) => wrapLines(value, { style, maxWidth, wordCap: Infinity, measureText });
   const value = wrap(format(stage.count), text.title, LABEL.titleWidth);
-  const conversion = previous && measurePill(`${countShareText(stage.count, previous.count)} of previous`, { size: "sm", measureText });
+  const conversion = previous && measurePill(localize("{0} of previous", [countShareText(stage.count, previous.count, localize.language)]), { size: "sm", measureText });
   const title = wrap(stage.title, TYPE_SCALE.bodyStrong, LABEL.titleWidth);
   const note = wrap(stage.description, TYPE_SCALE.small, LABEL.noteWidth);
   const row = Math.max(value.height, conversion ? conversion.height : 0);
@@ -64,10 +65,10 @@ function measureLabel(stage, previous, format, text, measureText) {
   };
 }
 
-export function layoutSlicedCone({ stages }, measureText, options, label) {
+export function layoutSlicedCone({ stages }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options);
-  const format = amountFormatter(stages.map((stage) => stage.count));
-  const labels = stages.map((stage, index) => measureLabel(stage, stages[index - 1], format, styleText(options), measureText));
+  const format = amountFormatter(stages.map((stage) => stage.count), undefined, localize.language);
+  const labels = stages.map((stage, index) => measureLabel(stage, stages[index - 1], format, styleText(options), measureText, localize));
   const count = stages.length;
 
   // Each label's count row centers on its leader; consecutive leaders sit one pitch apart less the rise the cone's
@@ -81,7 +82,7 @@ export function layoutSlicedCone({ stages }, measureText, options, label) {
   const silhouette = Math.asin(TILT * CONE.ratio);
   const front = angles(silhouette, Math.PI - silhouette);
   const back = angles(Math.PI, 2 * Math.PI);
-  const note = wrapLines(label("Schematic shape"), { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
+  const note = wrapLines(localize("Schematic shape"), { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
 
   const place = (x, y) => {
     const project = isometricProjection({ x, y, ...UNIT });

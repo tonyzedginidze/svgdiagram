@@ -29,6 +29,7 @@
 
 <p align="center">
   <a href="#why-svgdiagram">Why</a> &middot;
+  <a href="#languages-and-examples">Languages</a> &middot;
   <a href="#template-gallery">Gallery</a> &middot;
   <a href="#mcp-setup">MCP Setup</a> &middot;
   <a href="#agent-skill">Agent Skill</a> &middot;
@@ -63,7 +64,7 @@ Prefer a visual browser editor with no install? Browse, edit, and export all 1,0
   <img src="./assets/before-after.png" alt="Mermaid vs svgdiagram local render comparison" width="100%" />
 </p>
 
-- **1,073 curated templates** across 27 categories (architecture, isometric, flowcharts, timelines, roadmaps, matrices, charts, funnels, cycles, org charts, mind maps, comparisons, anatomy, maps, and more).
+- **1,073 curated templates** across 27 categories (architecture, layers, flowcharts, timelines, roadmaps, matrices, charts, funnels, cycles, org charts, mind maps, comparisons, anatomy, maps, and more).
 - **100% local and deterministic** - runs in Node.js 20.6+ or Bun with zero network calls, zero API keys, and no headless Chrome required.
 - **Real typography and icons** - measures every label against bundled fonts (`Inter`, `Source Sans 3`, `Archivo`, `Barlow Condensed`), embeds subsetted WOFF2 glyphs so SVGs look identical everywhere, and includes Tabler UI icons plus full-color tech brand logos (`thesvg-color`).
 - **Light, dark, and transparent exports** - switch between `clean`, `mono`, and `color` styles, `light` or `dark` appearance, custom hex palettes, and transparent backgrounds in milliseconds.
@@ -72,18 +73,19 @@ Prefer a visual browser editor with no install? Browse, edit, and export all 1,0
 
 ## Languages and examples
 
-Search the catalog in English, Simplified Chinese, German, Spanish, French, Brazilian Portuguese or Japanese. Each of the six translations includes titles for all 1,073 designs and 30 editable examples covering all 27 categories and all 25 CLI starters. Other examples open with English sample data. Try the [Chinese bakery SWOT](https://svgdiagram.ai/zh-hans/edit/swot-quadrant-letter-badges-bullets) in your browser or render it locally.
+Search the catalog in English, Simplified Chinese, German, Spanish, French, Brazilian Portuguese or Japanese. All 1,073 designs across 27 categories have editable examples, previews and SVG downloads in every language. Try the [Simplified Chinese SWOT analysis for Brightside](https://svgdiagram.ai/zh-hans/edit/swot-quadrant-letter-badges-bullets), [download every Chinese example as a ZIP](https://svgdiagram.ai/rest/v1/designs/pack.zip?language=zh-Hans) or render one locally.
 
 ```bash
-npm install https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.2.0/svgdiagram-ai-0.2.0.tgz
+npm install https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz
 npx svgdiagram-ai search "流程图" --language zh-Hans
-npx svgdiagram-ai design swot-quadrant-letter-badges-bullets --language zh-Hans --example > bakery.json
-npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --parameters bakery.json --out bakery.svg
+npx svgdiagram-ai design swot-quadrant-letter-badges-bullets --language zh-Hans --example > brightside.json
+npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --language zh-Hans --parameters brightside.json --out brightside.svg
 ```
 
 - `--example` prints just the parameters. Leave it off to see the schema, limits, and design options.
 - Use `language` in the SDK or MCP, or `--language` in the CLI. The supported tags are `en`, `zh-Hans`, `de`, `es`, `fr`, `pt-BR` and `ja`. The SDK exposes `DIAGRAM_LANGUAGES`, `LANGUAGE_TAGS` and `LOCALIZED_DESIGNS`.
-- The language selects catalog titles, example content and regional glyphs. Your input stays in its original language. Keep JSON keys, icon IDs and references intact. For Japanese labels written entirely in kanji, specify `ja`. Kana trigger Japanese rendering automatically when the language is omitted.
+- In `design.options`, display `option.label` and `option.choiceLabels?.[value] ?? value`. Submit the original option keys and values from `choices`.
+- The language selects catalog text, example content, built-in labels, dates, number formats and regional glyphs. Your input stays in its original language. Keep JSON keys, icon IDs and references intact. For Japanese labels written entirely in kanji, specify `ja`. Kana trigger Japanese rendering automatically when the language is omitted.
 - The engine measures and embeds the Noto Sans SC or JP glyphs used by your text. Unsupported letters produce a field name and a Unicode code point. Check `repairs` in the SDK for symbol substitutions and icon corrections.
 
 Thanks to [KakuSVG](https://github.com/lummmmpy/KakuSVG) for the [original CJK font work](https://github.com/tonyzedginidze/svgdiagram/issues/1). Noto Sans SC and Noto Sans JP are distributed under the [SIL Open Font License](./docs/Noto-OFL.txt).
@@ -162,7 +164,7 @@ Use Node.js 22 or later for installation. The runtime also works with Node 20.6+
 Install the multilingual release in the directory where you run the CLI or import the SDK.
 
 ```bash
-npm install https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.2.0/svgdiagram-ai-0.2.0.tgz
+npm install https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz
 ```
 
 ### MCP Setup
@@ -172,7 +174,7 @@ Add the local stdio MCP server to **Claude Code**, **Antigravity**, **Codex**, *
 **Claude Code:**
 
 ```bash
-claude mcp add svgdiagram -- npx -y --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.2.0/svgdiagram-ai-0.2.0.tgz svgdiagram-ai mcp
+claude mcp add svgdiagram -- npx -y --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz svgdiagram-ai mcp
 ```
 
 **Antigravity (`~/.gemini/config/mcp_config.json`):**
@@ -182,7 +184,7 @@ claude mcp add svgdiagram -- npx -y --package=https://github.com/tonyzedginidze/
   "mcpServers": {
     "svgdiagram": {
       "command": "npx",
-      "args": ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.2.0/svgdiagram-ai-0.2.0.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -193,7 +195,7 @@ claude mcp add svgdiagram -- npx -y --package=https://github.com/tonyzedginidze/
 ```toml
 [mcp_servers.svgdiagram]
 command = "npx"
-args = ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.2.0/svgdiagram-ai-0.2.0.tgz", "svgdiagram-ai", "mcp"]
+args = ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
 ```
 
 **VS Code (`.vscode/mcp.json`):**
@@ -204,7 +206,7 @@ args = ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/d
     "svgdiagram": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.2.0/svgdiagram-ai-0.2.0.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -222,16 +224,18 @@ The MCP server exposes 4 tools:
 
 | Tool | Purpose |
 | --- | --- |
-| `list_diagram_designs` | Search all 1,073 templates by shape/category, or return 25 starter layouts |
+| `list_diagram_designs` | Browse all 1,073 templates or search by shape or category. Use `offset` to page through 25 results at a time. |
 | `get_diagram_design` | Read exact `parameterSchema`, writing guidance, options, and working example |
 | `find_diagram_icons` | Find supported Tabler UI icons and `thesvg-color` brand logo IDs |
 | `render_diagram` | Render locally to SVG and write straight to `outPath` (keeps context small) |
+
+Read template details with `get_diagram_design` in MCP, `getDesign` in the JS SDK or `design` in the CLI. The `example` field contains editable data in your selected language. The `guidance` field contains writing instructions in English for the agent. In the `design` command, add `--example` after the template ID to extract only the sample data.
 
 ---
 
 ### Agent Skill
 
-Prefer a CLI skill over MCP? Install the bundled skill directly:
+The bundled skill uses the local CLI. Install both to work offline. It saves the SVG on disk without creating a web edit link. The separate [svgdiagram-skill](https://github.com/tonyzedginidze/svgdiagram-skill) sends diagram content to svgdiagram.ai and can return an edit link. Install the local skill with the command below.
 
 ```bash
 npx skills add tonyzedginidze/svgdiagram
@@ -246,6 +250,8 @@ Then ask your agent in your language.
 
 ### CLI
 
+Run `search` without filters to browse the full library, featured layouts first. For example, `npx svgdiagram-ai search --language zh-Hans --offset 25` shows templates 26–50 in Simplified Chinese.
+
 ```bash
 # 1. Search by content shape or category
 npx svgdiagram-ai search architecture layers
@@ -253,6 +259,8 @@ npx svgdiagram-ai search --category timeline
 
 # 2. Inspect exact schema, options, and example JSON
 npx svgdiagram-ai design architecture-layered-bands-logo-service-cards
+
+npx svgdiagram-ai design architecture-layered-bands-logo-service-cards --example > content.json
 
 # 3. Look up UI icons and brand logos
 npx svgdiagram-ai icons postgresql
@@ -262,12 +270,14 @@ npx svgdiagram-ai render architecture-layered-bands-logo-service-cards \
   --parameters content.json \
   --style clean \
   --appearance dark \
-  --out docs/architecture.svg
+  --out architecture.svg
 ```
 
 ---
 
 ### JavaScript SDK
+
+Call `listDesigns({ language: "zh-Hans", offset: 25 })` for the same page. Each call returns `designs` and `total`, the count across all pages. The default `limit` is 25 and the maximum is 200.
 
 Use `svgdiagram-ai` directly in docs pipelines (VitePress, Docusaurus, Astro, Next.js) or CI jobs to keep diagrams versioned as JSON in git:
 
@@ -300,7 +310,7 @@ Pull requests for new templates and layout primitives are welcome. Templates are
 ```bash
 npm install
 npm run build
-npm run check <your-design-id>
+npm run check -- architecture-layered-bands-logo-service-cards
 ```
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) and [docs/vocabulary.md](./docs/vocabulary.md) for the full template contract.
@@ -309,7 +319,9 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) and [docs/vocabulary.md](./docs/vocabul
 
 ## Web editor & plugins
 
-Want a visual browser editor, custom one-off AI diagrams beyond templates, or outlined-text/PNG exports without local tooling? Browse, hand-edit, and export all 1,073 templates for free with no account at **[svgdiagram.ai](https://svgdiagram.ai)**.
+Browse all 1,073 templates, edit them by hand and download SVG or PNG for free at **[svgdiagram.ai](https://svgdiagram.ai)**. No installation or account is required.
+
+To convert text to paths, sign in, choose **Save to workspace** (**Save** on small screens) in the template editor, then choose **Export → Outlined SVG** in your workspace. The lettering keeps its appearance, but you can no longer edit it as text in the downloaded file. With an account, you can also generate a custom AI diagram beyond the templates for 1 credit.
 
 - <a href="https://svgdiagram.ai"><img src="./assets/icons/web.svg" width="15" height="15" alt="" />&nbsp;<strong>Web editor</strong></a> - visual template browser, manual editor, and optional AI generation
 - <a href="https://marketplace.visualstudio.com/items?itemName=boringdystopia.svgdiagram"><img src="./assets/icons/vscode.svg" width="15" height="15" alt="" />&nbsp;<strong>VS Code</strong></a> - insert and edit SVG diagrams next to your Markdown files

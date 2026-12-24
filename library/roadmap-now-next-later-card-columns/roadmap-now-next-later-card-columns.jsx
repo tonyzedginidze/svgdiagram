@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Pill, STATUS_TONES, StyleCard, TitleBlock, evenCeil, itemColors, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { englishLabels, BADGE_SIZES, Badge, Pill, STATUS_TONES, StyleCard, TitleBlock, evenCeil, itemColors, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 export const HORIZONS = Object.freeze([
   Object.freeze({ id: "now", label: "Now", icon: "tabler:bolt" }),
@@ -11,13 +11,13 @@ export const HORIZON_IDS = Object.freeze(HORIZONS.map(({ id }) => id));
 // The shared content width expands for whole long words and one-line status pills.
 const COLUMN = Object.freeze({ textWidth: 220, wordCap: 360, pillGap: 10 });
 
-export function layoutNowNextLater({ items, notes }, measureText, options) {
+export function layoutNowNextLater({ items, notes }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options);
   const style = styleText(options);
   const badgeSize = BADGE_SIZES[treatment.icon].badgeSize;
   const measureBlock = (item) => wrapTitleBlock(item, { maxWidth: COLUMN.textWidth, wordCap: COLUMN.wordCap * treatment.textScale, measureText, style });
   const cards = items.map((item) => ({ block: measureBlock(item), pill: item.status === undefined ? null : measurePill(item.status, { dot: true, measureText }), tone: item.tone, horizon: item.horizon }));
-  const headers = HORIZONS.map((horizon) => measureBlock({ title: horizon.label, description: notes?.[horizon.id] }));
+  const headers = HORIZONS.map((horizon) => measureBlock({ title: localize(horizon.label), description: notes?.[horizon.id] }));
   const contentWidth = evenCeil(Math.max(badgeSize, ...cards.map((card) => Math.max(card.block.width, card.pill?.width ?? 0)), ...headers.map((header) => header.width)));
   const columnWidth = contentWidth + treatment.padding * 2;
   const headerHeight = evenCeil(treatment.padding * 2 + badgeSize + treatment.gap + Math.max(...headers.map((header) => header.height)));

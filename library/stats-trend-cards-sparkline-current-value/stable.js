@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
@@ -62,8 +63,8 @@ export function validate(value) {
   requireAllOrNone(metrics, "icon", "metrics[].icon must be given for every metric or for none");
   return { ...presentationText(value), categories, metrics };
 }
-export function render({ title, subtext, categories, metrics }, { measureText, options }) {
-  const layout = layoutTrendCards({ categories, metrics }, measureText, options);
+export function render({ title, subtext, categories, metrics }, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutTrendCards({ categories, metrics }, measureText, options, localize);
   return { body: React.createElement(TrendCardsBody, { metrics, layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

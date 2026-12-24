@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, calendarDay, requireDistinctText, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { FifoCutawayBody, layoutFifoCutaway } from "./inventory-fifo-lot-cutaway.jsx";
@@ -73,8 +74,8 @@ export function validate(input) {
   return { ...presentationText(input), unit, issuedCount, lots };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutFifoCutaway(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutFifoCutaway(parameters, measureText, options, localize);
   return { body: React.createElement(FifoCutawayBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

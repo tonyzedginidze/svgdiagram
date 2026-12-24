@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   FONT_WEIGHTS,
   LINE_WIDTHS,
   Surface,
@@ -63,7 +64,7 @@ function diamondPoints(cx, cy, halfDiag) {
   ];
 }
 
-export function layoutPairwiseCorrelationRoof(parameters, measureText, options = {}) {
+export function layoutPairwiseCorrelationRoof(parameters, measureText, options = {}, localize = englishLabels) {
   const { characteristics, codes, correlations } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -131,7 +132,7 @@ export function layoutPairwiseCorrelationRoof(parameters, measureText, options =
     };
   });
 
-  const noteBlock = wrapLines("Open diamond = no supplied relationship", {
+  const noteBlock = wrapLines(localize("Open diamond = no supplied relationship"), {
     style: noteStyle,
     maxWidth: LEGEND.width,
     measureText,

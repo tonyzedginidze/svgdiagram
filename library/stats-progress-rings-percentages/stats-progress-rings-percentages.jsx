@@ -1,11 +1,11 @@
 import React from "react";
-import { TextLines, evenCeil, itemColors, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
+import { englishLabels, TextLines, evenCeil, itemColors, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 export const percentText = value => `${value}%`;
-export function layoutRings(metrics, measureText, options) {
+export function layoutRings(metrics, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), text = styleText(options), stroke = 8 * treatment.textScale;
   const columns = metrics.map(metric => ({
-    percent: measureLines([percentText(metric.value)], { style: text.title, measureText }),
+    percent: measureLines([localize.decimal(percentText(metric.value))], { style: text.title, measureText }),
     title: wrapLines(metric.title, { style: text.title, maxWidth: 176 * treatment.textScale, wordCap: 320 * treatment.textScale, measureText }),
     description: metric.description === undefined ? null : wrapLines(metric.description, { style: text.description, maxWidth: 176 * treatment.textScale, wordCap: 440 * treatment.textScale, measureText }),
   }));

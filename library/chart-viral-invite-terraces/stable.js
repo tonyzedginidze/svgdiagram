@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredNumber,
   requiredText,
 } from "svgdiagram-ai/kit";
@@ -71,8 +72,8 @@ export function validate(value) {
   return { ...presentationText(value), unit: requiredText(value.unit, "unit", { max: LIMITS.unit }), markValue, total, rounds };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutInviteTerraces(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutInviteTerraces(parameters, measureText, options, localize);
   return { body: React.createElement(InviteTerracesBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

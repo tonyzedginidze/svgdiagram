@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   BADGE_SIZES, Badge, Connector, Marker, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, boxFaces, contactShadow, evenCeil,
   flatFaceTransform, isometricProjection, mixHex, prismFaceFills, rampColors, roundCoordinate, spreadLabels, styleGeometry, styleText, uprightFaceTransform, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -58,7 +59,7 @@ const boundsOf = (points) => ({
   top: Math.min(...points.map(([, y]) => y)), bottom: Math.max(...points.map(([, y]) => y)),
 });
 
-export function layoutCutawayCube({ subject, components }, measureText, options) {
+export function layoutCutawayCube({ subject, components }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const project = isometricProjection({ x: 0, y: 0, ...VIEW });
   const size = CUBE.size, cut = size * CUBE.cut, core = (size - cut) * CUBE.core;
@@ -111,7 +112,7 @@ export function layoutCutawayCube({ subject, components }, measureText, options)
     };
   });
 
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: LABEL.text, measureText });
+  const note = wrapLines(localize(NOTE.text), { style: TYPE_SCALE.small, maxWidth: LABEL.text, measureText });
   const noteX = roundCoordinate((cube.left + cube.right) / 2), noteY = roundCoordinate(Math.max(cube.bottom, ground.bottom) + NOTE.gap);
   const extent = {
     left: Math.min(ground.left, ...placed.map(({ box }) => box.left)), right: Math.max(ground.right, ...placed.map(({ box }) => box.right)),

@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredText,
 } from "svgdiagram-ai/kit";
@@ -66,8 +67,8 @@ export function validate(value) {
   return { ...presentationText(value), center, loops };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutNestedRacetrackLoops(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutNestedRacetrackLoops(parameters, measureText, options, localize);
   return {
     body: React.createElement(NestedRacetrackLoopsBody, { layout, options }),
     width: layout.width,

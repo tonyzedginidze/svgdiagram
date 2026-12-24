@@ -3,41 +3,21 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
+import { commandLine, diagnostic, normalizeLanguage, repairWarnings, usage } from "./messages/index.mjs";
 
 const ROOT_DIR = fileURLToPath(new URL("..", import.meta.url));
 const VERSION = JSON.parse(await readFile(resolve(ROOT_DIR, "package.json"), "utf8")).version;
 
-const USAGE = `svgdiagram v${VERSION} - 1,073 local SVG diagram templates for AI agents and developers
+const { t, command, rest } = commandLine(process.argv.slice(2));
+const USAGE = usage(t, { version: VERSION });
 
-Usage: svgdiagram <command> [options]
-
-  search [words...] [--language <tag>] [--category <id>] [--offset <n>] [--json]
-                                     Find designs, best match first. No arguments lists 25 starter designs.
-  design <id> [--language <tag>] [--example]
-                                     Print schema, guidance and example. --example prints only renderable JSON.
-  icons <word...>                    Search supported icon and brand logo IDs.
-  render <id> --parameters <file.json|-> --out <file.svg|->
-         [--language en|zh-Hans|de|es|fr|pt-BR|ja] [--title <text>] [--style clean|mono|color] [--appearance light|dark]
-         [--background transparent|#RRGGBB] [--font inter|source-sans-3|archivo|barlow-condensed]
-         [--palette "#6366f1,#10b981"] [--options '{"name":"value"}'] [--caption <text>]
-  mcp                                Start the local stdio MCP server (zero network, zero API key).
-  check [id...]                      Validate templates and fixtures in a source checkout.
-
-Examples:
-  svgdiagram search architecture layers
-  svgdiagram design architecture-layered-bands-logo-service-cards
-  svgdiagram design swot-quadrant-letter-badges-bullets --language zh-Hans --example > bakery.json
-  svgdiagram icons database
-  svgdiagram render steps-left-rail-numbered-icon-cards --parameters data.json --out steps.svg
-  svgdiagram mcp`;
-
-class UsageError extends Error {}
+class UsageError extends Error { name = "UsageError"; }
 
 function parseJson(text, source) {
   try {
     return JSON.parse(text);
   } catch (error) {
-    throw new UsageError(`${source} is not valid JSON: ${error.message}`);
+    throw new UsageError(t("badJson", { source, detail: error.message }));
   }
 }
 
@@ -48,7 +28,7 @@ async function readStdin() {
 }
 
 function singleId(positionals) {
-  if (positionals.length !== 1) throw new UsageError("Give exactly one design ID.");
+  if (positionals.length !== 1) throw new UsageError(t("oneId"));
   return positionals[0];
 }
 
@@ -56,7 +36,7 @@ async function runSearch({ positionals, values }) {
   const { listDesigns } = await import("../dist/sdk.js");
   const query = positionals.join(" ");
   const offset = values.offset === undefined ? 0 : Number(values.offset);
-  if (!Number.isInteger(offset) || offset < 0) throw new UsageError("--offset takes a whole number, such as 25.");
+  if (!Number.isInteger(offset) || offset < 0) throw new UsageError(t("offset"));
   const found = await listDesigns({
     ...(query && { query }),
     language: values.language,
@@ -69,13 +49,11 @@ async function runSearch({ positionals, values }) {
   }
   const { designs, total } = found;
   if (!designs.length) {
-    console.log(total ? `Only ${total} designs match; none are left at offset ${offset}.` : "No designs match. Describe the shape of the content in plain words, or list a category with --category.");
+    console.log(total ? t("remaining", { total, offset }) : t("empty"));
     return;
   }
-  const singular = total === 1;
-  const scope = query || values.category ? (singular ? "design matches" : "designs match") : (singular ? "starter design" : "starter designs");
-  const shown = `${offset + 1} to ${offset + designs.length}`;
-  console.log(total > designs.length ? `${total} ${scope}, best first; showing ${shown}.${offset + designs.length < total ? ` See more with --offset ${offset + designs.length}.` : ""}` : `${total} ${scope}.`);
+  const end = offset + designs.length;
+  console.log(`${offset + 1}–${end} / ${total}${end < total ? `  →  --offset ${end}` : ""}`);
   for (const { id, title, categories, usageNote } of designs) {
     console.log(`\n${id} [${categories.join(", ")}]\n  ${values.language ? title + "\n  " : ""}${usageNote}`);
   }
@@ -88,7 +66,7 @@ async function runDesign({ positionals, values }) {
 }
 
 async function runIcons({ positionals, values }) {
-  if (!positionals.length) throw new UsageError("Give a word to search icons for.");
+  if (!positionals.length) throw new UsageError(t("iconQuery"));
   const { searchIcons } = await import("../dist/sdk.js");
   const query = positionals.join(" ");
   const found = searchIcons(query, { limit: 12 });
@@ -97,23 +75,23 @@ async function runIcons({ positionals, values }) {
     return;
   }
   if (!found.icons.length) {
-    console.log(`No icons match "${query}". Try one plainer word.`);
+    console.log(t("noIcons", { query }));
     return;
   }
   for (const { id } of found.icons) console.log(id);
-  for (const { id, title, use } of found.sets) console.log(`\n${id}: ${title}, for ${use}`);
+  for (const { id, title, use } of found.sets) console.log(`\n${id}: ${title} · ${t.language === "en" ? use : t(id)}`);
 }
 
 async function runRender({ positionals, values }) {
-  if (!values.parameters) throw new UsageError("render needs --parameters <file.json|->.");
-  if (!values.out) throw new UsageError("render needs --out <file.svg|->.");
+  if (!values.parameters) throw new UsageError(t("params"));
+  if (!values.out) throw new UsageError(t("out"));
   const id = singleId(positionals);
   const fromStdin = values.parameters === "-";
   const parameters = parseJson(
     fromStdin ? await readStdin() : await readFile(values.parameters, "utf8"),
-    fromStdin ? "Standard input" : values.parameters,
+    fromStdin ? t("input") : values.parameters,
   );
-  const { FALLBACK_ICON, renderDiagram, textRepairNotice } = await import("../dist/sdk.js");
+  const { renderDiagram } = await import("../dist/sdk.js");
   const output = await renderDiagram({
     design: id,
     language: values.language,
@@ -127,12 +105,8 @@ async function runRender({ positionals, values }) {
     ...(values.options && { options: parseJson(values.options, "--options") }),
     ...(values.caption !== undefined && { caption: values.caption }),
   });
-  const notice = textRepairNotice(output.repairs);
-  if (notice) console.error(notice);
-  const fallbackIcons = output.repairs.filter((repair) => repair.to === FALLBACK_ICON);
-  if (fallbackIcons.length) {
-    console.error(`Note: unknown icon(s) ${fallbackIcons.slice(0, 5).map(({ path, from }) => `${path} (${from})`).join(", ")} were replaced with ${FALLBACK_ICON}; run "svgdiagram icons <word>" for exact IDs.`);
-  }
+  const warnings = repairWarnings(t, output.repairs);
+  if (warnings) console.error(warnings);
   if (values.out === "-") {
     process.stdout.write(output.svg);
     return;
@@ -140,7 +114,7 @@ async function runRender({ positionals, values }) {
   const file = resolve(values.out);
   await mkdir(dirname(file), { recursive: true });
   await writeFile(file, output.svg, "utf8");
-  console.log(`Saved ${file} (${output.width} x ${output.height}, ${Buffer.byteLength(output.svg, "utf8")} bytes)`);
+  console.log(t("saved", { file, width: output.width, height: output.height, bytes: Buffer.byteLength(output.svg, "utf8") }));
 }
 
 async function runMcp() {
@@ -198,12 +172,12 @@ function withViolation(parameters, { path, replace }) {
 }
 
 async function runCheck({ positionals }) {
-  if (!positionals.length) throw new UsageError("Give one or more design IDs to check, e.g. svgdiagram check <id>.");
+  if (!positionals.length) throw new UsageError(t("checkIds"));
   const { existsSync } = await import("node:fs");
   const sourceLibraryDir = resolve(ROOT_DIR, "library");
   const distLibraryDir = resolve(ROOT_DIR, "dist", "library");
 
-  if (!existsSync(sourceLibraryDir)) throw new UsageError("The check command needs the full fixture set. Run it in a source checkout of https://github.com/tonyzedginidze/svgdiagram.");
+  if (!existsSync(sourceLibraryDir)) throw new UsageError(t("checkout"));
   if (existsSync(resolve(ROOT_DIR, "scripts", "build.mjs"))) {
     const { buildDesign } = await import("../scripts/build.mjs");
     for (const id of positionals) {
@@ -232,7 +206,7 @@ async function runCheck({ positionals }) {
       for (const fixture of fixtures) validateFixture(definition, fixture);
 
       const vocabIssues = designVocabularyIssues(definition, vocabulary);
-      if (vocabIssues.length) throw new Error(`Vocabulary issues:\n- ${vocabIssues.join("\n- ")}`);
+      if (vocabIssues.length) throw new Error(`${t("vocab")}:\n- ${vocabIssues.join("\n- ")}`);
 
       const maximum = fixtures.find((fixture) => fixture.id === "maximum");
       const accepted = [];
@@ -244,7 +218,7 @@ async function runCheck({ positionals }) {
           // Rejected as required by schema.
         }
       }
-      if (accepted.length) throw new Error(`Validator accepted schema violations: ${accepted.join(", ")}`);
+      if (accepted.length) throw new Error(`${t("schema")}: ${accepted.join(", ")}`);
 
       let renders = 0;
       for (const fixture of fixtures) {
@@ -255,15 +229,15 @@ async function runCheck({ positionals }) {
               fontId,
             });
             const { svg } = await composeDiagram(content);
-            if (!svg.startsWith("<svg")) throw new Error(`Invalid SVG output for ${fixture.id} (${appearance}/${fontId})`);
+            if (!svg.startsWith("<svg")) throw new Error(t("badSvg", { fixture: fixture.id, appearance, fontId }));
             renders += 1;
           }
         }
       }
-      console.log(`PASS ${id} (${fixtures.length} fixtures, ${renders} renders verified)`);
+      console.log(t("passed", { id, fixtures: fixtures.length, renders }));
     } catch (error) {
       failed += 1;
-      console.error(`FAIL ${id}: ${error.message}`);
+      console.error(`${t("failed")} ${id}: ${error.message}`);
     }
   }
 
@@ -273,7 +247,7 @@ async function runCheck({ positionals }) {
 const COMMANDS = {
   search: { run: runSearch, options: { language: { type: "string" }, category: { type: "string" }, offset: { type: "string" }, json: { type: "boolean" } } },
   design: { run: runDesign, options: { language: { type: "string" }, example: { type: "boolean" } } },
-  icons: { run: runIcons, options: { json: { type: "boolean" } } },
+  icons: { run: runIcons, options: { language: { type: "string" }, json: { type: "boolean" } } },
   render: {
     run: runRender,
     options: {
@@ -291,11 +265,10 @@ const COMMANDS = {
     },
   },
   mcp: { run: runMcp, options: {} },
-  check: { run: runCheck, options: {} },
+  check: { run: runCheck, options: { language: { type: "string" } } },
 };
 
 async function main() {
-  const [command, ...rest] = process.argv.slice(2);
   if (!command || command === "-h" || command === "--help") {
     console.log(USAGE);
     return;
@@ -304,17 +277,18 @@ async function main() {
     console.log(VERSION);
     return;
   }
-  const spec = COMMANDS[command];
-  if (!spec) throw new UsageError(`Unknown command "${command}". Run "svgdiagram --help" for usage.`);
+  const spec = Object.hasOwn(COMMANDS, command) && COMMANDS[command];
+  if (!spec) throw new UsageError(t("unknown", { command }));
   const parsed = parseArgs({ args: rest, options: { ...spec.options, help: { type: "boolean", short: "h" } }, allowPositionals: true });
   if (parsed.values.help) {
     console.log(USAGE);
     return;
   }
+  normalizeLanguage(parsed.values);
   await spec.run(parsed);
 }
 
 main().catch((error) => {
-  console.error(error.message);
-  process.exit(error instanceof UsageError ? 2 : 1);
+  console.error(diagnostic(t, error));
+  process.exitCode = error instanceof UsageError ? 2 : 1;
 });

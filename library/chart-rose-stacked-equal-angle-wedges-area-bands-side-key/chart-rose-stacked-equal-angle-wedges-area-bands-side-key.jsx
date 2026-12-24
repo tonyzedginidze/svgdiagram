@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector,
   LINE_WIDTHS,
   LegendItem,
@@ -77,13 +78,13 @@ function fitsBand({ x, y, width, height }, { inner, outer, start, end }, inset) 
   });
 }
 
-export function layoutStackedRose({ categories, series, valueLabel, prefix, suffix }, measureText, options) {
+export function layoutStackedRose({ categories, series, valueLabel, prefix, suffix }, measureText, options, localize = englishLabels) {
   const { padding, gap, textScale } = styleGeometry(options), style = styleText(options);
   const totals = categories.map((_, index) => sumAmounts(series.map((entry) => entry.values[index])));
   const seriesTotals = series.map((entry) => sumAmounts(entry.values));
   const scale = ROSE.ticks.map((ticks) => valueScale([0, ...totals], { ticks })).reduce((best, candidate) => (candidate.max < best.max ? candidate : best));
-  const formatValue = amountFormatter([...series.flatMap((entry) => entry.values), ...totals, ...seriesTotals], { prefix, suffix });
-  const formatTick = amountFormatter(scale.ticks, { prefix, suffix });
+  const formatValue = amountFormatter([...series.flatMap((entry) => entry.values), ...totals, ...seriesTotals], { prefix, suffix }, localize.language);
+  const formatTick = amountFormatter(scale.ticks, { prefix, suffix }, localize.language);
   const step = 360 / categories.length;
   const angles = categories.map((_, index) => (index + 0.5) * step);
   const blocks = categories.map((label, index) => wrapTitleBlock({ title: label, description: formatValue(totals[index]) }, {
@@ -158,8 +159,8 @@ export function layoutStackedRose({ categories, series, valueLabel, prefix, suff
   });
   const plot = radialBounds(boxes, [{ x: 0, y: 0, radius: outer }]);
 
-  const caption = wrapTitleBlock({ title: valueLabel, description: AREA_NOTE }, { maxWidth: KEY.captionWidth * textScale, wordCap: KEY.captionWidth * textScale, measureText, style });
-  const shares = shareTexts(seriesTotals);
+  const caption = wrapTitleBlock({ title: valueLabel, description: localize(AREA_NOTE) }, { maxWidth: KEY.captionWidth * textScale, wordCap: KEY.captionWidth * textScale, measureText, style });
+  const shares = shareTexts(seriesTotals, localize.language);
   const entries = series.map((entry, index) => measureLegendItem(
     { label: entry.name, value: formatValue(seriesTotals[index]), secondary: shares[index] },
     { maxWidth: KEY.labelWidth * textScale, wordCap: KEY.labelWordCap * textScale, measureText },

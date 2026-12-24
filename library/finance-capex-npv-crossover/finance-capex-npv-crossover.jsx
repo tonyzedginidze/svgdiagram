@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, DASHES, Marker, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, roundCoordinate, seriesColors,
   styleText, sumAmountProducts, sumAmounts, useTheme, valuePosition,
 } from "svgdiagram-ai/kit";
@@ -33,10 +34,10 @@ function crossoverRate(delta, rateMaximum) {
   return (lo + hi) / 2;
 }
 
-export function layoutCapexNpvCrossover({ projects, cashFlows, unit, maximum }, measureText, options) {
+export function layoutCapexNpvCrossover({ projects, cashFlows, unit, maximum }, measureText, options, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.small) => measureLines([text], { measureText, style });
   const schedules = annualCashSchedule(projects, cashFlows);
-  const format = amountFormatter(schedules.flatMap(({ cash }) => cash));
+  const format = amountFormatter(schedules.flatMap(({ cash }) => cash), undefined, localize.language);
   const shown = (value) => format(Number(value.toPrecision(5)));
   const records = schedules.map(({ label, cash }) => ({
     cash, name: line(label, TYPE_SCALE.smallStrong), values: cash.map((amount) => line(format(amount))),
@@ -46,11 +47,11 @@ export function layoutCapexNpvCrossover({ projects, cashFlows, unit, maximum }, 
   const limitHigh = Math.max(...records.map(({ cash }) => discountedCash(cash, 0)));
   const formatBound = shown(limitLow) === shown(limitHigh) ? format : shown;
   const low = line(formatBound(limitLow)), high = line(formatBound(limitHigh));
-  const heading = line("NPV · " + unit, styleText(options).title);
-  const switchRate = line("About " + shown(crossover) + "% crossover", TYPE_SCALE.smallStrong);
-  const cashHeading = line("Cash flow · " + unit, TYPE_SCALE.smallStrong);
-  const ticks = [0, maximum / 2, maximum].map((rate) => line(format(rate) + "%"));
-  const years = records[0].cash.map((_, i) => line(i === 0 ? "Initial" : "Y" + i));
+  const heading = line(localize("NPV · {0}", [unit]), styleText(options).title);
+  const switchRate = line(localize("About {0}% crossover", [shown(crossover)]), TYPE_SCALE.smallStrong);
+  const cashHeading = line(localize("Cash flow · {0}", [unit]), TYPE_SCALE.smallStrong);
+  const ticks = [0, maximum / 2, maximum].map((rate) => line(format(rate) + localize.percent));
+  const years = records[0].cash.map((_, i) => line(i === 0 ? localize("Initial") : "Y" + i));
   const firstColumn = Math.max(129, cashHeading.width + 20, ...records.map(({ name }) => name.width + 34));
   const pitch = Math.max(43, ...records.flatMap(({ values }) => values.map(({ width }) => width + 16)));
   const left = Math.max(41, low.width + 15, high.width + 15, ticks[0].width / 2 + 12);
@@ -70,7 +71,7 @@ export function layoutCapexNpvCrossover({ projects, cashFlows, unit, maximum }, 
   return {
     records, heading, cashHeading, low, high, switchRate, left, right, top, bottom, curve, crossing,
     years, ticks, firstColumn, width, height: evenCeil(bottom + 143),
-    zero: limitLow < 0 && limitHigh > 0 ? y(0) : null, axis: line("Discount rate"),
+    zero: limitLow < 0 && limitHigh > 0 ? y(0) : null, axis: line(localize("Discount rate")),
   };
 }
 

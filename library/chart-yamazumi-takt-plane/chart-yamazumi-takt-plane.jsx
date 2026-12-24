@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   amountFormatter,
   Connector,
   contactShadow,
@@ -66,20 +67,20 @@ const RECEDE = 1 / Math.sqrt(3);
 const floorPoint = (along, depth) => [along / 2, -along / 2 - depth];
 const footprint = (left, right, front, back) => [[left, front], [right, front], [right, back], [left, back]].map(([along, depth]) => floorPoint(along, depth));
 
-function measureStations(stages, tasks, target, suffix) {
+function measureStations(stages, tasks, target, suffix, localize) {
   const amounts = [target, ...tasks.map((task) => task.duration)];
   const stations = stages.map((label) => {
     const own = tasks.filter((task) => task.stage === label);
     return { label, tasks: own, total: sumAmounts(own.map((task) => task.duration)) };
   });
-  const format = amountFormatter([...amounts, ...stations.map((station) => station.total)], { suffix });
+  const format = amountFormatter([...amounts, ...stations.map((station) => station.total)], { suffix }, localize.language);
   const differences = stations.map((station) => sumAmounts([station.total, -target]));
   return { stations, format, differences };
 }
 
-export function layoutYamazumi({ stages, tasks, target, targetLabel, suffix }, measureText, options) {
+export function layoutYamazumi({ stages, tasks, target, targetLabel, suffix }, measureText, options, localize = englishLabels) {
   const geometry = styleGeometry(options), style = styleText(options);
-  const { stations, format, differences } = measureStations(stages, tasks, target, suffix);
+  const { stations, format, differences } = measureStations(stages, tasks, target, suffix, localize);
   const top = Math.max(target, ...stations.map((station) => station.total));
   const level = (amount) => roundCoordinate(valuePosition(amount, 0, top) * COLUMN.plotHeight);
   const targetZ = level(target);
@@ -128,7 +129,7 @@ export function layoutYamazumi({ stages, tasks, target, targetLabel, suffix }, m
     if (column.difference === 0) return null;
     const over = column.difference > 0;
     const amount = format(Math.abs(column.difference));
-    const text = over && column.station.total === longest ? `Bottleneck +${amount}` : over ? `+${amount} over` : `${amount} under`;
+    const text = over && column.station.total === longest ? localize("Bottleneck +{0}", [amount]) : over ? localize("+{0} over", [amount]) : localize("{0} under", [amount]);
     return { tone: over ? "negative" : "neutral", solid: over && column.station.total === longest, pill: measurePill(text, { size: "sm", measureText }) };
   });
 
@@ -137,7 +138,7 @@ export function layoutYamazumi({ stages, tasks, target, targetLabel, suffix }, m
   const labelHeight = Math.max(...names.map((name) => name.height)) + FLOOR.labelGap + Math.max(...totals.map((total) => total.height));
   const band = evenCeil(labelHeight + FLOOR.labelPadding * 2);
   const targetPill = measurePill(`${targetLabel} ${format(target)}`, { size: "md", measureText });
-  const keyItems = Object.values(TASK_KINDS).map((kind) => measureLegendItem({ label: kind.label }, { size: "sm", maxWidth: KEY.maxWidth, measureText, style: { title: style.description } }));
+  const keyItems = Object.values(TASK_KINDS).map((kind) => measureLegendItem({ label: localize(kind.label) }, { size: "sm", maxWidth: KEY.maxWidth, measureText, style: { title: style.description } }));
   const keyRowHeight = Math.max(...keyItems.map((item) => item.height));
 
   const floorLeft = -FLOOR.side - sideRoom[0], floorRight = right + FLOOR.side;

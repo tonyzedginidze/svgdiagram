@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   STABLE_RESPONSE_PROPERTIES,
   presentationText,
   presentationInstruction,
@@ -79,8 +80,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText }) {
-  const layout = layoutCoverageClock(parameters, measureText);
+export function render({ title, subtext, ...parameters }, { measureText, label: localize = englishLabels }) {
+  const layout = layoutCoverageClock(parameters, measureText, localize);
   return { body: React.createElement(CoverageClockBody, { layout }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

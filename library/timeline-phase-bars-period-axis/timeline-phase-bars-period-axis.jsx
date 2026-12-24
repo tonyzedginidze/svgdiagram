@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  englishLabels,
   Connector, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, evenCeil, itemColors, periodSpan,
   styleGeometry, styleText, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
@@ -9,7 +10,7 @@ const COLUMN = Object.freeze({ minWidth: 64, maxText: 110, minGridWidth: 360 });
 const BAR = Object.freeze({ height: 16 });
 const CONTEXT = "Equal-width period columns; both start and end periods are included.";
 
-export function layoutPhaseBars({ periods, phases }, measureText, options) {
+export function layoutPhaseBars({ periods, phases }, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options);
   const text = styleText(options);
   const { padding, gap, textScale } = treatment;
@@ -35,7 +36,7 @@ export function layoutPhaseBars({ periods, phases }, measureText, options) {
     return { top, height, center: top + height / 2, label: labels[index],
       barLeft: gridLeft + first * columnWidth, barWidth: (last - first + 1) * columnWidth };
   });
-  const context = wrapLines(CONTEXT, { style: TYPE_SCALE.small, maxWidth: width - padding * 2, measureText });
+  const context = wrapLines(localize(CONTEXT), { style: TYPE_SCALE.small, maxWidth: width - padding * 2, measureText });
   return { treatment, width, height: cursor + gap + context.height + padding, labelWidth, gridLeft, gridTop,
     gridBottom: cursor, gridWidth, columnWidth, context, contextTop: cursor + gap,
     headers: headers.map((block, index) => ({ block, x: gridLeft + (index + 0.5) * columnWidth,

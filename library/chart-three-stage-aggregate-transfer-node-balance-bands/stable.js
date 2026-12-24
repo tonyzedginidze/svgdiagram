@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, nodeIds, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requireObject, requiredExactText, requiredNumber, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, nodeIds, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requireObject, requiredExactText, requiredNumber, requiredText } from "svgdiagram-ai/kit";
 import { aggregateCounts } from "./counts.js";
 import { AggregateTransferBody, layoutAggregateTransfers } from "./chart-three-stage-aggregate-transfer-node-balance-bands.jsx";
 
@@ -21,5 +21,5 @@ export function validate(value){
   if(new Set(edges.map(edge=>JSON.stringify([edge.from,edge.to]))).size!==8)throw new TypeError("Every adjacent pair must occur exactly once, including explicit zeros");
   aggregateCounts(stages,nodes,edges);return{...presentationText(value),kind,unit,stages,nodes,edges};
 }
-export function render({title,subtext,...parameters},{measureText,options}){const layout=layoutAggregateTransfers(parameters,measureText,options);return{body:React.createElement(AggregateTransferBody,{layout,options}),width:layout.width,height:layout.height,text:{title,subtext}};}
+export function render({title,subtext,...parameters},{measureText,options, label: localize = englishLabels}){const layout=layoutAggregateTransfers(parameters,measureText,options, localize);return{body:React.createElement(AggregateTransferBody,{layout,options}),width:layout.width,height:layout.height,text:{title,subtext}};}
 export default{id,responseSchema,systemInstruction,options,validate,render};
