@@ -28,6 +28,15 @@
 </p>
 
 <p align="center">
+  <a href="https://trustopensourcealternative.com/tool/svgdiagram">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://trustopensourcealternative.com/badge/svgdiagram-dark.svg" />
+      <img src="https://trustopensourcealternative.com/badge/svgdiagram.svg" alt="SVG Diagram - Trust Audited Open Source" width="292" height="66" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <a href="#why-svgdiagram">Why</a> &middot;
   <a href="#languages-and-examples">Languages</a> &middot;
   <a href="#template-gallery">Gallery</a> &middot;
