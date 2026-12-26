@@ -19,13 +19,20 @@ async function checkExample(language, design) {
 
 if (!isMainThread) {
   const { language, designs } = workerData;
-  for (const design of designs) {
-    try {
-      await checkExample(language, design);
-    } catch (error) {
-      throw new Error(`${language} / ${design}: ${error.message}`, { cause: error });
+  // Keep the worker alive while a render awaits a dynamic import, including
+  // when the runtime has no other pending events (Bun 1.5).
+  parentPort.ref();
+  try {
+    for (const design of designs) {
+      try {
+        await checkExample(language, design);
+      } catch (error) {
+        throw new Error(`${language} / ${design}: ${error.message}`, { cause: error });
+      }
+      parentPort.postMessage(design);
     }
-    parentPort.postMessage(design);
+  } finally {
+    parentPort.unref();
   }
 }
 
