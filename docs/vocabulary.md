@@ -1043,7 +1043,7 @@ See the [contribution guide](../CONTRIBUTING.md) to add a template, test it loca
 | `targetLevel` | string | Exact name of the supplied level an item aims for. |
 | `targetPeriod` | string | Exact supplied category by which the work is due, marked across a chart. |
 | `system` | object | The system a context diagram is about. |
-| `target` | number | Supplied reference quantity for a measured value. |
+| `target` | integer or number | Supplied reference quantity for a measured value. |
 | `targetPercent` | number | Supplied target percentage of a time window, where 99.9 means 99.9%; what is left below 100 is the allowance. |
 | `tieBreak` | string | Explicit policy for precedence between exactly equal derived allocation remainders. |
 | `teeth` | integer | Supplied actual tooth count of a gear. |

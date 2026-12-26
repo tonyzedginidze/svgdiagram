@@ -1031,7 +1031,7 @@
 | `targetLevel` | string | 項目が到達を目指すレベルの正確な名前。 |
 | `targetPeriod` | string | 作業の期限が属するカテゴリーの正確な指定。グラフを横切る目印で示す。 |
 | `system` | object | コンテキスト図の対象となるシステム。 |
-| `target` | number | 測定値と比較するために指定した基準量。 |
+| `target` | integer or number | 測定値と比較するために指定した基準量。 |
 | `targetPercent` | number | 対象期間の目標割合。`99.9` は 99.9% を表し、100% との差が許容量になる。 |
 | `tieBreak` | string | 配分の計算で生じた余りが完全に等しい場合の優先順位を明示した規則。 |
 | `teeth` | integer | 歯車の実際の歯数。 |

@@ -1033,7 +1033,7 @@
 | `targetLevel` | string | 某项要达到的指定等级的确切名称。 |
 | `targetPeriod` | string | 工作最迟应完成的时期所对应的确切类别，在图中横跨绘图区标出。 |
 | `system` | object | 上下文图所描述的系统。 |
-| `target` | number | 为某个实测值给出的参考量。 |
+| `target` | integer or number | 为某个实测值给出的参考量。 |
 | `targetPercent` | number | 指定时间窗内的目标百分比，`99.9` 表示 99.9%。从 100% 中扣除该比例后，剩余部分即为允许的余量。 |
 | `tieBreak` | string | 当计算得出的分配余数完全相等时，用来确定先后顺序的明确规则。 |
 | `teeth` | integer | 齿轮的实际齿数。 |

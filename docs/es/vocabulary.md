@@ -1033,7 +1033,7 @@ La función `designVocabularyIssues` lee las tablas del [vocabulario original en
 | `targetLevel` | string | Nombre exacto del nivel que se pretende alcanzar para un elemento. |
 | `targetPeriod` | string | Categoría exacta que fija el plazo de finalización del trabajo y se marca a lo largo del gráfico. |
 | `system` | object | Sistema que describe un diagrama de contexto. |
-| `target` | number | Cantidad de referencia con la que se compara un valor medido. |
+| `target` | integer or number | Cantidad de referencia con la que se compara un valor medido. |
 | `targetPercent` | number | Porcentaje objetivo de un intervalo de tiempo. El valor `99.9` representa el 99,9 %. La diferencia hasta el 100 % es el margen permitido. |
 | `tieBreak` | string | Regla explícita de desempate cuando los restos calculados en una asignación son exactamente iguales. |
 | `teeth` | integer | Número real de dientes de un engranaje. |

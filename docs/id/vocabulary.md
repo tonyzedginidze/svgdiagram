@@ -1033,7 +1033,7 @@ Tabel berikut merupakan terjemahan [referensi bahasa Inggris](../vocabulary.md) 
 | `targetLevel` | string | Nama persis tingkat yang diberikan sebagai sasaran suatu item. |
 | `targetPeriod` | string | Kategori persis yang diberikan sebagai batas waktu penyelesaian pekerjaan, ditandai melintasi grafik. |
 | `system` | object | Sistem yang dibahas dalam diagram konteks. |
-| `target` | number | Besaran acuan yang diberikan untuk suatu nilai terukur. |
+| `target` | integer or number | Besaran acuan yang diberikan untuk suatu nilai terukur. |
 | `targetPercent` | number | Persentase target yang diberikan untuk suatu rentang waktu. Nilai JSON `99.9` berarti 99,9%. Selisihnya dari 100 merupakan batas toleransi. |
 | `tieBreak` | string | Kebijakan eksplisit untuk menentukan prioritas jika sisa hasil perhitungan alokasi sama persis. |
 | `teeth` | integer | Jumlah gigi sebenarnya yang diberikan untuk suatu roda gigi. |

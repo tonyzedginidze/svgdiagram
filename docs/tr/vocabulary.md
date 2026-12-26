@@ -1033,7 +1033,7 @@ Aşağıdaki tablolar `designVocabularyIssues` işlevinin kullandığı [İngili
 | `targetLevel` | string | Bir öğenin ulaşmayı hedeflediği seviyenin verilen tam adı. |
 | `targetPeriod` | string | İşin en geç tamamlanması gereken, grafik boyunca işaretlenen kategorinin verilen tam adı. |
 | `system` | object | Bağlam diyagramının konu aldığı sistem. |
-| `target` | number | Ölçülen bir değer için verilen referans miktarı. |
+| `target` | integer or number | Ölçülen bir değer için verilen referans miktarı. |
 | `targetPercent` | number | Bir zaman aralığı için verilen hedef yüzde. JSON'daki `99.9` değeri %99,9 anlamına gelir. 100'e kadar kalan kısım izin verilen paydır. |
 | `tieBreak` | string | Hesaplanan dağıtım kalanları tam olarak eşit olduğunda önceliği belirleyen açık kural. |
 | `teeth` | integer | Bir dişli için verilen gerçek diş sayısı. |

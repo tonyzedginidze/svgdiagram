@@ -1033,7 +1033,7 @@ Le vérificateur lit les clés et les types dans les tableaux de la [version ang
 | `targetLevel` | string | Nom exact du niveau fourni que vise un élément. |
 | `targetPeriod` | string | Catégorie exacte fournie qui fixe l’échéance du travail, signalée par un repère qui traverse le graphique. |
 | `system` | object | Système étudié dans un diagramme de contexte. |
-| `target` | number | Quantité de référence fournie pour une valeur mesurée. |
+| `target` | integer or number | Quantité de référence fournie pour une valeur mesurée. |
 | `targetPercent` | number | Pourcentage cible fourni d’une plage de temps, où `99.9` représente 99,9 %. L’écart par rapport à 100 constitue la marge autorisée. |
 | `tieBreak` | string | Règle explicite de priorité lorsque les restes calculés d’une répartition sont exactement égaux. |
 | `teeth` | integer | Nombre réel de dents fourni pour une roue dentée. |

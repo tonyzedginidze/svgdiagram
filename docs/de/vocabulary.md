@@ -1033,7 +1033,7 @@ Die folgenden Tabellen sind die deutsche Fassung des [englischen Verzeichnisses]
 | `targetLevel` | string | Exakte Bezeichnung der angegebenen Stufe, die ein Element erreichen soll. |
 | `targetPeriod` | string | Exakt angegebene Kategorie, bis zu der die Arbeit fällig ist, durch eine Markierung quer durch das Diagramm gekennzeichnet. |
 | `system` | object | System, das ein Kontextdiagramm beschreibt. |
-| `target` | number | Angegebene Bezugsgröße für einen Messwert. |
+| `target` | integer or number | Angegebene Bezugsgröße für einen Messwert. |
 | `targetPercent` | number | Angegebener Zielanteil eines Zeitfensters in Prozent. Der Eingabewert `99.9` steht für 99,9 %. Die Differenz zu 100 ist der zulässige Spielraum. |
 | `tieBreak` | string | Ausdrücklich festgelegte Vorrangregel für den Fall, dass die berechneten Zuteilungsreste genau gleich sind. |
 | `teeth` | integer | Angegebene tatsächliche Zähnezahl eines Zahnrads. |

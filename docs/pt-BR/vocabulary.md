@@ -1033,7 +1033,7 @@ A função `designVocabularyIssues` lê as tabelas do [vocabulário original em 
 | `targetLevel` | string | Nome exato do nível informado que um item pretende atingir. |
 | `targetPeriod` | string | Categoria exata informada que define o prazo de conclusão do trabalho e é marcada ao longo do gráfico. |
 | `system` | object | Sistema representado em um diagrama de contexto. |
-| `target` | number | Quantidade de referência informada para um valor medido. |
+| `target` | integer or number | Quantidade de referência informada para um valor medido. |
 | `targetPercent` | number | Percentual desejado de uma janela de tempo, em que `99.9` representa 99,9%. A diferença até 100% é a margem permitida. |
 | `tieBreak` | string | Regra explícita de desempate entre restos calculados de alocação exatamente iguais. |
 | `teeth` | integer | Número real de dentes informado para uma engrenagem. |

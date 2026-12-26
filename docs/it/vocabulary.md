@@ -1033,7 +1033,7 @@ Le tabelle riportano la traduzione del [riferimento in inglese](../vocabulary.md
 | `targetLevel` | string | Nome esatto del livello fornito che un elemento mira a raggiungere. |
 | `targetPeriod` | string | Categoria esatta fornita entro cui il lavoro deve essere completato, contrassegnata trasversalmente sul grafico. |
 | `system` | object | Sistema oggetto di un diagramma di contesto. |
-| `target` | number | Quantità di riferimento fornita per un valore misurato. |
+| `target` | integer or number | Quantità di riferimento fornita per un valore misurato. |
 | `targetPercent` | number | Percentuale obiettivo fornita per una finestra temporale, dove il valore JSON `99.9` corrisponde al 99,9%. La differenza rispetto a 100 rappresenta il margine consentito. |
 | `tieBreak` | string | Criterio esplicito di precedenza in caso di resti calcolati esattamente uguali nella ripartizione. |
 | `teeth` | integer | Numero effettivo di denti fornito per una ruota dentata. |

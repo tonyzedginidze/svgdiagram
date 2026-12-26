@@ -1033,7 +1033,7 @@ De tabellen hieronder zijn een vertaling van het [Engelse naslagwerk](../vocabul
 | `targetLevel` | string | Exacte naam van het opgegeven niveau waarnaar een item streeft. |
 | `targetPeriod` | string | Exact opgegeven categorie waarin het werk uiterlijk klaar moet zijn, gemarkeerd over de hele grafiek. |
 | `system` | object | Het systeem waarover een contextdiagram gaat. |
-| `target` | number | Opgegeven referentiehoeveelheid voor een meetwaarde. |
+| `target` | integer or number | Opgegeven referentiehoeveelheid voor een meetwaarde. |
 | `targetPercent` | number | Opgegeven streefpercentage van een tijdvenster, waarbij de JSON-waarde `99.9` staat voor 99,9%. Het verschil met 100 is de toegestane marge. |
 | `tieBreak` | string | Expliciete voorrangsregel voor exact gelijke berekende restwaarden bij de verdeling. |
 | `teeth` | integer | Opgegeven werkelijk aantal tanden van een tandwiel. |

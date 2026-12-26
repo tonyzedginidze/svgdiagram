@@ -1033,7 +1033,7 @@ Các bảng dưới đây là bản dịch [tài liệu tham khảo tiếng Anh]
 | `targetLevel` | string | Tên chính xác của mức được cung cấp mà một mục hướng tới. |
 | `targetPeriod` | string | Tên chính xác của danh mục được cung cấp xác định hạn hoàn thành công việc, được đánh dấu xuyên suốt biểu đồ. |
 | `system` | object | Hệ thống được mô tả trong sơ đồ ngữ cảnh. |
-| `target` | number | Đại lượng tham chiếu được cung cấp cho một giá trị đo. |
+| `target` | integer or number | Đại lượng tham chiếu được cung cấp cho một giá trị đo. |
 | `targetPercent` | number | Tỷ lệ phần trăm mục tiêu được cung cấp cho một khoảng thời gian, trong đó giá trị JSON `99.9` tương ứng với 99,9%. Phần còn thiếu để đạt 100 là mức cho phép. |
 | `tieBreak` | string | Quy tắc ưu tiên được nêu rõ khi các phần dư tính được trong quá trình phân bổ bằng nhau tuyệt đối. |
 | `teeth` | integer | Số răng thực tế được cung cấp của một bánh răng. |

@@ -1033,7 +1033,7 @@ Poniższe tabele są tłumaczeniem [angielskiego wykazu nazw](../vocabulary.md),
 | `targetLevel` | string | Dokładna nazwa podanego poziomu, który ma osiągnąć element. |
 | `targetPeriod` | string | Dokładna podana kategoria, do której należy zakończyć pracę, zaznaczona w poprzek wykresu. |
 | `system` | object | System przedstawiony na diagramie kontekstowym. |
-| `target` | number | Podana wielkość odniesienia dla zmierzonej wartości. |
+| `target` | integer or number | Podana wielkość odniesienia dla zmierzonej wartości. |
 | `targetPercent` | number | Podany docelowy procent przedziału czasu, gdzie wartość `99.9` w formacie JSON oznacza 99,9%. Brakująca do 100 część stanowi dopuszczalny margines. |
 | `tieBreak` | string | Jawna reguła pierwszeństwa w przypadku dokładnie równych reszt wyliczonych przy podziale. |
 | `teeth` | integer | Podana rzeczywista liczba zębów koła zębatego. |

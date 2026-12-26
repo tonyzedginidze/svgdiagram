@@ -1033,7 +1033,7 @@
 | `targetLevel` | string | 所提供的項目目標等級的確切名稱。 |
 | `targetPeriod` | string | 所提供的工作最遲應完成的確切類別，在圖表中橫跨標示。 |
 | `system` | object | 情境圖所描述的系統。 |
-| `target` | number | 為測量值提供的參考量。 |
+| `target` | integer or number | 為測量值提供的參考量。 |
 | `targetPercent` | number | 所提供的時間區間目標百分比，99.9 表示 99.9%，與 100 的差額為容許額度。 |
 | `tieBreak` | string | 計算出的分配餘數完全相等時，決定優先順序的明確規則。 |
 | `teeth` | integer | 所提供的齒輪實際齒數。 |
