@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
+import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, labelComparisonKey, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { HeadlineStatsBody, layoutHeadlineStats } from "./stats-headline-panel-divided-side-values.jsx";
 
 export const id = "stats-headline-panel-divided-side-values";
@@ -15,8 +15,9 @@ export const options = Object.fromEntries(Object.entries({ ...DESIGN_STYLE_OPTIO
 function validMetric(metric, field, names) {
   requireObject(metric, field);
   const label = requiredText(metric.label, `${field}.label`, { max: LIMITS.label });
-  if (names.has(label.toLowerCase())) throw new TypeError(`${field}.label repeats a metric label`);
-  names.add(label.toLowerCase());
+  const labelKey = labelComparisonKey(label);
+  if (names.has(labelKey)) throw new TypeError(`${field}.label repeats a metric label`);
+  names.add(labelKey);
   const value = requiredText(metric.value, `${field}.value`, { max: LIMITS.value });
   if (!/[0-9]/.test(value)) throw new TypeError(`${field}.value must contain a supplied decimal digit`);
   return { label, value };

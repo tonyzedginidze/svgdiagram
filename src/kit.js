@@ -80,8 +80,8 @@ export {
 } from "./color/palette.js";
 
 export {
-  NODE_ID_PROPERTIES, STABLE_RESPONSE_PROPERTIES, optionalPercentage, optionalPresentationText, optionalText, optionalTimeLabel, optionalUnit, periodSpan, presentationText,
-  requireAllOrNone, requireChoice, requireDistinctText, requireIndex, requireKnownFields, requireList, requireObject, requirePeriodSpan, requiredIcon, requiredText, requiredExactText,
+  NODE_ID_PROPERTIES, STABLE_RESPONSE_PROPERTIES, labelComparisonKey, optionalPercentage, optionalPresentationText, optionalText, optionalTimeLabel, optionalUnit, periodSpan, presentationText,
+  requireAllOrNone, requireChoice, requireDistinctIdentifiers, requireDistinctText, requireIndex, requireKnownFields, requireList, requireObject, requirePeriodSpan, requiredIcon, requiredText, requiredExactText,
   validHierarchy, validPeriods,
 } from "./stable/parameter-validation.js";
 export { calendarDate, calendarDay, calendarMonths } from "./stable/calendar-days.js";

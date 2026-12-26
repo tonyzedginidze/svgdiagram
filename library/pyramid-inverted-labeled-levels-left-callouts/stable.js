@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
+import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, labelComparisonKey, presentationInstruction, presentationText, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { InvertedPyramidBody, layoutInvertedPyramid } from "./pyramid-inverted-labeled-levels-left-callouts.jsx";
 
 export const id = "pyramid-inverted-labeled-levels-left-callouts";
@@ -28,7 +28,7 @@ export function validate(value) {
     requireObject(level, field);
     return { title: requiredText(level.title, `${field}.title`, { max: LIMITS.title }), description: requiredText(level.description, `${field}.description`, { max: LIMITS.description }) };
   });
-  if (new Set(levels.map(level => level.title.toLowerCase())).size !== levels.length) throw new TypeError("Level titles must be distinct");
+  if (new Set(levels.map(level => labelComparisonKey(level.title))).size !== levels.length) throw new TypeError("Level titles must be distinct");
   return { ...presentationText(value), levels };
 }
 export function render({ title, subtext, levels }, { measureText, options, label }) {

@@ -1,5 +1,5 @@
 import React from "react";
-import { englishLabels, DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, labelComparisonKey, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { ChecklistBody, layoutChecklist } from "./checklist-card-completion-markers-titled-tasks.jsx";
 export const id = "checklist-card-completion-markers-titled-tasks";
 const LIMITS = Object.freeze({ title: 48, description: 100, section: 28 });
@@ -12,7 +12,9 @@ export function validate(value) {
   const tasks = Array.from(value.tasks, (item, index) => {
     const field = `tasks[${index}]`; requireObject(item, field);
     const title = requiredText(item.title, `${field}.title`, { max: LIMITS.title });
-    if (names.has(title.toLowerCase())) throw new TypeError(`${field}.title repeats a task`); names.add(title.toLowerCase());
+    const titleKey = labelComparisonKey(title);
+    if (names.has(titleKey)) throw new TypeError(`${field}.title repeats a task`);
+    names.add(titleKey);
     if (typeof item.checked !== "boolean") throw new TypeError(`${field}.checked must state confirmed completion as a boolean`);
     const result = { title, checked: item.checked };
     for (const key of ["description", "section"]) { const text = optionalText(item[key], `${field}.${key}`, { max: LIMITS[key] }); if (text !== undefined) result[key] = text; }
@@ -21,7 +23,7 @@ export function validate(value) {
   requireAllOrNone(tasks, "section", "Supply a section for every task or omit every section");
   const sections = new Set(); let previous;
   for (const item of tasks) if (item.section !== undefined && item.section !== previous) {
-    const key = item.section.toLowerCase(); if (sections.has(key)) throw new TypeError("Section names must be distinct and each section's tasks contiguous"); sections.add(key); previous = item.section;
+    const key = labelComparisonKey(item.section); if (sections.has(key)) throw new TypeError("Section names must be distinct and each section's tasks contiguous"); sections.add(key); previous = item.section;
   }
   if (sections.size > 3) throw new TypeError("Use at most three supplied sections");
   return { ...presentationText(value), tasks };

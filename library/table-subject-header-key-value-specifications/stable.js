@@ -2,6 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
+  labelComparisonKey,
   optionalText,
   presentationInstruction,
   presentationText,
@@ -113,7 +114,7 @@ export function validate(value) {
   let previousGroup;
   for (const row of rows) {
     if (row.group === undefined || row.group === previousGroup) continue;
-    const key = row.group.toLowerCase();
+    const key = labelComparisonKey(row.group);
     if (groups.has(key)) throw new TypeError("Group names must be distinct and each group’s rows contiguous; preserve the supplied row order");
     groups.add(key);
     previousGroup = row.group;

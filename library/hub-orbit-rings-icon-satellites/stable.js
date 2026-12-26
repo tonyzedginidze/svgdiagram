@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredIcon, requiredText } from "svgdiagram-ai/kit";
+import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, labelComparisonKey, presentationInstruction, presentationText, requireList, requireObject, requiredIcon, requiredText } from "svgdiagram-ai/kit";
 import { OrbitBody, layoutOrbit } from "./hub-orbit-rings-icon-satellites.jsx";
 
 export const id = "hub-orbit-rings-icon-satellites";
@@ -33,14 +33,14 @@ export function validate(value) {
   const hub = validItem(value.hub, "hub");
   requireList(value.rings, "rings", { min: 1, max: LIMITS.rings, noun: "supplied groups" });
   const rings = value.rings.map((ring, index) => requiredText(ring, `rings[${index}]`, { max: LIMITS.title }));
-  if (new Set(rings.map(ring => ring.toLowerCase())).size !== rings.length) throw new TypeError("Ring labels must be distinct");
+  if (new Set(rings.map(labelComparisonKey)).size !== rings.length) throw new TypeError("Ring labels must be distinct");
   requireList(value.satellites, "satellites", { min: LIMITS.minSatellites, max: LIMITS.maxSatellites, noun: "satellites" });
   const satellites = value.satellites.map((satellite, index) => {
     const item = validItem(satellite, `satellites[${index}]`);
     if (!Number.isInteger(satellite.ring) || satellite.ring < 0 || satellite.ring >= rings.length) throw new TypeError(`satellites[${index}].ring must reference an existing ring`);
     return { ...item, ring: satellite.ring };
   });
-  if (new Set([hub, ...satellites].map(item => item.title.toLowerCase())).size !== satellites.length + 1) throw new TypeError("Hub and satellite names must be distinct");
+  if (new Set([hub, ...satellites].map(item => labelComparisonKey(item.title))).size !== satellites.length + 1) throw new TypeError("Hub and satellite names must be distinct");
   if (rings.some((_, index) => !satellites.some(satellite => satellite.ring === index))) throw new TypeError("Every ring must contain at least one satellite");
   return { ...presentationText(value), hub, rings, satellites };
 }

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireAllOrNone, requireChoice, requireDistinctText, requireKnownFields,
-  requireList, requireObject, requiredText, optionalText,
+  requireList, requireObject, requiredText, labelComparisonKey, optionalText,
 } from "svgdiagram-ai/kit";
 import { LAMP_COUNT, SIGNAL_TONES, SignalHousingsBody, layoutSignalHousings } from "./stats-signal-housings-lamp-score-rag.jsx";
 
@@ -66,7 +66,7 @@ export function validate(value) {
   requireAllOrNone(housings, "target", "housings[].target must be given for every housing or for none");
   const tones = new Map();
   for (const housing of housings) {
-    const key = housing.status.toLowerCase();
+    const key = labelComparisonKey(housing.status);
     if (tones.has(key) && tones.get(key) !== housing.tone) throw new TypeError(`status "${housing.status}" must keep one tone; it is given as ${tones.get(key)} and ${housing.tone}`);
     tones.set(key, housing.tone);
   }

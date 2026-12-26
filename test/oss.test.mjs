@@ -132,6 +132,24 @@ describe("svgdiagram SDK", () => {
     await assert.rejects(renderDiagram({ design: id, parameters: original.example, title: "𰻞𰻞面" }), /title.*U\+30EDE/);
   });
 
+  test("compares visible headings in the drawing language without changing customer text", async () => {
+    const design = "comparison-laced-eyelet-pairs";
+    const { example } = await getDesign(design, { language: "tr" });
+    const draw = (language, leftLabel, rightLabel) =>
+      renderDiagram({ design, language, parameters: { ...example, leftLabel, rightLabel } });
+    const duplicate = { code: "invalid_parameters", message: /column headings must be different/ };
+    const [distinct] = await Promise.all([
+      draw("tr-TR", "i", "I"),
+      assert.rejects(draw("en", "i", "I"), duplicate),
+      assert.rejects(draw("tr", "Yıl", "YIL"), duplicate),
+      assert.rejects(draw("tr-TR", "iz", "I\u0307Z"), duplicate),
+      assert.rejects(draw("pl", "Łódź", "Ło\u0301dz\u0301"), duplicate),
+    ]);
+    assert.deepEqual(distinct.repairs, []);
+    assert.match(distinct.svg, />İ</);
+    assert.match(distinct.svg, />I</);
+  });
+
   for (const language of LANGUAGE_TAGS.filter(tag => tag !== "en")) {
     test(`matches every ${language} catalog file to the full set of published IDs`, async () => {
       const { titles, templates, examples: exampleTitles } = await catalogText(language);

@@ -5,7 +5,7 @@ import {
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
   presentationText,
-  requireDistinctText,
+  requireDistinctIdentifiers,
   requireKnownFields,
   requireList,
   requiredExactText,
@@ -50,7 +50,7 @@ export function validate(value) {
     requireKnownFields(node, field, nodeProperties);
     return { id: exactReference(node.id, `${field}.id`), description: requiredText(node.description, `${field}.description`, { max: 24 }) };
   });
-  requireDistinctText(nodes.map(node => node.id), "Place identities");
+  requireDistinctIdentifiers(nodes.map(node => node.id), "Place identities");
   const edges = requireList(value.edges, "edges", { min: 1, max: 4 }).map((edge, index) => {
     const field = `edges[${index}]`;
     requireKnownFields(edge, field, edgeProperties);
@@ -58,7 +58,7 @@ export function validate(value) {
     if (from === to || !nodes.some(node => node.id === from) || !nodes.some(node => node.id === to)) throw new TypeError(`${field} must connect two distinct supplied locations`);
     return { from, to };
   });
-  requireDistinctText(edges.map(edge => edge.to), "Connection destinations");
+  requireDistinctIdentifiers(edges.map(edge => edge.to), "Connection destinations");
   const hub = edges[0].from;
   if (edges.length !== nodes.length - 1 || edges.some(edge => edge.from !== hub) || nodes.some(node => node.id !== hub && !edges.some(edge => edge.to === node.id))) throw new TypeError("Every supplied regional location needs exactly one directed connection from the same supplied hub");
   return { ...presentationText(value), nodes, edges };

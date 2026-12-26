@@ -1,7 +1,7 @@
 import React from "react";
 import {
   englishLabels,
-  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
+  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctIdentifiers, requireDistinctText, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { HedgedSettlementFanBody, layoutHedgedSettlementFan } from "./finance-hedged-settlement-fan.jsx";
 
@@ -52,7 +52,7 @@ export function validate(input) {
   const text=(key)=>requiredText(input[key],key,{max:fields[key].maxLength});
   const numeric=(value,key,schema)=>requiredNumber(value,key,{min:schema.minimum,max:schema.maximum,integer:schema.type==="integer"});
   const foreignUnit=text("foreignUnit"),settlementUnit=text("settlementUnit");
-  requireDistinctText([foreignUnit,settlementUnit],"foreign and settlement units");
+  requireDistinctIdentifiers([foreignUnit,settlementUnit],"foreign and settlement units");
   const foreignAmount=numeric(input.foreignAmount,"foreignAmount",fields.foreignAmount),hedgedAmount=numeric(input.hedgedAmount,"hedgedAmount",fields.hedgedAmount);
   if(hedgedAmount>=foreignAmount) throw new TypeError("hedgedAmount must be smaller than foreignAmount");
   const forwardRate=numeric(input.forwardRate,"forwardRate",fields.forwardRate);

@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredText, requiredIcon, optionalText } from "svgdiagram-ai/kit";
+import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredText, requiredIcon, labelComparisonKey, optionalText } from "svgdiagram-ai/kit";
 import { TriangleBody, layoutTriangle } from "./framework-triangle-corner-cards-center-label.jsx";
 
 export const id = "framework-triangle-corner-cards-center-label";
@@ -29,7 +29,7 @@ export function validate(value) {
     const description = optionalText(pole.description, `${field}.description`, { max: LIMITS.description });
     return { title: requiredText(pole.title, `${field}.title`, { max: LIMITS.title }), ...(description !== undefined && { description }), icon: requiredIcon(pole.icon, `${field}.icon`) };
   });
-  if (new Set(poles.map(pole => pole.title.toLowerCase())).size !== 3) throw new TypeError("poles must name three distinct concepts");
+  if (new Set(poles.map(pole => labelComparisonKey(pole.title))).size !== 3) throw new TypeError("poles must name three distinct concepts");
   return { ...presentationText(value), center: requiredText(value.center, "center", { max: LIMITS.center }), poles };
 }
 export function render({ title, subtext, center, poles }, { measureText, options }) {

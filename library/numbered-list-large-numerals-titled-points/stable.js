@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
+import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, labelComparisonKey, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { NumberedListBody, layoutNumberedList } from "./numbered-list-large-numerals-titled-points.jsx";
 export const id = "numbered-list-large-numerals-titled-points";
 export const systemInstruction = `Show three to eight ordered points, each with a distinct title of 1 to 48 characters and an independently optional explanation of 1 to 120 characters. Preserve the supplied order; structural labels 01 through the count identify reading position, never rank, quantity, importance or process dependencies. Preserve supplied facts and explanations. When asked for ideas, qualitative explanations may use established knowledge, but never invent numerical, date, source or policy claims. Omit unspecified optional explanations. ${presentationInstruction("that names the ordered points")}`;
@@ -9,7 +9,9 @@ export function validate(value) {
   requireObject(value, "parameters"); requireList(value.points, "points", { min: 3, max: 8, noun: "ordered points" }); const names = new Set();
   const points = Array.from(value.points, (point, index) => {
     const field = `points[${index}]`; requireObject(point, field); const title = requiredText(point.title, `${field}.title`, { max: 48 });
-    if (names.has(title.toLowerCase())) throw new TypeError(`${field}.title repeats a point`); names.add(title.toLowerCase());
+    const titleKey = labelComparisonKey(title);
+    if (names.has(titleKey)) throw new TypeError(`${field}.title repeats a point`);
+    names.add(titleKey);
     const description = optionalText(point.description, `${field}.description`, { max: 120 });
     return { title, ...(description !== undefined ? { description } : {}) };
   });

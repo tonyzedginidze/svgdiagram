@@ -1,5 +1,5 @@
 import React from "react";
-import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireList, requireObject, requiredIcon, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, labelComparisonKey, presentationInstruction, presentationText, requireChoice, requireList, requireObject, requiredIcon, requiredText } from "svgdiagram-ai/kit";
 import { PriorityMatrixBody, QUADRANT_POSITIONS, layoutPriorityMatrix } from "./matrix-priority-quadrants-task-pills.jsx";
 
 export const id = "matrix-priority-quadrants-task-pills";
@@ -21,7 +21,7 @@ export const responseSchema = {
 };
 export const options = { ...DESIGN_STYLE_OPTIONS, accent: { type: "color", label: "Accent", optional: true } };
 function distinct(values, field) {
-  if (new Set(values.map(value => value.toLowerCase())).size !== values.length) throw new TypeError(`${field} must be distinct`);
+  if (new Set(values.map(labelComparisonKey)).size !== values.length) throw new TypeError(`${field} must be distinct`);
 }
 function labels(values, field) {
   requireList(values, field, { min: 2, max: 2, noun: "labels" });
@@ -39,7 +39,7 @@ export function validate(value) {
     requireObject(quadrant, field);
     return { position: requireChoice(quadrant.position, `${field}.position`, QUADRANT_POSITIONS), title: requiredText(quadrant.title, `${field}.title`, { max: 24 }), icon: requiredIcon(quadrant.icon, `${field}.icon`) };
   });
-  distinct(quadrants.map(quadrant => quadrant.position), "Quadrant positions");
+  if (new Set(quadrants.map(quadrant => quadrant.position)).size !== quadrants.length) throw new TypeError("Quadrant positions must be distinct");
   distinct(quadrants.map(quadrant => quadrant.title), "Quadrant titles");
   const tasks = value.tasks.map((task, index) => {
     const field = `tasks[${index}]`;

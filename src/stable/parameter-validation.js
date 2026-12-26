@@ -1,3 +1,4 @@
+import { AsyncLocalStorage } from "node:async_hooks";
 import { IGNORED_CODE_POINTS, unsupportedCharacter } from "../fonts/font-registry.js";
 import { drawableText } from "../text/drawable-text.js";
 import { percentageValue } from "../text/amount-format.js";
@@ -123,14 +124,39 @@ export function requireIndex(value, field, count) {
   return value;
 }
 
-// Labels that must differ without regard to case, such as the headers of a grid: a repeated one cannot be told apart.
-export function requireDistinctText(values, field) {
+// Validators call shared helpers several levels deep. A nested untagged diagram must have its
+// own default, and layouts that repeat validation must use the same language as the validator.
+const labelLanguage = new AsyncLocalStorage();
+
+export function withLabelLanguage(language, callback) {
+  return labelLanguage.run(language ?? "en", callback);
+}
+
+export function validateStableParameters(definition, parameters, language) {
+  return withLabelLanguage(language, () => definition.validate(parameters, { language }));
+}
+
+// Compose before case conversion (I + combining dot is İ). Only the comparison key changes.
+export function labelComparisonKey(value) {
+  return value.normalize("NFC").toLocaleLowerCase(labelLanguage.getStore() ?? "en");
+}
+
+function requireDistinct(values, field, keyOf) {
   const seen = new Set();
   for (const value of values) {
-    const key = value.toLowerCase();
+    const key = keyOf(value);
     if (seen.has(key)) throw new TypeError(`${field} must be different from each other; "${value}" repeats`);
     seen.add(key);
   }
+}
+
+export function requireDistinctText(values, field) {
+  requireDistinct(values, field, labelComparisonKey);
+}
+
+// Only for existing contracts with case-insensitive ids or codes. Keep their original comparison.
+export function requireDistinctIdentifiers(values, field) {
+  requireDistinct(values, field, value => value.toLowerCase());
 }
 
 // An optional percentage label such as 32% or 7.5%, for conversion rates and shares.

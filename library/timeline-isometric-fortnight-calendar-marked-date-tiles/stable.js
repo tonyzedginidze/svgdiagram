@@ -6,6 +6,7 @@ import {
   calendarDay,
   presentationInstruction,
   presentationText,
+  requireDistinctIdentifiers,
   requireDistinctText,
   requireKnownFields,
   requireList,
@@ -86,7 +87,7 @@ export function validate(value) {
     }
     return { date, title: requiredText(event.title, `${field}.title`, { max: 24 }) };
   });
-  requireDistinctText(events.map(({ date }) => date), "Milestone dates");
+  requireDistinctIdentifiers(events.map(({ date }) => date), "Milestone dates");
   for (const week of [0, 1]) {
     const owned = events.filter(({ date }) => Math.floor((calendarDay(date, "event date") - first) / 7) === week);
     requireList(owned, `events in week ${week + 1}`, { min: 0, max: 2, noun: "milestones" });

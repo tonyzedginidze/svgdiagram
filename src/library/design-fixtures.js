@@ -1,4 +1,6 @@
 import { isDeepStrictEqual } from "node:util";
+import { validateStableParameters } from "../stable/parameter-validation.js";
+import { diagramLanguage } from "./diagram-languages.js";
 
 // Every stable design ships these fixtures under these names, so each one is checked at its limits and with hard text. A
 // design adds its own fixtures (such as uneven or count-4) beside them. The canonical fixture is the published preview.
@@ -22,17 +24,17 @@ export function assertCommonFixtures(fixtureIds, owner) {
 // A fixture's parameters must validate, and validation must accept its own output unchanged, because generation renders
 // the validated parameters and rendering validates them again. Returns the validation.
 export function validateFixture(definition, fixture) {
-  const context = { language: fixture.language };
+  const language = diagramLanguage(fixture.language);
   let validation;
   try {
-    validation = definition.validate(fixture.parameters, context);
+    validation = validateStableParameters(definition, fixture.parameters, language);
   } catch (error) {
     throw new Error(`Fixture ${fixture.id} is invalid: ${error.message}`);
   }
   if (!validation || typeof validation !== "object" || Array.isArray(validation)) throw new Error(`Fixture ${fixture.id} validation must return an object`);
   let revalidated;
   try {
-    revalidated = definition.validate(structuredClone(validation), context);
+    revalidated = validateStableParameters(definition, structuredClone(validation), language);
   } catch (error) {
     throw new Error(`Fixture ${fixture.id} validation output is not valid input: ${error.message}`);
   }

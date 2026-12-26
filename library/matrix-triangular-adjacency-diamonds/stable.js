@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, STATUS_TONE_IDS, presentationInstruction, presentationText, requireAllOrNone, requireChoice,
-  requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText, requiredNumber, requiredText,
+  requireDistinctIdentifiers, requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { TriangularAdjacencyBody, layoutTriangularAdjacency } from "./matrix-triangular-adjacency-diamonds.jsx";
 
@@ -137,7 +137,7 @@ export function validate(value) {
   const kindLabels = relationKinds.map((kind) => kind.label);
   requireDistinctText(kindLabels, "Relation kind labels");
   requireAllOrNone(relationKinds, "tone", "relationKinds[].tone must be given for every kind or for none");
-  if (relationKinds[0].tone !== undefined) requireDistinctText(relationKinds.map((kind) => kind.tone), "Relation kind tones");
+  if (relationKinds[0].tone !== undefined) requireDistinctIdentifiers(relationKinds.map((kind) => kind.tone), "Relation kind tones");
 
   const edges = requireList(value.edges, "edges", { ...LIMITS.edges, noun: "edges" }).map((edge, index) => validEdge(edge, index, labels, kindLabels));
   const pairs = new Set();

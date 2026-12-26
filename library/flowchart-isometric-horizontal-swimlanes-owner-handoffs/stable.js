@@ -4,6 +4,7 @@ import {
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
   presentationText,
+  requireDistinctIdentifiers,
   requireDistinctText,
   requireKnownFields,
   requireList,
@@ -73,7 +74,7 @@ export function validate(value) {
       name: requiredText(lane.name, `${field}.name`, { max: 18 }),
     };
   });
-  requireDistinctText(lanes.map(({ id }) => id), "Department identities");
+  requireDistinctIdentifiers(lanes.map(({ id }) => id), "Department identities");
   requireDistinctText(lanes.map(({ name }) => name), "Department names");
   const steps = requireList(value.steps, "steps", {
     min: 2,

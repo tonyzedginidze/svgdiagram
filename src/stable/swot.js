@@ -1,4 +1,4 @@
-import { optionalText, requireAllOrNone, requireList, requireObject, requiredText } from "./parameter-validation.js";
+import { labelComparisonKey, optionalText, requireAllOrNone, requireList, requireObject, requiredText } from "./parameter-validation.js";
 
 export const SWOT_PARTS = Object.freeze([
   Object.freeze({ key: "strengths", label: "Strengths", icon: "tabler:trending-up" }),
@@ -30,7 +30,7 @@ export function validateSwot(value, { pointMax, pointCount = SWOT_POINT_COUNT })
     return [key, { ...(label !== undefined && { label }), points: part.points.map((point, index) => requiredText(point, `${key}.points[${index}]`, { max: pointMax })) }];
   }));
   requireAllOrNone(Object.values(parts), "label", "label must be given for all four SWOT parts or none");
-  const labels = Object.values(parts).map(part => part.label?.toLowerCase()).filter(label => label !== undefined);
+  const labels = Object.values(parts).map(part => part.label).filter(label => label !== undefined).map(labelComparisonKey);
   if (new Set(labels).size !== labels.length) throw new TypeError("SWOT part labels must be distinct");
   return parts;
 }

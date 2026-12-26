@@ -1,6 +1,6 @@
 import React from "react";
 import {
-  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, matrixAxisSchema, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText, validateMatrixAxis,
+  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, matrixAxisSchema, labelComparisonKey, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText, validateMatrixAxis,
 } from "svgdiagram-ai/kit";
 import { SpectrumBody, layoutSpectrum } from "./spectrum-pole-labels-positioned-markers.jsx";
 
@@ -37,7 +37,7 @@ const SPECTRUM_OPTIONS = Object.fromEntries(Object.entries(DESIGN_STYLE_OPTIONS)
 export const options = { ...SPECTRUM_OPTIONS, accent: { type: "color", label: "Accent", optional: true } };
 
 function distinct(values, field) {
-  const seen = new Set(values.map((value) => value.toLowerCase()));
+  const seen = new Set(values.map(labelComparisonKey));
   if (seen.size !== values.length) throw new TypeError(`${field} must all be different`);
 }
 

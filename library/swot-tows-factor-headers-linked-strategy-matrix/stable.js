@@ -2,8 +2,8 @@ import React from "react";
 import {
   englishLabels,
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, SWOT_LABEL_MAX, SWOT_PARTS,
-  presentationInstruction, presentationText, requireObject, requireList,
-  requiredText, requireDistinctText, requireChoice,
+  labelComparisonKey, presentationInstruction, presentationText, requireObject, requireList,
+  requiredText, requireDistinctIdentifiers, requireDistinctText, requireChoice,
 } from "svgdiagram-ai/kit";
 import { layoutTowsMatrix, TowsMatrixBody } from "./swot-tows-factor-headers-linked-strategy-matrix.jsx";
 
@@ -53,7 +53,7 @@ export function validate(value) {
     requireObject(factor, field);
     return { id: requiredText(factor.id, `${field}.id`, { max: LIMITS.id }), group: requireChoice(factor.group, `${field}.group`, GROUPS), label: requiredText(factor.label, `${field}.label`, { max: LIMITS.label }) };
   });
-  requireDistinctText(factors.map(factor => factor.id), "factor ids");
+  requireDistinctIdentifiers(factors.map(factor => factor.id), "factor ids");
   for (const group of GROUPS) requireList(factors.filter(factor => factor.group === group), group, { min: 1, max: LIMITS.factorsPerGroup, noun: "factors" });
   const byId = new Map(factors.map(factor => [factor.id, factor]));
   const strategies = requireList(value.strategies, "strategies", { max: LIMITS.strategyCount, noun: "proposed strategies" }).map((strategy, index) => {
@@ -67,7 +67,7 @@ export function validate(value) {
   const seen = new Set();
   const counts = new Map();
   for (const strategy of strategies) {
-    const key = `${strategy.from}\u0000${strategy.to}\u0000${strategy.description.toLowerCase()}`;
+    const key = `${strategy.from}\u0000${strategy.to}\u0000${labelComparisonKey(strategy.description)}`;
     if (seen.has(key)) throw new TypeError("strategies must not repeat the same action and factor references");
     seen.add(key);
     const cell = `${byId.get(strategy.from).group}/${byId.get(strategy.to).group}`;
@@ -81,7 +81,7 @@ export function validate(value) {
       requireObject(group, field);
       return { group: requireChoice(group.group, `${field}.group`, GROUPS), label: requiredText(group.label, `${field}.label`, { max: SWOT_LABEL_MAX }) };
     });
-    requireDistinctText(groups.map(group => group.group), "translated header groups");
+    requireDistinctIdentifiers(groups.map(group => group.group), "translated header groups");
     requireDistinctText(groups.map(group => group.label), "translated header labels");
   }
   return { ...presentationText(value), factors, strategies, ...(groups !== undefined && { groups }) };

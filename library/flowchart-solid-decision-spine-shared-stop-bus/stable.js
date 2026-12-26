@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredExactText, requiredText, requireChoice, nodeIds, edgeSchema, validEdges, presentationInstruction, presentationText } from "svgdiagram-ai/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredExactText, requiredText, requireChoice, nodeIds, edgeSchema, validEdges, labelComparisonKey, presentationInstruction, presentationText } from "svgdiagram-ai/kit";
 import { DecisionSpineBody, layoutDecisionSpine } from "./flowchart-solid-decision-spine-shared-stop-bus.jsx";
 export const id="flowchart-solid-decision-spine-shared-stop-bus";
 const text=maxLength=>({type:"string",minLength:1,maxLength}),fields={id:text(24),kind:{type:"string",enum:["decision","complete","halt"]},title:text(28)},edge=edgeSchema({id:24,edgeLabel:18},{labelled:true});edge.additionalProperties=false;edge.required=["from","to","label"];
@@ -14,7 +14,7 @@ export function validate(value){
  const expected=questions.flatMap((question,index)=>[[question.id,(questions[index+1]??complete[0]).id],[question.id,halt[0].id]]),actual=new Set(edges.map(entry=>JSON.stringify([entry.from,entry.to])));
  if(expected.some(pair=>!actual.has(JSON.stringify(pair))))throw new TypeError("Only the exact sequential continuation and shared halt topology is supported");
  edges.forEach((entry,index)=>requiredText(entry.label,`edges[${index}].label`,{max:18}));
- for(const question of questions){const answers=edges.filter(edge=>edge.from===question.id).map(edge=>edge.label.toLowerCase().replace(/\s+/g,' '));if(new Set(answers).size!==2)throw new TypeError("Each decision needs two distinct supplied answers");}
+ for(const question of questions){const answers=edges.filter(edge=>edge.from===question.id).map(edge=>labelComparisonKey(edge.label).replace(/\s+/g,' '));if(new Set(answers).size!==2)throw new TypeError("Each decision needs two distinct supplied answers");}
  return{...presentationText(value),nodes,edges};
 }
 export const options = { typography: DESIGN_STYLE_OPTIONS.typography, finish: DESIGN_STYLE_OPTIONS.finish };

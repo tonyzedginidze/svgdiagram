@@ -1,7 +1,7 @@
 import React from "react";
 import {
   englishLabels,
-  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireChoice, requireDistinctText, requireList, requiredExactText, requiredText,
+  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireChoice, requireDistinctIdentifiers, requireDistinctText, requireList, requiredExactText, requiredText,
 } from "svgdiagram-ai/kit";
 import { ReleaseReadinessDecksBody, layoutReleaseReadinessDecks } from "./roadmap-release-readiness-decks.jsx";
 
@@ -111,7 +111,7 @@ export function validate(input) {
       requireKnownFields(entry,field,schema);
       return {id:exact(entry.id,field+".id"),name:requiredText(entry.name,field+".name",{max:schema.name.maxLength})};
     });
-    requireDistinctText(items.map(({id})=>id),key+" ids");
+    requireDistinctIdentifiers(items.map(({id})=>id),key+" ids");
     requireDistinctText(items.map(({name})=>name),key+" names");
     return items;
   };

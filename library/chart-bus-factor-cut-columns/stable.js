@@ -1,7 +1,7 @@
 import React from "react";
 import {
   englishLabels,
-  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
+  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctIdentifiers, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredNumber, requiredText, sumAmounts,
 } from "svgdiagram-ai/kit";
 import { BusFactorCutColumnsBody, layoutBusFactorCutColumns } from "./chart-bus-factor-cut-columns.jsx";
@@ -55,7 +55,7 @@ export function validate(value) {
     if (values.every((count) => count === 0)) throw new TypeError(`${field} has no count above zero; list only holders with a part of some category`);
     return { id: key, name: requiredText(entry.name, `${field}.name`, { max: LIMITS.name }), values };
   });
-  requireDistinctText(series.map((entry) => entry.id), "series ids");
+  requireDistinctIdentifiers(series.map((entry) => entry.id), "series ids");
   requireDistinctText(series.map((entry) => entry.name), "series names");
   categories.forEach((category, column) => {
     const total = requiredNumber(sumAmounts(series.map((entry) => entry.values[column])), `categories[${column}] total`, { integer: true });

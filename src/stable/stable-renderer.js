@@ -9,6 +9,7 @@ import { OptionError, resolveOptions } from "../options/option-schema.js";
 import { withTheme } from "../themes/theme-context.js";
 import { resolveTheme, themeOptionDefaults } from "../themes/themes.js";
 import { resolveStyleTheme } from "./design-styles.js";
+import { validateStableParameters, withLabelLanguage } from "./parameter-validation.js";
 import { assertStableDefinition } from "./stable-definition.js";
 
 export class StableInvalidParametersError extends Error {
@@ -41,7 +42,7 @@ export async function renderStableWithDefinition(definition, parameters, { theme
   language = diagramLanguage(language);
   let validated;
   try {
-    validated = definition.validate(parameters, { language });
+    validated = validateStableParameters(definition, parameters, language);
   } catch (error) {
     throw new StableInvalidParametersError(error instanceof Error ? error.message : "Stable design parameters are invalid");
   }
@@ -49,10 +50,11 @@ export async function renderStableWithDefinition(definition, parameters, { theme
   const styledTheme = resolveStyleTheme(theme, resolved);
   const locale = language ?? textLanguage(undefined, JSON.stringify(validated));
   const font = await loadFont(fontId, locale);
-  const rendered = await definition.render(validated, {
+  const label = await diagramLabels(locale, definition.id);
+  const rendered = await withLabelLanguage(locale, () => definition.render(validated, {
     fontId, measureText: font.measureText, glyphContours: font.glyphContours,
-    options: resolved, theme: styledTheme, label: await diagramLabels(locale, definition.id),
-  });
+    options: resolved, theme: styledTheme, label,
+  }));
   const unknown = Object.keys(rendered).filter((field) => !RENDER_FIELDS.includes(field));
   if (unknown.length) throw new TypeError(`Stable ${definition.id} render may only return ${RENDER_FIELDS.join(", ")}; received ${unknown.join(", ")}`);
   const { body, width, height, text } = rendered;

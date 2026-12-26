@@ -1,5 +1,5 @@
 import React from "react";
-import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText, requirePercentageTotal, sumAmounts } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, labelComparisonKey, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText, requirePercentageTotal, sumAmounts } from "svgdiagram-ai/kit";
 import { DonutBody, layoutDonut } from "./chart-donut-center-total-side-legend.jsx";
 
 export const id = "chart-donut-center-total-side-legend";
@@ -37,8 +37,9 @@ export function validate(value) {
     const field = `segments[${index}]`;
     requireObject(segment, field);
     const label = requiredText(segment.label, `${field}.label`, { max: LIMITS.label });
-    if (labels.has(label.toLowerCase())) throw new TypeError(`${field}.label repeats the part name "${label}"`);
-    labels.add(label.toLowerCase());
+    const labelKey = labelComparisonKey(label);
+    if (labels.has(labelKey)) throw new TypeError(`${field}.label repeats the part name "${label}"`);
+    labels.add(labelKey);
     if (!Number.isFinite(segment.value) || segment.value <= 0) throw new TypeError(`${field}.value must be a finite number above zero`);
     return { label, value: segment.value };
   });

@@ -6,6 +6,7 @@ import {
   optionalText,
   presentationInstruction,
   presentationText,
+  requireDistinctIdentifiers,
   requireDistinctText,
   requireKnownFields,
   requireList,
@@ -138,7 +139,7 @@ export function validate(v) {
       description: requiredText(entry.description, `${field}.description`, { max: LIMITS.codeDescription }),
     };
   });
-  requireDistinctText(codes.map((c) => c.code), "codes.code");
+  requireDistinctIdentifiers(codes.map((c) => c.code), "codes.code");
   requireDistinctText(codes.map((c) => c.label), "codes.label");
   const validCodes = new Set(codes.map((c) => c.code));
 

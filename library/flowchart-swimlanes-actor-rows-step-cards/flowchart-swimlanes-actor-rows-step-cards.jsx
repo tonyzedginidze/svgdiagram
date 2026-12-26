@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, CONNECTOR_HEAD, Connector, FlowShape, Pill, StyleCard, Surface, TextLines, assignTracks, evenCeil, itemColors, measureFlowShape, measurePill, roundCoordinate, spreadPorts, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
+import { BADGE_SIZES, Badge, CONNECTOR_HEAD, Connector, FlowShape, Pill, StyleCard, Surface, TextLines, labelComparisonKey, assignTracks, evenCeil, itemColors, measureFlowShape, measurePill, roundCoordinate, spreadPorts, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 const OUT_DEGREE = Object.freeze({ start: 1, process: 1, decision: 2, end: 0 });
 const NODE = Object.freeze({ maxWidth: 160, wordCap: 400, minWidth: 100 });
@@ -24,7 +24,7 @@ export function swimlaneRoutes(lanes, steps, edges, { decisions }) {
   for (const step of steps) {
     const out = edges.filter((edge) => edge.from === step.id);
     if (out.length !== OUT_DEGREE[step.kind]) throw new TypeError(`${step.kind} ${step.id} must have exactly ${OUT_DEGREE[step.kind]} outgoing edges, not ${out.length}`);
-    if (step.kind === "decision" && out[0].label.trim().toLowerCase() === out[1].label.trim().toLowerCase()) throw new TypeError(`Decision ${step.id} needs two distinct answers`);
+    if (step.kind === "decision" && labelComparisonKey(out[0].label.trim()) === labelComparisonKey(out[1].label.trim())) throw new TypeError(`Decision ${step.id} needs two distinct answers`);
     if (step.kind === "decision" && indexOf.get(out[0].to) !== indexOf.get(step.id) + 1) throw new TypeError(`The first edge of decision ${step.id} must lead to the step listed right after it`);
     if (step.kind !== "start" && !edges.some((edge) => edge.to === step.id)) throw new TypeError(`${step.id} has no incoming edge, so the flow never reaches it`);
   }

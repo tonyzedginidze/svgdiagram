@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, labelComparisonKey, presentationInstruction, presentationText, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { WheelBody, layoutWheel } from "./wheel-equal-segments-inner-labels-center-hub.jsx";
 
 export const id = "wheel-equal-segments-inner-labels-center-hub";
@@ -23,7 +23,7 @@ export function validate(value) {
     requireObject(segment, `segments[${index}]`);
     return { label: requiredText(segment.label, `segments[${index}].label`, { max: LIMITS.label }) };
   });
-  if (new Set(segments.map(segment => segment.label.toLowerCase())).size !== segments.length) throw new TypeError("segments must have distinct labels");
+  if (new Set(segments.map(segment => labelComparisonKey(segment.label))).size !== segments.length) throw new TypeError("segments must have distinct labels");
   return { ...presentationText(value), center: requiredText(value.center, "center", { max: LIMITS.center }), segments };
 }
 export function render({ title, subtext, center, segments }, { measureText, options, label }) {

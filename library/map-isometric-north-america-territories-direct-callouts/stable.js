@@ -5,7 +5,7 @@ import {
   STABLE_RESPONSE_PROPERTIES,
   presentationInstruction,
   presentationText,
-  requireDistinctText,
+  requireDistinctIdentifiers,
   requireKnownFields,
   requireList,
   requiredExactText,
@@ -46,7 +46,7 @@ export function validate(value) {
     if (!countryIds.includes(id)) throw new TypeError(`${field}.id must exactly match CAN, USA or MEX`);
     return { id, description: requiredText(entry.description, `${field}.description`, { max: 36 }) };
   });
-  requireDistinctText(entries.map(({ id }) => id), "Country identities");
+  requireDistinctIdentifiers(entries.map(({ id }) => id), "Country identities");
   return { ...presentationText(value), entries };
 }
 

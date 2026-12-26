@@ -1,7 +1,7 @@
 import React from "react";
 import {
   englishLabels,
-  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
+  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctIdentifiers, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { PorousConeFunnelBody, layoutPorousConeFunnel } from "./funnel-porous-cone-wall-inflows-outflows.jsx";
@@ -73,7 +73,7 @@ function validFlows(value, field, stages) {
     if (at === stages.length - 1) throw new TypeError(`${path}.stage cannot be the last stage: a flow happens on the way to the next stage`);
     return { stage, label: requiredText(flow.label, `${path}.label`, { max: LIMITS.label }), count: wholeCount(flow.count, `${path}.count`) };
   });
-  requireDistinctText(flows.map((flow) => flow.stage), `${field} stages (at most one per stage)`);
+  requireDistinctIdentifiers(flows.map((flow) => flow.stage), `${field} stages (at most one per stage)`);
   return flows;
 }
 

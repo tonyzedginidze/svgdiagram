@@ -1,6 +1,6 @@
 import React from "react";
 import {
-  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields,
+  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctIdentifiers, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredExactText, requiredText,
 } from "svgdiagram-ai/kit";
 import { RiskMatrixBody, layoutRiskMatrix } from "./matrix-risk-likelihood-impact-graded-cells-keyed-risks.jsx";
@@ -131,7 +131,7 @@ export function validate(value) {
     }
     return { id: entryId, label: requiredText(entry.label, `${field}.label`, { max: LIMITS.entryLabel }), ...position, ...(residual && { residual }) };
   });
-  requireDistinctText(entries.map((entry) => entry.id), "entries[].id");
+  requireDistinctIdentifiers(entries.map((entry) => entry.id), "entries[].id");
   const moved = entries.some((entry) => entry.residual);
   const keyLabels = Object.fromEntries(["currentLabel", "targetLabel"].map((name) => {
     if (!moved) {

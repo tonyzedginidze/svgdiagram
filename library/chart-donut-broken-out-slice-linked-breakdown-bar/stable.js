@@ -1,7 +1,7 @@
 import React from "react";
 import {
   englishLabels,
-  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, equalAmountSums, optionalText, optionalUnit, requireKnownFields, presentationInstruction, presentationText, requireList, requireObject, requiredExactText,
+  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, equalAmountSums, labelComparisonKey, optionalText, optionalUnit, requireKnownFields, presentationInstruction, presentationText, requireList, requireObject, requiredExactText,
   requirePercentageTotal, sumAmounts,
 } from "svgdiagram-ai/kit";
 import { BarOfPieBody, layoutBarOfPie } from "./chart-donut-broken-out-slice-linked-breakdown-bar.jsx";
@@ -46,8 +46,9 @@ function validParts(list, field, limits, noun) {
     requireObject(part, where);
     requireKnownFields(part, where, partSchema.properties);
     const label = requiredExactText(part.label, `${where}.label`, { max: LIMITS.label });
-    if (labels.has(label.toLowerCase())) throw new TypeError(`${where}.label repeats the name "${label}"`);
-    labels.add(label.toLowerCase());
+    const labelKey = labelComparisonKey(label);
+    if (labels.has(labelKey)) throw new TypeError(`${where}.label repeats the name "${label}"`);
+    labels.add(labelKey);
     if (!Number.isFinite(part.value) || part.value <= 0) throw new TypeError(`${where}.value must be a finite number above zero`);
     return { label, value: part.value };
   });

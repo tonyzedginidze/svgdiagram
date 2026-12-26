@@ -1,4 +1,4 @@
-import { requireObject, requiredText } from "./parameter-validation.js";
+import { labelComparisonKey, requireObject, requiredText } from "./parameter-validation.js";
 
 // A branching flow: one start, process steps with one way out, yes/no decisions with two, and end nodes with none. Its
 // main path follows every decision's first edge from the start to an end; the second edge opens a branch that steps off
@@ -48,7 +48,7 @@ export function branchingFlow(nodes, edges, { decisions, maxBranchSteps }) {
     if (node.kind === "start" && incoming.get(node.id)) throw new TypeError(`start ${node.id} must have no incoming edges`);
     if (node.kind === "decision") {
       const [first, second] = outgoing.get(node.id);
-      if (first.label.trim().toLowerCase() === second.label.trim().toLowerCase()) throw new TypeError(`Decision ${node.id} needs two distinct answer labels`);
+      if (labelComparisonKey(first.label.trim()) === labelComparisonKey(second.label.trim())) throw new TypeError(`Decision ${node.id} needs two distinct answer labels`);
     }
   }
 

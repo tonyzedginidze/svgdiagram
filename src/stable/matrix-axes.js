@@ -3,7 +3,7 @@ import { AXIS, measureAxis } from "../primitives/axis.jsx";
 import { uppercaseText } from "../text/drawable-text.js";
 import { wrappingWords } from "../text/line-breaks.js";
 import { TYPE_SCALE } from "../text/type-scale.js";
-import { requireObject, requiredText } from "./parameter-validation.js";
+import { labelComparisonKey, requireObject, requiredText } from "./parameter-validation.js";
 
 export const MATRIX_AXIS_TEXT = Object.freeze({ label: 24, end: 20 });
 
@@ -24,7 +24,7 @@ export function validateMatrixAxis(value, field) {
   const label = requiredText(value.label, `${field}.label`, { max: MATRIX_AXIS_TEXT.label });
   const low = requiredText(value.low, `${field}.low`, { max: MATRIX_AXIS_TEXT.end });
   const high = requiredText(value.high, `${field}.high`, { max: MATRIX_AXIS_TEXT.end });
-  if (low.toLowerCase() === high.toLowerCase()) throw new TypeError(`${field} must have distinct low and high labels`);
+  if (labelComparisonKey(low) === labelComparisonKey(high)) throw new TypeError(`${field} must have distinct low and high labels`);
   return { label, low, high };
 }
 

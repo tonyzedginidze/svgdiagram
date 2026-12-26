@@ -1,5 +1,5 @@
 import React from "react";
-import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
+import { englishLabels, DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, labelComparisonKey, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { RingsBody, layoutRings } from "./stats-progress-rings-percentages.jsx";
 
 export const id = "stats-progress-rings-percentages";
@@ -15,8 +15,9 @@ export function validate(value) {
     requireObject(metric, field);
     if (!Number.isFinite(metric.value) || metric.value < 0 || metric.value > 100) throw new TypeError(`${field}.value must be a finite percentage from 0 to 100`);
     const title = requiredText(metric.title, `${field}.title`, { max: 28 });
-    if (titles.has(title.toLowerCase())) throw new TypeError("Metric titles must be distinct");
-    titles.add(title.toLowerCase());
+    const titleKey = labelComparisonKey(title);
+    if (titles.has(titleKey)) throw new TypeError("Metric titles must be distinct");
+    titles.add(titleKey);
     const description = optionalText(metric.description, `${field}.description`, { max: 64 });
     return { value: metric.value, title, ...(description !== undefined && { description }) };
   });

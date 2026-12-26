@@ -1,6 +1,6 @@
 import React from "react";
 import {
-  DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, NODE_ID_PROPERTIES, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireChoice,
+  DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, NODE_ID_PROPERTIES, STABLE_RESPONSE_PROPERTIES, labelComparisonKey, optionalText, presentationInstruction, presentationText, requireChoice,
   requireAllOrNone, requireObject, requiredIcon, requiredText, validHierarchy,
 } from "svgdiagram-ai/kit";
 import { DecisionTreeBody, layoutDecisionTree } from "./decision-tree-top-down-answer-pills-outcome-cards.jsx";
@@ -68,7 +68,7 @@ function checkBranches(nodes) {
       throw new TypeError(`nodes: the question ${node.id} needs ${min}–${max} answers; it has ${children.length}`);
     }
     if (children.some((child) => child.answer === undefined)) throw new TypeError(`nodes: every answer to ${node.id} needs an answer label`);
-    if (new Set(children.map((child) => child.answer.trim().toLowerCase())).size !== children.length) throw new TypeError(`nodes: the answers to ${node.id} need different labels`);
+    if (new Set(children.map((child) => labelComparisonKey(child.answer.trim()))).size !== children.length) throw new TypeError(`nodes: the answers to ${node.id} need different labels`);
   }
   const count = (kind) => nodes.filter((node) => node.kind === kind).length;
   if (count("question") > LIMITS.questions) throw new TypeError(`nodes: use at most ${LIMITS.questions} questions`);

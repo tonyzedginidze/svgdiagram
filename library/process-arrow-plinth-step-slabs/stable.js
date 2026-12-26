@@ -2,6 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
+  labelComparisonKey,
   optionalText,
   presentationInstruction,
   presentationText,
@@ -77,7 +78,7 @@ export function validate(value) {
     const seen = new Set();
     let current;
     for (const step of steps) {
-      const key = step.group.toLowerCase();
+      const key = labelComparisonKey(step.group);
       if (key !== current) {
         if (seen.has(key)) throw new TypeError(`steps group ${JSON.stringify(step.group)} must stay contiguous`);
         seen.add(key);

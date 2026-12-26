@@ -1,6 +1,6 @@
 import React from "react";
 import {
-  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText,
+  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, labelComparisonKey, optionalText, presentationInstruction, presentationText,
   requireList, requireObject, requiredText,
 } from "svgdiagram-ai/kit";
 import { VennTwoBody, layoutVennTwo } from "./venn-two-circles-exclusive-shared-lists.jsx";
@@ -33,7 +33,7 @@ function validElements(value, field, seen) {
   requireList(value, field, { ...ELEMENTS, noun: "elements" });
   return value.map((element, index) => {
     const text = requiredText(element, `${field}[${index}]`, { max: ELEMENTS.maxLength });
-    const key = text.toLowerCase();
+    const key = labelComparisonKey(text);
     if (seen.has(key)) throw new TypeError(`${field}[${index}] repeats an element; each element belongs in exactly one exclusive or shared region`);
     seen.add(key);
     return text;
@@ -48,7 +48,7 @@ export function validate(value) {
     requireObject(set, field);
     return { name: requiredText(set.name, `${field}.name`, { max: NAME_MAX }), elements: validElements(set.elements, `${field}.elements`, seen) };
   });
-  if (sets[0].name.toLowerCase() === sets[1].name.toLowerCase()) throw new TypeError("sets must have distinct names");
+  if (labelComparisonKey(sets[0].name) === labelComparisonKey(sets[1].name)) throw new TypeError("sets must have distinct names");
   requireObject(value.overlap, "overlap");
   const label = optionalText(value.overlap.label, "overlap.label", { max: NAME_MAX });
   return { ...presentationText(value), sets, overlap: { ...(label !== undefined && { label }), elements: validElements(value.overlap.elements, "overlap.elements", seen) } };

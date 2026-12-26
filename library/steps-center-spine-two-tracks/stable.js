@@ -1,6 +1,6 @@
 import React from "react";
 import {
-  DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject,
+  DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, labelComparisonKey, optionalText, presentationInstruction, presentationText, requireList, requireObject,
   requiredIcon, requiredText,
 } from "svgdiagram-ai/kit";
 import { StepsBody, layoutSteps } from "./steps-center-spine-two-tracks.jsx";
@@ -56,7 +56,7 @@ export function validate(value) {
   requireObject(value, "parameters");
   requireList(value.tracks, "tracks", { min: 2, max: 2, noun: "track names" });
   const tracks = value.tracks.map((track, index) => requiredText(track, `tracks[${index}]`, { max: LIMITS.tracks }));
-  if (new Set(tracks.map((track) => track.toLowerCase())).size !== 2) throw new TypeError("tracks must have two distinct names");
+  if (new Set(tracks.map(labelComparisonKey)).size !== 2) throw new TypeError("tracks must have two distinct names");
   requireList(value.steps, "steps", { ...LIMITS.steps, noun: "steps" });
   const steps = value.steps.map((step, index) => {
     const field = `steps[${index}]`;

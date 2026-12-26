@@ -3,6 +3,7 @@ import {
   englishLabels,
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
+  labelComparisonKey,
   optionalText,
   presentationInstruction,
   presentationText,
@@ -44,8 +45,9 @@ export function validate(value) {
     const field = `cards[${index}]`;
     requireObject(card, field);
     const label = requiredText(card.label, `${field}.label`, { max: LIMITS.label });
-    if (names.has(label.toLowerCase())) throw new TypeError(`${field}.label repeats a metric name`);
-    names.add(label.toLowerCase());
+    const labelKey = labelComparisonKey(label);
+    if (names.has(labelKey)) throw new TypeError(`${field}.label repeats a metric name`);
+    names.add(labelKey);
     const result = { label, value: requiredText(card.value, `${field}.value`, { max: LIMITS.value }), icon: requiredIcon(card.icon, `${field}.icon`) };
     if (!/\d/.test(result.value)) throw new TypeError(`${field}.value must retain a supplied numeric display value`);
     if (card.delta !== undefined) {

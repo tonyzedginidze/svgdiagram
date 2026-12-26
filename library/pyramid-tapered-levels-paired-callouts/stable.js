@@ -1,6 +1,6 @@
 import React from "react";
 import {
-  DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction,
+  DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, labelComparisonKey, presentationInstruction,
   presentationText, requireList, requireObject, requiredText,
 } from "svgdiagram-ai/kit";
 import { PairedPyramidBody, layoutPairedPyramid } from "./pyramid-tapered-levels-paired-callouts.jsx";
@@ -58,8 +58,8 @@ export function validate(value) {
       values: level.values.map((text, side) => requiredText(text, `${field}.values[${side}]`, { max: LIMITS.value })),
     };
   });
-  if (new Set(sides.map(side => side.name.toLowerCase())).size !== 2) throw new TypeError("sides must have distinct names");
-  if (new Set(levels.map(level => level.title.toLowerCase())).size !== levels.length) throw new TypeError("levels must have distinct titles");
+  if (new Set(sides.map(side => labelComparisonKey(side.name))).size !== 2) throw new TypeError("sides must have distinct names");
+  if (new Set(levels.map(level => labelComparisonKey(level.title))).size !== levels.length) throw new TypeError("levels must have distinct titles");
   return { ...presentationText(value), sides, levels };
 }
 
