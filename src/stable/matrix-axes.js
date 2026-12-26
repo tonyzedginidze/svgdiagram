@@ -1,5 +1,6 @@
 import { evenCeil } from "../layout/coordinates.js";
 import { AXIS, measureAxis } from "../primitives/axis.jsx";
+import { uppercaseText } from "../text/drawable-text.js";
 import { wrappingWords } from "../text/line-breaks.js";
 import { TYPE_SCALE } from "../text/type-scale.js";
 import { requireObject, requiredText } from "./parameter-validation.js";
@@ -29,7 +30,7 @@ export function validateMatrixAxis(value, field) {
 
 export function measureMatrixAxis(axis, { minLength, measureText }) {
   if (!Number.isFinite(minLength) || minLength <= 0) throw new RangeError("Matrix axis minLength must be positive and finite");
-  const nameWidth = Math.ceil(measureText(axis.label.toUpperCase(), TYPE_SCALE.eyebrow));
+  const nameWidth = Math.ceil(measureText(uppercaseText(axis.label, measureText.language), TYPE_SCALE.eyebrow));
   const ends = [axis.low, axis.high];
   const wordWidth = Math.ceil(Math.max(...ends.flatMap(end => wrappingWords(end).map(word => measureText(word, TYPE_SCALE.small)))));
   const endWidth = Math.ceil(Math.max(...ends.map(end => measureText(end, TYPE_SCALE.small))));

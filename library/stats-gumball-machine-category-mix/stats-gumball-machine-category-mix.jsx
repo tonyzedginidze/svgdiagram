@@ -115,7 +115,7 @@ export function layoutGumballMachine({ unit, segments, newest }, measureText, op
   const machine = machineGeometry(0, pack.diameter);
   const line = (text, textStyle) => measureLines([text], { style: textStyle, measureText });
 
-  const totalText = line(`${format(total)} ${unit}`, style.title);
+  const totalText = line(localize.countedUnit(unit).format(format(total)), style.title);
   const labels = segments.map((segment) => wrapLines(segment.label, { style: TYPE_SCALE.body, maxWidth: KEY.labelMax, measureText }));
   const counts = values.map((value) => line(format(value), TYPE_SCALE.bodyStrong));
   const shares = shareTexts(values, localize.language).map((share) => line(share, TYPE_SCALE.small));

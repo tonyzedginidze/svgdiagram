@@ -83,7 +83,9 @@ const textBlock = (blocks) => ({
 export function layoutPorousConeFunnel({ unit, stages, inflows, outflows }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const largest = Math.max(...stages.map((stage) => stage.count)), scale = CONE.diameter / largest;
-  const formatCount = amountFormatter(stages.map((stage) => stage.count), { suffix: unit }, localize.language);
+  const counted = localize.countedUnit(unit);
+  const countOptions = counted.first ? { prefix: counted.text + " " } : { suffix: unit };
+  const formatCount = amountFormatter(stages.map((stage) => stage.count), countOptions, localize.language);
   const formatFlow = amountFormatter([...inflows, ...outflows].map((flow) => flow.count), undefined, localize.language);
   const indexOf = (flow) => stages.findIndex((stage) => stage.title === flow.stage);
   const radii = stages.map((stage) => (stage.count * scale) / 2), collars = radii.map((radius) => radius + CONE.collar);
@@ -199,7 +201,7 @@ export function layoutPorousConeFunnel({ unit, stages, inflows, outflows }, meas
   const keyY = roundCoordinate(maxY + dy + KEY.gap), keyBar = keyCount * scale;
   const right = Math.max(...points.map(([x]) => x)) + dx;
   const keyRemainder = right - padding - keyBar - KEY.textGap;
-  const keyText = wrapLines(localize("{0} · collar diameters and arrow widths to one scale · even stage spacing shows order only", [amountFormatter([keyCount], { suffix: unit }, localize.language)(keyCount)]), {
+  const keyText = wrapLines(localize("{0} · collar diameters and arrow widths to one scale · even stage spacing shows order only", [formatCount(keyCount)]), {
     style: TYPE_SCALE.small, maxWidth: keyRemainder - LABEL.gap, wordCap: Infinity, measureText,
   });
 

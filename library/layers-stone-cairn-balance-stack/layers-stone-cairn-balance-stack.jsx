@@ -57,7 +57,7 @@ function readoutText(share, localize) {
   if (share === 0) return { detail: localize("Over the centre of the base"), status: "within" };
   if (percent === 100) return { detail: localize("On the {0} edge of the base", [side]), status: "edge" };
   const shown = percent > 100 ? percent - 100 : percent, rounded = Math.round(shown);
-  const amount = localize(rounded === shown ? "{0}%" : "about {0}%", [rounded]);
+  const amount = rounded === shown ? localize.percent(rounded) : localize("about {0}%", [rounded]);
   return percent > 100
     ? { detail: localize("{0} of a half-width past the {1} edge", [amount, side]), status: "tips" }
     : { detail: localize("{0} of the way to the {1} edge", [amount, side]), status: "within" };
@@ -113,7 +113,7 @@ export function layoutStoneCairn({ layers, valueLabel, prefix, suffix, leftLabel
   const texts = layers.map((layer, index) => {
     const title = wrapLines(layer.label, { style: style.title, maxWidth: LABEL.width, wordCap: Infinity, measureText });
     const lean = layer.leanPercentage;
-    const where = index === 0 ? localize("base") : lean === 0 ? localize("centred on the layer below") : localize(lean > 0 ? "{0}% right" : "{0}% left", [Math.abs(lean)]);
+    const where = index === 0 ? localize("base") : lean === 0 ? localize("centred on the layer below") : localize(lean > 0 ? "{0}% right" : "{0}% left", [localize.decimal(Math.abs(lean))]);
     const info = wrapLines(`${format(layer.value)} · ${where}`, { style: TYPE_SCALE.small, maxWidth: LABEL.width, wordCap: Infinity, measureText });
     return { title, info, height: title.height + LABEL.lineGap + info.height, width: Math.max(title.width, info.width) };
   });

@@ -4,10 +4,8 @@ const TEXT_WIDTH = 380;
 export function layoutNumberedList(points, measureText, options) {
   const treatment = styleGeometry(options), style = styleText(options);
   const measured = points.map((point, index) => {
-    const texts = [[point.title, style.title], [point.description, style.description]].filter(([text]) => text !== undefined);
     const maxWidth = TEXT_WIDTH * treatment.textScale;
-    const wordCap = Math.max(maxWidth, ...texts.flatMap(([text, type]) => text.split(/\s+/).map(word => Math.ceil(measureText(word, type)))));
-    const block = wrapTitleBlock({ title: point.title, ...(point.description !== undefined ? { description: point.description } : {}) }, { style, maxWidth, wordCap, measureText });
+    const block = wrapTitleBlock({ title: point.title, ...(point.description !== undefined ? { description: point.description } : {}) }, { style, maxWidth, wordCap: Infinity, measureText });
     const ordinal = measureLines([String(index + 1).padStart(2, "0")], { style: TYPE_SCALE.display, measureText });
     return { block, ordinal, height: Math.max(block.height, ordinal.height) };
   });

@@ -12,9 +12,12 @@ Use o Node.js 22 ou posterior para a instalação. O mecanismo de renderização
 git clone https://github.com/tonyzedginidze/svgdiagram.git
 cd svgdiagram
 npm install
-npm run build
-npm test
+npm run test:quick
 ```
+
+No dia a dia, o teste rápido compila o projeto e verifica os catálogos, o SDK, a CLI e o servidor MCP. Para executar todos os testes, rode `npm run build` e depois `npm test`. A suíte completa também renderiza todos os exemplos traduzidos com até duas threads e mostra o progresso por idioma.
+
+Para preparar a publicação, `npm run release:prepare` compila o projeto, gera o pacote e executa todos os testes nos arquivos extraídos. O pacote verificado e a soma de verificação SHA-256 ficam em `releases/`. Use `npm run release:publish -- --dry-run` para simular a publicação. O comando `npm run release:publish` confere a soma e publica o mesmo pacote. Se fizer alterações, prepare o pacote novamente.
 
 Mantenha o React e o React DOM na mesma série de versões. Antes de atualizá-los, execute os testes do Node e também `NODE_ENV=production bun test test/oss.test.mjs`. No modo de produção, o React DOM 19.3.1 falhou ao carregar com o Bun 1.3.8. Verificamos que a versão 19.2.9 funciona com o Bun 1.3.8 e o 1.3.14.
 

@@ -68,9 +68,9 @@ function seatFaces(project, plane) {
   };
 }
 
-function measureLabel(pillar, { scoreMax, valueLabel }, style, measureText) {
+function measureLabel(pillar, { scoreMax, valueLabel }, style, measureText, localize) {
   const wrap = (text, textStyle) => wrapLines(text, { style: textStyle, maxWidth: LABEL.text, wordCap: Infinity, measureText });
-  const parts = [wrap(pillar.title, style.title), wrap(`${valueLabel} ${pillar.value} / ${scoreMax}`, TYPE_SCALE.smallStrong), wrap(pillar.description, TYPE_SCALE.small)];
+  const parts = [wrap(pillar.title, style.title), wrap(`${valueLabel} ${localize.decimal(pillar.value)} / ${localize.decimal(scoreMax)}`, TYPE_SCALE.smallStrong), wrap(pillar.description, TYPE_SCALE.small)];
   return { parts, width: Math.ceil(Math.max(...parts.map((part) => part.width))), height: parts.reduce((sum, part) => sum + part.height, 0) + LABEL.lineGap * (parts.length - 1) };
 }
 
@@ -151,9 +151,9 @@ function stoolAt(project, { pillars, scoreMax }, texts, goal) {
 
 export function layoutStool(parameters, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const texts = parameters.pillars.map((pillar) => measureLabel(pillar, parameters, style, measureText));
+  const texts = parameters.pillars.map((pillar) => measureLabel(pillar, parameters, style, measureText, localize));
   const goal = wrapLines(parameters.goal, { style: style.title, maxWidth: GOAL.width, wordCap: Infinity, measureText });
-  const note = wrapLines(localize("Leg heights are drawn to scale: {0} out of {1}. The dashed ring is level.", [parameters.valueLabel, parameters.scoreMax]), { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
+  const note = wrapLines(localize("Leg heights are drawn to scale: {0} out of {1}. The dashed ring is level.", [parameters.valueLabel, localize.decimal(parameters.scoreMax)]), { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
   const extent = (stool) => {
     const front = stool.labels.find((label) => label.index === 1);
     const noteTop = front.box[3] + NOTE.gap;

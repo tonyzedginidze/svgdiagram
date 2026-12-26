@@ -2,9 +2,9 @@ import React from "react";
 import { englishLabels, Connector, STATUS_TONES, Surface, TitleBlock, TextLines, TYPE_SCALE, measureLines, mixHex, readableInk, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 export function measure({ rows, target }, measureText, options, localize = englishLabels) {
-  const entries = rows.map(row => ({ ...row, block: wrapTitleBlock({ title: row.label, description: localize("{0}% charged", [row.value]) },
+  const entries = rows.map(row => ({ ...row, block: wrapTitleBlock({ title: row.label, description: localize("{0}% charged", [localize.decimal(row.value)]) },
     { measureText, style: styleText(options), maxWidth: 144, wordCap: 520 }) }));
-  const legend = measureLines([localize("Reserve · {0}%", [target])], { measureText, style: TYPE_SCALE.smallStrong });
+  const legend = measureLines([localize("Reserve · {0}%", [localize.decimal(target)])], { measureText, style: TYPE_SCALE.smallStrong });
   const col = Math.max(116, ...entries.map(e => e.block.width + 24));
   return { entries, target, legend, col, width: Math.max(col * entries.length, legend.width + 56), height: 247 + Math.max(...entries.map(e => e.block.height)) };
 }

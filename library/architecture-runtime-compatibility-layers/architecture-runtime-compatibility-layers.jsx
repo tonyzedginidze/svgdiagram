@@ -5,7 +5,8 @@ import {
   seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 
-const GRID = Object.freeze({ step:53, gap:30, depth:7, tile:6, gutter:40 });
+const GRID = Object.freeze({ step:53, gap:30, depth:7, tile:6, gutter:40, keyGap:12 });
+const CAPTION = Object.freeze({ top:17, gap:4 });
 const CLIENTS = "ABC", ADAPTERS = "123";
 
 export function layoutRuntimeCompatibilityLayers({runtimeVersions,clientVersions,adapterVersions,supportedCombinations,selectedClient,selectedAdapter},measureText,options, localize = englishLabels) {
@@ -21,41 +22,52 @@ export function layoutRuntimeCompatibilityLayers({runtimeVersions,clientVersions
   const width=clientVersions.length*GRID.step, depth=adapterVersions.length*GRID.step;
   const unitX=0.87, unitY=0.30;
   const planeX=73+depth*unitX, top=summary.height+61;
-  const pitch=(width+depth)*unitY+GRID.gap;
+  const grids=runtimeVersions.map((runtime)=>{
+    const entries=clientVersions.flatMap((client,c)=>adapterVersions.map((adapter,a)=>({c,a,active:request(runtime,client,adapter)})));
+    const trueCells=entries.filter(({active})=>active).length;
+    const status=request(runtime,selectedClient,selectedAdapter);
+    const label=fit(runtime,TYPE_SCALE.bodyStrong);
+    const match=fit(localize(trueCells===1 ? "{0} supported pair" : "{0} supported pairs", [trueCells]));
+    const verdict=fit(status?localize("Selected pair supported"):localize("Selected pair unsupported"),TYPE_SCALE.smallStrong);
+    const matchY=CAPTION.top+label.height+CAPTION.gap;
+    const verdictY=matchY+match.height+CAPTION.gap;
+    return {entries,status,label,match,verdict,matchY,verdictY};
+  });
+  // A one-cell grid can be shorter than its wrapped verdict. Keep every layer on the same pitch
+  // and leave clearance before the axis key below the last grid interval.
+  const wrapped=grids.filter(({label,match,verdict})=>[label,match,verdict].some(({lines})=>lines.length>1));
+  const pitch=Math.max((width+depth)*unitY+GRID.gap,
+    ...wrapped.map(({verdictY,verdict})=>verdictY+verdict.height+CAPTION.gap-GRID.keyGap));
   const candidate=[clientVersions.indexOf(selectedClient),adapterVersions.indexOf(selectedAdapter)];
-  const layers=runtimeVersions.map((runtime,index)=>{
+  const layers=grids.map(({entries,...caption},index)=>{
     const y=top+pitch*index;
     const project=isometricProjection({x:planeX,y,unitX,unitY,unitZ:1});
     const board=boxFaces(project,[0,0,-GRID.depth],[width,depth,GRID.depth]);
-    const cells=clientVersions.flatMap((client,c)=>adapterVersions.map((adapter,a)=>{
+    const cells=entries.map(({c,a,active})=>{
       const u=c*GRID.step,v=a*GRID.step;
-      const active=request(runtime,client,adapter);
       const selected=c===candidate[0]&&a===candidate[1];
       const tray=boxFaces(project,[u+3,v+3,0],[GRID.step-6,GRID.step-6,GRID.tile]);
       const floor=[[u+1,v+1,0],[u+GRID.step-1,v+1,0],[u+GRID.step-1,v+GRID.step-1,0],[u+1,v+GRID.step-1,0]].map(project);
       const center=project([u+GRID.step/2,v+GRID.step/2,active?GRID.tile:0]);
       return {c,a,active,selected,tray,floor,center};
-    })).sort((a,b)=>a.c+a.a-b.c-b.a);
+    }).sort((a,b)=>a.c+a.a-b.c-b.a);
     const marker=cells.find(({selected})=>selected).center;
-    const trueCells=cells.filter(({active})=>active).length;
-    const status=request(runtime,selectedClient,selectedAdapter);
     const xKey=planeX+width*unitX+GRID.gutter;
     const names=clientVersions.map((_,index)=>({pos:project([(index+0.5)*GRID.step,-13,0]),label:fit(CLIENTS[index],TYPE_SCALE.smallStrong)}));
     const bands=adapterVersions.map((_,index)=>({pos:project([-13,(index+0.5)*GRID.step,0]),label:fit(ADAPTERS[index],TYPE_SCALE.smallStrong)}));
-    return {
-      board,cells,marker,y,xKey,status,names,bands,label:fit(runtime,TYPE_SCALE.bodyStrong), match:fit(localize(trueCells===1 ? "{0} supported pair" : "{0} supported pairs", [trueCells])),
-      verdict:fit(status?localize("Selected pair supported"):localize("Selected pair unsupported"),TYPE_SCALE.smallStrong),
-    };
+    return {board,cells,marker,y,xKey,names,bands,...caption};
   });
-  const keyY=top+pitch*runtimeVersions.length+12;
+  const keyY=top+pitch*runtimeVersions.length+GRID.keyGap;
   let keyX=17;
   let keyBottom=keyY;
-  const axisKeys=[
-    { title:localize("Client axis"), versions:clientVersions, codes:CLIENTS },
-    { title:localize("Adapter axis"), versions:adapterVersions, codes:ADAPTERS },
-  ].map(({title,versions,codes})=>{
-    const x=keyX, heading=fit(title,TYPE_SCALE.smallStrong);
-    let rowY=keyY+23;
+  const axes=[
+    { heading:fit(localize("Client axis"),TYPE_SCALE.smallStrong), versions:clientVersions, codes:CLIENTS },
+    { heading:fit(localize("Adapter axis"),TYPE_SCALE.smallStrong), versions:adapterVersions, codes:ADAPTERS },
+  ];
+  const firstRowY=keyY+Math.max(...axes.map(({heading})=>heading.height))+7;
+  const axisKeys=axes.map(({heading,versions,codes})=>{
+    const x=keyX;
+    let rowY=firstRowY;
     const rows=versions.map((name,index)=>{
       const text=fit(codes[index]+"  "+name);
       const y=rowY;
@@ -89,7 +101,7 @@ export function RuntimeCompatibilityLayersBody({layout}) {
   const paint=styleGeometry({...theme.options,cardFill:"solid",borderWeight:"none",shadow:"none"});
   return <g>
     <TitleBlock titleBlock={summary} x={14} y={0}/>
-    {layers.map(({board,cells,marker,y,xKey,status,names,bands,label,match,verdict},index)=><g key={index}>
+    {layers.map(({board,cells,marker,y,xKey,status,names,bands,label,match,verdict,matchY,verdictY},index)=><g key={index}>
       <StyleSolid faces={board} color={mixHex(colors.muted,colors.surface,0.73)} treatment={paint}/>
       {cells.map(({c,a,active,selected,tray,floor})=>{
         const color=selected?(status?valid:missing):valid;
@@ -106,9 +118,9 @@ export function RuntimeCompatibilityLayersBody({layout}) {
         color={colors.strong} lineWidth={1} lineOpacity={0.65} dash="dotted"/>}
       <Marker x={marker[0]} y={marker[1]} size="sm" color={status?valid:missing}/>
       <Connector x1={xKey-24} x2={xKey-6} y1={y+28} y2={y+28} lineWidth={1} color={status?valid:missing}/>
-      <TextLines x={xKey} y={y+17} textLines={label} textColor={colors.strong}/>
-      <TextLines x={xKey} y={y+17+label.height+4} textLines={match} textColor={colors.muted}/>
-      <TextLines x={xKey} y={y+17+label.height+match.height+8} textLines={verdict} textColor={status?validText:missingText}/>
+      <TextLines x={xKey} y={y+CAPTION.top} textLines={label} textColor={colors.strong}/>
+      <TextLines x={xKey} y={y+matchY} textLines={match} textColor={colors.muted}/>
+      <TextLines x={xKey} y={y+verdictY} textLines={verdict} textColor={status?validText:missingText}/>
     </g>)}
     {axisKeys.map(({x,heading,rows},group)=><g key={group}>
       <TextLines x={x} y={keyY} textLines={heading} textColor={colors.strong}/>

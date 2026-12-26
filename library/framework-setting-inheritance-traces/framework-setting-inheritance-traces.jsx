@@ -33,7 +33,8 @@ export function layoutSettingInheritanceTraces({ nodes, settings, overrides }, m
   const summary = wrapTitleBlock({
     eyebrow: localize("Scopes inheriting an override"),
     title: localize("{0} of {1} downstream scopes", [resolving, rows.length - 1]),
-    description: localize("{0} settings", [localize(overrides.length === 1 ? "{0} explicit override · " : "{0} explicit overrides · ", [overrides.length]) + settings.length]),
+    description: localize(overrides.length === 1 ? "{0} explicit override · " : "{0} explicit overrides · ", [overrides.length])
+      + localize("{0} settings", [settings.length]),
   }, { measureText, style: styleText(options), maxWidth: 450, wordCap: 483 });
   const top = summary.height + 57;
   const rowHeight = Math.max(REG.row, ...rows.flatMap(({ values }) => values.map(({ text, origin }) => text.height + origin.height + 23)));

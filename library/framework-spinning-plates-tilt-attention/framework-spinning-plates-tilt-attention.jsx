@@ -107,10 +107,13 @@ const extentOf = (points) => ({
 
 export function layoutSpinningPlates({ plates, maximum, unit, valueLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
+  const limit = localize.withUnit(localize.decimal(maximum), unit);
   const texts = plates.map((plate) => {
+    const value = localize.decimal(plate.value);
+    const score = unit === "%" && localize.language ? localize.percent(value) : value;
     const parts = [
       wrapLines(plate.name, { style: style.title, maxWidth: LABEL.width, wordCap: Infinity, measureText }),
-      wrapLines(`${plate.value} / ${maximum} ${unit}`, { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.width, wordCap: Infinity, measureText }),
+      wrapLines(`${score} / ${limit}`, { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.width, wordCap: Infinity, measureText }),
       wrapLines(plate.description, { style: TYPE_SCALE.small, maxWidth: LABEL.width, wordCap: Infinity, measureText }),
     ];
     return { parts, width: Math.max(...parts.map((part) => part.width)), height: parts.reduce((sum, part) => sum + part.height, 0) + LABEL.lineGap * 2 };
@@ -118,7 +121,7 @@ export function layoutSpinningPlates({ plates, maximum, unit, valueLabel }, meas
   const alone = plates.map((plate) => extentOf(plateOutline(plateAt(viewProjection(0, 0), plate, 0, maximum))));
   const reach = Math.max(...alone.map((extent) => extent.maxX)) - Math.min(...alone.map((extent) => extent.minX));
   const pitch = Math.ceil(Math.max(reach + PLATE_GAP, Math.max(...texts.map((text) => text.width)) + LABEL.gap));
-  const note = wrapLines(localize("Tilt is drawn to scale: {0}, level at 0 and steepest at {1} {2}. Speed strokes shrink as a plate tilts.", [valueLabel, maximum, unit]), {
+  const note = wrapLines(localize("Tilt is drawn to scale: {0}, level at 0 and steepest at {1}. Speed strokes shrink as a plate tilts.", [valueLabel, limit]), {
     style: TYPE_SCALE.small, maxWidth: Math.max(LABEL.noteWidth, pitch * plates.length), measureText,
   });
 

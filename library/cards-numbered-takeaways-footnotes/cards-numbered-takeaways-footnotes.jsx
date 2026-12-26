@@ -6,8 +6,7 @@ export function layoutTakeawayCards(takeaways, measureText, options) {
   const measured = takeaways.map((takeaway, index) => {
     const blocks = Object.fromEntries([["title", text.title], ["description", text.description]].map(([key, style]) => {
       const maxWidth = 240 * treatment.textScale;
-      const wordCap = Math.max(maxWidth, ...takeaway[key].split(/\s+/).map(word => Math.ceil(measureText(word, style))));
-      return [key, wrapLines(takeaway[key], { style, maxWidth, wordCap, measureText })];
+      return [key, wrapLines(takeaway[key], { style, maxWidth, wordCap: Infinity, measureText })];
     }));
     return { ...blocks, ordinal: measureLines([String(index + 1).padStart(2, "0")], { style: TYPE_SCALE.display, measureText }), pill: takeaway.footnote !== undefined ? measurePill(takeaway.footnote, { measureText }) : null };
   });

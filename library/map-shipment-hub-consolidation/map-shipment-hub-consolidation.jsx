@@ -32,7 +32,7 @@ export function layoutShipmentHubConsolidation({ unit, distanceUnit, origins, hu
   const fit = (value, style = TYPE_SCALE.small, maxWidth = 145) => wrapLines(value, { measureText, style, maxWidth, wordCap: Math.max(maxWidth + 29, Math.ceil(measureText(value, style))) });
   const summary = wrapTitleBlock({
     eyebrow: localize("Change in weighted distance"),
-    title: signed(diff) + " " + unit + " × " + distanceUnit,
+    title: localize.countedUnit(unit + " × " + distanceUnit).format(signed(diff)),
     description: localize("Via hub minus direct for the same {0} {1}", [amount(count), unit]),
   }, { measureText, style: styleText(options), maxWidth: 455, wordCap: 495 });
   const maxStroke = VIEW.maxTrack / count;

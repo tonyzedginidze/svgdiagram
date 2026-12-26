@@ -1,7 +1,7 @@
 import React from "react";
 import {
   BADGE_SIZES, Badge, Divider, Pill, ProgressBar, PROGRESS_BAR_SIZES, STATUS_TONES, StyleCard, TextLines, TitleBlock,
-  TYPE_SCALE, evenCeil, itemColors, measurePill, measureProgressLabel, styleGeometry, styleText,
+  evenCeil, itemColors, measurePill, measureProgressLabel, styleGeometry, styleText,
   useTheme, wrapEyebrow, wrapLines, wrapTitleBlock,
 } from "svgdiagram-ai/kit";
 import { progressShare } from "./values.js";
@@ -16,11 +16,7 @@ export function layoutStatusTable({ itemLabel, columns, statusLabel, rows }, mea
   const text = styleText(options);
   const { padding, gap, textScale } = treatment;
   const iconSize = BADGE_SIZES[treatment.icon].badgeSize;
-  const header = (label) => {
-    const block = wrapLines(label.toUpperCase(), { style: TYPE_SCALE.eyebrow, maxWidth: COLUMN.headerMax,
-      wordCap: COLUMN.wordCap, measureText });
-    return wrapEyebrow(label, { maxWidth: Math.max(COLUMN.headerMax, block.width), measureText });
-  };
+  const header = (label) => wrapEyebrow(label, { maxWidth: COLUMN.headerMax, wordCap: COLUMN.wordCap, measureText });
   const headers = [header(itemLabel), ...columns.map((column) => header(column.label)), ...(statusLabel ? [header(statusLabel)] : [])];
   const items = rows.map((row) => wrapTitleBlock({ title: row.title, description: row.description }, {
     maxWidth: COLUMN.itemMax, wordCap: COLUMN.wordCap * textScale, measureText, style: text,

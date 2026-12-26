@@ -93,7 +93,7 @@ export function layoutNested3DShells(parameters, measureText, options = {}, loca
   const pills = levels.map((_, index) => measurePill(String(index + 1).padStart(2, "0"), { measureText, size: "sm" }));
   const amountLabels = levels.map(level => {
     if (!hasValues) return null;
-    return measureAmountLabel(unit ? `${fmt(level.value)} ${unit}` : fmt(level.value), measureText);
+    return measureAmountLabel(localize.withUnit(fmt(level.value), unit), measureText);
   });
   const maxPillW = Math.max(...pills.map((p) => p.width));
 

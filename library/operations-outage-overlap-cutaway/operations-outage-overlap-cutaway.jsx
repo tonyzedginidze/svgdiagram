@@ -35,12 +35,13 @@ export function layoutOutageOverlap({ duration, services, outages }, measureText
   const summaryHeight = Math.max(...summary.map(({ height }) => height));
   const laneStart = summaryHeight + 33;
   const lanePitch = Math.max(PLOT.rowHeight, ...lanes.map(({ name }) => name.height + 10));
-  const seam = laneStart + lanePitch * lanes.length + 12;
-  const tickY = seam + maximum * PLOT.tier + 24;
   const laneLayout = lanes.map((lane, i) => ({
     name: lane.name, y: laneStart + lanePitch * (i + 0.5),
     bars: lane.outages.map(({ start, end }) => ({ x: x(start), width: x(end) - x(start) })),
   }));
+  const last = laneLayout.at(-1);
+  const seam = Math.max(laneStart + lanePitch * lanes.length + 12, last.y + last.name.height / 2 + 2 + profileTitle.height);
+  const tickY = seam + maximum * PLOT.tier + 24;
   return {
     lanes: laneLayout, segments, ticks, summary, laneStart, seam, tickY, startX, endX, maximum,
     profileTitle, tickTitle, counts: Array.from({ length: maximum + 1 }, (_, i) => label(String(i))),

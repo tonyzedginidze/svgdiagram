@@ -12,9 +12,12 @@
 git clone https://github.com/tonyzedginidze/svgdiagram.git
 cd svgdiagram
 npm install
-npm run build
-npm test
+npm run test:quick
 ```
+
+日常开发时，快速检查命令会构建项目并检查模板目录、SDK、CLI 和 MCP 服务器。要运行完整测试，请依次执行 `npm run build` 和 `npm test`。完整测试还会并行渲染所有语言的译文示例，最多使用两个工作线程，并按语言显示进度。
+
+维护者可运行 `npm run release:prepare` 一次完成构建和打包，再对解压后的文件运行完整测试。验证通过的压缩包和 SHA-256 校验值保存在 `releases/` 下。先用 `npm run release:publish -- --dry-run` 预览发布操作。`npm run release:publish` 会核对校验值并发布同一个压缩包。如有改动，请重新准备发布包。
 
 请让 React 和 React DOM 保持在同一版本系列。升级前，除了运行 Node.js 测试，还要执行 `NODE_ENV=production bun test test/oss.test.mjs`。在 Bun 1.3.8 的生产模式下，React DOM 19.3.1 曾经无法加载。我们已在 Bun 1.3.8 和 1.3.14 上验证过 19.2.9。
 

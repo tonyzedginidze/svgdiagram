@@ -58,11 +58,11 @@ const WIDEN = Object.freeze({ step: 4, attempts: 60 });
 
 // The signed change from one period to the next, with its share of the earlier value in whole percent, never shown as
 // no change when there is one.
-export function changeText(previous, next, format, percentSign = "%") {
+export function changeText(previous, next, format, formatPercent = englishLabels.percent) {
   const delta = sumAmounts([next, -previous]);
   const percent = Math.round(Math.abs((delta / previous) * 100));
   const sign = delta > 0 ? "+" : delta < 0 ? "-" : "";
-  return `${delta > 0 ? "+" : ""}${format(delta)} (${sign}${delta !== 0 && percent === 0 ? "<1" : percent}${percentSign})`;
+  return `${delta > 0 ? "+" : ""}${format(delta)} (${sign}${formatPercent(delta !== 0 && percent === 0 ? "<1" : percent)})`;
 }
 
 export function changeFormatter(bars, { prefix, suffix }, language) {

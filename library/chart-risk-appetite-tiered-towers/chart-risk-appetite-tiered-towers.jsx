@@ -79,11 +79,12 @@ export function layoutRiskTowers({ exposureLabel, prefix, suffix, risks }, measu
   const statuses = risks.map((risk) => exposureStatus(risk, localize));
   const pills = risks.map((risk) => measurePill(format(risk.exposure), { size: COLUMN.pillSize, measureText }));
   const statusPills = statuses.map((status) => measurePill(status.label, { size: COLUMN.pillSize, measureText }));
+  const statusWidth = Math.max(...statusPills.map((pill) => pill.width));
   const columnWidth = Math.max(...limitLabels.flat().map((label) => label.width), ...pills.map((pill) => pill.width));
   const columnPitch = 2 * reach + COLUMN.leader + columnWidth + COLUMN.trailing;
-  const nameWidth = Math.max(LABEL.minWidth, columnPitch - FLOOR.bandPadding * 2, ...statusPills.map((pill) => pill.width));
+  const nameWidth = Math.max(LABEL.minWidth, columnPitch - FLOOR.bandPadding * 2, statusWidth);
   const names = risks.map((risk) => wrapLines(risk.label, { style: style.title, maxWidth: nameWidth, wordCap: Math.max(nameWidth, LABEL.wordCap), measureText }));
-  const pitch = roundCoordinate(Math.max(columnPitch, ...names.map((name) => name.width + FLOOR.bandPadding * 2)) / (2 * half));
+  const pitch = roundCoordinate(Math.max(columnPitch, statusWidth + FLOOR.bandGap, ...names.map((name) => name.width + FLOOR.bandPadding * 2)) / (2 * half));
   const nameHeight = Math.max(...names.map((name) => name.height));
   const bandHeight = evenCeil(FLOOR.bandPadding * 2 + nameHeight + FLOOR.bandGap + statusPills[0].height);
 
@@ -97,6 +98,10 @@ export function layoutRiskTowers({ exposureLabel, prefix, suffix, risks }, measu
     return { step, levels, exposureZ, base, collar, columnEnd, pieces: towerPieces(levels, exposureZ) };
   });
   const standing = towers.flatMap((tower) => [...tower.collar, diagonalFloorPoint([tower.columnEnd, 1])]);
+  // The pitch separates neighbors but never moves the first tower. Extend the floor at both ends
+  // by the part of a centered status pill that reaches beyond the original label column.
+  const bandReach = (reach + Math.max(0, statusWidth - LABEL.minWidth) / 2) / half;
+  standing.push(diagonalFloorPoint([-bandReach, 1]), diagonalFloorPoint([2 * towers.at(-1).step + bandReach, 1]));
   const floorOutline = diagonalFloor(standing, [], FLOOR.margin);
 
   const unit = { unitX: half, unitY: half / Math.sqrt(3), unitZ: 1 };

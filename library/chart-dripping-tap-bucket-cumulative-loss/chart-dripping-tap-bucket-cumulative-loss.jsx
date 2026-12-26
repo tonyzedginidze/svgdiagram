@@ -120,7 +120,7 @@ function sceneExtent(scene) {
 function forecastText({ observations, timeUnit }, room, format, localize) {
   const latest = observations.at(-1);
   const periods = room / latest.value;
-  const count = Number.isInteger(periods) ? String(periods) : localize("about {0}", [Math.round(periods * 10) / 10]);
+  const count = Number.isInteger(periods) ? String(periods) : localize("about {0}", [localize.decimal(Math.round(periods * 10) / 10)]);
   return localize("Full in {0} {1} if the {2} lost in {3} repeats", [count, timeUnit, format(latest.value), latest.label]);
 }
 

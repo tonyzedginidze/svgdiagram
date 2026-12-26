@@ -1,6 +1,6 @@
 import React from "react";
 import {
-  englishLabels,
+  englishLabels, localeNumberFormat,
   Bracket, Connector, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, decimalIntegerGrid, evenCeil, extrudedWalls,
   extrusionFaces, measureBracket, mixHex, offsetBand, roundCoordinate, scopedId, styleGeometry, styleText, sumAmounts, useTheme, wrapEyebrow, wrapLines,
 } from "svgdiagram-ai/kit";
@@ -23,8 +23,7 @@ const BURNT = Object.freeze({ gap: 14, length: 0.9, wood: 0.5, curl: [3.4, -3, 1
 const LABEL = Object.freeze({ gap: 10, text: 200, apart: 14, lineGap: 2, keyGap: 6 });
 const BRACKET_DEPTH = measureBracket({}, { length: 100, shape: "square", side: "bottom" }).reach;
 
-const PERIOD_WORDS = Object.freeze({ day: "days", week: "weeks", month: "months" });
-export const TIME_UNITS = Object.freeze(Object.keys(PERIOD_WORDS));
+export const TIME_UNITS = Object.freeze(["day", "week", "month"]);
 
 // Whole matches: the starting amount and each period's spend as counts of unitValue, exactly on one decimal grid.
 export function checkMatchCounts({ capacity, unitValue, values }) {
@@ -46,7 +45,9 @@ export function checkMatchCounts({ capacity, unitValue, values }) {
 // Periods the remaining matches last at the latest period's burn, in tenths, marked ~ when rounded.
 function runwayText(remaining, latest, timeUnit, localize) {
   const tenths = Math.round((remaining * 10) / latest), exact = (remaining * 10) % latest === 0;
-  return `${exact ? "" : "~"}${tenths % 10 === 0 ? tenths / 10 : localize.decimal((tenths / 10).toFixed(1))} ${localize(PERIOD_WORDS[timeUnit])}`;
+  // The rounded value determines the unit form, including fractional and paucal forms in Polish.
+  const period = localeNumberFormat(localize.language, { style: "unit", unit: timeUnit, unitDisplay: "long" });
+  return `${exact ? "" : "~"}${period.format(tenths / 10)}`;
 }
 
 const textBlock = (lines) => ({

@@ -1,8 +1,8 @@
 {
   "id": "chart-waterfall-running-total",
   "title": "Waterfall · changes and closing total",
-  "description": "Show how one supplied finite signed opening value and 1–8 ordered changes produce a closing total. Changes have distinct labels up to 24 characters and finite signed values. The renderer computes the running totals; never invent balancing changes. Optional beforeLabel and afterLabel up to 16 characters name the opening and closing totals; omit both for Opening and Closing.",
-  "usageNote": "Show how one supplied finite signed opening value and 1–8 ordered changes produce a closing total. Changes have distinct labels up to 24 characters and finite signed values. The renderer computes the running totals; never invent balancing changes. Optional beforeLabel and afterLabel up to 16 characters name the opening and closing totals; omit both for Opening and Closing.",
+  "description": "Show how one supplied finite signed opening value and 1–8 ordered changes produce a closing total. Changes have distinct labels up to 24 characters and finite signed values. The renderer computes the running totals. Never invent balancing changes. Use beforeLabel for the opening total and afterLabel for the closing total. Both labels are required, must differ and can contain up to 16 characters each.",
+  "usageNote": "Show how one supplied finite signed opening value and 1–8 ordered changes produce a closing total. Changes have distinct labels up to 24 characters and finite signed values. The renderer computes the running totals. Never invent balancing changes. Use beforeLabel for the opening total and afterLabel for the closing total. Both labels are required, must differ and can contain up to 16 characters each.",
   "categories": [
     "chart"
   ],

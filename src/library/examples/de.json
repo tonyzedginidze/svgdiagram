@@ -1501,7 +1501,7 @@
     "M": "Mio."
   },
   "chart-forecast-miss-target": {
-    "Our estimates miss in the same direction": "Unsere Schätzungen weichen in dieselbe Richtung ab",
+    "Our estimates miss in the same direction": "Wir unterschätzen meist sowohl die Kosten als auch die Dauer",
     "Illustrative delivery review · final cost and duration against the approved estimate": "Beispiel einer Projektbilanz · tatsächliche Kosten und Dauer im Vergleich zur genehmigten Schätzung",
     "Cost": "Kosten",
     "Under budget": "Unter Budget",
@@ -5427,7 +5427,7 @@
     "High spot": "Hoher Kassakurs"
   },
   "finance-margin-mix-relief": {
-    "Services offset the hardware margin loss": "Dienstleistungen gleichen den Margenverlust bei Hardware aus",
+    "Services offset the hardware margin loss": "Dienstleistungen gleichen den negativen Deckungsbeitrag der Hardware aus",
     "Illustrative business-line mix · contribution after variable costs": "Beispiel für den Geschäftsmix · Deckungsbeitrag nach variablen Kosten",
     "USD M": "Mio. USD",
     "Subscriptions": "Abonnements",
@@ -5764,17 +5764,17 @@
   "framework-acronym-extruded-letters": {
     "PESTLE analysis for a European e-bike launch": "PESTLE-Analyse zum Europastart eines E-Bikes",
     "External forces shaping the 2027 market entry": "Externe Einflüsse auf den Markteintritt 2027",
-    "Political": "Politik",
+    "Political": "P · Politik",
     "City subsidies for e-bikes and new rules on cycle lanes in Paris and Berlin": "Städtische E-Bike-Zuschüsse und neue Radwegregeln in Paris und Berlin",
-    "Economic": "Wirtschaft",
+    "Economic": "E · Wirtschaft",
     "Rising battery cell costs and buyers trading cars for cheaper commuting": "Steigende Zellkosten und Umstieg vom Auto auf günstigere Pendelwege",
-    "Social": "Gesellschaft",
+    "Social": "S · Soziales",
     "Commuters return to offices three days a week and want to arrive fresh": "Pendler kehren drei Tage pro Woche ins Büro zurück und möchten frisch ankommen",
-    "Technological": "Technik",
+    "Technological": "T · Technik",
     "Lighter mid-drive motors and theft tracking built into every frame": "Leichtere Mittelmotoren und integrierte Diebstahlortung in jedem Rahmen",
-    "Legal": "Recht",
+    "Legal": "L · Recht",
     "EN 15194 certification and the 25 km/h assist limit for pedelecs": "Zertifizierung nach EN 15194 und Unterstützung bis 25 km/h bei Pedelecs",
-    "Environmental": "Umwelt",
+    "Environmental": "E · Umwelt",
     "Battery recycling duties under the EU Battery Regulation from 2027": "Pflichten zum Batterierecycling nach EU-Batterieverordnung ab 2027"
   },
   "framework-adoption-lifecycle-bell-segments-chasm-gap": {
@@ -12590,7 +12590,7 @@
     "Switch every region over and retire the legacy billing system": "Alle Regionen umstellen und das alte Abrechnungssystem abschalten"
   },
   "process-yield-inspection-trays": {
-    "Two inspection gates account for most rejects": "Zwei Prüfstellen verursachen den größten Teil des Ausschusses",
+    "Two inspection gates account for most rejects": "Zwei Prüfstellen sortieren die meisten fehlerhaften Teile aus",
     "Illustrative incoming lot · no replacements added": "Beispiel einer eingehenden Charge · kein Ersatz hinzugefügt",
     "Incoming check": "Eingangsprüfung",
     "Dimensional check": "Maßprüfung",
@@ -12695,7 +12695,7 @@
   "project-critical-path-network": {
     "Which work sets the launch date?": "Welche Arbeiten bestimmen den Starttermin?",
     "Illustrative project plan · finish-to-start dependencies": "Beispiel eines Projektplans · Ende-Anfang-Abhängigkeiten",
-    "days": "Tage",
+    "days": "d",
     "Define scope": "Umfang festlegen",
     "Configure": "Einrichten",
     "Prepare copy": "Texte vorbereiten",
@@ -14876,7 +14876,7 @@
     "Shared dashboards, roles and single sign-on for larger accounts.": "Gemeinsame Dashboards, Rollen und Einmalanmeldung für größere Kunden."
   },
   "timeline-advent-calendar-doors-countdown": {
-    "Twenty working days to the mobile app launch": "Zwanzig Arbeitstage bis zum Start der mobilen App",
+    "Twenty working days to the mobile app launch": "In 20 Arbeitstagen zum Start der mobilen App",
     "Day 14 of the release countdown": "Tag 14 des Release-Countdowns",
     "Release branch cut": "Release-Branch erstellt",
     "Feature freeze signed off": "Funktionsstopp freigegeben",
@@ -14937,7 +14937,7 @@
   },
   "timeline-dated-value-stems-proportional-axis-label-cards": {
     "How Lumen Health was funded": "So wurde Lumen Health finanziert",
-    "Fictional company, equity rounds since founding": "Fiktives Unternehmen, Eigenkapitalrunden seit Gründung",
+    "Fictional company, equity rounds since founding": "Fiktives Unternehmen, Finanzierungen seit der Gründung",
     "Amount raised": "Eingeworbener Betrag",
     "Total raised": "Insgesamt erhalten",
     "M": "Mio.",

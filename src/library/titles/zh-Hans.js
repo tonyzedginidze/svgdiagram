@@ -593,7 +593,7 @@ export default {
   "hub-side-columns-elbow-cards": "两侧卡片与折线连接图",
   "hub-spiral-hexagon-arms": "六边形旋臂辐射图",
   "hub-starburst-cones": "锥形光芒星爆图",
-  "hub-tapered-stem-branches": "渐细枝干分支图",
+  "hub-tapered-stem-branches": "自上向下渐宽的水滴分支图",
   "hub-umbrella-canopy-panels": "伞面分区主题图",
   "hub-winged-compass-facets": "双翼罗盘分面图",
   "infrastructure-rack-elevation": "服务器机柜立面图",

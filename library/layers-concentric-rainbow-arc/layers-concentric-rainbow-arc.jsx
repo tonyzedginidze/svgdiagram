@@ -87,7 +87,7 @@ function formatValueText(value, unit, fmt, localize) {
   const num = fmt(value);
   if (!unit) return num;
   if (/^[$€£¥]/.test(unit)) return `${unit[0]}${num}${unit.slice(1)}`;
-  if (unit === "%") return `${num}${localize.percent}`;
+  if (unit === "%") return localize.percent(num);
   return `${num} ${unit}`;
 }
 

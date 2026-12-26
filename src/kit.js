@@ -30,13 +30,15 @@ export { KEY_VALUE, KEY_VALUE_PROPS, KEY_VALUE_STYLE, KeyValue, measureKeyValue 
 
 export { TEXT_ANCHORS, TEXT_LINES_PROPS, TextLines, TitleBlock } from "./primitives/text-lines.jsx";
 export { TITLE_BLOCK_STYLE, centeredBaseline, measureLines, wordFitWidth, wrapEyebrow, wrapLines, wrapTitleBlock } from "./text/text-blocks.js";
+export { uppercaseText } from "./text/drawable-text.js";
+export { spaceSeparatedWords } from "./text/line-breaks.js";
 export { FONT_WEIGHTS, TYPE_SCALE } from "./text/type-scale.js";
 export { TextFitError } from "./text/text-fit-error.js";
 export { sumAmounts, sumAmountProducts, equalAmountSums, decimalIntegerGrid } from "./layout/amount-sum.js";
 export { rationalNumber } from "./layout/rational-number.js";
 export { sampleQuantile } from "./layout/sample-quantile.js";
 export { intersectAmountLines } from "./layout/amount-lines.js";
-export { amountFormatter } from "./text/amount-format.js";
+export { amountFormatter, localeNumberFormat, percentageValue } from "./text/amount-format.js";
 export { englishLabels } from "./library/label-formatter.js";
 export { quotedText } from "./text/quoted-text.js";
 

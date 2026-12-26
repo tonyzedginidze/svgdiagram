@@ -1,6 +1,6 @@
 # Vocabulary
 
-[简体中文](./zh-Hans/vocabulary.md) · [Deutsch](./de/vocabulary.md) · [Español](./es/vocabulary.md) · [Français](./fr/vocabulary.md) · [Português (Brasil)](./pt-BR/vocabulary.md) · [日本語](./ja/vocabulary.md)
+[简体中文](./zh-Hans/vocabulary.md) · [Deutsch](./de/vocabulary.md) · [Español](./es/vocabulary.md) · [Français](./fr/vocabulary.md) · [Português (Brasil)](./pt-BR/vocabulary.md) · [日本語](./ja/vocabulary.md) · [Bahasa Indonesia](./id/vocabulary.md) · [繁體中文](./zh-Hant/vocabulary.md) · [Tiếng Việt](./vi/vocabulary.md) · [한국어](./ko/vocabulary.md) · [Italiano](./it/vocabulary.md) · [Nederlands](./nl/vocabulary.md) · [Türkçe](./tr/vocabulary.md) · [Polski](./pl/vocabulary.md)
 
 Each field or option has a shared name and meaning. The template checker reads the English tables below. It rejects unknown names, incompatible types and changes to shared options beyond the label and default.
 

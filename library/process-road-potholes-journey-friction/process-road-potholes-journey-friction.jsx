@@ -107,8 +107,12 @@ export function layoutRoadPotholes({ stages, frictions }, measureText, options, 
     const text = wrapLines(stage.name, { style: TYPE_SCALE.smallStrong, maxWidth: SIGN.text, wordCap: Infinity, measureText });
     return { text, width: evenCeil(text.width + 2 * SIGN.padX), height: evenCeil(text.height + 2 * SIGN.padY) };
   });
+  const pills = frictions.map(({ kind, lossPercent }) => measurePill(
+    kind === "fixed" ? localize("Fixed · was {0}%", [lossPercent]) : localize("{0}% drop off", [lossPercent]),
+    { size: "sm", measureText },
+  ));
   const longestLabel = Math.max(...frictions.map(({ label }) => wordFitWidth(label, TYPE_SCALE.small, { maxWidth: SEGMENT.min - SEGMENT.gap, wordCap: Infinity, measureText })));
-  const segment = evenCeil(Math.max(SEGMENT.min, longestLabel + SEGMENT.gap, ...boards.map((board) => board.width + SEGMENT.gap)));
+  const segment = evenCeil(Math.max(SEGMENT.min, longestLabel + SEGMENT.gap, ...[...boards, ...pills].map(({ width }) => width + SEGMENT.gap)));
   const textWidth = segment - SEGMENT.gap;
   const length = segment * stages.length + 2 * ROAD.lead;
   const largest = Math.max(...frictions.map((friction) => friction.lossPercent));
@@ -128,9 +132,8 @@ export function layoutRoadPotholes({ stages, frictions }, measureText, options, 
     const offset = ROAD.width * HOLE.lane;
     const center = [u + frame.normal[0] * offset, frame.v + frame.normal[1] * offset];
     const hole = holeShape(center, frame, Math.sqrt(friction.lossPercent / largest), 7919 * (index + 1));
-    const pill = measurePill(friction.kind === "fixed" ? localize("Fixed · was {0}%", [friction.lossPercent]) : localize("{0}% drop off", [friction.lossPercent]), { size: "sm", measureText });
     const label = wrapLines(friction.label, { style: TYPE_SCALE.small, maxWidth: textWidth, measureText });
-    return { friction, stageIndex, u, hole, patch: friction.kind === "fixed" ? patchShape(center, frame, hole.area) : null, pill, label };
+    return { friction, stageIndex, u, hole, patch: friction.kind === "fixed" ? patchShape(center, frame, hole.area) : null, pill: pills[index], label };
   });
   const open = marks.filter((mark) => !mark.patch);
   const note = wrapLines(localize("Hole and patch areas are proportional to each point's drop-off; a patch shows the drop-off before its fix. Stage spacing shows order only."), { style: TYPE_SCALE.small, maxWidth: Math.min(NOTE.width, length), measureText });

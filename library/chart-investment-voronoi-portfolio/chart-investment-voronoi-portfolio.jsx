@@ -36,7 +36,7 @@ export function layoutInvestmentPortfolio({ unit, groups, allocations }, measure
     };
   });
   const summary = wrapTitleBlock({
-    eyebrow: localize("Portfolio total"), title: format(total) + " " + unit, description: localize("Cell area approximates share · percentages rounded"),
+    eyebrow: localize("Portfolio total"), title: localize.withUnit(format(total), unit), description: localize("Cell area approximates share · percentages rounded"),
   }, { measureText, style: styleText(options), maxWidth: 300, wordCap: 590 });
   const chartTop = summary.height + 22;
   const centerX = FIELD.radius + FIELD.edge;

@@ -1,6 +1,7 @@
 import React from "react";
 import { STATUS_TONES, STATUS_TONE_IDS } from "../color/palette.js";
 import { unsupportedCharacter } from "../fonts/font-registry.js";
+import { drawableText, uppercaseText } from "../text/drawable-text.js";
 import { BADGE_PROPS, BADGE_SIZE_KEYS, BADGE_VARIANTS, Badge, badgeLabelBlock, badgeLabelFontSize, badgeMaterial, requireBadgeLabelFits } from "./badge.jsx";
 import { DEPTHS, FINISHES } from "./finish.jsx";
 import { useTheme } from "../themes/theme-context.js";
@@ -52,13 +53,13 @@ export function avatarColor(name, palette) {
 
 // Two initials: the first letters of the first and last words (Maya Chen gives MC), or the first two letters of a
 // one-word name; words without a letter, such as a dash, are skipped.
-export function initials(name) {
-  const trimmed = requireAvatarName(name);
+export function initials(name, language) {
+  const trimmed = drawableText(requireAvatarName(name));
   const words = trimmed.split(/\s+/).filter((word) => /\p{L}/u.test(word));
   const letters = (word) => word.match(/\p{L}/gu);
   const result = !words.length ? [...trimmed][0]
     : words.length === 1 ? letters(words[0]).slice(0, 2).join("") : `${letters(words[0])[0]}${letters(words.at(-1))[0]}`;
-  const upper = result.toUpperCase();
+  const upper = uppercaseText(result, language);
   const unsupported = unsupportedCharacter(upper);
   if (unsupported) throw new RangeError(`Avatar initials of "${name}" contain "${unsupported}", which the fonts cannot draw`);
   return upper;
@@ -75,7 +76,7 @@ export function measureAvatar({ name, icon }, { size = BADGE_PROPS.size.default,
   }
   const fontSize = AVATAR_INITIALS_SIZES[size];
   if (fontSize === undefined) throw new RangeError(`Avatar initials need size ${Object.keys(AVATAR_INITIALS_SIZES)[0]} or larger; give an xs avatar an icon`);
-  const text = initials(name);
+  const text = initials(name, measureText.language);
   const label = badgeLabelBlock(text, { size, fontSize, measureText });
   const fittedSize = badgeLabelFontSize(label, { shape: BADGE_PROPS.shape.default, shell: true, radius: "full", ring: false });
   return { size, icon: null, label: fittedSize === fontSize ? label : badgeLabelBlock(text, { size, fontSize: fittedSize, measureText }) };

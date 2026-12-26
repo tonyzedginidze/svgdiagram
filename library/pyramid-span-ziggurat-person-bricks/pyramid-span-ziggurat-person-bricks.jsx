@@ -11,8 +11,8 @@ const VIEW = Object.freeze({ unit: 14, depthX: 5.6, depthY: 4 });
 // One brick per member: width and height across a column pitch of one unit, so neighbors keep a seam between them and
 // rows rest on each other; depth runs back from the front.
 const BRICK = Object.freeze({ width: 0.82, height: 0.82, depth: 2 });
-// Every layer lays its bricks in the same number of rows, so its width is its headcount: at least minRows, and enough
-// that no layer runs past maxColumns.
+// The largest layer sets a shared row limit so no layer exceeds maxColumns.
+// Smaller layers may occupy fewer rows. The brick count gives the exact number of members.
 const COURSE = Object.freeze({ minRows: 3, maxColumns: 36 });
 // Each layer stands on a slab thickness units thick that reaches margin units past its bricks on every side.
 const SLAB = Object.freeze({ thickness: 0.3, margin: 0.3 });

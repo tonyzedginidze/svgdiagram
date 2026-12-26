@@ -96,8 +96,11 @@ export function layoutRadar(
     r.y = y;
     y += r.name.height + 6 + r.value.height + gap;
   }
+  const scaleEnd = unit === "%" && localize.language
+    ? [localize.percent(fmt(scoreMax)), ""]
+    : [fmt(scoreMax), unit ? ` ${unit}` : ""];
   const scaleNote = wrapLines(
-    localize("Shared scale: 0 to {0}{1}. Values follow the clockwise dimension order, starting at the top.", [fmt(scoreMax), unit ? ` ${unit}` : ""]),
+    localize("Shared scale: 0 to {0}{1}. Values follow the clockwise dimension order, starting at the top.", scaleEnd),
     {
       style: style.description,
       maxWidth: plotWidth,

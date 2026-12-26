@@ -13,19 +13,20 @@ const CARD = Object.freeze({ inner: 170, textWidth: 200, unitGap: 6, pillShadow:
 
 function measuredBlock(text, style, measureText, maxWidth) {
   if (text === undefined) return null;
-  const wordCap = Math.max(maxWidth, ...text.split(/\s+/).map(word => Math.ceil(measureText(word, style))));
-  return wrapLines(text, { style, maxWidth, wordCap, measureText });
+  return wrapLines(text, { style, maxWidth, wordCap: Infinity, measureText });
 }
 export function layoutKpiCards(cards, measureText, options, localize = englishLabels) {
   const treatment = styleGeometry(options), style = styleText(options), badgeSize = BADGE_SIZES[treatment.icon].badgeSize;
   const shadow = cardShadowReach(options);
   const measured = cards.map(card => {
     const labelWidth = CARD.textWidth * treatment.textScale;
-    const cap = Math.max(labelWidth, ...card.label.split(/\s+/).map(word => Math.ceil(measureText(word, style.title))));
-    const label = wrapTitleBlock({ title: card.label }, { style, maxWidth: labelWidth, wordCap: cap, measureText });
+    const label = wrapTitleBlock({ title: card.label }, { style, maxWidth: labelWidth, wordCap: Infinity, measureText });
     const value = measuredBlock(card.value, TYPE_SCALE.display, measureText, CARD.textWidth);
-    const pill = card.delta === undefined ? null : measurePill(amountFormatter([card.delta], undefined, localize.language)(card.delta), { icon: DELTA_ICONS[card.direction], measureText });
-    const unit = measuredBlock(card.deltaUnit, TYPE_SCALE.small, measureText, CARD.textWidth);
+    const change = card.delta === undefined ? null : amountFormatter([card.delta], undefined, localize.language)(card.delta);
+    const percent = card.deltaUnit === "%" ? localize.percent(change) : null;
+    const prefixed = percent?.startsWith("%");
+    const pill = change === null ? null : measurePill(prefixed ? percent : change, { icon: DELTA_ICONS[card.direction], measureText });
+    const unit = prefixed ? null : measuredBlock(card.deltaUnit, TYPE_SCALE.small, measureText, CARD.textWidth);
     const description = measuredBlock(card.description, style.description, measureText, CARD.textWidth * treatment.textScale);
     const headerWidth = badgeSize + treatment.gap + label.width;
     const changeWidth = pill ? pill.width + (unit ? CARD.unitGap + unit.width : 0) : 0;

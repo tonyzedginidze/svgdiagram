@@ -22,7 +22,7 @@ export function layoutDupontFactorBridge({ periods }, measureText, options, loca
   const values=stages.map(([numerator, denominator])=>rationalNumber(numerator,denominator));
   const format=amountFormatter(values, undefined, localize.language);
   const fmt=(value)=>format(Number(value.toPrecision(4)));
-  const factor=(v,i)=>fmt(v*(i===0?100:1))+(i===0?localize.percent:"×");
+  const factor=(v,i)=>i===0?localize.percent(fmt(v*100)):fmt(v)+"×";
   const names=[localize("Net margin"),localize("Asset turnover"),localize("Equity multiplier")],numer=[localize("Net income"),localize("Revenue"),localize("Avg. assets")],denom=[localize("Revenue"),localize("Avg. assets"),localize("Avg. equity")];
   const factorsInfo=names.map((n,i)=>{
     const [from, fromDenominator]=stages[i];
@@ -31,7 +31,7 @@ export function layoutDupontFactorBridge({ periods }, measureText, options, loca
     return {title:line(n),numer:line(numer[i],TYPE_SCALE.small),denom:line(denom[i],TYPE_SCALE.small),before:line(factor(before[i],i)),after:line(factor(after[i],i)),effect:line(localize("{0} pp", [(effect>0?"+":"")+fmt(effect)])),effectValue:effect};
   });
   const rowNames=[a.label,b.label,localize("ROE effect")].map(s=>line(s));
-  const endpoints=[line(a.label+"  ·  "+fmt(values[0])+localize.percent),line(b.label+"  ·  "+fmt(values[3])+localize.percent)];
+  const endpoints=[line(a.label+"  ·  "+localize.percent(fmt(values[0]))),line(b.label+"  ·  "+localize.percent(fmt(values[3])))];
   const roe=line(localize("Return on equity"),styleText(options).title);
   const notes=line(localize("Values rounded to four significant digits"),TYPE_SCALE.small);
   const gutter=Math.max(89,...rowNames.map(r=>r.width+18));

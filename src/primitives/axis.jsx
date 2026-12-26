@@ -1,5 +1,6 @@
 import React from "react";
 import { roundCoordinate } from "../layout/coordinates.js";
+import { uppercaseText } from "../text/drawable-text.js";
 import { wrapEyebrow, wrapLines } from "../text/text-blocks.js";
 import { wrappingWords } from "../text/line-breaks.js";
 import { TextFitError } from "../text/text-fit-error.js";
@@ -65,7 +66,7 @@ export function measureAxis({ label, low, high }, { length, measureText }) {
   const endWidth = Math.max(ends.low?.width ?? 0, ends.high?.width ?? 0);
   const nameWidth = Math.floor(ends.low ? length - (endWidth + AXIS.nameGap) * 2 : length);
   const { size, weight } = TYPE_SCALE.eyebrow;
-  const name = nameWidth > 0 && measureText(label.toUpperCase(), { size, weight }) <= nameWidth ? wrapEyebrow(label, { maxWidth: nameWidth, measureText }) : null;
+  const name = nameWidth > 0 && measureText(uppercaseText(label, measureText.language), { size, weight }) <= nameWidth ? wrapEyebrow(label, { maxWidth: nameWidth, measureText }) : null;
   if (!name || name.lines.length > 1) {
     throw new TextFitError(`Axis label must fit on one line in ${Math.max(0, nameWidth)}px${ends.low ? " between the end labels" : ""}`);
   }

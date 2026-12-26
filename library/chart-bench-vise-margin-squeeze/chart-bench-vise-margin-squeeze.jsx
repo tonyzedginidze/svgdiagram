@@ -81,7 +81,7 @@ function viseParts(width) {
   };
 }
 
-const signedPoints = (value, localize) => localize("{0}{1} pts", [value > 0 ? "+" : value < 0 ? "-" : "", Math.abs(Math.round(value * 10) / 10)]);
+const signedPoints = (value, localize) => localize("{0}{1} pts", [value > 0 ? "+" : value < 0 ? "-" : "", localize.decimal(Math.abs(Math.round(value * 10) / 10))]);
 const percentText = (value, localize) => localize.decimal(`${Math.round(value * 10) / 10}%`);
 
 export function layoutBenchVise({ periods, leftLabel, rightLabel }, measureText, options, localize = englishLabels) {

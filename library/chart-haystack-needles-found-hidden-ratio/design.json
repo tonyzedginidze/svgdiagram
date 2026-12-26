@@ -1,7 +1,7 @@
 {
   "id": "chart-haystack-needles-found-hidden-ratio",
   "title": "Chart · needle in a haystack · cutaway mound with hidden needles · tray of found needles and dashed missing slots · hit and find rates",
-  "description": "A shaded haystack mound tagged with the total searched, its front wedge cut away to show the relevant items still hidden inside as needles. Beside it a tray holds one solid needle per found unit and a dashed outline for each unit still hidden, with the derived hit rate (relevant of total) and find rate (found of relevant) below.",
+  "description": "A shaded haystack mound tagged with the total searched, its front wedge cut away to show the relevant items still hidden inside as needles. The tray beside it shows solid needles for the finds and dashed outlines for what remains hidden. Each needle stands for the quantity shown in the key. Below the tray, the hit rate is the share of all items that are relevant, and the find rate is the share of relevant items found.",
   "usageNote": "Use to show a few relevant items inside a very large pool and how many of them were found: real intrusions among security alerts, strong candidates among applicants, fraudulent payments among transactions, defects among inspected parts. Needs the total searched, the relevant count and the found count. Stack size and needle positions are schematic. Not for trends over time, several categories, or ratios that are not rare finds.",
   "categories": [
     "chart",

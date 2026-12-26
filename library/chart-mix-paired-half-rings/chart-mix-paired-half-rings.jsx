@@ -20,7 +20,7 @@ export function layoutPairedMixRings({ countLabel, valueLabel, unit, segments },
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 155) => wrapLines(text, { style, measureText, maxWidth, wordCap: Math.max(maxWidth, 440) });
   const names = [fit(countLabel, TYPE_SCALE.bodyStrong, 146), fit(valueLabel, TYPE_SCALE.bodyStrong, 146)];
   const headingStyle = styleText(options).title;
-  const amounts = [fit(number(countTotal), headingStyle, 146), fit(number(valueTotal) + " " + unit, headingStyle, 146)];
+  const amounts = [fit(number(countTotal), headingStyle, 146), fit(localize.withUnit(number(valueTotal), unit), headingStyle, 146)];
   const headingHeight = Math.max(...names.map((name, i) => name.height + amounts[i].height + 5));
   const radiusX = RING.outer * RING.unitX * Math.SQRT2;
   const radiusY = RING.outer * RING.unitY * Math.SQRT2;

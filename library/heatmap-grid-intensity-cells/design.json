@@ -2,7 +2,7 @@
   "id": "heatmap-grid-intensity-cells",
   "title": "Heatmap · rows by columns · tiles shaded by value · value in every tile · scale bar",
   "description": "A grid of up to ten rows and twelve columns of tiles, shaded by their supplied numeric values and labeled with them. The legend carries common units and the value range; constant observations use a single-value key, and missing crossings are marked separately from zero.",
-  "usageNote": "Use to show how one measure varies across two lists, such as retention by signup week, activity by weekday and hour, or defects by team and month, with a number for each crossing. Not for text in the cells, categories without numbers, values with different units, good-or-bad ratings, or comparing named options.",
+  "usageNote": "Use to show how one measure varies across two lists, such as retention by signup week, activity by weekday and hour, or defects by team and month. Supply one number per observed crossing. Leave missing observations out so they remain distinct from zero. Not for text in the cells, categories without numbers, values with different units, good-or-bad ratings, or comparing named options.",
   "categories": [
     "chart"
   ],

@@ -1,5 +1,6 @@
 import { IGNORED_CODE_POINTS, unsupportedCharacter } from "../fonts/font-registry.js";
 import { drawableText } from "../text/drawable-text.js";
+import { percentageValue } from "../text/amount-format.js";
 import { resolveIcon } from "../icons/icon-sets.js";
 import { generatedIconId } from "../icons/icon-correction.js";
 
@@ -22,7 +23,7 @@ export function assertDrawableText(value, field) {
   const unsupported = unsupportedCharacter(text);
   if (unsupported) {
     const codePoint = unsupported.codePointAt(0).toString(16).toUpperCase().padStart(4, "0");
-    throw new TypeError(`${field} contains "${unsupported}" (U+${codePoint}), which the fonts cannot draw consistently across all bundled families and weights. Use supported Latin, Simplified Chinese or Japanese text. Use icons for symbols`);
+    throw new TypeError(`${field} contains "${unsupported}" (U+${codePoint}), which the fonts cannot draw consistently across all bundled families and weights. Use supported Latin-script, Chinese (Simplified or Traditional), Japanese or Korean text. Use icons for symbols`);
   }
 }
 
@@ -132,12 +133,10 @@ export function requireDistinctText(values, field) {
   }
 }
 
-const PERCENTAGE = /^\d{1,3}(?:[.,]\d{1,2})?\s?%$/;
-
 // An optional percentage label such as 32% or 7.5%, for conversion rates and shares.
 export function optionalPercentage(value, field) {
   const text = optionalPresentationText(value, field, { max: 6 });
-  if (text !== undefined && !PERCENTAGE.test(text)) throw new TypeError(`${field} must be a percentage such as 32% or 7.5%`);
+  if (text !== undefined && percentageValue(text, 2) === null) throw new TypeError(`${field} must be a percentage such as 32% or 7.5%`);
   return text;
 }
 

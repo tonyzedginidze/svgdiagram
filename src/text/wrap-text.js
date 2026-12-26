@@ -1,4 +1,4 @@
-import { graphemes, hasCjk, lineUnits } from "./line-breaks.js";
+import { graphemes, hasCjk, hasHangul, lineUnits } from "./line-breaks.js";
 import { TextFitError } from "./text-fit-error.js";
 
 function breakWord(word, maxWidth, style, measureText) {
@@ -25,7 +25,7 @@ const ELLIPSIS = "\u2026";
 function truncateLines(lines, maxLines, maxWidth, style, measureText, cjk) {
   if (lines.length <= maxLines) return lines;
   const last = lines[maxLines - 1];
-  const pieces = cjk ? lineUnits(last).map(({ text, space }, index) => (index ? space : "") + text) : graphemes(last);
+  const pieces = cjk ? lineUnits(last, true).map(({ text, space }, index) => (index ? space : "") + text) : graphemes(last);
   const ending = () => `${pieces.join("").trimEnd()}${ELLIPSIS}`;
   if (maxWidth !== undefined) {
     while (pieces.length && measureText(ending(), style) > maxWidth) pieces.pop();
@@ -44,12 +44,22 @@ export function wrapText(text, { maxWidth, style, measureText, longWords = "reje
   if (maxLines !== undefined && (!Number.isInteger(maxLines) || maxLines < 1)) throw new RangeError("maxLines must be a positive whole number");
   const lines = [];
   for (const paragraph of String(text ?? "").split("\n")) {
-    const words = lineUnits(paragraph);
+    let words = lineUnits(paragraph);
     const cjk = hasCjk(paragraph);
     if (!words.length) continue;
     if (maxWidth === undefined) {
       lines.push(words.map(({ text, space }, index) => (index ? space : "") + text).join(""));
       continue;
+    }
+    // Break Korean at spaces when possible. A long word can still wrap between
+    // syllable blocks, respecting the same punctuation and price boundaries.
+    if (hasHangul(paragraph)) {
+      words = words.flatMap(word => {
+        if (!hasHangul(word.text) || measureText(word.text, style) <= maxWidth) return [word];
+        const parts = lineUnits(word.text, true);
+        parts[0].space = word.space;
+        return parts;
+      });
     }
     let line = "";
     for (const { text: word, space } of words) {

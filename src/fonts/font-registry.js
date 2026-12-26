@@ -45,10 +45,8 @@ function firstUnsupported(text, allowCjk) {
     const codePoint = character.codePointAt(0);
     if (IGNORED_CODE_POINTS.includes(codePoint)) continue;
     if (character === "\n" || character === "\r" || character === "\t") continue;
-    if (!FONT_SUBSETS.some(({ id }) => subsetCovers(id, codePoint))) {
-      if (allowCjk && cjkSlice(character, "sc")) continue;
-      return character;
-    }
+    if (allowCjk && cjkSlice(character, "sc")) continue;
+    if (!FONT_SUBSETS.some(({ id }) => subsetCovers(id, codePoint))) return character;
     if (!commonCoverage.has(codePoint)) {
       const subsets = fontSubsetsFor(character);
       commonCoverage.set(codePoint, bundledCoverage().every((face) => [...subsets].some((subset) => face.get(subset).has(codePoint))));

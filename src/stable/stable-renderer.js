@@ -3,6 +3,7 @@ import { diagramContent, renderBodyMarkup } from "../export/compose-diagram.js";
 import { loadFont } from "../fonts/load-font.js";
 import { textLanguage } from "../fonts/font-families.js";
 import { diagramLabels } from "../library/diagram-labels.js";
+import { diagramLanguage } from "../library/diagram-languages.js";
 import { loadStableDefinition } from "../library/design-library.js";
 import { OptionError, resolveOptions } from "../options/option-schema.js";
 import { withTheme } from "../themes/theme-context.js";
@@ -37,15 +38,16 @@ const RENDER_FIELDS = ["body", "width", "height", "text"];
 // diagram is framed: that is chosen at export. Rendering needs no browser, so other options are a cheap re-render.
 export async function renderStableWithDefinition(definition, parameters, { theme = resolveTheme(), fontId = theme.fontId, options, language } = {}) {
   assertStableDefinition(definition);
+  language = diagramLanguage(language);
   let validated;
   try {
-    validated = definition.validate(parameters);
+    validated = definition.validate(parameters, { language });
   } catch (error) {
     throw new StableInvalidParametersError(error instanceof Error ? error.message : "Stable design parameters are invalid");
   }
   const resolved = designOptions(definition, options, theme);
   const styledTheme = resolveStyleTheme(theme, resolved);
-  const locale = textLanguage(language, JSON.stringify(validated));
+  const locale = language ?? textLanguage(undefined, JSON.stringify(validated));
   const font = await loadFont(fontId, locale);
   const rendered = await definition.render(validated, {
     fontId, measureText: font.measureText, glyphContours: font.glyphContours,

@@ -1,7 +1,7 @@
 {
   "id": "funnel-mirrored-paired-cohorts-shared-scale-spine-gaps",
   "title": "Funnel · two cohorts mirrored · shared count scale · stage spine · kept shares and gaps",
-  "description": "Two funnels share one exact count scale and the same three to six ordered stages: the first cohort's bands extend left and the second's right from a central spine of stage names, joined by tapered transitions. Each band end carries its exact count and the share kept from the previous stage; the spine carries the gap between the two kept shares in percentage points, and each side's header its overall conversion.",
+  "description": "Two mirrored funnels share a count scale and three to six stages. The first cohort's bands extend left from the central column of stage names and the second cohort's extend right. Tapered joins connect successive bands. Each band's exact count appears just beyond its end. From stage two on, the percentage retained from the previous stage appears below the count. The center shows the right-hand rate minus the left-hand rate in percentage points. The headers give overall conversion from first stage to last. A note below explains the scale and calculation. Rates and gaps are rounded separately, and a dash marks an undefined result.",
   "usageNote": "Use to compare two cohorts through the same funnel stages: A/B test variants, this quarter against last, mobile against desktop visitors, two regions' hiring pipelines, two channels' sign-up journeys. Shows where the two funnels diverge. Not for more than two cohorts, stages that differ between cohorts, counts that increase between stages, schematic funnels without counts, or flows that split and rejoin.",
   "categories": [
     "funnel",

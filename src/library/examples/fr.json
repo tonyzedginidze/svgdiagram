@@ -1501,7 +1501,7 @@
     "M": "M"
   },
   "chart-forecast-miss-target": {
-    "Our estimates miss in the same direction": "Nos estimations se trompent dans le même sens",
+    "Our estimates miss in the same direction": "Nous sous-estimons souvent les coûts et les délais",
     "Illustrative delivery review · final cost and duration against the approved estimate": "Exemple de bilan de livraison · coût et durée réels par rapport à l’estimation approuvée",
     "Cost": "Coût",
     "Under budget": "Sous le budget",
@@ -5427,7 +5427,7 @@
     "High spot": "Cours comptant haut"
   },
   "finance-margin-mix-relief": {
-    "Services offset the hardware margin loss": "Les services compensent la perte de marge sur le matériel",
+    "Services offset the hardware margin loss": "Les services compensent la marge négative du matériel après coûts variables",
     "Illustrative business-line mix · contribution after variable costs": "Exemple de répartition par activité · contribution après coûts variables",
     "USD M": "M$ US",
     "Subscriptions": "Abonnements",
@@ -12695,7 +12695,7 @@
   "project-critical-path-network": {
     "Which work sets the launch date?": "Quelles tâches fixent la date de lancement ?",
     "Illustrative project plan · finish-to-start dependencies": "Exemple de plan de projet · dépendances de fin à début",
-    "days": "jours",
+    "days": "j",
     "Define scope": "Définir le périmètre",
     "Configure": "Configurer",
     "Prepare copy": "Préparer les textes",
@@ -14876,7 +14876,7 @@
     "Shared dashboards, roles and single sign-on for larger accounts.": "Tableaux de bord partagés, rôles et SSO pour les grands comptes."
   },
   "timeline-advent-calendar-doors-countdown": {
-    "Twenty working days to the mobile app launch": "Vingt jours ouvrés avant la sortie de l’application mobile",
+    "Twenty working days to the mobile app launch": "Compte à rebours de 20 jours ouvrés avant la sortie de l’application mobile",
     "Day 14 of the release countdown": "Jour 14 du compte à rebours avant la sortie",
     "Release branch cut": "Branche de version créée",
     "Feature freeze signed off": "Gel des fonctions validé",
@@ -14937,7 +14937,7 @@
   },
   "timeline-dated-value-stems-proportional-axis-label-cards": {
     "How Lumen Health was funded": "Financement de Lumen Health",
-    "Fictional company, equity rounds since founding": "Entreprise fictive, levées de fonds propres depuis sa création",
+    "Fictional company, equity rounds since founding": "Financements d’une entreprise fictive depuis sa création",
     "Amount raised": "Montant levé",
     "Total raised": "Total levé",
     "M": "M",

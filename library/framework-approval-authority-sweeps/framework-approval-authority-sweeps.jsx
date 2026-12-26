@@ -38,7 +38,8 @@ export function layoutApprovalAuthoritySweeps({unit, maximum, roles}, measureTex
   const sideTitle = fit(localize("ROLE  ·  INCLUSIVE CEILING"),TYPE_SCALE.smallStrong,230);
   const beyond = fit(localize("Above {0} {1} · no listed role", [fmt(ceiling), unit]),TYPE_SCALE.smallStrong,220);
   const axis = fit(localize("Amount ({0})", [unit]),TYPE_SCALE.smallStrong);
-  let rowY = summary.height+80;
+  const sideTitleY = summary.height+47;
+  let rowY = Math.max(summary.height+80,sideTitleY+sideTitle.height+17);
   const rings = roles.map(({name,maximum:limit},i)=>{
     const radius = outer-12-(roles.length-1-i)*24;
     const end = angle(limit);
@@ -57,7 +58,7 @@ export function layoutApprovalAuthoritySweeps({unit, maximum, roles}, measureTex
   });
   const foot = Math.max(cy+65,rowY+beyond.height+18);
   return {
-    summary, projection, rings, ticks, band, beyond, sideTitle, axis, side, rowY,
+    summary, projection, rings, ticks, band, beyond, sideTitle, sideTitleY, axis, side, rowY,
     axisPath:a(outer+10,sweep.start,sweep.end), width:evenCeil(side+249), height:evenCeil(foot),
     datum:[[cx-outer,cy],[cx-48,cy]], cut:[point(48,maxAngle),point(outer+7,maxAngle)],
   };
@@ -98,7 +99,7 @@ export function ApprovalAuthoritySweepsBody({layout}) {
       <TextLines x={at[0]} y={at[1]-label.height/2} anchor={anchor} textLines={label} textColor={colors.muted}/>
     </g>)}
     <TextLines x={projection.cx} y={projection.cy+34} textLines={axis} anchor="middle" textColor={colors.muted}/>
-    <TextLines x={side} y={summary.height+47} textLines={sideTitle} textColor={colors.muted}/>
+    <TextLines x={side} y={layout.sideTitleY} textLines={sideTitle} textColor={colors.muted}/>
     <TextLines x={side} y={rowY-6} textLines={beyond} textColor={colors.strong}/>
   </g>;
 }

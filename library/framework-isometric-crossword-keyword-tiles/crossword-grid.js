@@ -1,8 +1,10 @@
+import { uppercaseText } from "svgdiagram-ai/kit";
+
 // The crossword the hub word and its satellites make: the hub across row 0, each satellite down one hub column through a
 // letter they share. Two words in neighboring columns may not hold tiles in the same row off the hub, or they would
 // spell an unintended across word, so every placement keeps each tile's side neighbors empty.
-export function crosswordGrid(hubLabel, satelliteLabels) {
-  const hub = hubLabel.toUpperCase(), words = satelliteLabels.map((label) => label.toUpperCase());
+export function crosswordGrid(hubLabel, satelliteLabels, language) {
+  const hub = uppercaseText(hubLabel, language), words = satelliteLabels.map((label) => uppercaseText(label, language));
   const choices = words.map((word) => [...hub].flatMap((letter, column) => [...word].flatMap((own, cross) => (own === letter ? [{ column, cross }] : []))));
   choices.forEach((list, index) => {
     if (!list.length) throw new TypeError(`satellites[${index}].label shares no letter with the hub label`);

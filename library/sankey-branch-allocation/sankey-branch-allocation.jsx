@@ -1,12 +1,12 @@
 import React from "react";
-import { Surface, TitleBlock, layoutSankey, mixHex, readableInk, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
+import { Surface, TitleBlock, englishLabels, layoutSankey, mixHex, readableInk, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
-export function measure({ label, rows, unit }, measureText, options) {
+export function measure({ label, rows, unit }, measureText, options, localize = englishLabels) {
   const groups = [...new Set(rows.map(r => r.group))], total = rows.reduce((sum, r) => sum + r.value, 0);
   const records = [{ id: "root", name: label, value: total },
     ...groups.map((g, i) => ({ id: "g" + i, group: i, name: g, value: rows.filter(r => r.group === g).reduce((sum, r) => sum + r.value, 0) })),
     ...rows.map((r, i) => ({ id: "r" + i, group: groups.indexOf(r.group), name: r.label, value: r.value }))];
-  for (const r of records) r.block = wrapTitleBlock({ title: r.name, description: `${r.value} ${unit}` }, { measureText, style: styleText(options), maxWidth: 125, wordCap: 510 });
+  for (const r of records) r.block = wrapTitleBlock({ title: r.name, description: localize.withUnit(r.value, unit) }, { measureText, style: styleText(options), maxWidth: 125, wordCap: 510 });
   const nodeWidth = Math.max(...records.map(r => r.block.width + 18)), textHeight = Math.max(...records.map(r => r.block.height));
   const width = 3 * nodeWidth + 160, h = (textHeight + 16) * rows.length + 60;
   const links = records.slice(1).map(r => ({ source: r.id.startsWith("g") ? "root" : "g" + r.group, target: r.id, value: r.value }));

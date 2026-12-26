@@ -45,11 +45,13 @@ export function layoutSingleServerQueue({ unit, jobs }, measureText, options, lo
   const rightEdge = Math.max(...waitValues.map(({ width }) => width), waitLabel.width);
   const width = evenCeil(right + QUEUE.gap + rightEdge + QUEUE.inset);
   const x = (value) => roundCoordinate(left + span * scale.position(value));
-  const lane = Math.max(QUEUE.lane, ...[...laneLabels, ...waitValues].map(({ height }) => height + 10));
-  const top = titleHeight + QUEUE.top;
-  const seam = top + lane * schedule.length + 12;
-  const depth = Math.max(43, maximum * QUEUE.waitingStep + 12);
-  const bottom = seam + depth;
+  const lanePadding = 5;
+  const lane = Math.max(QUEUE.lane, ...[...laneLabels, ...waitValues].map(({ height }) => height + 2 * lanePadding));
+  const top = titleHeight + Math.max(QUEUE.top, tickHeading.height + 4, waitLabel.height + 4, ...key.map(({ height }) => height + 11));
+  const tickHeadingY = top - tickHeading.height - 4;
+  const waitLabelY = top - waitLabel.height - 4;
+  const queueLabelY = top + lane * schedule.length - lanePadding;
+  const seam = queueLabelY + queueLabel.height + 1;
   const rows = schedule.map(({ arrival, start, finish }, i) => ({
     x1: x(arrival), x2: x(start), x3: x(finish), y: top + lane * (i + 0.5),
     label: laneLabels[i], wait: waitValues[i],
@@ -70,11 +72,13 @@ export function layoutSingleServerQueue({ unit, jobs }, measureText, options, lo
     const text = laneLabels[index];
     return widest.end - widest.from > text.width + 9 ? { ...widest, text } : null;
   }).filter(Boolean);
+  const waitingStep = Math.max(QUEUE.waitingStep, ...highlights.map(({ text }) => text.height + 5));
+  const bottom = seam + Math.max(43, maximum * waitingStep + 12);
   return {
     blocks, rows, ticks: tickTexts.map((text, i) => ({ text, x: x(scale.ticks[i]) })),
     titleHeight, left, right, top, seam, bottom, queueLabel, waitLabel, key, axisLabel, tickHeading, width,
     height: evenCeil(bottom + tickTexts[0].height + axisLabel.height + 27),
-    profile, highlights,
+    profile, highlights, waitingStep, tickHeadingY, waitLabelY, queueLabelY,
     levels: Array.from({ length: maximum }, (_, index) => text(String(index + 1))),
   };
 }
@@ -83,13 +87,14 @@ export function SingleServerQueueBody({ layout }) {
   const theme = useTheme();
   const { colors } = theme;
   const { blocks, rows, ticks, titleHeight, left, right, top, seam, bottom, queueLabel, waitLabel, key, axisLabel, tickHeading, profile, levels, highlights } = layout;
+  const { waitingStep, tickHeadingY, waitLabelY, queueLabelY } = layout;
   const accent = colors.accent;
   const hatch = scopedId("queue-waiting-interval", [accent, colors.surface]);
   const ground = theme.grounds[0].background;
   const waitTint = mixHex(accent, colors.surface, 0.93);
   const loss = readableInk(mixHex(accent, colors.surface, 0.58), colors.contrast, waitTint, 3);
   const serviceInk = [ground, waitTint].reduce((ink, fill) => readableInk(ink, colors.contrast, fill, 3), accent);
-  const outline = profile.map(({ end, waiting }) => `V${seam + waiting.length * QUEUE.waitingStep}H${end}`).join("");
+  const outline = profile.map(({ end, waiting }) => `V${seam + waiting.length * waitingStep}H${end}`).join("");
   const palette = seriesColors(rows.length, { palette: colors.palette, theme });
   const queueTints = palette.map((hue) => mixHex(hue, colors.surface, 0.68));
   const queueInk = [ground, ...queueTints].reduce((ink, fill) => readableInk(ink, colors.contrast, fill, 3), accent);
@@ -99,8 +104,8 @@ export function SingleServerQueueBody({ layout }) {
       <path d="M0 0V5" stroke={loss} strokeWidth={1.6} />
     </pattern></defs>
     {blocks.map((titleBlock, i) => <TitleBlock key={i} x={left + (i ? Math.max(170, blocks[0].width + 24) : 0)} y={0} titleBlock={titleBlock} />)}
-    <TextLines x={left - 13} y={top - 20} textLines={tickHeading} anchor="end" textColor={colors.muted} />
-    <TextLines x={right + QUEUE.gap} y={top - 20} textLines={waitLabel} textColor={colors.muted} />
+    <TextLines x={left - 13} y={tickHeadingY} textLines={tickHeading} anchor="end" textColor={colors.muted} />
+    <TextLines x={right + QUEUE.gap} y={waitLabelY} textLines={waitLabel} textColor={colors.muted} />
     {key.map((text, i) => {
       const x = left + (i ? key[0].width + 30 : 0);
       return <g key={i}>
@@ -122,19 +127,19 @@ export function SingleServerQueueBody({ layout }) {
       <rect x={x2} y={y - QUEUE.parcel / 2} width={x3 - x2} height={QUEUE.lip} fill={mixHex(serviceInk, colors.surface, 0.28)} />
       <Connector x1={x1} x2={x1} y1={y - QUEUE.parcel / 2 - 3} y2={y + QUEUE.parcel / 2 + 3} lineWidth={1} color={colors.strong} />
     </g>)}
-    <TextLines x={left - 13} y={seam - queueLabel.height - 1} textLines={queueLabel} anchor="end" textColor={colors.strong} />
+    <TextLines x={left - 13} y={queueLabelY} textLines={queueLabel} anchor="end" textColor={colors.strong} />
     {levels.map((text, i) => {
-      const y = seam + (i + 1) * QUEUE.waitingStep;
+      const y = seam + (i + 1) * waitingStep;
       return <g key={i}>
         <Connector x1={left} x2={right} y1={y} y2={y} lineWidth={1} lineOpacity={0.65} dash="dotted" />
         <TextLines x={left - 7} y={y - text.height / 2} textLines={text} anchor="end" textColor={colors.muted} />
       </g>;
     })}
     {profile.map(({ from, end, waiting }, i) => waiting.map((job, place) =>
-      <rect key={i + "-" + job} x={from} y={seam + place * QUEUE.waitingStep} width={end - from} height={QUEUE.waitingStep}
+      <rect key={i + "-" + job} x={from} y={seam + place * waitingStep} width={end - from} height={waitingStep}
         fill={queueTints[job]} stroke={colors.surface} strokeWidth={0.7} />))}
     {highlights.map(({ from, end, place, text }, i) =>
-      <TextLines key={i} x={(from + end) / 2} y={seam + place * QUEUE.waitingStep + (QUEUE.waitingStep - text.height) / 2}
+      <TextLines key={i} x={(from + end) / 2} y={seam + place * waitingStep + (waitingStep - text.height) / 2}
         textLines={text} anchor="middle" textColor={colors.strong} />)}
     <path d={`M${left} ${seam}${outline}`} fill="none" stroke={queueInk} strokeWidth={1.6} />
     <Connector x1={left} x2={right} y1={seam} y2={seam} lineWidth={1} />

@@ -23,6 +23,7 @@ import {
   styleGeometry,
   styleText,
   textOn,
+  uppercaseText,
   useTheme,
   wrapLines,
 } from "svgdiagram-ai/kit";
@@ -156,7 +157,7 @@ export function layoutOrbitalCore(parameters, measureText, options = {}, localiz
   const orbitRadius = evenCeil(Math.max(ORBIT.minOrbitRadius, minOrbitForCards, minOrbitForCore));
 
   // 4. Measure foundation bar content so total diagram width accommodates both orbital assembly and foundation bar.
-  const foundationPill = measurePill(foundation.label.toUpperCase(), { size: "sm", measureText });
+  const foundationPill = measurePill(uppercaseText(foundation.label, measureText.language), { size: "sm", measureText });
   const foundationTitle = measureLines([foundation.title], { style: TYPE_SCALE.bodyStrong, measureText });
   const foundationComponents = foundation.components.map((component) => {
     const labelBlock = measureLines([component.label], { style: TYPE_SCALE.smallStrong, measureText });

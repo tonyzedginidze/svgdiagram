@@ -167,7 +167,7 @@ function forecastText({ observations, minimum, timeUnit }, format, localize) {
   const drop = sumAmounts([previous.value, -latest.value]);
   const periods = sumAmounts([latest.value, -minimum]) / drop;
   const rounded = Math.round(periods * 10) / 10;
-  const count = Number.isInteger(periods) ? String(periods) : localize("about {0}", [rounded]);
+  const count = Number.isInteger(periods) ? String(periods) : localize("about {0}", [localize.decimal(rounded)]);
   return localize("Reached in {0} {1} if the {2} drop from {3} to {4} repeats", [count, timeUnit, format(drop), previous.label, latest.label]);
 }
 

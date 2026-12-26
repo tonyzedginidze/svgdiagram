@@ -94,7 +94,8 @@ export function layoutConsolidatingClusters(parameters, measureText, options, lo
   const { unit, stages } = parameters;
   const format = amountFormatter(stages.map((stage) => stage.count), undefined, localize.language);
   const clusters = stages.map((stage, index) => buildCluster(stage.count, gapAt(index, stages.length, stage.count)));
-  const texts = stages.map((stage) => measureStage(stage, unit, format, style, measureText));
+  const { first: unitFirst, text: unitText } = localize.countedUnit(unit, { includesOne: true });
+  const texts = stages.map((stage) => measureStage(stage, unitText, format, style, measureText));
   const reach = ENVELOPE.edge * VIEW.unitX, column = Math.max(LABEL.width, ...texts.map((text) => text.width));
   const differences = stages.slice(1).map((stage, index) => wrapLines(`-${format(stages[index].count - stage.count)}`, { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.width, wordCap: Infinity, measureText }));
   const pitch = Math.max(reach * 2 + ARROW.span, column + LABEL.columnGap, ...differences.map((lines) => reach * 2 + ARROW.clear * 2 + lines.width + ARROW.clear * 2));
@@ -120,13 +121,14 @@ export function layoutConsolidatingClusters(parameters, measureText, options, lo
   const noteTop = textBottom + NOTE.gap;
   return {
     width: evenCeil(right + padding), height: evenCeil(noteTop + note.height + padding),
-    solids, labels, arrows, note: { lines: note, x: padding, y: roundCoordinate(noteTop) },
+    solids, labels, unitFirst, arrows, note: { lines: note, x: padding, y: roundCoordinate(noteTop) },
   };
 }
 
 export function ConsolidatingClustersBody({ layout, options }) {
   const theme = useTheme(), { colors } = theme;
   const accent = options.accent ?? colors.accent;
+  const order = layout.unitFirst ? ["units", "value"] : ["value", "units"];
   const paint = { ...styleGeometry(options), options: { ...options, cardFill: "solid", borderWeight: "none", shadow: "none" } };
   const cubeId = (index) => scopedId("consolidating-cube", [accent, ...layout.solids[index].prototype.top.flat(), ...layout.solids[index].prototype.right.flat()]);
   return <g>
@@ -145,8 +147,9 @@ export function ConsolidatingClustersBody({ layout, options }) {
     </g>)}
     {layout.labels.map((label, index) => <g key={index}>
       <TextLines textLines={label.heading} x={label.center} y={label.top} anchor="middle" textColor={colors.strong} />
-      <TextLines textLines={label.value} x={roundCoordinate(label.center - label.countWidth / 2)} y={label.top + label.countTop} textColor={accentShade(accent, theme)} />
-      <TextLines textLines={label.units} x={roundCoordinate(label.center - label.countWidth / 2 + label.value.width + LABEL.unitGap)} y={label.top + label.countTop} textColor={colors.muted} />
+      {order.map((part, i) => <TextLines key={part} textLines={label[part]}
+        x={roundCoordinate(label.center - label.countWidth / 2 + (i ? label[order[0]].width + LABEL.unitGap : 0))}
+        y={label.top + label.countTop} textColor={part === "value" ? accentShade(accent, theme) : colors.muted} />)}
       <TextLines textLines={label.description} x={label.center} y={label.top + label.descriptionTop} anchor="middle" textColor={colors.muted} />
     </g>)}
     <TextLines textLines={layout.note.lines} x={layout.note.x} y={layout.note.y} textColor={colors.muted} />

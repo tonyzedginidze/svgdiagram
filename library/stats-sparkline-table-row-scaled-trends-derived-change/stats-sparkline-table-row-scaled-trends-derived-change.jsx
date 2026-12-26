@@ -63,10 +63,7 @@ export function layoutSparklineTable({ itemLabel, valueLabel, changeLabel, targe
   const hasIcons = metrics[0].icon !== undefined;
   const iconSize = BADGE_SIZES[treatment.icon].badgeSize;
   const hasTargets = metrics.some((metric) => metric.target !== undefined);
-  const header = (label) => {
-    const cap = Math.max(COLUMN.headerMax, ...label.toUpperCase().split(/\s+/).map((word) => Math.ceil(measureText(word, TYPE_SCALE.eyebrow))));
-    return wrapEyebrow(label, { maxWidth: COLUMN.headerMax, wordCap: cap, measureText });
-  };
+  const header = (label) => wrapEyebrow(label, { maxWidth: COLUMN.headerMax, wordCap: Infinity, measureText });
   const span = `${categories[0]} – ${categories.at(-1)}`;
   const headers = { item: header(itemLabel), trend: header(span), value: header(valueLabel), change: header(changeLabel), ...(hasTargets && { target: header(targetLabel) }) };
   const rows = metrics.map((metric) => measureRow(metric, { measureText, text, maxWidth: COLUMN.itemMax * treatment.textScale }, localize));

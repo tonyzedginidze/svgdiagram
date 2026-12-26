@@ -2,7 +2,7 @@
   "id": "timeline-relay-track-baton-exchange-zones",
   "title": "Timeline · solid relay lane with each owner's leg to a true date scale · split exchange zones for overlaps · broken lane and dropped baton for gaps",
   "description": "Three to six consecutive phases run along one solid relay lane seen in three-quarter view, each a colored length of track whose length is its elapsed days on one shared scale. Where two phases overlap the lane splits into both owners' colors between white exchange-zone lines with a baton lying across the seam; where a gap separates them the lane breaks open and a baton lies dropped beside it. Each leg leads up to its numbered owner, phase name and dates, and each handoff has a pill below giving the derived overlap or gap in days.",
-  "usageNote": "Use for three to six dated handoffs from one owner to the next: project phases moving between teams, shift or on-call coverage, leadership or vendor transitions, a product passing from build to support. Lengths are true elapsed days and overlaps and gaps are derived from the dates. Not for parallel workstreams, more than two owners at once, undated stages or recurring cycles.",
+  "usageNote": "Use for three to six dated phases with two to five handoffs between successive owners. Examples include project phases moving between teams, shift or on-call coverage, changes in leadership or vendors, and a product passing from development to support. Lengths are true elapsed days and overlaps and gaps are derived from the dates. Not for parallel workstreams, more than two owners at once, undated stages or recurring cycles.",
   "categories": [
     "timeline",
     "roadmap"

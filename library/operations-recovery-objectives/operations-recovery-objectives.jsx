@@ -33,16 +33,16 @@ export function layoutRecoveryObjectives({ checkpoints, steps, recoveryPointTarg
   ].map(({ time, label, phase, value }) => ({
     x: x(time), y: y(value ?? 100), phase, label,
     name: line(label), at: line((time > 0 ? "+" : "") + format(time) + " h", TYPE_SCALE.small),
-    level: value === undefined ? null : line(format(value) + localize.percent, TYPE_SCALE.small),
+    level: value === undefined ? null : line(localize.percent(format(value)), TYPE_SCALE.small),
   }));
   const chart = `M${x(0)} ${base}` + steps.map(({ time, value }) => "H" + x(time) + "V" + y(value)).join("") + "H" + right;
   const panel = right + 35;
   const amountWidth = Math.max(24, ...marks.map(({ at }) => at.width));
   const serviceWidth = Math.max(42, ...marks.map(({ level }) => level?.width ?? 0));
   const amountX = panel + 15 + Math.max(...marks.map(({ name }) => name.width)) + amountWidth + 15;
-  const width = evenCeil(amountX + serviceWidth + 20);
   const history = line(localize("Recovery log"));
   const serviceHeading = line(localize("Service"), TYPE_SCALE.small);
+  const width = evenCeil(Math.max(amountX + serviceWidth + 20, panel + history.width + 12 + serviceHeading.width + 3));
   const captionY = 205 + Math.max(22, ...metrics.map(({ height }) => height + 5));
   return {
     width, height: evenCeil(Math.max(259, captionY + note.height + 16, 57 + marks.length * 25)),

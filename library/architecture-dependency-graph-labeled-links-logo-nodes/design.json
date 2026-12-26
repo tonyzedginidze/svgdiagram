@@ -1,8 +1,8 @@
 {
   "id": "architecture-dependency-graph-labeled-links-logo-nodes",
   "title": "Architecture · dependency graph · layered flow · labeled links · logo node cards",
-  "description": "Measured component cards placed in layers by the direction of their links, joined by orthogonal links routed around the cards, each optionally labeled with its protocol or what flows, with cycles and two-way links allowed.",
-  "usageNote": "Use for three to twelve components that call or depend on each other with no fixed tiers, such as a microservice call map, a service dependency graph, or data lineage between systems, with links labeled by protocol or what flows (gRPC, REST, events). Not for components grouped in networks, subnets, or accounts (use the grouped-panels architecture), stacked layers, data pipelines in stages, process flows, org charts, or comparisons.",
+  "description": "Cards with component logos are sized to their contents and arranged in layers by link direction. Two to fourteen links follow right angles around the cards. Cycles and two-way connections are supported. To show protocols or data flows, label every link. You can also leave all links unlabeled.",
+  "usageNote": "Use for 3–10 components that call or depend on each other with no fixed tiers, such as a microservice call map, a service dependency graph, or data lineage between systems, with links labeled by protocol or what flows (gRPC, REST, events). Not for components grouped in networks, subnets, or accounts (use the grouped-panels architecture), stacked layers, data pipelines in stages, process flows, org charts, or comparisons.",
   "categories": [
     "architecture"
   ],

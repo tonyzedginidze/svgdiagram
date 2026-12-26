@@ -6,6 +6,7 @@ import { join, resolve } from "node:path";
 import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 import { catalogText } from "../dist/library/localized-catalog.js";
+import { verifyExamples } from "./render-examples.mjs";
 import {
   DIAGRAM_LANGUAGES,
   FEATURED_DESIGN_IDS,
@@ -21,6 +22,18 @@ import {
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const CLI = resolve(ROOT, "bin", "svgdiagram.js");
+const quick = process.argv[2] === "--quick";
+const regionalExamples = [
+  ["id-ID", "id", "Ringkasan pendapatan"],
+  ["zh-TW", "zh-Hant", "門市營收（第四季）"],
+  ["vi-VN", "vi", "Tỷ lệ chuyển đổi"],
+  ["ko-KR", "ko", "월별 매출 추이"],
+  ["it-IT", "it", "Qualità della città"],
+  ["nl-BE", "nl", "Groei in België"],
+  ["tr-TR", "tr", "İş akışı ve dönüşüm"],
+  ["pl-PL", "pl", "Sprzedaż usług w Łodzi"],
+];
+
 
 test("every supported language has a complete contributor guide and field reference", async () => {
   const read = path => readFile(join(ROOT, path), "utf8");
@@ -129,22 +142,11 @@ describe("svgdiagram SDK", () => {
       }
     });
 
-    // The full pass grows with the catalog. Include time for CJK font subsetting on each render.
-    test(`renders every published ${language} example offline without repairs`, { timeout: LOCALIZED_DESIGNS.length * 1_000 }, async () => {
-      for (const design of LOCALIZED_DESIGNS) {
-        const parameters = localizedExample(design, language);
-        assert.ok(parameters?.title, language + " " + design);
-        const rendered = await renderDiagram({ design, parameters, language });
-        assert.ok(rendered.svg.includes('lang="' + language + '"'));
-        assert.ok(Buffer.byteLength(rendered.svg) <= 2000000, language + " " + design);
-        assert.deepEqual(rendered.repairs, []);
-        const visible = rendered.svg.replace(/<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, " ");
-        assert.doesNotMatch(visible, /Schematic (shape|areas)|Equal-width periods|Very negative|Ordinal feelings|LEG 1/);
-        if (language === "zh-Hans" || language === "ja") {
-          assert.doesNotMatch(visible, /\b(VS|Total|ONLY|SHARED|to)\b/);
-        }
-      }
-    });
+    if (!quick) {
+      test(`renders every published ${language} example offline without repairs`,
+        { timeout: LOCALIZED_DESIGNS.length * 1_000 },
+        () => verifyExamples(language, LOCALIZED_DESIGNS));
+    }
   }
 
   test("searches tabler and thesvg-color icons quickly", () => {
@@ -314,7 +316,24 @@ describe("svgdiagram CLI & stdio MCP", () => {
     assert.match(results.designs[0].title, /\p{Script=Han}/u);
   });
 
-  test("stdio MCP server handles initialize, tools/list, and all 4 tool calls including outPath", { timeout: 30_000 }, async () => {
+  test("regional CLI aliases select complete examples and preserve typed captions", { timeout: 90_000 }, () => {
+    const design = "swot-quadrant-letter-badges-bullets";
+    for (const [region, language, caption] of regionalExamples) {
+      const input = execFileSync(process.execPath, [
+        CLI, "design", design, "--language", region, "--example",
+      ], { encoding: "utf8" });
+      assert.deepEqual(JSON.parse(input), localizedExample(design, language));
+      assert.deepEqual(localizedExample(design, region), localizedExample(design, language));
+      const svg = execFileSync(process.execPath, [
+        CLI, "render", design, "--language", region, "--parameters", "-", "--caption", caption, "--out", "-",
+      ], { encoding: "utf8", input, maxBuffer: 2_000_000 });
+      assert.ok(svg.startsWith("<svg"), region);
+      assert.ok(svg.includes('lang="' + language + '"'), region);
+      assert.ok(svg.includes(caption), region);
+    }
+  });
+
+  test("stdio MCP server handles initialize, tools/list, and all 4 tool calls including outPath", { timeout: 60_000 }, async () => {
     const dir = await mkdtemp(join(tmpdir(), "svgdiagram-mcp-"));
     const outPath = join(dir, "mcp-diagram.svg");
     const child = spawn(process.execPath, [CLI, "mcp"], { stdio: ["pipe", "pipe", "pipe"] });
@@ -354,6 +373,7 @@ describe("svgdiagram CLI & stdio MCP", () => {
         clientInfo: { name: "oss-test", version: "1.0.0" },
       });
       assert.equal(init.result.serverInfo.name, "svgdiagram");
+      assert.equal(init.result.serverInfo.version, JSON.parse(await readFile(join(ROOT, "package.json"), "utf8")).version);
       for (const tag of LANGUAGE_TAGS) {
         assert.ok(init.result.instructions.includes(`${DIAGRAM_LANGUAGES[tag]} (${tag})`), tag);
       }
@@ -406,6 +426,27 @@ describe("svgdiagram CLI & stdio MCP", () => {
       assert.ok(localizedRender.result.content[0].text.includes(localizedPath));
       assert.ok(localizedRender.result.content[0].text.includes("已保存"));
       assert.ok((await readFile(localizedPath, "utf8")).includes("订阅用户忠诚"));
+      let requestId = 20;
+      for (const [, language, caption] of regionalExamples) {
+        const response = await call(requestId++, "tools/call", {
+          name: "get_diagram_design", arguments: { design: info.id, language },
+        });
+        const { example: parameters } = response.result.structuredContent;
+        assert.deepEqual(parameters, localizedExample(info.id, language));
+        const file = join(dir, language + ".svg");
+        const output = await call(requestId++, "tools/call", {
+          name: "render_diagram", arguments: { design: info.id, parameters, language, caption, outPath: file },
+        });
+        assert.equal(output.result.isError, undefined);
+        const details = output.result.structuredContent;
+        const svg = await readFile(file, "utf8");
+        assert.ok(svg.includes('lang="' + language + '"') && svg.includes(caption), language);
+        assert.equal(details.bytes, Buffer.byteLength(svg));
+        assert.deepEqual(details.repairs, []);
+        const copy = JSON.parse(await readFile(join(ROOT, "bin", "messages", language + ".json"), "utf8"));
+        const saved = copy.saved.replace(/\{(\w+)\}/g, (_, key) => key === "file" ? file : details[key]);
+        assert.equal(output.result.content[0].text, saved);
+      }
       assert.equal(stderr.trim(), "", `unexpected stderr during MCP session: ${stderr}`);
     } finally {
       child.kill();

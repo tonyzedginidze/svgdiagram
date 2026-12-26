@@ -55,7 +55,9 @@ export function layoutForecastWindowTightening({ targetDate, checkpoints }, meas
     range: fit(dateLabel(early) + " – " + dateLabel(late)),
     duration: fit(spanLabel(late - early), TYPE_SCALE.smallStrong),
   }));
-  let rowY = top + 25;
+  const axes = [fit(localize("Estimated delivery date"), TYPE_SCALE.smallStrong), fit(localize("Review dates"), TYPE_SCALE.smallStrong), fit(localize("Recorded windows"), TYPE_SCALE.smallStrong)];
+  const ledgerHeadingY = top + 1;
+  let rowY = ledgerHeadingY + axes[2].height + 8;
   const ledger = marks.map((mark) => {
     const y = rowY;
     rowY += mark.detail.height + mark.range.height + mark.duration.height + 9;
@@ -64,10 +66,9 @@ export function layoutForecastWindowTightening({ targetDate, checkpoints }, meas
   const ledgerX = axisRight + 53;
   const meta = fit(localize("Lines connect recorded bounds · gates mark actual reviews"), TYPE_SCALE.small, 500);
   const key = [localize("Recorded window"), localize("Later than target")].map((word) => fit(word));
-  const axes = [fit(localize("Estimated delivery date"), TYPE_SCALE.smallStrong), fit(localize("Review dates"), TYPE_SCALE.smallStrong), fit(localize("Recorded windows"), TYPE_SCALE.smallStrong)];
   return {
     width: evenCeil(ledgerX + PLOT.ledger), height: evenCeil(Math.max(bottom + 92, rowY + 12)),
-    summary, top, bottom, left, axisRight, targetY: y(target), targetLabel, marks, ledger, ledgerX, key, axes, meta,
+    summary, top, bottom, left, axisRight, targetY: y(target), targetLabel, marks, ledger, ledgerX, ledgerHeadingY, key, axes, meta,
     ticks: ticks.map((day, i) => ({ y: y(day), label: tickText[i] })).filter(({ y: lineY }) => Math.abs(lineY - y(target)) >= 13),
   };
 }
@@ -77,7 +78,7 @@ const points = (pts) => pts.map((pair) => pair.join(",")).join(" ");
 export function ForecastWindowTighteningBody({ layout }) {
   const theme = useTheme();
   const { colors } = theme;
-  const { summary, top, bottom, left, axisRight, targetY, targetLabel, marks, ledger, ledgerX, key, axes, meta, ticks } = layout;
+  const { summary, top, bottom, left, axisRight, targetY, targetLabel, marks, ledger, ledgerX, ledgerHeadingY, key, axes, meta, ticks } = layout;
   const [windowInk, lateInk] = seriesColors(2, { palette: colors.palette, theme });
   const ground = theme.grounds[0].background;
   const windowFill = mixHex(ground, windowInk, 0.14);
@@ -101,7 +102,7 @@ export function ForecastWindowTighteningBody({ layout }) {
       </g>;
     })}
     <TextLines x={left} y={top - 29} textLines={axes[0]} textColor={colors.strong} />
-    <TextLines x={ledgerX} y={top + 1} textLines={axes[2]} textColor={colors.strong} />
+    <TextLines x={ledgerX} y={ledgerHeadingY} textLines={axes[2]} textColor={colors.strong} />
     {ticks.map(({ y, label }) => <g key={y}>
       <Connector x1={left} x2={axisRight} y1={y} y2={y} lineWidth={1} lineOpacity={0.68} />
       <TextLines x={left - 9} y={y - label.height / 2} textLines={label} anchor="end" textColor={colors.muted} />

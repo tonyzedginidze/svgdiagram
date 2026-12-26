@@ -19,7 +19,7 @@ const housingProperties = {
   status: { type: "string", minLength: 1, maxLength: LIMITS.status },
   tone: { type: "string", enum: SIGNAL_TONES },
   description: { type: "string", minLength: 1, maxLength: LIMITS.description },
-  target: { type: "number", minimum: 1, maximum: LAMP_COUNT, description: `Whole-number target level marked on the housing, 1 to ${LAMP_COUNT}.` },
+  target: { type: "integer", minimum: 1, maximum: LAMP_COUNT, description: `Whole-number target level marked on the housing, 1 to ${LAMP_COUNT}.` },
 };
 
 export const responseSchema = {

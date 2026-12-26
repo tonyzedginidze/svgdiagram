@@ -1,6 +1,6 @@
 # Contributing to svgdiagram
 
-[简体中文](./docs/zh-Hans/contributing.md) · [Deutsch](./docs/de/contributing.md) · [Español](./docs/es/contributing.md) · [Français](./docs/fr/contributing.md) · [Português (Brasil)](./docs/pt-BR/contributing.md) · [日本語](./docs/ja/contributing.md)
+[简体中文](./docs/zh-Hans/contributing.md) · [Deutsch](./docs/de/contributing.md) · [Español](./docs/es/contributing.md) · [Français](./docs/fr/contributing.md) · [Português (Brasil)](./docs/pt-BR/contributing.md) · [日本語](./docs/ja/contributing.md) · [Bahasa Indonesia](./docs/id/contributing.md) · [繁體中文](./docs/zh-Hant/contributing.md) · [Tiếng Việt](./docs/vi/contributing.md) · [한국어](./docs/ko/contributing.md) · [Italiano](./docs/it/contributing.md) · [Nederlands](./docs/nl/contributing.md) · [Türkçe](./docs/tr/contributing.md) · [Polski](./docs/pl/contributing.md)
 
 Contributions are welcome, especially new diagram templates, layout improvements, and bug fixes.
 
@@ -12,9 +12,12 @@ Use Node.js 22 or later for installation. The runtime also works with Node.js 20
 git clone https://github.com/tonyzedginidze/svgdiagram.git
 cd svgdiagram
 npm install
-npm run build
-npm test
+npm run test:quick
 ```
+
+For everyday changes, the quick command builds the project and checks the catalogs, SDK, CLI and MCP server. Run `npm run build` followed by `npm test` for the full suite. It also renders every translated example with up to two workers and reports progress per language.
+
+Maintainers can run `npm run release:prepare` to build once, pack the project and run the full suite on the unpacked files. The verified archive and its SHA-256 checksum go in `releases/`. Use `npm run release:publish -- --dry-run` to preview the upload. `npm run release:publish` checks the checksum and publishes that same archive. Prepare again after any changes.
 
 Keep React and React DOM on the same release line. Before upgrading them, run `NODE_ENV=production bun test test/oss.test.mjs` as well as the Node tests. React DOM 19.3.1 failed to load under Bun 1.3.8 in production mode. We verified 19.2.9 on Bun 1.3.8 and 1.3.14.
 
@@ -46,7 +49,7 @@ library/<id>/
 
 ### Localize a new template
 
-The canonical fixture supplies the English example. For every other language in `src/library/diagram-languages.js`, add the template ID to these files under `src/library/`. The Chinese title index and all other language files must contain exactly the published IDs.
+The canonical fixture supplies the English example. For every other language in `src/library/diagram-languages.js`, add the template ID to these files under `src/library/`. Every localized title index and example file must contain exactly the published IDs.
 
 - Use `titles/<tag>.js` for the template name and `descriptions/<tag>.js` for the description and usage note.
 - Put the translated example heading in `example-titles/<tag>.js`. In `examples/<tag>.json`, map each visible string from the canonical fixture to its translation, including the heading and any unchanged brand names. Preserve schema keys, IDs, numeric data, units and references.

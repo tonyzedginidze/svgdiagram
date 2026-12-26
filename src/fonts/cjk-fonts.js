@@ -2,10 +2,10 @@ import { readFileSync } from "node:fs";
 import { create as createFont } from "fontkit";
 import wawoff2 from "wawoff2";
 import decoder from "wawoff2/build/decompress_binding.js";
-import { CJK_CHARACTER, cjkFontIndex } from "./font-families.js";
+import { CJK_CHARACTER, CJK_FALLBACKS, cjkFontIndex } from "./font-families.js";
 
-// Like KakuSVG's contribution (github.com/lummmmpy/KakuSVG), use the regional Noto faces only
-// for characters the selected Latin face cannot draw. Never use their incidental emoji or other scripts.
+// Like KakuSVG's contribution (github.com/lummmmpy/KakuSVG), select only the regional Noto
+// slices the drawing needs. Never use their incidental emoji or unrelated scripts.
 const indexes = new Map();
 let initializing;
 
@@ -39,7 +39,11 @@ function checkedSlice(point, region) {
 export function cjkSlice(character, region) {
   if (!CJK_CHARACTER.test(character)) return null;
   const point = character.codePointAt(0);
-  return checkedSlice(point, region) ?? checkedSlice(point, region === "jp" ? "sc" : "jp");
+  for (const candidate of CJK_FALLBACKS[region]) {
+    const slice = checkedSlice(point, candidate);
+    if (slice) return slice;
+  }
+  return null;
 }
 
 // Fontkit's getVariation needs a decoded SFNT. Layout is synchronous, so use the same decoder
@@ -73,7 +77,7 @@ export function cjkSubsets(characters, region, weights) {
   // and substitute a system font for its missing Han glyphs. Give both scripts exact weights.
   return [...groups].flatMap(([slice, letters]) => {
     const unicodeRange = letters.map(char => `U+${char.codePointAt(0).toString(16).toUpperCase()}`).join(",");
-    // Both regional slices containing an ideographic space also have "!" for a blank cut's required outline.
+    // All four slices containing an ideographic space also have "!" for a blank cut's required outline.
     const characters = letters.length === 1 && letters[0] === "\u3000" ? "\u3000!" : letters.join("");
     return [...weights].map(weight => ({
       subset: slice.subset, weight, bytes: slice.bytes, characters, unicodeRange, variable: true,

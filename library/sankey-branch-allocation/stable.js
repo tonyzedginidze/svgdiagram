@@ -1,6 +1,6 @@
 import React from "react";
 import {
-  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
+  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, englishLabels, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { measure, Body } from "./sankey-branch-allocation.jsx";
 
@@ -40,8 +40,8 @@ export function validate(value) {
   if (groups.size < 2 || groups.size > 3) throw new TypeError("rows: use two or three allocation groups");
   return { ...presentationText(value), unit, label, rows };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = measure(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = measure(parameters, measureText, options, localize);
   return { body: React.createElement(Body, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

@@ -167,17 +167,17 @@ export function layoutOceanBasin({ wholeLabel, total, capacityLabel, capacity, p
   const potReach = Math.max(burnerRadius, potOuter + HANDLE.reach) * Math.SQRT2;
   const basinReach = (BASIN.radius + BASIN.wall) * Math.SQRT2;
 
-  const basinCaption = captionBlock([[wholeLabel, style.title], [`${format(total)} ${unit}`, TYPE_SCALE.small]], measureText);
+  const basinCaption = captionBlock([[wholeLabel, style.title], [localize.withUnit(format(total), unit), TYPE_SCALE.small]], measureText);
   const potCaption = captionBlock([
-    [capacityLabel, style.title], [`${format(capacity)} ${unit}`, TYPE_SCALE.small],
-    [localize(ratio.rounded ? "{0} ÷ {1} = {2} (rounded)" : "{0} ÷ {1} = {2}", [format(total), format(capacity), ratio.text]), TYPE_SCALE.smallStrong], [`${periodLabel}: ${periods}`, TYPE_SCALE.smallStrong],
+    [capacityLabel, style.title], [localize.withUnit(format(capacity), unit), TYPE_SCALE.small],
+    [localize(ratio.rounded ? "{0} ÷ {1} = {2} (rounded)" : "{0} ÷ {1} = {2}", [format(total), format(capacity), localize.decimal(ratio.text)]), TYPE_SCALE.smallStrong], [`${periodLabel}: ${periods}`, TYPE_SCALE.smallStrong],
   ], measureText);
   const along = Math.max(basinReach + GAP.vessels + potReach, (basinCaption.width + potCaption.width) / 2 + GAP.vessels);
   const plan = { potCenter: [along / 2, -along / 2], potRadius, potDepth, potFreeboard, basinRings, anchors };
 
   const labels = parts.map((part) => {
     const title = wrapLines(part.label, { style: TYPE_SCALE.smallStrong, maxWidth: LABEL.width, wordCap: LABEL.wordCap, measureText });
-    const value = measureLines([`${format(part.value)} ${unit}`], { style: TYPE_SCALE.small, measureText });
+    const value = measureLines([localize.withUnit(format(part.value), unit)], { style: TYPE_SCALE.small, measureText });
     return { title, value, width: Math.max(title.width, value.width), height: title.height + LABEL.lineGap + value.height };
   });
   const labelWidth = Math.max(0, ...labels.map((label) => label.width));

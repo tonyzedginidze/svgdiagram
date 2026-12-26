@@ -1,6 +1,6 @@
 import React from "react";
 import {
-  englishLabels,
+  englishLabels, localeNumberFormat,
   Bracket, Connector, calendarDay, sumAmounts, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, calendarDate, contactShadow, cylinderFaces,
   decimalIntegerGrid, evenCeil, extrusionFaces, measureBracket, mixHex, prismFaceFills, roundCoordinate, styleGeometry, styleText, useTheme, valueScale,
   wrapEyebrow, wrapLines,
@@ -69,7 +69,13 @@ const displayDate = (day, localize) => {
 // capacity runs out when a start date is supplied.
 function depletion({ timeUnit, startDay }, { remaining, combined }, localize) {
   const tenths = (remaining * 20n + combined) / (2n * combined), exact = (remaining * 10n) % combined === 0n;
-  const periods = `${exact ? "" : "~"}${tenths % 10n === 0n ? tenths / 10n : localize.decimal((Number(tenths) / 10).toFixed(1))} ${localize(PERIODS[timeUnit].short)}`;
+  const unit = localize(PERIODS[timeUnit].short);
+  const duration = Number(tenths) / 10;
+  // A full word used in a rate (e.g. /mese) must inflect when the duration is displayed.
+  const quantity = unit === localize(timeUnit)
+    ? localeNumberFormat(localize.language, { style: "unit", unit: timeUnit, unitDisplay: "long" }).format(duration)
+    : `${localize.decimal(duration)} ${unit}`;
+  const periods = `${exact ? "" : "~"}${quantity}`;
   if (startDay === undefined) return { periods };
   let day;
   if (timeUnit === "month") {

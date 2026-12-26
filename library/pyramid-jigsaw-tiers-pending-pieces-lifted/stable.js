@@ -54,6 +54,7 @@ function validComponent(component, index) {
 }
 
 function requireTiers(components) {
+  if (components[0].row !== 0) throw new TypeError("components[0].row must be 0 for the apex of the pyramid");
   components.forEach((component, index) => {
     const previous = index ? components[index - 1].row : 0;
     if (component.row !== previous && component.row !== previous + 1) {

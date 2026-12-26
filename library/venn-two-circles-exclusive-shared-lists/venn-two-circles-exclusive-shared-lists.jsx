@@ -1,7 +1,7 @@
 import React from "react";
 import {
   BULLET, BULLET_GEOMETRY, Bullet, Pill, Surface, TextLines, TitleBlock, TYPE_SCALE,
-  evenCeil, itemColors, measurePill, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
+  evenCeil, itemColors, measurePill, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, spaceSeparatedWords,
 } from "svgdiagram-ai/kit";
 
 // Equal circles and a fixed center separation retain two exclusive regions and one shared lens.
@@ -12,9 +12,9 @@ const indent = BULLET_GEOMETRY.dot.width + BULLET.gap;
 
 function measureRegion({ title, eyebrow, elements }, measureText, options) {
   const style = styleText(options), scale = style.title.size / TYPE_SCALE.title.size;
-  const titleCap = Math.max(REGION.wordWidth * scale, ...title.split(/\s+/).map(word => Math.ceil(measureText(word, style.title))));
+  const titleCap = Math.max(REGION.wordWidth * scale, ...spaceSeparatedWords(title).map(word => Math.ceil(measureText(word, style.title))));
   const titleBlock = wrapTitleBlock({ title, eyebrow }, { style, maxWidth: REGION.width * scale, wordCap: titleCap, measureText });
-  const points = elements.map(element => wrapLines(element, { style: TYPE_SCALE.body, maxWidth: REGION.width * scale - indent, wordCap: Math.max(REGION.wordWidth * scale, ...element.split(/\s+/).map(word => Math.ceil(measureText(word, TYPE_SCALE.body)))), measureText }));
+  const points = elements.map(element => wrapLines(element, { style: TYPE_SCALE.body, maxWidth: REGION.width * scale - indent, wordCap: Math.max(REGION.wordWidth * scale, ...spaceSeparatedWords(element).map(word => Math.ceil(measureText(word, TYPE_SCALE.body)))), measureText }));
   const width = evenCeil(Math.max(titleBlock.width, ...points.map(point => point.width + indent)));
   const gap = styleGeometry(options).gap;
   let cursor = titleBlock.height + gap;

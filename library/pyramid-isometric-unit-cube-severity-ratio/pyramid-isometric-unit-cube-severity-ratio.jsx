@@ -66,12 +66,12 @@ function ratioText(count, top) {
   return { text: `1 : ${exact ? value : `~${value}`}`, rounded: !exact };
 }
 
-function measureRow(level, top, format, style, measureText) {
+function measureRow(level, top, format, style, measureText, localize) {
   const wrap = (text, textStyle) => wrapLines(text, { style: textStyle, maxWidth: LABEL.width, wordCap: LABEL.wordCap, measureText });
   const heading = wrap(level.label, style.title), description = wrap(level.description, TYPE_SCALE.small);
   const ratio = ratioText(level.count, top);
   return {
-    heading, description, ratio, ratioLines: wrap(ratio.text, style.title), countLines: wrap(format(level.count), style.title),
+    heading, description, ratio, ratioLines: wrap(localize.decimal(ratio.text), style.title), countLines: wrap(format(level.count), style.title),
     width: Math.ceil(Math.max(heading.width, description.width)), height: heading.height + LABEL.lineGap + description.height, descriptionTop: heading.height + LABEL.lineGap,
   };
 }
@@ -81,7 +81,7 @@ export function layoutUnitCubeSeverityPyramid(parameters, measureText, options, 
   const { unit, markValue, levels } = parameters;
   const format = amountFormatter([...levels.map((level) => level.count), markValue], undefined, localize.language);
   const pyramid = buildPyramid(parameters);
-  const rows = levels.map((level) => measureRow(level, levels[0].count, format, style, measureText));
+  const rows = levels.map((level) => measureRow(level, levels[0].count, format, style, measureText, localize));
   const header = wrapEyebrow(localize("Ratio to top"), { maxWidth: LABEL.width, wordCap: LABEL.wordCap, measureText });
   const countHeader = wrapEyebrow(unit, { maxWidth: LABEL.width, wordCap: LABEL.wordCap, measureText });
   const ratioWidth = Math.ceil(Math.max(header.width, ...rows.map((row) => row.ratioLines.width)));
@@ -99,7 +99,7 @@ export function layoutUnitCubeSeverityPyramid(parameters, measureText, options, 
   const labels = rows.map((row, index) => ({ ...row, top: tops[index], anchor: solids.anchors[index], leaderY: roundCoordinate(tops[index] + titleMiddle) }));
 
   const keyStyle = TYPE_SCALE.small, rounded = rows.some((row) => row.ratio.rounded);
-  const keyTexts = [`= ${format(markValue)} ${unit}`, ...(rounded ? [localize("~ rounded to one decimal")] : [])]
+  const keyTexts = [localize.countedUnit(unit).legend(format(markValue)), ...(rounded ? [localize("~ rounded to one decimal")] : [])]
     .map((text) => wrapLines(text, { style: keyStyle, maxWidth: LABEL.wordCap, wordCap: Infinity, measureText }));
   const swatch = boxFaces(projectionAt(0, 0), [0, 0, 0], [CUBE_EDGE, CUBE_EDGE, CUBE_EDGE]), swatchExtent = extentOf(facePoints(swatch));
   const swatchHeight = swatchExtent.maxY - swatchExtent.minY, keyTop = solids.extent.maxY + KEY.gap, rowHeight = Math.max(swatchHeight, keyStyle.lineSpacing);

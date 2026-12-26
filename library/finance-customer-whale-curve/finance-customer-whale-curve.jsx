@@ -23,7 +23,7 @@ export function measure(P, measureText, options, localize = englishLabels) {
     ...values.map((value) => [value, shown]),
     ...values.slice(0, peakRank).map((value) => [value, -100]),
   ]) === 0;
-  const reading = shown <= 100 ? localize("Over 100%") : (exact ? "" : localize("About ")) + format(shown) + localize.percent;
+  const reading = shown <= 100 ? localize("Over 100%") : (exact ? "" : localize("About ")) + localize.percent(format(shown));
   const peakText=line(localize("{0} at #{1}", [reading, peakRank]),styleText(options).title);
   const left=42, chartWidth=289, ledger=left+chartWidth+25;
   const unit=line(P.unit),col=line(localize("Ranked accounts"));

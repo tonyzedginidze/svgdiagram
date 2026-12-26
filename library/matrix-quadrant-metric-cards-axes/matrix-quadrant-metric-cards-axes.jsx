@@ -21,9 +21,11 @@ import {
   styleGeometry,
   styleText,
   textOn,
+  uppercaseText,
   useTheme,
   wrapEyebrow,
   wrapLines,
+  spaceSeparatedWords,
 } from "svgdiagram-ai/kit";
 
 // Quadrant panel dimensions, left accent rail, header band, mini-locator, and metric strip geometry.
@@ -79,9 +81,9 @@ export function layoutQuadrantMetricMatrix(parameters, measureText, options = {}
   // 1. Determine uniform quadrant width from header lockups and 2–3 side-by-side metric cells.
   const minMetricCellW = Math.max(
     96,
-    ...attributes.map((attr) => Math.ceil(measureText(attr.toUpperCase(), TYPE_SCALE.eyebrow) + QUAD.metricPadX * 2)),
+    ...attributes.map((attr) => Math.ceil(measureText(uppercaseText(attr, measureText.language), TYPE_SCALE.eyebrow) + QUAD.metricPadX * 2)),
     ...quadrants.flatMap((q) => q.values.map((val) => {
-      const longestWord = Math.max(...val.split(/\s+/).map((w) => measureText(w, metricValueStyle)));
+      const longestWord = Math.max(...spaceSeparatedWords(val).map((w) => measureText(w, metricValueStyle)));
       return Math.ceil(longestWord + QUAD.metricPadX * 2);
     })),
   );

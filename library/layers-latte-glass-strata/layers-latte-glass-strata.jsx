@@ -100,7 +100,7 @@ export function layoutLatteGlass({ segments, prefix = "", suffix = "" }, measure
   const labels = layers.map((layer, index) => ({ index, callout: callouts[index], x: column, y: tops[index], anchor: layer.anchor }));
 
   const exactness = localize("Each layer holds its exact share of the volume");
-  const note = wrapLines(suffix === "%" ? exactness : localize("Total {0} · {1}", [format(total), exactness.toLowerCase()]), {
+  const note = wrapLines(suffix === "%" ? exactness : localize("Total {0} · {1}", [format(total), exactness.toLocaleLowerCase(localize.language ?? "en")]), {
     measureText, style: TYPE_SCALE.small, maxWidth: NOTE.width,
   });
   const noteY = roundCoordinate(solid.bottom + NOTE.gap);

@@ -123,7 +123,7 @@ export function layoutExplodedSphere({ segments, prefix = "", suffix = "" }, mea
   placed.sort((a, b) => a.index - b.index);
 
   const exactness = localize("Each wedge's angle is its exact share");
-  const note = measureLines([suffix === "%" ? exactness : localize("Total {0} · {1}", [format(total), exactness.toLowerCase()])], { measureText, style: TYPE_SCALE.small });
+  const note = measureLines([suffix === "%" ? exactness : localize("Total {0} · {1}", [format(total), exactness.toLocaleLowerCase(localize.language ?? "en")])], { measureText, style: TYPE_SCALE.small });
   const noteY = roundCoordinate(solid.bottom + NOTE.gap);
   const left = Math.min(solid.left, -note.width / 2, ...placed.map((entry) => (entry.side === "left" ? entry.x - entry.callout.width : entry.x))) - LABEL.inkGutter;
   const right = Math.max(solid.right, note.width / 2, ...placed.map((entry) => (entry.side === "right" ? entry.x + entry.callout.width : entry.x))) + LABEL.inkGutter;

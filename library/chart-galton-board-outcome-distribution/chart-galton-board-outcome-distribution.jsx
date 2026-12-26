@@ -96,9 +96,10 @@ export function layoutGaltonBoard({ label, unit, countLabel, start, binWidth, ta
   const cornerTop = innerTop + CORNER.inset;
   const sides = [-1, 1];
   const cornerEdges = [innerLeft + CORNER.inset, innerRight - CORNER.inset];
+  const counted = localize.countedUnit(countLabel);
   const totalLines = [
-    [[`${format(below)} ${countLabel}`, style.title], [localize("below {0}", [formatUnit(target)]), TYPE_SCALE.small]],
-    [[`${format(above)} ${countLabel}`, style.title], [localize("at or above {0}", [formatUnit(target)]), TYPE_SCALE.small]],
+    [[counted.format(format(below)), style.title], [localize("below {0}", [formatUnit(target)]), TYPE_SCALE.small]],
+    [[counted.format(format(above)), style.title], [localize("at or above {0}", [formatUnit(target)]), TYPE_SCALE.small]],
   ];
   const firstPossibleHopper = innerTop + HOPPER.top;
   const firstPossiblePeg = firstPossibleHopper + HOPPER.height + HOPPER.gap;

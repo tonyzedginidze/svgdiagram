@@ -28,8 +28,7 @@ export function changeTone(change, better) {
 }
 
 function wrapped(text, style, maxWidth, measureText) {
-  const wordCap = Math.max(maxWidth, ...text.split(/\s+/).map(word => Math.ceil(measureText(word, style))));
-  return wrapLines(text, { style, maxWidth, wordCap, measureText });
+  return wrapLines(text, { style, maxWidth, wordCap: Infinity, measureText });
 }
 
 function measureMetric(metric, categories, { measureText, style, treatment, badgeSize, hasIcons }, localize) {
@@ -38,8 +37,7 @@ function measureMetric(metric, categories, { measureText, style, treatment, badg
   const format = amountFormatter([...metric.values, Math.abs(change)], { prefix: metric.prefix, suffix: metric.suffix }, localize.language);
   const direction = change > 0 ? "up" : change < 0 ? "down" : "unchanged";
   const labelWidth = CARD.labelWidth * treatment.textScale;
-  const labelCap = Math.max(labelWidth, ...metric.label.split(/\s+/).map(word => Math.ceil(measureText(word, style.title))));
-  const label = wrapTitleBlock({ title: metric.label }, { style, maxWidth: labelWidth, wordCap: labelCap, measureText });
+  const label = wrapTitleBlock({ title: metric.label }, { style, maxWidth: labelWidth, wordCap: Infinity, measureText });
   const value = wrapped(format(metric.values.at(-1)), TYPE_SCALE.display, 10000, measureText);
   const pill = measurePill(`${change > 0 ? "+" : ""}${format(change)}`, { icon: CHANGE_ICONS[direction], measureText });
   const caption = wrapped(localize("vs {0}", [categories.at(-2)]), TYPE_SCALE.small, 10000, measureText);

@@ -36,7 +36,7 @@ export function layoutWeakestLink({ stages, valueLabel, unit = "" }, measureText
     title: weakest.map(({ label }) => label).join(", "),
     description: localize("{0} of {1} is the least along the chain", [valueLabel, format(least)]),
   }, { measureText, style, maxWidth: SUMMARY.width, wordCap: Infinity });
-  const key = measureLines([localize("Link thickness shows {0}{1}", [valueLabel.charAt(0).toLowerCase(), valueLabel.slice(1)])], { measureText, style: TYPE_SCALE.small });
+  const key = measureLines([localize("Link thickness shows {0}{1}", [valueLabel.charAt(0).toLocaleLowerCase(localize.language ?? "en"), valueLabel.slice(1)])], { measureText, style: TYPE_SCALE.small });
 
   const above = Math.max(0, ...captions.filter((_, index) => index % 2 === 0).map(({ height }) => height));
   const below = Math.max(0, ...captions.filter((_, index) => index % 2 === 1).map(({ height }) => height));

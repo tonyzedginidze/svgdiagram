@@ -11,7 +11,7 @@ export const id = "process-incline-conveyor-value-layer-crates";
 const LIMITS = Object.freeze({ stages: { min: 3, max: 6 }, name: 22, prefix: 3, suffix: 12 });
 
 export const systemInstruction =
-  "Show an amount built up step by step through an ordered process as a conveyor belt climbing to the right: each stage has one crate on the belt, stacked from one layer per stage so far, with the stage's own addition on top, so the crates grow as the amount accumulates. " +
+  "Show an amount built up step by step through an ordered process as a conveyor belt climbing to the right: each stage has a position on the belt where one layer per positive contribution so far shows the running total. A zero contribution adds no layer. The position stays empty until the first positive contribution. " +
   "It suits a product's cost or price build-up, the landed cost of an import, the cost to serve an order, or value added along a supply chain. " +
   `Give ${LIMITS.stages.min}–${LIMITS.stages.max} stages in the process's order, each with a distinct name of 1–${LIMITS.name} characters and a value, the amount of zero or more that the stage adds, in one common unit. ` +
   "The diagram derives every running total and the final total, so never add them yourself, and never add a stage to make the total match. Never invent values: every number comes from the request. " +

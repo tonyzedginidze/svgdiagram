@@ -115,7 +115,7 @@ function carShares(queue, markValue) {
 function waitText(queue, capacity, timeUnit, localize) {
   const [perUnit, name] = WAIT_UNITS[timeUnit], wait = (queue * perUnit) / capacity;
   const rounded = wait >= WAIT_ROUNDING.whole ? Math.round(wait) : Math.round(wait * 10) / 10;
-  return { wait, text: `${rounded} ${localize(name)}` };
+  return { wait, text: `${localize.decimal(rounded)} ${localize(name)}` };
 }
 
 function measureSign(lane, format, timeUnit, measureText, localize) {
@@ -128,8 +128,8 @@ function measureSign(lane, format, timeUnit, measureText, localize) {
   return { name, rate, per, headWidth, headHeight, rateWidth, width, height: evenCeil(headHeight + SIGN.lineGap + Math.max(rate.height, per.height) + SIGN.padY * 2) };
 }
 
-function measureMark(lane, wait, format, unit, style, measureText) {
-  const count = wrapLines(`${format(lane.queue)} ${unit}`, { style: TYPE_SCALE.small, maxWidth: SIGN.wordCap, wordCap: Infinity, measureText });
+function measureMark(queue, wait, style, measureText) {
+  const count = wrapLines(queue, { style: TYPE_SCALE.small, maxWidth: SIGN.wordCap, wordCap: Infinity, measureText });
   const value = wrapLines(wait.text, { style: style.title, maxWidth: SIGN.wordCap, wordCap: Infinity, measureText });
   const width = Math.max(count.width, value.width) + MARK.padX * 2, height = count.height + MARK.lineGap + value.height + MARK.padY * 2;
   // An upright text box of this size fits the sheared floor marking when the marking is this much wider.
@@ -233,7 +233,8 @@ export function layoutTollPlaza(parameters, measureText, options, localize = eng
   const format = amountFormatter([markValue, ...lanes.flatMap((lane) => [lane.queue, lane.capacity])], undefined, localize.language);
   const waits = lanes.map((lane) => waitText(lane.queue, lane.capacity, timeUnit, localize));
   const signs = lanes.map((lane) => measureSign(lane, format, timeUnit, measureText, localize));
-  const marks = lanes.map((lane, index) => measureMark(lane, waits[index], format, unit, style, measureText));
+  const counted = localize.countedUnit(unit);
+  const marks = lanes.map((lane, index) => measureMark(counted.format(format(lane.queue)), waits[index], style, measureText));
   const plaza = buildPlaza(parameters, signs, marks, waits);
 
   const shares = [...new Set([1, ...plaza.lanes.flatMap((lane) => lane.cars.map((car) => car.share))])];
@@ -253,7 +254,7 @@ export function layoutTollPlaza(parameters, measureText, options, localize = eng
   const swatchSize = [(swatch.maxX - swatch.minX) * KEY.swatch, (swatch.maxY - swatch.minY) * KEY.swatch];
   const keyText = (text) => wrapLines(text, { style: TYPE_SCALE.small, maxWidth: 360, wordCap: Infinity, measureText });
   const entries = [
-    { swatch: "neutral", lines: keyText(`= ${format(markValue)} ${unit}`) },
+    { swatch: "neutral", lines: keyText(counted.legend(format(markValue))) },
     ...(partial ? [{ lines: keyText(localize("Shorter car = part of {0}", [format(markValue)])) }] : []),
     ...(highlighted ? [{ swatch: "highlight", lines: keyText(localize("Longest wait")) }] : []),
     { lines: keyText(localize("Sign = {0} handled per {1}", [unit, localize(timeUnit)])) },

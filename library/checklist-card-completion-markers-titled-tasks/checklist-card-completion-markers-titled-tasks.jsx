@@ -8,12 +8,9 @@ export function layoutChecklist(tasks, measureText, options, localize = englishL
   const key = [measurePill(localize("Confirmed"), { icon: COMPLETION_ICONS.confirmed, measureText }), measurePill(localize("To check"), { icon: COMPLETION_ICONS.pending, measureText })];
   const keyWidth = key[0].width + treatment.gap + key[1].width, keyHeight = Math.max(...key.map(pill => pill.height)) + 2;
   const rows = tasks.map((item, index) => {
-    const texts = [[item.title, style.title], [item.description, style.description]].filter(([text]) => text !== undefined);
-    const wordCap = Math.max(TEXT_WIDTH * treatment.textScale, ...texts.flatMap(([text, type]) => text.split(/\s+/).map(word => Math.ceil(measureText(word, type)))));
-    const block = wrapTitleBlock({ title: item.title, ...(item.description !== undefined ? { description: item.description } : {}) }, { style, maxWidth: TEXT_WIDTH * treatment.textScale, wordCap, measureText });
+    const block = wrapTitleBlock({ title: item.title, ...(item.description !== undefined ? { description: item.description } : {}) }, { style, maxWidth: TEXT_WIDTH * treatment.textScale, wordCap: Infinity, measureText });
     const headingText = item.section !== tasks[index - 1]?.section ? item.section : undefined;
-    const headingCap = headingText ? Math.max(TEXT_WIDTH, ...headingText.split(/\s+/).map(word => Math.ceil(measureText(word, TYPE_SCALE.smallStrong)))) : TEXT_WIDTH;
-    const heading = headingText ? wrapLines(headingText, { style: TYPE_SCALE.smallStrong, maxWidth: TEXT_WIDTH, wordCap: headingCap, measureText }) : null;
+    const heading = headingText ? wrapLines(headingText, { style: TYPE_SCALE.smallStrong, maxWidth: TEXT_WIDTH, wordCap: Infinity, measureText }) : null;
     return { block, heading, height: Math.max(badgeSize, block.height) };
   });
   const textWidth = evenCeil(Math.max(TEXT_WIDTH, ...rows.map(row => row.block.width)));

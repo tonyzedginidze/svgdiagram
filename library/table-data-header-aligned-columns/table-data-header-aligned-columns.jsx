@@ -1,5 +1,5 @@
 import React from "react";
-import { Divider, StyleCard, TYPE_SCALE, TextLines, cardShadowReach, evenCeil, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
+import { Divider, StyleCard, TYPE_SCALE, TextLines, cardShadowReach, evenCeil, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines } from "svgdiagram-ai/kit";
 
 // Columns share their widest measured cell; a long word widens a column up to wordCap before the wrap throws.
 const COLUMN = Object.freeze({ maxWidth: 220, wordCap: 480 });
@@ -11,7 +11,7 @@ export function layoutDataTable({ columns, rows, footer }, measureText, options)
   const { padding, gap, textScale } = treatment;
   const inset = Math.round(gap * ROW_INSET);
   const wrap = (value, style) => wrapLines(value, { style, maxWidth: COLUMN.maxWidth * textScale, wordCap: COLUMN.wordCap * textScale, measureText });
-  const headers = columns.map(column => wrapLines(column.label.toUpperCase(), { style: TYPE_SCALE.eyebrow, maxWidth: COLUMN.maxWidth, wordCap: COLUMN.wordCap, measureText }));
+  const headers = columns.map(column => wrapEyebrow(column.label, { maxWidth: COLUMN.maxWidth, wordCap: COLUMN.wordCap, measureText }));
   const measureRow = (values, rowStyle) => values.map((value, index) => wrap(value, index === 0 ? text.title : rowStyle));
   const body = rows.map(row => measureRow(row.values, text.description));
   const closing = footer && measureRow(footer, TYPE_SCALE.bodyStrong);

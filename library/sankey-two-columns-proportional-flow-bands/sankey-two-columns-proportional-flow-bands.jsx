@@ -92,7 +92,7 @@ export function layoutSankey(
       wordCap: FLOW.wordCap * textScale,
       measureText,
     }),
-    amount: measureLines([`${format(e.value)}${unit ? ` ${unit}` : ""}`], {
+    amount: measureLines([localize.withUnit(format(e.value), unit)], {
       style: style.description,
       measureText,
     }),

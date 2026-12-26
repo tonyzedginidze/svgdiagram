@@ -1,6 +1,6 @@
 # SVG Diagram で日本語の図を作る
 
-[English](../README.md) · [简体中文](./zh-Hans.md) · [Deutsch](./de.md) · [Español](./es.md) · [Français](./fr.md) · [Português (Brasil)](./pt-BR.md) · **日本語**
+[English](../README.md) · [简体中文](./zh-Hans.md) · [Deutsch](./de.md) · [Español](./es.md) · [Français](./fr.md) · [Português (Brasil)](./pt-BR.md) · **日本語** · [Bahasa Indonesia](./id.md) · [繁體中文](./zh-Hant.md) · [Tiếng Việt](./vi.md) · [한국어](./ko.md) · [Italiano](./it.md) · [Nederlands](./nl.md) · [Türkçe](./tr.md) · [Polski](./pl.md)
 
 [クイックスタート](#ローカルで-svg-を作成する) · [ギャラリー](#テンプレートギャラリー) · [MCP](#mcp-の設定) · [エージェントスキル](#エージェントスキル) · [CLI](#cli) · [JavaScript SDK](#javascript-sdk) · [開発に参加する](#開発に参加する) · [API ドキュメント](https://docs.svgdiagram.ai/ja/templates/) · [ライセンス](#ライセンス)
 
@@ -21,7 +21,7 @@ CLI や SDK を使うプロジェクトのディレクトリで多言語版を�
 `--allow-remote=root` を付けると、このコマンドに限り、npm が URL から直接の依存パッケージを取得できます。先にプロジェクト内の URL を確認してください。npm 12 でロックファイルに従って再インストールするには、`npm ci --allow-remote=root` を実行します。
 
 ```bash
-npm install --allow-remote=root https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz
+npm install --allow-remote=root https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz
 npx svgdiagram-ai search "フローチャート" --language ja
 npx svgdiagram-ai design swot-quadrant-letter-badges-bullets --language ja --example > brightside.json
 npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --language ja --parameters brightside.json --out brightside.svg
@@ -42,15 +42,15 @@ npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --language ja --par
 
 ## 言語と記入例
 
-英語（`en`）、簡体字中国語（`zh-Hans`）、ドイツ語（`de`）、スペイン語（`es`）、フランス語（`fr`）、ポルトガル語（ブラジル、`pt-BR`）、日本語（`ja`）で検索できます。どの言語でも全テンプレートのプレビューと記入例を開き、SVG をダウンロードできます。
+英語（`en`）、簡体字中国語（`zh-Hans`）、ドイツ語（`de`）、スペイン語（`es`）、フランス語（`fr`）、ポルトガル語（ブラジル、`pt-BR`）、日本語（`ja`）、インドネシア語（`id`）、繁体字中国語（`zh-Hant`）、ベトナム語（`vi`）、韓国語（`ko`）、イタリア語（`it`）、オランダ語（`nl`）、トルコ語（`tr`）、ポーランド語（`pl`）で検索できます。どの言語でも全テンプレートのプレビューと記入例を開き、SVG をダウンロードできます。
 
 - 検索、テンプレートの取得、描画の各段階で同じ言語タグを指定します。CLI では `--language`、SDK と MCP では `language` を使います。SDK からは `DIAGRAM_LANGUAGES`、`LANGUAGE_TAGS`、`LOCALIZED_DESIGNS` も取得できます。
 - `design.options` では、項目名に `option.label`、各選択肢に `option.choiceLabels?.[value] ?? value` を表示します。送信時には元のキーと `choices` にある値を指定します。
 - 言語の指定は、カタログの説明や記入例、図に組み込まれたラベル、日付と数値の書式、漢字の字形に反映されます。入力した文章は翻訳されません。テンプレート ID、JSON のキー、ノード間の参照、アイコン ID はそのまま使います。
-- 日本語を漢字だけで書くときは `ja` を指定してください。言語を省略しても、ひらがなやカタカナがあれば日本語と判定されます。描画エンジンは Noto Sans JP または Noto Sans SC で文字幅を測り、使用したグリフを埋め込みます。
+- 複数の言語で使う漢字の字形は、簡体字中国語なら `zh-Hans`、繁体字中国語なら `zh-Hant`、日本語なら `ja`、韓国語なら `ko` を指定して選びます。言語を省略すると、かながあれば日本語、ハングルがあれば韓国語、注音符号があれば繁体字中国語、漢字のみなら簡体字中国語として描画します。 描画エンジンは Noto Sans SC、TC、JP、KR の文字幅を測り、使用するグリフだけを埋め込みます。
 - 描画に対応していない文字があると、エラーに項目名と Unicode コードポイントが表示されます。記号の置き換えやアイコン ID の自動修正は SDK の `repairs` で確認できます。
 
-[CJK フォントへの対応](https://github.com/tonyzedginidze/svgdiagram/issues/1)の基礎を築いてくださった [KakuSVG](https://github.com/lummmmpy/KakuSVG) に感謝します。Noto Sans SC と Noto Sans JP は [SIL Open Font License](./Noto-OFL.txt) の下で配布されています。
+[CJK フォントへの対応](https://github.com/tonyzedginidze/svgdiagram/issues/1)の基礎を築いてくださった [KakuSVG](https://github.com/lummmmpy/KakuSVG) に感謝します。Noto Sans SC、TC、JP、KR は [SIL Open Font License](./Noto-OFL.txt) の下で配布されています。
 
 ## テンプレートギャラリー
 
@@ -124,7 +124,7 @@ npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --language ja --par
 **Claude Code**
 
 ```bash
-claude mcp add svgdiagram -- npx -y --allow-remote=root --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz svgdiagram-ai mcp
+claude mcp add svgdiagram -- npx -y --allow-remote=root --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz svgdiagram-ai mcp
 ```
 
 **Antigravity (`~/.gemini/config/mcp_config.json`)**
@@ -134,7 +134,7 @@ claude mcp add svgdiagram -- npx -y --allow-remote=root --package=https://github
   "mcpServers": {
     "svgdiagram": {
       "command": "npx",
-      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -145,7 +145,7 @@ claude mcp add svgdiagram -- npx -y --allow-remote=root --package=https://github
 ```toml
 [mcp_servers.svgdiagram]
 command = "npx"
-args = ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
+args = ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz", "svgdiagram-ai", "mcp"]
 ```
 
 **VS Code (`.vscode/mcp.json`)**
@@ -156,7 +156,7 @@ args = ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidz
     "svgdiagram": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -211,8 +211,8 @@ npx svgdiagram-ai design architecture-layered-bands-logo-service-cards --languag
 npx svgdiagram-ai design architecture-layered-bands-logo-service-cards --language ja --example > content.json
 
 # UI アイコンとブランドロゴの ID を調べる
-npx svgdiagram-ai icons database
-npx svgdiagram-ai icons postgresql
+npx svgdiagram-ai icons database --language ja
+npx svgdiagram-ai icons postgresql --language ja
 
 # content.json を編集してから、暗い背景の SVG を保存する
 npx svgdiagram-ai render architecture-layered-bands-logo-service-cards \

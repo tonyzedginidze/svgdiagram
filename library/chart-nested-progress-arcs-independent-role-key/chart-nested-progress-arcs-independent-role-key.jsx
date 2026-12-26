@@ -36,7 +36,7 @@ export function layout(p, measureText, options, localize = englishLabels) {
         style,
       }),
       valueText: wrapTitleBlock(
-        { title: format(r.value) + localize.percent },
+        { title: localize.percent(format(r.value)) },
         { maxWidth: 130, wordCap: 300, measureText, style },
       ),
     })),

@@ -12,9 +12,12 @@ Verwende für die Installation Node.js 22 oder neuer. Zur Laufzeit reichen auch 
 git clone https://github.com/tonyzedginidze/svgdiagram.git
 cd svgdiagram
 npm install
-npm run build
-npm test
+npm run test:quick
 ```
+
+Für die tägliche Arbeit baut der Schnelltest das Projekt und prüft die Kataloge, das SDK, die CLI und den MCP-Server. Führe für den vollständigen Test zuerst `npm run build` und dann `npm test` aus. Dabei rendern bis zu zwei Threads alle übersetzten Beispiele. Der Fortschritt wird pro Sprache angezeigt.
+
+Für die Veröffentlichung erstellt `npm run release:prepare` das Paket und führt alle Tests mit den entpackten Dateien aus. Das geprüfte Archiv und seine SHA-256-Prüfsumme liegen in `releases/`. Mit `npm run release:publish -- --dry-run` kannst du die Veröffentlichung simulieren. `npm run release:publish` prüft die Prüfsumme und veröffentlicht genau dieses Archiv. Bereite das Paket nach Änderungen erneut vor.
 
 Verwende für React und React DOM dieselbe Versionsreihe. Führe vor einem Upgrade zusätzlich zu den Node.js-Tests auch `NODE_ENV=production bun test test/oss.test.mjs` aus. Im Produktionsmodus von Bun 1.3.8 ließ sich React DOM 19.3.1 nicht laden. Version 19.2.9 haben wir erfolgreich mit Bun 1.3.8 und 1.3.14 getestet.
 

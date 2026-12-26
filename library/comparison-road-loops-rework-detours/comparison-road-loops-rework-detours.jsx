@@ -138,7 +138,7 @@ export function layoutRoadLoops({ startLabel, endLabel, valueLabel, unit, routes
   const labelPitch = Math.max(...texts.map((text) => text.height)) + LABEL.gap;
   const pitch = Math.max(loopReach + half + ROW.clearance, labelPitch / VIEW.squash);
   const startPill = measurePill(startLabel, { size: FLAG.size, measureText }), endPill = measurePill(endLabel, { size: FLAG.size, measureText });
-  const note = line(localize("Each loop is one supplied repeat; loop size and road length are schematic. Multiples compare {0} with the direct route, rounded to 0.1.", [valueLabel.toLowerCase()]), TYPE_SCALE.small, NOTE.width);
+  const note = line(localize("Each loop is one supplied repeat; loop size and road length are schematic. Multiples compare {0} with the direct route, rounded to 0.1.", [valueLabel.toLocaleLowerCase(localize.language ?? "en")]), TYPE_SCALE.small, NOTE.width);
 
   const sceneAt = (origin) => {
     const page = ([x, v, z]) => [roundCoordinate(origin.x + x), roundCoordinate(origin.y + v * VIEW.squash - z)];

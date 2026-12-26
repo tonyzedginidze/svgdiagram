@@ -32,7 +32,7 @@ export function layoutMarginMix({ segments, unit }, measureText, options, locali
   const rawRange = margins.every((margin) => Math.abs(margin) < 0.01) ? [-0.01, 0, 0.01] : [0, ...margins];
   const scale = valueScale(rawRange, { ticks: 5 });
   const ticks = scale.ticks.map((amount) => ({
-    amount, text: text(format(sumAmountProducts([[amount, 100]])) + localize.percent),
+    amount, text: text(localize.percent(format(sumAmountProducts([[amount, 100]])))),
   }));
   const scaleHeading = wrapLines(localize("Contribution margin"), { measureText, style: TYPE_SCALE.smallStrong, maxWidth: SCENE.width });
   const widthHeading = wrapLines(localize("Revenue sets segment width · margins rounded to one decimal"), {

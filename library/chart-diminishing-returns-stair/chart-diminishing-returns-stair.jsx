@@ -57,7 +57,7 @@ export function layoutDiminishingStair({ unit, spend, valueLabel, minimumReturn,
   const ratios = gains.map((gain) => returnRatio(gain, spend));
   const rows = gains.map((gain, index) => {
     const amount = line(`+${format(gain)}`, TYPE_SCALE.bodyStrong);
-    const ratio = line(ratios[index].text, TYPE_SCALE.small);
+    const ratio = line(localize.decimal(ratios[index].text), TYPE_SCALE.small);
     return { amount, ratio, width: amount.width + LABEL.inner + ratio.width, height: Math.max(amount.height, ratio.height) };
   });
   const rowHeight = Math.max(...rows.map(({ height }) => height));

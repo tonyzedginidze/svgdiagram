@@ -43,8 +43,9 @@ export function layoutFacilityReachOverlap({unit,width,depth,sites,waypoints},me
     siteY+=label.height+detail.height+(position?.height??0)+16;
     return anchor;
   });
+  const areaLabel=total?fit(localize("REACH CHECKPOINTS"),TYPE_SCALE.smallStrong):null;
   const checkpointY=siteY+9;
-  let listY=checkpointY+20;
+  let listY=checkpointY+Math.max(20,(areaLabel?.height??0)+4);
   const locations=waypoints.map(({name,x:px,y:py},i)=>{
     const groups=coverage[i];
     const close=dense(px,py);
@@ -61,9 +62,8 @@ export function layoutFacilityReachOverlap({unit,width,depth,sites,waypoints},me
   const note=fit(localize("The hatched lens is shared · boundary points are included{0}", [hasDense?localize(" · close marks use the coordinate key"):""]),TYPE_SCALE.small,712);
   const bottom=Math.max(top+h+68,listY+12);
   return {
-    title,anchors,locations,top,left,w,h,side,note,bottom,coverage,axes,checkpointY,
-    areaLabel:total?fit(localize("REACH CHECKPOINTS"),TYPE_SCALE.smallStrong):null,
-    width:evenCeil(Math.max(side+223,note.width+2*pad,title.width+2*pad,
+    title,anchors,locations,top,left,w,h,side,note,bottom,coverage,axes,checkpointY,areaLabel,
+    width:evenCeil(Math.max(side+223,side+(areaLabel?.width??0)+pad,note.width+2*pad,title.width+2*pad,
       ...anchors.map(({name,detail,position})=>side+23+Math.max(name.width,detail.width,position?.width??0)+pad),
       ...locations.map(({name,status,position})=>side+23+Math.max(name.width,status.width,position?.width??0)+pad))),
     height:evenCeil(bottom+note.height+21),

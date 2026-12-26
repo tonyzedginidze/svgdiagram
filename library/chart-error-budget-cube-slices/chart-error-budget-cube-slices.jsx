@@ -145,7 +145,7 @@ function layoutAt(parameters, ledger, scene, measureText, options, origin, local
   const project = viewProjection(...origin);
   const solids = projectScene(scene, project);
 
-  const budget = { ...measureBlock({ title: localize("Budget"), number: format(ledger.budget), unit: localize(UNIT), note: localize("{0}% over {1} days", [target, horizonLength]) }, style, measureText), key: "budget", anchor: solids.budgetAnchor };
+  const budget = { ...measureBlock({ title: localize("Budget"), number: format(ledger.budget), unit: localize(UNIT), note: localize("{0}% over {1} days", [localize.decimal(target), horizonLength]) }, style, measureText), key: "budget", anchor: solids.budgetAnchor };
   const chips = ledger.chips.map((text, index) => {
     const pill = measurePill(text, { size: "sm", dot: true, measureText });
     return { kind: "chip", key: `event-${index}`, pill, width: pill.width, height: pill.height, anchor: solids.spent[index].anchor };

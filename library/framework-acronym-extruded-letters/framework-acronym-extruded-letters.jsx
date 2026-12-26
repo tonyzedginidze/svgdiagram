@@ -1,6 +1,6 @@
 import React from "react";
 import {
-  FONT_WEIGHTS, StyleSolid, TYPE_SCALE, TextLines, accentShade, evenCeil, extrusionFaces, mixHex, roundCoordinate, seriesColors, styleGeometry, styleText, useTheme, wrapLines,
+  FONT_WEIGHTS, StyleSolid, TYPE_SCALE, TextLines, accentShade, evenCeil, extrusionFaces, mixHex, roundCoordinate, seriesColors, styleGeometry, styleText, uppercaseText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 
 // Each term owns a slot this wide, slots gap apart; its letter fills at most fill of the slot.
@@ -12,7 +12,7 @@ const LETTER = Object.freeze({ probe: 100, maxSize: 190, weight: FONT_WEIGHTS.bo
 // The term's text stands this far above the tallest letter top, its title titleGap over its description.
 const TEXT = Object.freeze({ gap: 26, titleGap: 4 });
 
-const initialOf = (title) => title[0].toUpperCase();
+export const initialOf = (title, language) => uppercaseText(title.normalize("NFC")[0], language);
 
 function extentOf(points) {
   return {
@@ -35,7 +35,7 @@ export function layoutAcronymLetters({ letters }, { measureText, glyphContours }
     return { title, description, height: title.height + TEXT.titleGap + description.height };
   });
   const slotWidth = Math.max(SLOT.width, ...texts.flatMap(({ title, description }) => [title.width, description.width]));
-  const glyphOf = (letter, size) => glyphContours(initialOf(letter.title), { size, weight: LETTER.weight }).glyphs[0];
+  const glyphOf = (letter, size) => glyphContours(initialOf(letter.title, measureText.language), { size, weight: LETTER.weight }).glyphs[0];
   const widest = Math.max(...letters.map((letter) => {
     const reach = topReach(glyphOf(letter, LETTER.probe));
     return reach.maxX - reach.minX;

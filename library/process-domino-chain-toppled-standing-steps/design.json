@@ -1,7 +1,7 @@
 {
   "id": "process-domino-chain-toppled-standing-steps",
   "title": "Process · domino chain · done steps toppled onto the next · open steps standing · pips count the step · names under the bases",
-  "description": "Four to eight steps of one chain in order as a row of solid dominoes on a floor, seen from the front and slightly above. Every step that is done has toppled and leans on the domino after it, each resting exactly where it touches the next, and every step still open stands upright, so the point the chain has reached is where the leaning stops. The pips on each domino count its step number, names sit under the bases, and a key names the two states.",
+  "description": "Four to eight solid dominoes form a row on the floor, one for each step in a chain, viewed from the front and slightly above. A completed step's domino tips until it touches the next one, except at the end of the row. When all steps are complete, the last domino lies flat on the floor. Pending steps stay upright, so you can see how far the chain has progressed. The pips show each step's number, the names appear beneath the bases and a key explains the two states.",
   "usageNote": "Suits a strict chain where each step sets off the next and progress is a single point: a rollout that reaches teams one after another, an approval or handover chain, prerequisites in a learning path, a cause-and-effect sequence that has partly played out. Needs four to eight ordered steps, the done ones first. Not for parallel work, steps done out of order, durations or quantities: use a checklist, a Gantt chart or a process with stage values.",
   "categories": [
     "process"

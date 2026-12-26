@@ -12,9 +12,12 @@
 git clone https://github.com/tonyzedginidze/svgdiagram.git
 cd svgdiagram
 npm install
-npm run build
-npm test
+npm run test:quick
 ```
+
+日々の開発では、上記のコマンドでプロジェクトをビルドし、カタログ、SDK、CLI、MCP サーバーを確認します。すべてのテストを実行するには、`npm run build` に続けて `npm test` を実行します。完全なテストでは、翻訳済みの全サンプルを最大 2 つのスレッドで描画し、言語ごとに進捗を表示します。
+
+リリース担当者は `npm run release:prepare` でビルドとパッケージ作成を行い、展開したファイルに対してすべてのテストを実行できます。検証済みのアーカイブと SHA-256 チェックサムは `releases/` に保存されます。`npm run release:publish -- --dry-run` で公開手順を確認できます。`npm run release:publish` はチェックサムを照合し、検証したアーカイブをそのまま公開します。変更を加えた場合は、再度リリースを準備してください。
 
 React と React DOM は同じバージョン系列にそろえてください。更新する前に Node.js のテストに加え、`NODE_ENV=production bun test test/oss.test.mjs` も実行します。Bun 1.3.8 の本番モードでは React DOM 19.3.1 を読み込めない問題がありました。React DOM 19.2.9 は Bun 1.3.8 と 1.3.14 の両方で動作を確認しています。
 

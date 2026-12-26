@@ -173,7 +173,8 @@ function buildScene({ stages, repeatIndex, heights, loop, pitch, texts, repeatTe
 export function layoutTrackItemStacks({ unit, markValue, stages, repeatStage, repeatLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const format = amountFormatter([markValue, ...stages.map((stage) => stage.count)], undefined, localize.language);
-  const texts = stages.map((stage) => measureStage(stage, unit, format, style, measureText));
+  const counted = localize.countedUnit(unit);
+  const texts = stages.map((stage) => measureStage(stage, counted.text, format, style, measureText));
   const repeatLines = wrapLines(repeatLabel, { style: style.title, maxWidth: LABEL.repeatWidth, wordCap: Infinity, measureText });
   const repeatText = { lines: repeatLines, width: Math.ceil(repeatLines.width), height: repeatLines.height };
   const heights = stages.map((stage) => slabHeights(stage.count / markValue));
@@ -185,7 +186,7 @@ export function layoutTrackItemStacks({ unit, markValue, stages, repeatStage, re
   const plan = { stages, repeatIndex, heights, loop, pitch, texts, repeatText };
 
   const partial = stages.some((stage) => stage.count % markValue !== 0);
-  const keyLines = [`= ${format(markValue)} ${unit}`, ...(partial ? [localize("Thinner slab = part of {0}", [format(markValue)])] : [])]
+  const keyLines = [counted.legend(format(markValue)), ...(partial ? [localize("Thinner slab = part of {0}", [format(markValue)])] : [])]
     .map((text) => wrapLines(text, { style: TYPE_SCALE.small, maxWidth: 400, wordCap: Infinity, measureText }));
   const swatchAt = (project) => boxFaces(project, kitPoint([SLAB.length, 0, 0]), [SLAB.length, SLAB.depth, SLAB.thickness]);
   const swatchPoints = facePoints(swatchAt(viewProjection(0, 0))).flat();
@@ -210,7 +211,7 @@ export function layoutTrackItemStacks({ unit, markValue, stages, repeatStage, re
   const key = { swatch: swatchAt(viewProjection(padding - swatch.minX, padding + (keyHeight - swatch.height) / 2 - swatch.minY)), entries };
   return {
     width: evenCeil(Math.max(scene.extent.maxX, padding + keyWidth) + padding), height: evenCeil(scene.extent.maxY + padding),
-    scene, key,
+    scene, key, unitFirst: counted.first,
   };
 }
 
@@ -231,6 +232,7 @@ export function TrackItemStacksBody({ layout, options }) {
   const accent = options.accent ?? colors.accent;
   const paint = { ...styleGeometry(options), options: { ...options, cardFill: "solid", borderWeight: "none", shadow: "none" } };
   const { scene, key } = layout;
+  const countOrder = layout.unitFirst ? ["units", "value"] : ["value", "units"];
   const order = scene.stacks.map((_, index) => index).reverse();
   return <g>
     <Surface x={0} y={0} width={layout.width} height={layout.height} fill={colors.soft} border={false} finish="flat" lift={false} />
@@ -249,8 +251,9 @@ export function TrackItemStacksBody({ layout, options }) {
       <Connector x1={label.center} y1={label.dot[1]} x2={label.center} y2={label.top - LABEL.lineGap} color={colors.muted} lineWidth={1} />
       <circle cx={label.dot[0]} cy={label.dot[1]} r={LABEL.dot} fill={colors.strong} />
       <TextLines textLines={label.title} x={label.center} y={label.top} anchor="middle" textColor={colors.strong} />
-      <TextLines textLines={label.value} x={roundCoordinate(label.center - label.countWidth / 2)} y={label.top + label.title.height + LABEL.lineGap} textColor={accentShade(accent, theme)} />
-      <TextLines textLines={label.units} x={roundCoordinate(label.center - label.countWidth / 2 + label.value.width + LABEL.unitGap)} y={label.top + label.title.height + LABEL.lineGap} textColor={colors.muted} />
+      {countOrder.map((part, i) => <TextLines key={part} textLines={label[part]}
+        x={roundCoordinate(label.center - label.countWidth / 2 + (i ? label[countOrder[0]].width + LABEL.unitGap : 0))}
+        y={label.top + label.title.height + LABEL.lineGap} textColor={part === "value" ? accentShade(accent, theme) : colors.muted} />)}
       <TextLines textLines={label.description} x={label.center} y={label.top + label.title.height + LABEL.lineGap + label.countHeight + LABEL.lineGap} anchor="middle" textColor={colors.muted} />
     </g>)}
     <TextLines textLines={scene.repeat.lines} x={scene.repeat.center} y={scene.repeat.top} anchor="middle" textColor={accentShade(accent, theme)} />

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   englishLabels,
-  DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalPercentage, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireList,
+  DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalPercentage, percentageValue, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireList,
   requireObject, requiredText,
 } from "svgdiagram-ai/kit";
 import { HorizontalFunnelBody, layoutHorizontalFunnel } from "./funnel-horizontal-tapered-segments-rate-chips.jsx";
@@ -46,7 +46,7 @@ function validStage(stage, index) {
   const description = optionalText(stage.description, `${field}.description`, { max: 56 });
   const value = optionalText(stage.value, `${field}.value`, { max: 12 });
   const rate = optionalPercentage(optionalText(stage.rate, `${field}.rate`, { max: 6 }), `${field}.rate`);
-  if (rate !== undefined && Number(rate.replace("%", "").replace(",", ".").trim()) > 100) throw new TypeError(`${field}.rate must be between 0% and 100%`);
+  if (rate !== undefined && percentageValue(rate) > 100) throw new TypeError(`${field}.rate must be between 0% and 100%`);
   if (index === 0 && rate !== undefined) throw new TypeError("stages[0].rate must be left out: the first stage has no previous stage");
   return {
     title: requiredText(stage.title, `${field}.title`, { max: 28 }),

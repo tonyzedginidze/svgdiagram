@@ -23,8 +23,9 @@ export function layoutPercentileShift({ beforeLabel, afterLabel, unit, samples }
   const rounded = (value) => Number(value.toPrecision(DELTA_DIGITS));
   const signed = (value) => (value > 0 ? "+" : "") + fmt(rounded(value));
   const fit = (text, style = TYPE_SCALE.small, maxWidth = 172) => wrapLines(text, { measureText, style, maxWidth, wordCap: Math.max(maxWidth, 365) });
+  const deltaUnit = unit === "%" && localize.language ? localize("pp") : unit;
   const summary = wrapTitleBlock({
-    eyebrow: localize("90th-percentile change"), title: signed(deltas.at(-1)) + " " + unit,
+    eyebrow: localize("90th-percentile change"), title: signed(deltas.at(-1)) + " " + deltaUnit,
     description: localize("{0} minus {1}", [afterLabel, beforeLabel]),
   }, { measureText, style: styleText(options), maxWidth: 226, wordCap: 430 });
   const scale = valueScale([...before, ...after], { ticks: 6 });

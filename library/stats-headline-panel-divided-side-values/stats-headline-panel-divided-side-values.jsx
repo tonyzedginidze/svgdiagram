@@ -4,8 +4,7 @@ import { Connector, StyleCard, Surface, TextLines, TYPE_SCALE, evenCeil, itemCol
 const WIDTH = Object.freeze({ headline: 300, support: 250 });
 function measuredText(text, style, width, measureText) {
   if (text === undefined) return null;
-  const wordCap = Math.max(width, ...text.split(/\s+/).map(word => Math.ceil(measureText(word, style))));
-  return wrapLines(text, { style, maxWidth: width, wordCap, measureText });
+  return wrapLines(text, { style, maxWidth: width, wordCap: Infinity, measureText });
 }
 export function layoutHeadlineStats(headline, stats, measureText, options) {
   const treatment = styleGeometry(options), style = styleText(options), shadow = cardShadowReach(options);

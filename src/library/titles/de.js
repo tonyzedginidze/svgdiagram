@@ -593,7 +593,7 @@ export default {
   "hub-side-columns-elbow-cards": "Strahlendiagramm mit Winkelverbindungen zu seitlichen Symbolkarten",
   "hub-spiral-hexagon-arms": "Sechs spiralförmige Sechseckarme um einen dunklen Kern",
   "hub-starburst-cones": "Strahlenstern aus spitzen Kegeln mit Symbolscheiben an den Enden",
-  "hub-tapered-stem-branches": "Quellscheibe mit schmal zulaufenden Armen und Symbolen an den Enden",
+  "hub-tapered-stem-branches": "Scheibe mit tropfenförmigen Armen und Symbolen an den Enden",
   "hub-umbrella-canopy-panels": "Offener Regenschirm mit Symbolfeldern und Beschriftung darunter",
   "hub-winged-compass-facets": "Geflügelte Kompassrose aus Faltbändern mit gebogenen Textfeldern",
   "infrastructure-rack-elevation": "Kapazität eines Geräteschranks in der Vorderansicht",

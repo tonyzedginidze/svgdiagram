@@ -99,7 +99,7 @@ export function layoutHierarchicalDonutBreakdown(parameters, measureText, option
 
   const childCenter = groupTotals.map((subtotal, index) => {
     const shareLabel = measureLines([groupShareTexts[index]], { style: TYPE_SCALE.bodyStrong, measureText });
-    const subtotalLabel = wrapLines(unit ? `${fmt(subtotal)} ${unit}` : fmt(subtotal), {
+    const subtotalLabel = wrapLines(localize.withUnit(fmt(subtotal), unit), {
       style: TYPE_SCALE.small, maxWidth: DONUT.childInner * 1.72, wordCap: Infinity, measureText,
     });
     const height = shareLabel.height + subtotalLabel.height;

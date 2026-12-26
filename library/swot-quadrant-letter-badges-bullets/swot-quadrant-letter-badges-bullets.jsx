@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, BULLET, BULLET_GEOMETRY, Badge, Bullet, StyleCard, Surface, TextLines, evenCeil, itemColors, measureBadgeLabel, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram-ai/kit";
+import { BADGE_SIZES, BULLET, BULLET_GEOMETRY, Badge, Bullet, StyleCard, Surface, TextLines, evenCeil, itemColors, measureBadgeLabel, styleGeometry, styleText, uppercaseText, useTheme, wrapLines, cardShadowReach } from "svgdiagram-ai/kit";
 
 const SWOT = Object.freeze({ pointWidth: 290, titleWidth: 200, wordCap: 440 });
 export function layoutSwot(parts, measureText, options) {
@@ -11,7 +11,7 @@ export function layoutSwot(parts, measureText, options) {
   const wrap = (text, textStyle, maxWidth) => wrapLines(text, { style: textStyle, maxWidth, wordCap: SWOT.wordCap * treatment.textScale, measureText });
   const measured = parts.map(part => {
     const label = wrap(part.label, style.title, SWOT.titleWidth);
-    const initial = [...part.label][0].toUpperCase();
+    const initial = uppercaseText([...part.label.normalize("NFC")][0], measureText.language);
     const badge = measureBadgeLabel(initial, { size: treatment.icon, measureText });
     const points = part.points.map(point => wrap(point, style.description, SWOT.pointWidth));
     const listWidth = Math.max(...points.map(point => bulletWidth + point.width));

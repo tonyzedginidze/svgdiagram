@@ -5,7 +5,7 @@ import {
   useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 
-// The outermost ring's radius; every inner radius follows from its value, so ring areas are to scale.
+// The outermost ring's radius; every inner radius follows from its value, so the full area enclosed by each ring is to scale.
 const TARGET = Object.freeze({ radius: 160, rimX: 7, rimY: 9, separator: 3, rimShade: 0.28 });
 // The dart enters the core from up and right at angle (degrees above the horizontal), its shaft reaching past the rim.
 const DART = Object.freeze({ angle: 40, reach: 1.3, shaft: 3.5, tip: 9, vaneLength: 34, vaneSpread: 15, vaneSet: 6, nock: 5 });

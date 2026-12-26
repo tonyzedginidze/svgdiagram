@@ -1,7 +1,7 @@
 import React from "react";
 import {
   BULLET, BULLET_GEOMETRY, Bullet, FONT_WEIGHTS, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, boxFaces, castShadow, contactShadow, evenCeil, flatFaceTransform, isometricPaintOrder,
-  isometricProjection, measureBulletNumber, measureLines, mixHex, prismFaceFills, roundCoordinate, scopedId, styleGeometry, styleText, textOn, useTheme, wrapLines,
+  isometricProjection, measureBulletNumber, measureLines, mixHex, prismFaceFills, roundCoordinate, scopedId, styleGeometry, styleText, textOn, uppercaseText, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 import { crosswordGrid } from "./crossword-grid.js";
 
@@ -41,7 +41,7 @@ function gridTiles(grid) {
 
 export function layoutCrosswordTiles({ hub, satellites }, { measureText }, options) {
   const { padding } = styleGeometry(options), style = styleText(options);
-  const grid = crosswordGrid(hub.label, satellites.map((satellite) => satellite.label));
+  const grid = crosswordGrid(hub.label, satellites.map((satellite) => satellite.label), measureText.language);
   const prototypes = Object.fromEntries(Object.entries(HEIGHT).map(([kind, height]) => [kind, boxFaces(project, [GRID.inset, GRID.inset, 0], [TILE, TILE, height])]));
   const cellAt = ({ row, column }) => [row * GRID.cell, -column * GRID.cell];
   const placed = isometricPaintOrder(gridTiles(grid).map((tile) => {
@@ -70,7 +70,7 @@ export function layoutCrosswordTiles({ hub, satellites }, { measureText }, optio
 
   const clue = (word, number, kind) => {
     const bullet = number && measureBulletNumber(number, { measureText });
-    const title = wrapLines(word.label.toUpperCase(), { style: style.title, maxWidth: CLUES.width, measureText });
+    const title = wrapLines(uppercaseText(word.label, measureText.language), { style: style.title, maxWidth: CLUES.width, measureText });
     const description = wrapLines(word.description, { style: TYPE_SCALE.small, maxWidth: CLUES.width, measureText });
     return { kind, number, bullet, title, description, height: title.height + CLUES.titleGap + description.height };
   };

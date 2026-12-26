@@ -9,12 +9,12 @@ compatibility: Node.js 22+ or Bun recommended. Works offline after installation.
 
 Choose a template and write its content as JSON. The installed `svgdiagram-ai` CLI renders a font-embedded SVG locally on disk. Search, inspection and rendering work offline without an account or API key. This local skill does not upload the diagram or create a web edit link. Never hand-write raw SVG when a template fits. Generated SVG files belong to the user with no attribution or copyleft restrictions.
 
-Use the project's local `svgdiagram-ai` CLI. Version 0.3.1 includes all 1,073 examples in seven languages and supports CJK text. If needed, install that release in your working directory before running the commands below.
+Use the project's local `svgdiagram-ai` CLI. Version 0.4.0 includes all 1,073 examples in 15 languages and supports CJK text. If needed, install that release in your working directory before running the commands below.
 
 The `--allow-remote=root` flag lets npm fetch direct URL dependencies for this command. Review the URLs in your project first. On npm 12, use `npm ci --allow-remote=root` for a clean install from the lock file.
 
 ```bash
-npm install --allow-remote=root https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz
+npm install --allow-remote=root https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz
 npx svgdiagram-ai <command>
 ```
 
@@ -72,8 +72,8 @@ Write one JSON object matching `parameterSchema` and `guidance`:
 - Use only properties defined by the schema, and include every required field.
 - Stay within every `maxLength`, `minItems`, and `maxItems`. Tighten wording rather than overflowing.
 - Use the user's real facts. Do not invent numbers, dates, names, or filler items.
-- Preserve the requested language, proper names and punctuation. Labels can mix Latin text, Simplified Chinese and Japanese. Use icons for symbols and emoji. Report unsupported glyphs instead of silently changing the text.
-- Search in Chinese, Japanese, English, German, Spanish, French or Portuguese. Pass the same `--language` tag (`zh-Hans`, `ja`, `de`, `es`, `fr`, `pt-BR` or `en`) to `search`, `design` and `render`. This selects translated examples for all 1,073 templates, built-in annotations and regional glyphs. Use `ja` for Japanese written entirely in kanji. Keep JSON keys, graph IDs and enum values unchanged.
+- Preserve the requested language, proper names and punctuation. Labels can mix Latin text, Simplified and Traditional Chinese, Japanese and Korean. Use icons for symbols and emoji. Report unsupported glyphs instead of silently changing the text.
+- Pass the same `--language` tag (`en`, `zh-Hans`, `de`, `es`, `fr`, `pt-BR`, `ja`, `id`, `zh-Hant`, `vi`, `ko`, `it`, `nl`, `tr` or `pl`) to `search`, `design` and `render`. This selects translated examples for all 1,073 templates, built-in annotations and regional glyphs. For shared Han characters, choose `zh-Hans` for Simplified Chinese, `zh-Hant` for Traditional Chinese, `ja` for Japanese or `ko` for Korean. With no language tag, kana indicate Japanese, Hangul indicates Korean and Bopomofo indicates Traditional Chinese. Han alone defaults to Simplified Chinese. Keep JSON keys, graph IDs and enum values unchanged.
 - For icon fields, look up exact IDs with `npx svgdiagram-ai icons <word>` (one plain word, such as `database` or `github`). Never invent an icon ID. Use a brand logo only for that brand.
 
 ## 4. Render to SVG

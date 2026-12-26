@@ -86,7 +86,7 @@ function breakerAt(breaker, column, z, scaleTop) {
 function directoryCard({ breakers, valueLabel, flagLabel }, measureText, width, localize) {
   const format = amountFormatter(breakers.map((breaker) => breaker.loadPercent), undefined, localize.language);
   const numbers = breakers.map((_, index) => wrapLines(String(index + 1), { style: TYPE_SCALE.smallStrong, maxWidth: 40, measureText }));
-  const loads = breakers.map((breaker) => wrapLines(`${format(breaker.loadPercent)}${localize.percent}`, { style: TYPE_SCALE.bodyStrong, maxWidth: 80, measureText }));
+  const loads = breakers.map((breaker) => wrapLines(localize.percent(format(breaker.loadPercent)), { style: TYPE_SCALE.bodyStrong, maxWidth: 80, measureText }));
   const heading = wrapEyebrow(valueLabel, { maxWidth: 160, measureText });
   const flag = measurePill(flagLabel, { size: "sm", measureText });
   const numberWidth = Math.ceil(Math.max(...numbers.map((lines) => lines.width)));

@@ -1501,7 +1501,7 @@
     "M": "M"
   },
   "chart-forecast-miss-target": {
-    "Our estimates miss in the same direction": "見積もりは同じ方向に外れている",
+    "Our estimates miss in the same direction": "費用を少なく、期間を短く見積もりがち",
     "Illustrative delivery review · final cost and duration against the approved estimate": "プロジェクトの振り返り例・最終費用と実際の所要期間を承認済みの見積もりと比較",
     "Cost": "費用",
     "Under budget": "予算内",
@@ -5427,7 +5427,7 @@
     "High spot": "直物高値"
   },
   "finance-margin-mix-relief": {
-    "Services offset the hardware margin loss": "サービスがハードウェアの利益減を相殺",
+    "Services offset the hardware margin loss": "サービスの限界利益がハードウェアのマイナス分を補う",
     "Illustrative business-line mix · contribution after variable costs": "事業別構成の例・変動費を差し引いた限界利益",
     "USD M": "百万米ドル",
     "Subscriptions": "サブスクリプション",
@@ -13623,10 +13623,10 @@
     "minutes": "分",
     "Weekly enquiry volume": "週間問い合わせ件数",
     "enquiries": "件",
-    "Riverside": "リバーサイド",
-    "Central": "セントラル",
-    "Hilltop": "ヒルトップ",
-    "Station": "ステーション"
+    "Riverside": "川沿い",
+    "Central": "中央",
+    "Hilltop": "丘の上",
+    "Station": "駅前"
   },
   "scorecard-column-cards-dot-ratings": {
     "Who should build the new mobile app?": "新しいモバイルアプリの開発を誰に任せるか",
@@ -14876,7 +14876,7 @@
     "Shared dashboards, roles and single sign-on for larger accounts.": "大口顧客向けに共有ダッシュボード、役割設定、シングルサインオンを提供。"
   },
   "timeline-advent-calendar-doors-countdown": {
-    "Twenty working days to the mobile app launch": "モバイルアプリ公開までの20営業日",
+    "Twenty working days to the mobile app launch": "モバイルアプリ公開に向けた20営業日のカウントダウン",
     "Day 14 of the release countdown": "リリースへのカウントダウン14日目",
     "Release branch cut": "リリースブランチ作成",
     "Feature freeze signed off": "機能追加の凍結を承認",
@@ -14937,7 +14937,7 @@
   },
   "timeline-dated-value-stems-proportional-axis-label-cards": {
     "How Lumen Health was funded": "Lumen Healthの資金調達の歩み",
-    "Fictional company, equity rounds since founding": "架空の企業の創業以来の出資ラウンド（単位は百万ドル）",
+    "Fictional company, equity rounds since founding": "架空の企業の創業以来の資金調達（単位は百万ドル）",
     "Amount raised": "調達額",
     "Total raised": "累計調達額",
     "M": "M",

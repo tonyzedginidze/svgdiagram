@@ -29,16 +29,16 @@ export function layoutTwoAssetFrontier(P, measureText, options, localize = engli
   const weightReading=(fraction)=>{
     if(fraction<0.0001)return localize("Under 0.01%");
     if(fraction>0.9999)return localize("Over 99.99%");
-    return fmt(Number((100*fraction).toFixed(2)))+localize.percent;
+    return localize.percent(fmt(Number((100*fraction).toFixed(2))));
   };
   const values=[0,.25,.5,.75,1].map(w=>({w,...point(w)}));
   const key=title(localize("{0}% volatility", [short(min.vol)]),localize("{0}% expected return", [short(min.ret)]),localize("Minimum risk"));
   const allocation=[{name:line(a.label),pct:line(weightReading(1-minWeight))},{name:line(b.label),pct:line(weightReading(minWeight))}];
   const correlation=line(localize("Correlation  {0}", [fmt(corr)]));
   const notes=line(localize("Minimum-risk readings rounded"),TYPE_SCALE.small);
-  const minRisk=line(short(min.vol)+localize.percent,TYPE_SCALE.small);
-  const maxRisk=line(fmt(Math.max(av,bv))+localize.percent,TYPE_SCALE.small);
-  const returns=[a,b].map((asset)=>line(fmt(asset.expectedReturn)+localize.percent,TYPE_SCALE.small));
+  const minRisk=line(localize.percent(short(min.vol)),TYPE_SCALE.small);
+  const maxRisk=line(localize.percent(fmt(Math.max(av,bv))),TYPE_SCALE.small);
+  const returns=[a,b].map((asset)=>line(localize.percent(fmt(asset.expectedReturn)),TYPE_SCALE.small));
   const left=Math.max(43,...returns.map(({width})=>width+12)),right=left+302;
   const detail=right+Math.max(30,maxRisk.width/2+13);
   const width=evenCeil(detail+Math.max(160,correlation.width+6,notes.width+6,key.width+6,...allocation.map(r=>r.name.width+r.pct.width+22)));

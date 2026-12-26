@@ -81,10 +81,11 @@ export function layoutStageGateUnits({ unit, stages, gates, series }, measureTex
   const { padding } = styleGeometry(options), style = styleText(options);
   const totals = stages.map((stage, index) => stage.value ?? series.reduce((sum, entry) => sum + entry.values[index], 0));
   const perUnit = Math.min(CHANNEL.perUnit, CHANNEL.maxHeight / totals[0]);
+  const counted = localize.countedUnit(unit);
 
   const headers = stages.map((stage, index) => {
     const title = wrapLines(stage.title, { style: style.title, maxWidth: LABEL.header, wordCap: Infinity, measureText });
-    const count = wrapLines(`${totals[index]} ${unit}`, { style: TYPE_SCALE.body, maxWidth: LABEL.header, wordCap: Infinity, measureText });
+    const count = wrapLines(counted.format(totals[index]), { style: TYPE_SCALE.body, maxWidth: LABEL.header, wordCap: Infinity, measureText });
     return { title, count, width: Math.ceil(Math.max(title.width, count.width)), height: title.height + LABEL.lineGap + count.height };
   });
   const gateLabels = gates.map((gate, index) => {

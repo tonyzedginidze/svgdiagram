@@ -25,6 +25,7 @@ import {
   valuePosition,
   valueScale,
   wrapLines,
+  spaceSeparatedWords,
 } from "svgdiagram-ai/kit";
 
 // The plot field's base size before the typography scale; bar widths divide its width by the cumulative quantity.
@@ -69,7 +70,7 @@ const barValues = (bar, { formatValue, formatWidth }) => `${formatValue(bar.valu
 function barLabel(bar, width, { nameStyle, formatValue, formatWidth, measureText }) {
   const inner = width - INSIDE.padX * 2;
   if (inner <= 0) return null;
-  const words = bar.label.split(/\s+/);
+  const words = spaceSeparatedWords(bar.label);
   if (Math.max(...words.map((word) => measureLines([word], { style: nameStyle, measureText }).width)) > inner) return null;
   const name = wrapLines(bar.label, { style: nameStyle, maxWidth: inner, measureText });
   if (name.lines.length > INSIDE.nameLines) return null;

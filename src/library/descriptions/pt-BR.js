@@ -58,8 +58,8 @@ export default {
       "usageNote": "Crie um diagrama de contexto C4 ou apresente usuários e integrações. Mostre 1 sistema, de 1 a 4 atores e de 1 a 5 sistemas externos que fazem ou recebem chamadas. Descreva cada ligação. Escolha outro modelo de arquitetura para a estrutura interna. Evite fluxos de várias etapas ou ligações entre sistemas externos."
     },
     "architecture-dependency-graph-labeled-links-logo-nodes": {
-      "description": "A direção das conexões define as camadas de cartões. Linhas com dobras em ângulo reto contornam os cartões e podem identificar o protocolo ou o conteúdo transmitido. O modelo admite ciclos e conexões nos dois sentidos.",
-      "usageNote": "Mapeie chamadas e dependências entre 3 e 12 componentes sem camadas fixas, como microsserviços ou sistemas que compartilham dados. Identifique as ligações por protocolo, como gRPC ou REST, ou pelos eventos transmitidos. Para redes, sub-redes ou contas, use painéis agrupados. Evite pilhas de camadas, pipelines em etapas, processos, organogramas ou comparações."
+      "description": "Os cartões com logotipos se ajustam ao conteúdo e se organizam em camadas conforme a direção das conexões. De 2 a 14 linhas com dobras em ângulo reto contornam os cartões. O diagrama aceita ciclos e conexões nos dois sentidos. Indique o protocolo ou os dados transmitidos em todas as conexões ou deixe todas sem rótulo.",
+      "usageNote": "Mapeie chamadas e dependências entre 3 e 10 componentes sem camadas fixas, como microsserviços ou sistemas que compartilham dados. Identifique as ligações por protocolo, como gRPC ou REST, ou pelos eventos transmitidos. Para redes, sub-redes ou contas, use painéis agrupados. Evite pilhas de camadas, pipelines em etapas, processos, organogramas ou comparações."
     },
     "architecture-environments-parallel-lanes-aligned-rows-logo-nodes": {
       "description": "Faixas paralelas repetem os mesmos componentes, alinhados por linha. As conexões unem faixas vizinhas na mesma linha ou linhas consecutivas na mesma faixa.",
@@ -330,7 +330,7 @@ export default {
       "usageNote": "Mostre como se distribuem semanas de trabalho, vagas de um programa, posições de paletes, espaços publicitários ou leitos hospitalares. Informe de 2 a 5 categorias com contagens inteiras e capacidade inteira de 24 a 96 unidades, igual ou superior à soma. Evite frações, sobrecarga, várias capacidades e tendências ao longo do tempo."
     },
     "chart-control-limit-shelves-ribbon": {
-      "description": "Uma fita em relevo passa pelas amostras de um gráfico de controle de valores individuais. A leitura é feita na face frontal. Três prateleiras translúcidas marcam a linha central e os limites de controle inferior e superior. Ao fundo, faixas delimitam as zonas A, B e C a 1, 2 e 3 desvios padrão da média em ambos os lados. Esferas e chaves identificam os pontos e a regra de Western Electric acionada.",
+      "description": "Uma fita em relevo passa pelas amostras de um gráfico de controle de valores individuais. A leitura é feita na face frontal. Três prateleiras translúcidas marcam a linha central e os limites de controle inferior e superior. Ao fundo, faixas delimitam as zonas C, B e A a 1, 2 e 3 desvios padrão da média em ambos os lados. Esferas e chaves identificam os pontos e a regra de Western Electric acionada.",
       "usageNote": "Avalie a estabilidade de uma medida com 16 a 30 amostras em ordem cronológica, como tempo de atendimento, peso por lote ou latência por hora. O modelo estima os limites e as zonas pela amplitude móvel e aplica as 4 regras de Western Electric. Evite várias séries, limites de especificação, metas, dados sem ordem temporal ou contagens que exijam gráficos p ou c."
     },
     "chart-cost-curve-variable-width-ascending-bars": {
@@ -406,7 +406,7 @@ export default {
       "usageNote": "Mostre pequenas contagens exatas de presença em programas, contas licenciadas ou pessoas alocadas a projetos. Não há conversão em percentual nem suposição sobre o universo ou a identidade dos integrantes. Se o total for desconhecido, o modelo não inventa quantos ícones desenhar."
     },
     "chart-filing-cabinet-drawers-folders": {
-      "description": "Um arquivo de aço tem uma gaveta por categoria, de cima para baixo. Cada pasta suspensa representa uma unidade da contagem. A gaveta abre até onde chegam as pastas, de modo que as mais cheias avançam mais. Gavetas vazias ficam fechadas.",
+      "description": "Um arquivo de aço tem uma gaveta por categoria, de cima para baixo. Cada pasta suspensa representa a quantidade indicada na legenda. A gaveta abre até onde chegam as pastas, de modo que as mais cheias avançam mais. Gavetas vazias ficam fechadas.",
       "usageNote": "Apresente pendências por categoria, como solicitações sem resposta por equipe, achados de auditoria por área, documentos por tipo ou pedidos sem registro por situação. Informe de 3 a 5 categorias com contagens inteiras e quantas unidades vale uma pasta. Evite medidas que não sejam contagens e tendências no tempo."
     },
     "chart-firehose-vessel-capacity-overflow": {
@@ -466,7 +466,7 @@ export default {
       "usageNote": "Compare de 4 a 6 quantidades ou percentuais não negativos, como adoção de recursos, conversão por canal, conclusão por departamento ou volumes regionais. Os arcos apenas conduzem aos rótulos. Meça as barras do zero para a direita. Evite negativos, tendências temporais e parcelas de um total."
     },
     "chart-haystack-needles-found-hidden-ratio": {
-      "description": "Um palheiro com o total pesquisado tem um corte frontal que revela como agulhas os itens relevantes ainda ocultos. Ao lado, uma bandeja exibe uma agulha sólida por item encontrado e um contorno tracejado por item que falta. Abaixo aparecem a proporção de relevantes no total e a de encontrados entre os relevantes.",
+      "description": "Um palheiro com o total pesquisado tem um corte frontal que revela como agulhas os itens relevantes ainda ocultos. Ao lado, uma bandeja exibe agulhas sólidas para os itens encontrados e contornos tracejados para os que faltam. A legenda informa quantos itens cada agulha representa. Abaixo aparecem a proporção de relevantes no total e a de encontrados entre os relevantes.",
       "usageNote": "Mostre achados raros em um grande universo, como invasões reais entre alertas, bons candidatos entre inscritos, fraudes entre pagamentos ou defeitos em peças inspecionadas. Informe o total pesquisado, a quantidade relevante e a encontrada. Tamanho do palheiro e posições das agulhas são ilustrativos. Evite tendências, várias categorias ou ocorrências comuns."
     },
     "chart-hemicycle-seat-rows-group-blocks-target-line": {
@@ -767,7 +767,7 @@ export default {
     },
     "chart-performance-target-actual": {
       "description": "Barras mostram de 2 a 8 valores realizados junto a marcas das respectivas metas, todos na mesma escala a partir do zero. O gráfico preserva as diferenças sem presumir que um aumento seja favorável.",
-      "usageNote": "Dê a cada métrica um nome distinto de até 28 caracteres. Informe valores e metas finitos e não negativos. Os campos opcionais beforeLabel e afterLabel aceitam até 16 caracteres e nomeiam o realizado e a meta. Omita ambos para usar os rótulos padrão Actual e Target."
+      "usageNote": "Dê a cada métrica um nome distinto de até 28 caracteres. Informe valores e metas finitos e não negativos. Informe o rótulo do valor realizado em beforeLabel e o da meta em afterLabel. Os dois rótulos são obrigatórios e devem ser diferentes, com até 16 caracteres cada."
     },
     "chart-perspective-progress-lanes": {
       "description": "De 4 a 6 pistas paralelas em perspectiva com 1 ponto de fuga convergem para uma meta comum de 100% no horizonte. Linhas de grade respeitam a projeção das distâncias. Faixas preenchidas e balizas em perspectiva indicam os percentuais. Na largada ficam títulos, ícones e descrições alinhados.",
@@ -790,7 +790,7 @@ export default {
       "usageNote": "Compare o realizado com o plano em 2 a 5 categorias de uma medida na mesma unidade, como despesas, pessoal, recebimentos de estoque, horas de estudo ou vendas. Evite unidades misturadas, juízos de desempenho presumidos, percentuais, acumulados e previsões sem base."
     },
     "chart-price-ladder-shared-scale-brand-columns": {
-      "description": "De 2 a 5 colunas de vendedores compartilham uma escala vertical de preços. De 6 a 20 ofertas ocupam seus preços exatos. Os rótulos de nome e preço se deslocam por linhas de ligação onde há pouco espaço. Faixas de preço opcionais atravessam as colunas, com nomes e chaves à direita. Uma cor pode destacar um vendedor e suavizar os demais.",
+      "description": "De 2 a 5 colunas de vendedores compartilham uma escala vertical de preços. De 4 a 20 ofertas ocupam seus preços exatos. Os rótulos de nome e preço se deslocam por linhas de ligação onde há pouco espaço. Faixas de preço opcionais atravessam as colunas, com nomes e chaves à direita. Uma cor pode destacar um vendedor e suavizar os demais.",
       "usageNote": "Compare preços de computadores ou celulares entre marcas, planos SaaS, pacotes de agências, seguros ou o mesmo produto em canais de varejo diferentes. Informe os intervalos das faixas. Para planos e recursos de um só vendedor, use um modelo de preços. Para preços no tempo, prefira linhas."
     },
     "chart-prism-split-proportional-beams": {
@@ -1023,7 +1023,7 @@ export default {
     },
     "chart-waterfall-running-total": {
       "description": "Um gráfico de cascata mostra como um valor inicial e de 1 a 8 variações ordenadas levam ao total final. O gráfico calcula os saldos intermediários com os valores fornecidos.",
-      "usageNote": "Informe o valor inicial e as variações como números finitos com sinal. Dê às variações nomes distintos de até 24 caracteres. Não invente ajustes para fechar a conta. Os campos opcionais beforeLabel e afterLabel aceitam até 16 caracteres e identificam os totais inicial e final. Omita ambos para usar Opening e Closing."
+      "usageNote": "Informe o valor inicial e as variações como números finitos com sinal. Dê às variações nomes distintos de até 24 caracteres. Não invente ajustes para fechar a conta. Informe o rótulo do total inicial em beforeLabel e o do total final em afterLabel. Os dois rótulos são obrigatórios e devem ser diferentes, com até 16 caracteres cada."
     },
     "chart-weekly-demand-density": {
       "description": "Um mapa suavizado da demanda em 7 dias mantém os lotes observados em seus horários exatos. Faixas de horário acima e totais por dia da semana ao lado mostram a distribuição das contagens originais.",
@@ -1390,7 +1390,7 @@ export default {
       "usageNote": "Organize manutenção preventiva, relatórios, renovações ou inspeções recorrentes com primeiro vencimento e intervalo de repetição exatos. A roda cobre uma janela de tempo informada."
     },
     "cycle-revolving-door-period-inflow-outflow": {
-      "description": "Uma porta giratória vista de cima em três quartos tem base circular, duas paredes curvas de vidro, quatro folhas emolduradas em torno de um eixo e cobertura em disco. Cada compartimento representa um período, com um cilindro por unidade que entrou e um cubo por unidade que saiu. Setas no chão indicam a rotação. Ao lado ficam período, saldo e contagens. A cobertura exibe a variação líquida calculada dos 4 períodos.",
+      "description": "Uma porta giratória vista de cima em três quartos tem base circular, duas paredes curvas de vidro, quatro folhas emolduradas em torno de um eixo e cobertura em disco. Cada compartimento representa um período, com cilindros para as entradas e cubos para as saídas. Todas as peças têm o mesmo valor. Setas no chão indicam a rotação. Ao lado ficam período, saldo e contagens. A cobertura exibe a variação líquida calculada dos 4 períodos.",
       "usageNote": "Mostre entradas e saídas de uma população em exatamente 4 períodos, como admissões e desligamentos trimestrais, clientes ganhos e perdidos, fornecedores ou associados. Use contagens inteiras com um valor fixo por símbolo e até 12 símbolos por grupo. Evite outras quantidades de períodos, fluxos entre etapas nomeadas ou saldos monetários."
     },
     "cycle-ring-icon-nodes-outer-labels": {
@@ -1434,7 +1434,7 @@ export default {
       "usageNote": "Alinhe rotinas de clientes e entrega, revisões de planejamento e execução ou abastecimento entre fornecedores e lojas. Ambas as trilhas percorrem em sentido horário as mesmas 3 a 5 fases nomeadas. Setores e faixas iguais são esquemáticos e não medem duração ou volume."
     },
     "cycle-time-of-use-energy-clocks": {
-      "description": "Dois perfis de carga usam o mesmo relógio e a mesma escala radial. As cores das tarifas dividem a carga nos horários exatos de mudança. Abaixo, um resumo detalha o consumo de energia e o custo por período.",
+      "description": "Dois relógios mostram os perfis de carga com as mesmas escalas de tempo e de raio. A cor muda no instante em que muda a tarifa. O centro de cada relógio mostra o consumo e o custo totais. A tabela abaixo informa a tarifa por kWh e os custos dos dois perfis em cada faixa horária.",
       "usageNote": "Compare duas rotinas diárias de equipamentos ou instalações. Informe a potência constante em kW de cada intervalo e uma única tabela de tarifas por horário."
     },
     "cycle-triangular-synergy-loop": {
@@ -1486,7 +1486,7 @@ export default {
       "usageNote": "Compare duas observações da mesma medida em vários itens quando importa a distância entre elas, como antes e depois, ano anterior e atual ou realizado e meta. Para um valor por item, use barras. Para séries de categorias ordenadas, prefira linhas. Evite mais de dois valores por item, parcelas de um total ou pedidos sem números."
     },
     "entity-relationship-field-boxes-cardinality-links": {
-      "description": "De 2 a 8 caixas de entidades se distribuem de cima para baixo e listam campos com tipos de dados e marcas de chave primária ou estrangeira opcionais. Linhas de relacionamento podem ter rótulos e terminam em símbolos de pé de galinha para indicar cardinalidade.",
+      "description": "De 2 a 8 caixas de entidades se distribuem de cima para baixo. Cada uma lista de 1 a 6 campos e permite marcar chaves primárias e estrangeiras. De 1 a 10 linhas indicam a cardinalidade com símbolos de pé de galinha. Se usar tipos de dados, informe o tipo de todos os campos. Se usar rótulos, identifique todos os relacionamentos.",
       "usageNote": "Descreva o modelo de dados de uma loja, sistema de reservas ou escola, com campos por entidade e cardinalidade de cada relação. Para chamadas entre serviços, prefira um grafo de dependências. Evite hierarquias, processos, comparações e relacionamentos de uma entidade consigo mesma."
     },
     "equation-terms-operators-result": {
@@ -1710,7 +1710,7 @@ export default {
       "usageNote": "Descreva um só tema por 2 a 4 pares de características com posições qualitativas explícitas, como personalidade de marca, estilo de equipe, princípios de produto, liderança ou caráter de serviço. Cada linha tem dois descritores e uma escolha ordinal. O modelo não deduz avaliações, notas ou um perfil agregado de desempenho. Evite comparar vários temas ou retratar resultados medidos em pesquisas."
     },
     "framework-cooktop-burners-priority-heat": {
-      "description": "Um fogão em perspectiva tem duas fileiras de 1 a 4 bocas cada. Cada iniciativa é uma panela com tampa e alças na fileira e ordem informadas. De 0 a 3 anéis concêntricos de chamas mostram o nível atribuído. No nível apagado, só a grade aparece. Linhas partem das tampas traseiras para cima e das grades dianteiras para baixo até nome, nível e nota opcional. A borda identifica as fileiras e a legenda mostra miniaturas das bocas.",
+      "description": "Um fogão em perspectiva tem duas fileiras de 1 a 4 bocas cada. Cada iniciativa é uma panela com tampa e alças na fileira e ordem informadas. De 0 a 3 anéis concêntricos de chamas mostram o nível atribuído. Com o queimador apagado, a panela fica sobre a grade sem chamas. Linhas partem das tampas traseiras para cima e das grades dianteiras para baixo até nome, nível e nota opcional. A borda identifica as fileiras e a legenda mostra miniaturas das bocas.",
       "usageNote": "Separe prioridades em andamento e iniciativas deixadas em espera, com níveis ordinais de investimento, como apostas de produto, campanhas, fusões, parcerias, pesquisas ou metas pessoais. Os níveis são categorias. Evite mais de 4 itens por fileira, mais de 2 grupos, comparação em escala de orçamentos ou pessoal e sequências temporais."
     },
     "framework-cube-core-face-pyramids": {
@@ -1758,7 +1758,7 @@ export default {
       "usageNote": "Desenvolva uma ideia central com 4 a 6 elementos, como estratégia, proposta de valor, marca e posicionamento, modelo operacional ou princípios de produto ou equipe. Evite sequências, hierarquias, quantidades e mais de 6 elementos."
     },
     "framework-faceted-monolith-row": {
-      "description": "Uma fileira simétrica de 3 ou 5 prismas altos dobrados em 3D atinge o ponto mais alto no centro. Uma dobra horizontal projeta para a frente uma face superior iluminada com número em um círculo e uma inferior sombreada. A lateral interna recua em perspectiva de 1 ponto de fuga atrás do vizinho mais alto. Cartões de detalhes ficam à esquerda, à direita e abaixo.",
+      "description": "Três ou cinco pilares prismáticos em 3D formam uma fileira simétrica. Sem valores, o pilar central é o mais alto. Se todos os pilares tiverem valores, as alturas serão proporcionais a eles. Uma dobra horizontal se projeta para a frente a meia altura. A face superior iluminada traz um número dentro de um círculo e a inferior fica à sombra. A lateral interna recua atrás do pilar vizinho em perspectiva com um ponto de fuga. Cartões com detalhes ficam nas laterais e embaixo.",
       "usageNote": "Mostre 3 ou 5 pilares de estratégia, arquitetura ou competências com um elemento central e áreas de apoio, como segurança, princípios operacionais, bases de plataforma ou arquitetura de marca. Valores numéricos opcionais tornam as alturas proporcionais. Sem eles, a altura é ilustrativa."
     },
     "framework-five-point-direction-owned-action-fields": {
@@ -1959,7 +1959,7 @@ export default {
     },
     "framework-pinwheel-cross-solid": {
       "description": "Uma cruz isométrica se divide por juntas deslocadas em quatro peças iguais em L, entrelaçadas como um cata-vento em torno de um pilar quadrado central. Cada peça tem braços de duas larguras, três faces iluminadas e o número no topo. Com notas, a altura segue a escala comum e o pilar central marca o máximo. Sem notas, todas têm a mesma altura ilustrativa. Linhas ligam as pontas a ícones, títulos, notas opcionais e descrições, dois de cada lado.",
-      "usageNote": "Mostre exatamente 4 partes de uma estrutura com núcleo comum, como pilares estratégicos, dimensões de prontidão, focos operacionais ou compromissos de sustentabilidade. A leitura começa no alto à esquerda e segue em sentido horário. A posição é ilustrativa e só a altura mede a nota. Evite outras quantidades de partes, sequências, ciclos ou notas em escalas diferentes."
+      "usageNote": "Mostre exatamente 4 partes de uma estrutura com núcleo comum, como pilares estratégicos, dimensões de prontidão, focos operacionais ou compromissos de sustentabilidade. A leitura começa no alto à esquerda e segue em sentido horário. A posição é ilustrativa e só a altura mede a nota. Evite outras quantidades de partes, sequências, ciclos ou notas em escalas diferentes. Para mostrar notas, informe os quatro valores e uma escala com nome e limite máximo positivo. Se não houver notas, omita também a escala."
     },
     "framework-projected-3d-gear-callouts": {
       "description": "Uma engrenagem mecânica inclinada em 3D tem dentes trapezoidais com flancos externos sombreados, abertura central com parede interna curva e ícones sobre a face frontal iluminada. Linhas coloridas e marcadores circulares ligam a engrenagem aos 4 a 6 cartões de detalhes alinhados à esquerda e à direita.",
@@ -1998,7 +1998,7 @@ export default {
       "usageNote": "Mostre problemas que ficam fora de vista e crescem com o tempo, como dívida técnica, achados de auditoria, manutenção adiada, reclamações pendentes ou trabalho de conformidade postergado. Informe tamanho numérico na mesma unidade e idade em meses inteiros. A posição segue só a ordem da lista, sem indicar prioridade, local ou relação. Evite fluxos, cronologias, classificações ou valores com sinal."
     },
     "framework-safety-net-holes-caught-missed": {
-      "description": "Uma rede curva entre quatro postes sobre o piso tem de 4 a 8 furos identificados na ordem fornecida, com área proporcional à exposição. Uma bola representa cada unidade de contagem. As capturadas ficam na rede e as que escapam aparecem sob o furo correspondente, com queda tracejada. A frente do piso traz nome, exposição e contagem de cada lacuna. A legenda soma capturas e perdas e calcula a taxa de captura.",
+      "description": "Uma rede curva entre quatro postes sobre o piso tem de 4 a 8 furos identificados na ordem fornecida, com área proporcional à exposição. Cada bola representa a quantidade indicada na legenda. As capturadas ficam na rede e as que escapam aparecem sob o furo correspondente, com queda tracejada. A frente do piso traz nome, exposição e contagem de cada lacuna. A legenda soma capturas e perdas e calcula a taxa de captura.",
       "usageNote": "Mostre lacunas de um controle, política ou sistema de proteção em detecção de fraudes, garantia de qualidade (QA), segurança, seguros ou integração de clientes. Informe a exposição de cada lacuna, o total capturado e as contagens inteiras que passaram por cada uma. O valor de uma bola deve dividir todas as contagens. Evite exposições ausentes, frações, mais de 8 lacunas e dados classificados ou cronológicos."
     },
     "framework-sailboat-sail-panels": {
@@ -2138,7 +2138,7 @@ export default {
       "usageNote": "Apresente de 3 a 5 etapas qualitativas de seleção em matrículas, contratação ou vendas. O formato só mostra a sequência, sem medir proporções."
     },
     "funnel-glass-bands-stepped-panel": {
-      "description": "Um funil de vidro em perspectiva com ponta para baixo tem de 3 a 6 níveis separados, bordas elípticas e frente iluminada. Cada nível se prolonga à direita como faixa plana na mesma altura. No painel lateral, a faixa traz título e contagem e vira uma barra de comprimento proporcional à contagem sobre uma trilha do tamanho da primeira etapa. As pontas formam degraus. Uma etiqueta por linha exibe a conversão desde a etapa anterior.",
+      "description": "Um funil de vidro em perspectiva com ponta para baixo tem de 3 a 6 níveis separados, bordas elípticas e frente iluminada. Cada nível se prolonga à direita como faixa plana na mesma altura. No painel lateral, cada faixa mostra a contagem acima do nome da etapa e continua como uma barra de comprimento proporcional à contagem, na mesma escala para todas as etapas. O fundo de cada barra representa a contagem inicial. As extremidades das barras formam uma escada. A partir da segunda linha, uma etiqueta à direita mostra a taxa de conversão arredondada em relação à etapa anterior. Se a contagem anterior for zero, aparece um traço. Uma nota abaixo do funil informa que a forma é esquemática.",
       "usageNote": "Acompanhe de 3 a 6 etapas que afunilam uma coorte contada, como teste e compra, vendas, contratação, admissão ou seleção de projetos e fornecedores. As barras estão em escala e as taxas são calculadas pelas contagens. O cone é ilustrativo. Evite etapas conceituais sem contagem, caminhos ramificados e aumentos entre etapas."
     },
     "funnel-glass-cone-filtering-stages": {
@@ -2178,7 +2178,7 @@ export default {
       "usageNote": "Apresente 4 etapas qualitativas de inscrição em oficinas, contratação ou vendas. A forma mostra ordem, sem medir quantidades."
     },
     "funnel-inclined-axis-threaded-count-rings": {
-      "description": "Um cone fino inclinado vai da abertura larga no alto à esquerda até a ponta embaixo à direita. Um anel oco espesso envolve o eixo em cada etapa. O diâmetro externo é proporcional à contagem e os anéis ficam a distâncias iguais em ordem. Linhas levam ao nome, à contagem e à conversão em relação à etapa anterior.",
+      "description": "Um cone fino inclinado vai da abertura larga no alto à esquerda até a ponta embaixo à direita. Um anel oco espesso envolve o eixo em cada etapa. O diâmetro externo de cada anel é proporcional à contagem da etapa. Os anéis seguem a ordem das etapas e ficam à mesma distância uns dos outros. Uma linha liga cada anel a uma legenda à direita, com o nome da etapa acima da contagem. A partir da segunda etapa, a taxa de conversão arredondada em relação à etapa anterior aparece ao lado da contagem. Uma nota abaixo da figura esclarece que o afunilamento do cone e o espaçamento entre os anéis são ilustrativos.",
       "usageNote": "Mostre de 3 a 6 etapas de vendas, contratação, análise de bolsas e inscrições ou cadastro até a compra. Informe contagens inteiras que nunca aumentem, com a última de pelo menos um quinto da primeira. O diâmetro mede a contagem e o cone e os intervalos só indicam ordem, sem medir tempo ou esforço. Evite dados sem contagens, ramificações ou quedas mais acentuadas."
     },
     "funnel-inset-question-requirement-checkpoints": {
@@ -2198,7 +2198,7 @@ export default {
       "usageNote": "Apresente 4 etapas qualitativas de compra, contratação ou seleção de investimentos. O afunilamento e a profundidade mostram progressão, sem medir quantidades ou conversão."
     },
     "funnel-isometric-stacked-slabs-proportional-widths": {
-      "description": "De 3 a 6 placas em relevo contíguas descem em degraus para a frente desde a etapa inicial mais larga. Largura e área da base de cada placa são proporcionais à contagem. A face frontal exibe etapa, contagem e proporção do início. A parte exposta de cada degrau traz a conversão exata desde a etapa acima.",
+      "description": "De 3 a 6 placas em relevo contíguas descem em degraus para a frente desde a etapa inicial mais larga. Largura e área da base de cada placa são proporcionais à contagem. A face frontal traz o nome e a contagem da etapa. Uma nota sobre a primeira placa explica a escala e a leitura dos degraus. A partir da segunda placa, a frente indica também o percentual da contagem inicial, e a parte visível da superfície superior mostra a taxa de conversão em relação à etapa logo acima. Os dois percentuais são arredondados.",
       "usageNote": "Mostre um funil de vendas, cadastro, compra, contratação ou alcance de campanha até a compra. Use contagens inteiras que nunca aumentem e terminem com pelo menos um quinto da contagem inicial, para manter a leitura em escala. Para quedas mais fortes, percentuais sem contagem ou etapas qualitativas, prefira um funil esquemático."
     },
     "funnel-isometric-studded-bricks": {
@@ -2210,11 +2210,11 @@ export default {
       "usageNote": "Apresente 4 etapas qualitativas de inscrição em oficinas, recrutamento ou vendas. A forma indica a ordem, sem medir quantidades."
     },
     "funnel-mirrored-paired-cohorts-shared-scale-spine-gaps": {
-      "description": "Dois funis compartilham a mesma escala exata de contagem e de 3 a 6 etapas ordenadas. Faixas com transições afuniladas partem da coluna central de nomes para a esquerda na primeira coorte e para a direita na segunda. As pontas trazem contagem e percentual retido da etapa anterior. A coluna central mostra a diferença entre percentuais em pontos percentuais e os cabeçalhos, a conversão total de cada lado.",
+      "description": "Dois funis compartilham a mesma escala exata de contagem e de 3 a 6 etapas ordenadas. Faixas com transições afuniladas partem da coluna central de nomes para a esquerda na primeira coorte e para a direita na segunda. Logo após a ponta de cada faixa aparece a contagem exata. A partir da segunda etapa, abaixo da contagem aparece o percentual retido da etapa anterior. A coluna central mostra a diferença em pontos percentuais, ou seja, a taxa da direita menos a da esquerda. Os cabeçalhos mostram a conversão total de cada lado. Uma nota no rodapé explica a escala e o cálculo. Os percentuais e as diferenças são arredondados separadamente. Um traço indica que o valor não pode ser calculado.",
       "usageNote": "Compare duas coortes pelas mesmas etapas, como variantes A/B, trimestres, visitantes de celular e computador, contratações em duas regiões ou cadastros por dois canais. Identifique onde os funis divergem. Evite mais de duas coortes, etapas diferentes, contagens crescentes, dados sem contagem ou fluxos que se dividem e se reúnem."
     },
     "funnel-origami-folded-bands": {
-      "description": "Tiras de papel empilhadas de largura constante e bordas espessas entram planas pela esquerda, sobem em uma dobra com face clara e face sombreada e voltam ao plano na saída. As etapas seguintes se encaixam mais abaixo sob as anteriores, de trás para a frente, com vãos discretos. A face clara traz o ícone. A saída exibe título, contagem informada e percentual calculado de retenção da etapa anterior, explicado na legenda.",
+      "description": "Tiras de papel empilhadas de largura constante e bordas espessas entram planas pela esquerda, sobem em uma dobra com face clara e face sombreada e voltam ao plano na saída. As etapas seguintes se encaixam mais abaixo sob as anteriores, de trás para a frente, com vãos discretos. A face clara traz o ícone. Na ponta plana de cada tira, o nome da etapa fica à esquerda e a contagem informada à direita. A partir da segunda etapa, abaixo do nome aparece o percentual retido da etapa anterior, arredondado. Se a contagem anterior for zero, aparece um traço. Uma pequena legenda no alto à esquerda explica os números e informa que a forma é ilustrativa.",
       "usageNote": "Mostre de 3 a 6 etapas ordenadas de uma coorte em queda em vendas, marketing, contratação, ativação, admissão ou compra. As alturas das dobras indicam só a ordem. Leia contagens e percentuais nas tiras. Evite etapas sem contagem, fluxos crescentes ou ramificados e comparações de várias coortes."
     },
     "funnel-porous-cone-wall-inflows-outflows": {
@@ -2247,7 +2247,7 @@ export default {
     },
     "funnel-tube-sections-waist-volume-diameters": {
       "description": "De 4 a 7 seções cilíndricas horizontais com diâmetro proporcional ao volume se unem por transições cônicas curtas. O tubo se estreita e volta a se alargar até terminar em uma ponta de seta. Nome e volume ficam acima das seções. Sob cada transição, uma seta aponta para fora se houve saída líquida e para dentro se houve entrada líquida, com a diferença calculada.",
-      "usageNote": "Mostre um volume que diminui até um mínimo e depois cresce na mesma unidade, como em inovação, migração de plataforma, consolidação e distribuição logística ou contratação seguida de indicações. Os comprimentos iguais indicam só ordem e as diferenças são líquidas entre etapas vizinhas. Para quedas contínuas, use um funil simples. Evite crescimento contínuo, valores repetidos ou etapa abaixo de um décimo da maior."
+      "usageNote": "Mostre um volume que diminui até um mínimo e depois cresce na mesma unidade, como em inovação, migração de plataforma, consolidação e distribuição logística ou contratação seguida de indicações. Os comprimentos iguais indicam só ordem e as diferenças são líquidas entre etapas vizinhas. Para quedas contínuas, use um funil simples. Evite crescimento contínuo, valores iguais em etapas consecutivas ou etapa abaixo de um décimo da maior."
     },
     "funnel-velocity-stepped-bands-count-heights-time-lengths": {
       "description": "De 3 a 6 etapas ordenadas formam uma faixa escalonada da esquerda para a direita em torno de uma linha central. A altura de cada trecho mede a contagem e o comprimento mede o tempo na etapa, em escalas comuns. Rótulos alternados acima e abaixo trazem título, contagem, tempo e retenção calculada desde a etapa anterior. Uma legenda explica as medidas e uma chave abrange o tempo total calculado.",
@@ -2278,8 +2278,8 @@ export default {
       "usageNote": "Compare de 2 a 5 dispositivos ou bancos de armazenamento com percentuais de carga conhecidos e um nível mínimo de carga comum."
     },
     "gauge-isometric-runway-months-remaining": {
-      "description": "Uma pista de aeroporto em perspectiva isométrica tem um segmento igual por mês restante, com um traço central e o nome do mês pintado no piso entre as marcas de cabeceira. Um avião decola sobre o primeiro mês. Placas de marcos e listras transversais identificam os meses correspondentes. Um painel no fim traz o número calculado de meses e a legenda fornecida.",
-      "usageNote": "Mostre por quanto tempo um recurso dura no ritmo atual, em 3 a 18 períodos com até 4 marcos datados. Exemplos incluem meses de caixa de uma startup, orçamento de projeto, semanas de estoque ou aviso prévio de contrato. Para valores que variam por mês, prefira um gráfico. Evite tarefas agendadas, progresso rumo a uma meta ou mais de 18 períodos."
+      "description": "Uma pista de aeroporto em projeção isométrica tem um segmento de mesmo comprimento para cada período restante. Entre as marcas de cabeceira nas duas extremidades, cada segmento traz um traço da linha central e o nome do período pintado no piso. Um avião decola sobre o primeiro segmento. Uma placa ao lado da pista e uma faixa transversal assinalam cada marco no segmento correspondente. Um painel na outra extremidade exibe o número de períodos da lista e a legenda fornecida.",
+      "usageNote": "Mostre quanto tempo um recurso dura no ritmo atual, como os meses de caixa de uma startup, os meses de orçamento de um projeto ou as semanas de estoque. Também serve para um prazo de aviso prévio antes do fim de um contrato. Liste de 3 a 18 períodos em ordem, a partir do atual, sem repetir rótulos. Inclua até 4 marcos, cada um em um período diferente da lista. Para valores que variam de um período para outro, prefira um gráfico. Evite cronogramas de tarefas, progresso rumo a uma meta e séries mais longas."
     },
     "gauge-thermometer-goal-level-milestone-callouts": {
       "description": "Um termômetro de vidro mostra o avanço rumo a uma meta. A coluna sobe do bulbo até o valor informado numa escala graduada que ultrapassa a meta. À esquerda ficam a meta e até 4 marcos nos respectivos níveis. À direita, na altura do topo da coluna, aparecem o montante atingido e sua proporção calculada da meta.",
@@ -2295,7 +2295,7 @@ export default {
     },
     "heatmap-grid-intensity-cells": {
       "description": "Uma grade de até 10 linhas e 12 colunas mostra os números informados nas células e varia a intensidade da cor conforme o valor. A legenda traz a unidade comum e o intervalo ou uma chave de valor único para dados constantes. Interseções sem dados têm marca distinta do zero.",
-      "usageNote": "Mostre como uma medida varia entre duas listas, como retenção por semana de cadastro, atividade por dia e hora ou defeitos por equipe e mês. Informe o número de cada cruzamento. Evite textos nas células, categorias sem números, unidades diferentes, avaliações de qualidade ou comparações entre opções nomeadas."
+      "usageNote": "Mostre como uma medida varia entre duas listas, como retenção por semana de cadastro, atividade por dia e hora ou defeitos por equipe e mês. Informe um valor por cruzamento observado. Omita os dados ausentes para diferenciá-los de zero. Evite textos nas células, categorias sem números, unidades diferentes, avaliações de qualidade ou comparações entre opções nomeadas."
     },
     "heatmap-isometric-skyline": {
       "description": "Uma base comum reúne prismas de base quadrada idêntica em 2 a 6 linhas e 2 a 7 colunas. As alturas são proporcionais aos valores desde o zero e um mesmo tom se intensifica com o valor. Números exatos ficam nos topos, nomes de linhas e colunas nas duas bordas frontais e uma barra de escala explica os tons.",
@@ -2306,7 +2306,7 @@ export default {
       "usageNote": "Apresente tempos de resposta, idades, dimensões ou preços já agrupados em intervalos iguais com contagens. Evite larguras diferentes, intervalos sem limite, amostras brutas ainda por agrupar, contagens ausentes, distribuições acumuladas, várias séries ou comparações de categorias. O modelo não deduz a regra de inclusão dos extremos."
     },
     "hospitality-group-displacement": {
-      "description": "Cada diária disponível é distribuída entre a demanda prevista de hóspedes individuais e um grupo proposto. As marcas de ocupação distinguem os quartos do grupo que ocupariam vagas livres daqueles que substituiriam reservas individuais.",
+      "description": "Para cada noite, o gráfico mostra os quartos solicitados pelo grupo, os previstos para hóspedes individuais e os que ficariam vagos. As marcas de ocupação distinguem os quartos do grupo que ocupariam vagas livres daqueles que substituiriam reservas individuais.",
       "usageNote": "Informe um inventário comum de até 80 quartos vendáveis, a demanda individual prevista e o bloco de quartos do grupo por noite. A contribuição por diária é o preço menos o custo variável. Desconsidere receitas adicionais e efeitos de estadias que se estendem por várias noites."
     },
     "hub-center-disc-radial-icon-cards": {
@@ -2474,7 +2474,7 @@ export default {
       "usageNote": "Reúna de 4 a 12 pontos equivalentes. Preserve a ordem original de cima para baixo primeiro à esquerda e depois à direita. Se o total for ímpar, o ponto extra fica à esquerda. As linhas não formam pares nem indicam classificação ou sequência de processo."
     },
     "layers-atrium-escalator-promotions": {
-      "description": "Um prédio em corte tem um andar por nível, da entrada embaixo ao mais alto no topo. Escadas rolantes entre andares consecutivos levam uma figura por unidade promovida. Em cada andar, uma fila entra pela porta esquerda para representar entradas externas e outra sai pela direita, com contagens sobre as setas. Ao lado ficam nome, contagem, proporção calculada de vagas preenchidas internamente e barra dividida entre preenchimentos internos e externos. A legenda indica o valor das figuras.",
+      "description": "Um prédio em corte tem um andar por nível, da entrada embaixo ao mais alto no topo. As figuras nas escadas rolantes entre andares consecutivos mostram as promoções internas. A legenda indica quantas pessoas cada figura representa. Em cada andar, uma fila entra pela porta esquerda para representar entradas externas e outra sai pela direita, com contagens sobre as setas. Ao lado ficam nome, contagem, proporção calculada de vagas preenchidas internamente e barra dividida entre preenchimentos internos e externos. A legenda indica o valor das figuras.",
       "usageNote": "Compare preenchimento interno e externo por nível em um período, como promoções e contratações, mudanças e adesões a planos ou progressão e matrícula em cursos. As figuras seguem a escala e a altura dos andares é ilustrativa. Evite categorias sem ordem, saltos de nível, descidas, mais de 5 níveis ou fluxos que exijam mais de 8 figuras."
     },
     "layers-building-levels-unit-tokens-glass-ceiling": {
@@ -2602,7 +2602,7 @@ export default {
       "usageNote": "Mostre escopos que contêm uns aos outros, inclusão hierárquica ou redução gradual do contexto ao foco, como defesa em profundidade, níveis de mercado ou arquitetura do ecossistema ao núcleo. Os intervalos regulares são ilustrativos. Evite áreas proporcionais a valores ou conjuntos parcialmente sobrepostos."
     },
     "layers-stone-cairn-balance-stack": {
-      "description": "De 4 a 8 pedras achatadas e arredondadas se empilham sobre uma rocha com a primeira na base. A área de apoio é proporcional ao valor. A partir da segunda pedra, informe o deslocamento lateral em relação à pedra de baixo como percentual de metade da largura. Um fio de prumo desce do centro ponderado calculado das pedras acima da base até uma régua entre as bordas da primeira, marcando o desvio para um dos lados nomeados e alertando se passar da borda. Linhas identificam nome, valor e desvio de cada pedra.",
+      "description": "De 4 a 8 pedras achatadas e arredondadas se empilham sobre uma rocha com a primeira na base. A área de apoio é proporcional ao valor. A partir da segunda pedra, informe o deslocamento lateral em relação à pedra de baixo como percentual da metade da largura da pedra logo abaixo. Um fio de prumo desce do centro ponderado calculado das pedras acima da base até uma régua entre as bordas da primeira, marcando o desvio para um dos lados nomeados e alertando se passar da borda. Linhas identificam nome, valor e desvio de cada pedra.",
       "usageNote": "Mostre o equilíbrio de camadas dependentes entre fornecedores e desenvolvimento interno, clientes novos e atuais ou compromissos de curto e longo prazo sobre recursos comuns. Use valores positivos na mesma unidade e desvios informados, sem estimá-los. Evite séries temporais, listas sem dependência, negativos e mais de 8 camadas."
     },
     "layers-tiered-cake-cherry": {
@@ -2670,7 +2670,7 @@ export default {
       "usageNote": "Mostre apoio a escritórios, coordenação regional ou cobertura de serviços entre 2 e 5 cidades do catálogo no hemisfério ortográfico equatorial fixo de 40° E. Cada cidade regional recebe uma ligação explícita vinda do mesmo polo. As posições do Natural Earth são fixas. Setas só indicam conexão, sem medir caminhos, distâncias, valores ou fluxo. Nomes livres não são geocodificados. Evite locais sem suporte e vínculos invertidos ou presumidos. Marcadores sobrepostos, rótulos sem espaço ou linhas sobre outra cidade geram erro explícito de layout."
     },
     "map-dot-density-unit-points-categories": {
-      "description": "Os 50 estados dos EUA e o Distrito de Colúmbia aparecem na projeção Albers USA. Cada estado informado recebe tantos pontos quanto sua contagem dividida pela unidade, distribuídos uniformemente dentro dos limites. Até 3 categorias se intercalam por cor. A legenda mostra o valor de um ponto, totais calculados por categoria e a cor dos estados sem dados. Uma tabela lista os 5 maiores totais estaduais.",
+      "description": "Os 50 estados dos EUA e o Distrito de Colúmbia aparecem na projeção Albers USA. Cada estado informado recebe tantos pontos quanto sua contagem dividida pela unidade, distribuídos uniformemente dentro dos limites. Até 3 categorias se intercalam por cor. A legenda mostra o valor de um ponto, totais calculados por categoria e a cor dos estados sem dados. Uma tabela mostra até cinco áreas com os maiores totais.",
       "usageNote": "Mostre uma população contada por estado, como clientes por plano, aparelhos por modelo, lojas por formato, membros, pacientes ou visitas. Cada contagem deve ser divisível pela unidade de um ponto. Rhode Island, Delaware e o Distrito de Colúmbia comportam poucos pontos. Para taxas, percentuais ou médias, prefira um mapa por cor. Evite localizações pontuais exatas ou outros países."
     },
     "map-facility-reach-overlap": {
@@ -2890,7 +2890,7 @@ export default {
       "usageNote": "Distribua famílias de produtos, funções especializadas ou responsabilidades entre parceiros, uma por fornecedor. Cada fornecedor tem capacidade para uma tarefa. As ligações indicam apenas a elegibilidade informada."
     },
     "matrix-tilted-plane-categorical-placements": {
-      "description": "Marcadores verticais com rótulos ocupam as interseções exatas das categorias em um painel compacto e inclinado.",
+      "description": "Em um painel compacto e inclinado, os rótulos ficam na horizontal, exatamente nos cruzamentos das categorias de linha e de coluna.",
       "usageNote": "Identifique responsáveis por portfólios, planeje canais ou mostre a cobertura de serviços. As posições indicam somente as categorias correspondentes. Evite coordenadas numéricas, pontuações e áreas de bolhas."
     },
     "matrix-triangular-adjacency-diamonds": {
@@ -3218,7 +3218,7 @@ export default {
       "usageNote": "Divida um fluxo unificado em 4 a 6 trilhas operacionais paralelas para mostrar distribuição, encaminhamento ou divisão de capacidades. Evite fluxos convergentes, ciclos e gráficos quantitativos."
     },
     "process-domino-chain-toppled-standing-steps": {
-      "description": "De 4 a 8 dominós formam uma fileira no chão. As etapas concluídas tombam sobre a peça seguinte e as pendentes ficam em pé. O ponto onde termina a inclinação marca o avanço da sequência. As pintas indicam o número da etapa, os nomes ficam sob as bases e a legenda explica os dois estados.",
+      "description": "De 4 a 8 dominós formam uma fileira no chão. A cada etapa concluída, exceto a última, a peça tomba até encostar na seguinte. Quando todas as etapas estão concluídas, a última peça fica deitada no chão. As peças das etapas pendentes ficam em pé, o que permite ver até onde a sequência avançou. As pintas indicam o número da etapa, os nomes ficam sob as bases e a legenda explica os dois estados.",
       "usageNote": "Mostre de 4 a 8 etapas em que cada uma aciona a seguinte, com as concluídas primeiro. Use para implantações por equipe, aprovações, transferências, pré-requisitos de estudo ou efeitos em cadeia. Para trabalho paralelo, etapas fora de ordem, durações ou quantidades, prefira uma lista de verificação, um gráfico de Gantt ou um processo com valores."
     },
     "process-double-helix-rungs": {
@@ -3278,7 +3278,7 @@ export default {
       "usageNote": "Mostre uma fila para um recurso que atende um item por vez, como projetos à espera de revisão, funcionalidades para lançamento, solicitações de dados ou pacientes à espera de cirurgia. A altura indica a ordem e os blocos contam a espera exata. Evite recursos paralelos, prioridades sem ordem ou esperas acima de 24 unidades."
     },
     "process-incline-conveyor-value-layer-crates": {
-      "description": "Uma esteira em perspectiva sobe para a direita ao longo de 3 a 6 etapas. Cada caixa tem uma camada por etapa já alcançada. As anteriores ficam claras e o acréscimo atual ganha destaque no topo. A espessura usa uma escala comum, de modo que a altura mostra o acumulado. Um cartão acima de cada caixa informa nome, acréscimo e total parcial. A legenda distingue os dois tipos de camada.",
+      "description": "Uma esteira em perspectiva sobe para a direita ao longo de 3 a 6 etapas. Cada acréscimo positivo adiciona uma camada à caixa. As camadas anteriores ficam em tons claros e a nova ganha destaque no topo. Se o valor for zero, não há nova camada. A espessura das camadas segue uma escala comum, de modo que a altura mostra o acumulado. Um cartão acima de cada etapa informa o nome, o acréscimo e o total parcial. A legenda distingue os dois tipos de camada.",
       "usageNote": "Mostre custos de produção, importação ou atendimento, valor agregado ou esforço acumulado. Informe de 3 a 6 etapas, cada uma com valor igual ou superior a zero na mesma unidade e total positivo. Para reduções ou variações com sinais, use um gráfico de cascata. Para contagens em andamento, use uma esteira de trabalho."
     },
     "process-input-output-center-transformation": {
@@ -3334,7 +3334,7 @@ export default {
       "usageNote": "Mostre um processo linear com 2 a 4 etapas que se repetem antes do avanço, como protótipos e sprints, entrevistas, revisões editoriais, testes e correções ou negociações. Informe uma contagem ou condição de parada para cada repetição. As voltas iguais não indicam frequência. Evite ciclos sem início e fim, ramificações, cronologias com datas e quantidades."
     },
     "process-marble-run-funnel-dropouts": {
-      "description": "Um circuito de madeira tem de 3 a 6 rampas em zigue-zague. Uma bolinha por unidade de contagem aguarda na comporta de cada etapa. A cada curva, uma calha leva as perdas até a bandeja lateral na cor da etapa de origem. O painel indica o nome, a contagem e a conversão calculada em relação à etapa anterior. As perdas aparecem sob as bandejas e o valor da bolinha na base.",
+      "description": "Um circuito de madeira tem de 3 a 6 rampas em zigue-zague. As bolinhas se acumulam na comporta de cada etapa. Todas representam a mesma quantidade. A cada curva, uma calha leva as perdas até a bandeja lateral na cor da etapa de origem. O painel indica o nome, a contagem e a conversão calculada em relação à etapa anterior. As perdas aparecem sob as bandejas e o valor da bolinha na base.",
       "usageNote": "Mostre a passagem e a desistência de um mesmo grupo em cadastros, compras, vendas, contratações ou avaliações de propostas. Informe de 3 a 6 contagens inteiras que se mantenham ou diminuam. Escolha um valor inteiro por bolinha que divida todas as contagens e resulte em 1 a 24 bolinhas por etapa. As rampas têm comprimento fixo. Evite aumentos, dados ausentes, frações ou volumes incompatíveis."
     },
     "process-mesh-screens-unit-dots-pass-hold": {
@@ -3374,7 +3374,7 @@ export default {
       "usageNote": "Reúna de 3 a 5 entradas em um resultado, como canais de venda, comentários de clientes, fontes de receita ou sinais de segurança. Com valores, as espessuras indicam participações. Sem eles, as faixas são ilustrativas. Evite fluxos que se dividem ou formam ciclos."
     },
     "process-pipeline-valve-checkpoints": {
-      "description": "Um tubo contínuo segue da entrada aberta à esquerda por 3 a 6 válvulas com ícone, corpo redondo, flanges aparafusados, haste e volante. Setas internas indicam o fluxo. Após a última válvula, o tubo se curva para baixo e goteja em uma poça que representa o resultado. Números, nomes e descrições se alinham abaixo.",
+      "description": "Um tubo contínuo segue da entrada aberta à esquerda por 3 a 6 válvulas com ícone, corpo redondo, flanges aparafusados, haste e volante. Setas internas indicam o fluxo. Após a última válvula, o tubo se curva para baixo e goteja em uma poça que representa o resultado. Abaixo de cada válvula aparecem, de cima para baixo, o número, o nome e a descrição da etapa. O nome do resultado, abaixo da poça, começa na mesma altura que os nomes das etapas.",
       "usageNote": "Mostre uma sequência fixa de controles obrigatórios em dados, lançamentos de software, aprovações, produção, revisão editorial ou seleção de candidatos. As válvulas iguais e equidistantes não medem volume, duração ou taxa de aprovação. Evite retornos a etapas anteriores. Para quantidades, use um funil ou tubo de capacidade. Para ramificações, use um fluxograma."
     },
     "process-prism-input-output-rays": {
@@ -3642,8 +3642,8 @@ export default {
       "usageNote": "Mostre de 3 a 6 níveis ascendentes de capacidade, maturidade, treinamento ou implantação rumo a uma meta comum. As larguras e o afunilamento são ilustrativos. Evite funis quantitativos, listas sem ordem e fluxos ramificados."
     },
     "pyramid-span-ziggurat-person-bricks": {
-      "description": "De 4 a 6 níveis em degraus sobem da linha de frente ao topo. Cada bloco representa um integrante. O número fixo de fileiras faz a largura indicar o efetivo de cada nível, identificado ao lado. Medidores em escala comum dividem o efetivo do nível inferior pelo do nível gestor para calcular a média de subordinados. Uma cor de alerta destaca médias fora da faixa-alvo informada.",
-      "usageNote": "Mostre hierarquias com uma faixa desejada de abrangência por nível, como equipes de gestão, centros de distribuição e lojas, franquias, parceiros ou contas. As larguras dão contagens exatas e as alturas são ilustrativas. Evite níveis que diminuem de cima para baixo, mais de 216 integrantes em um nível ou organogramas com vínculos individuais nomeados."
+      "description": "De 4 a 6 níveis formam uma pirâmide em degraus, com a equipe da linha de frente na base. Cada nível se apoia em uma placa fina e tem um bloco por integrante. Os níveis têm o mesmo limite de fileiras, mas podem ocupar menos. Por isso, a largura só dá uma ideia do número de integrantes. À direita ficam o nome e o total de integrantes de cada nível. À esquerda, medidores com a mesma escala comparam a média de subordinados por gestor com a faixa-alvo informada. Para obter a média, divide-se o total de integrantes do nível imediatamente inferior pelo do nível de gestão correspondente. A média aparece com uma casa decimal. Uma cor de alerta destaca os níveis cuja média sem arredondamento fica fora da faixa.",
+      "usageNote": "Use em hierarquias que se ampliam em direção à base e têm uma faixa-alvo para o número médio de unidades sob cada responsável. Alguns exemplos são equipes de gestão, redes de distribuição com centros e lojas, franquias, redes de parceiros e equipes de gestão de contas. A largura dá uma ideia do tamanho de cada nível e a altura é ilustrativa. Para saber o total exato, conte os blocos ou leia o rótulo. Evite este modelo se algum nível for menor que o de cima ou tiver mais de 216 integrantes, ou se precisar mostrar a quem cada pessoa se reporta."
     },
     "pyramid-spiral-cone-tiers": {
       "description": "Planos inclinados dividem um cone vertical em 3 a 5 níveis. A inclinação gira um pouco a cada junção e cria uma espiral rumo ao topo pontiagudo. Cada camada tem lado arredondado, patamar iluminado e número na frente. Linhas ligam as laterais aos títulos e descrições alternadamente à esquerda e à direita.",
@@ -3842,7 +3842,7 @@ export default {
       "usageNote": "Reúna indicadores-chave de desempenho (KPIs) independentes em um painel, como receita, usuários ativos, cancelamentos e latência. As variações podem faltar e permanecem neutras sem indicação de impacto. Informe valores numéricos atuais conhecidos. Não invente medidas ou intervalos. Evite séries temporais e parcelas de um todo."
     },
     "stats-crayon-box-feature-usage": {
-      "description": "Uma caixa aberta vista de frente e um pouco de cima exibe de 6 a 10 gizes de cera, um por recurso. A altura restante é proporcional à parcela que ainda não o usou. O giz intacto chega à altura do painel traseiro da caixa. Gizes gastos ficam curtos, com pontas rombudas e papel rasgado. O uso total deixa um anel vazio. A aba frontal dobrada mostra nomes, percentuais e legenda.",
+      "description": "Uma caixa aberta vista de frente e um pouco de cima exibe de 6 a 10 gizes de cera, um por recurso. A altura restante, em porcentagem da altura original, é igual a 100% menos o percentual de uso informado. O giz intacto chega à altura do painel traseiro da caixa. Gizes gastos ficam mais curtos, com pontas rombudas. Com o desgaste, o papel se rasga e acaba desaparecendo. O uso total deixa um anel vazio. A aba frontal dobrada mostra nomes, percentuais e legenda.",
       "usageNote": "Informe a porcentagem de usuários, contas ou membros que usam cada recurso, ferramenta ou oferta, como contas ativas por funcionalidade, funcionários que usam cada ferramenta semanalmente ou alunos que concluíram cada módulo. O desgaste mede esse percentual exatamente. Os itens mais usados são os mais curtos. Evite parcelas de um total, classificações sem percentuais, tendências temporais ou mais de 10 itens."
     },
     "stats-divided-grid-side-icon-values": {
@@ -3866,8 +3866,8 @@ export default {
       "usageNote": "Mostre percentuais independentes de conclusão, adoção, satisfação ou capacidade. Informe as taxas diretamente, sem calculá-las a partir de contagens nem tratar parcelas de um mesmo total como taxas independentes."
     },
     "stats-signal-housings-lamp-score-rag": {
-      "description": "De 3 a 7 sinalizadores em relevo se alinham em uma fileira. Cada um tem cinco lentes de vidro sob abas curvas. As luzes se acendem de baixo para cima até a nota inteira, na cor vermelha, âmbar ou verde informada. Um ponteiro opcional na borda marca a meta. Abaixo ficam nome, etiqueta de situação com nota, comentário breve e legenda de nota e meta.",
-      "usageNote": "Use um painel de sinalização por cores (RAG) para avaliar de 3 a 7 itens em 5 níveis, como situação de projetos ou frentes, risco de fornecedores, confiança nos OKRs ou prontidão para lançamento ou serviço. Informe a cor de cada situação separadamente da nota. Evite valores contínuos, mais de 5 níveis, tendências temporais ou explicações longas."
+      "description": "De 3 a 7 sinalizadores em relevo se alinham em uma fileira. Cada um tem cinco lentes de vidro sob abas curvas. A nota inteira de 0 a 5 indica quantas luzes se acendem de baixo para cima na cor informada para a situação, vermelha, âmbar ou verde. Se houver metas, um ponteiro na borda de cada sinalizador marca a meta correspondente. Abaixo ficam o nome, a etiqueta de situação ao lado da nota e um comentário breve. A legenda explica a nota e, quando houver, a meta.",
+      "usageNote": "Use um painel de sinalização por cores (RAG) para avaliar de 3 a 7 itens com notas inteiras de 0 a 5, como a situação de projetos ou frentes de trabalho, o risco de fornecedores, a confiança nos OKRs ou a prontidão para um lançamento ou serviço. Informe a cor de cada situação separadamente da nota. Para exibir metas, informe um número inteiro de 1 a 5 para cada item e um rótulo comum a todas as metas. Caso contrário, omita as metas e o rótulo. Evite valores contínuos, tendências temporais ou explicações longas."
     },
     "stats-solar-array-rows-capacity": {
       "description": "Fileiras de painéis solares inclinados em perspectiva se alinham à esquerda, uma por recurso. Cada painel representa a capacidade definida por unitValue, em escala comum. Os ativos ficam à esquerda com vidro escuro quadriculado e os demais aparecem em cinza com uma cruz. A etiqueta final mostra os valores ativo e instalado e a fração ativa calculada. A legenda explica estados, unidade e percentual.",
@@ -4094,8 +4094,8 @@ export default {
       "usageNote": "Apresente especificações técnicas, dados de produto, configurações de servidor, atributos de veículo, recursos de dispositivo ou parâmetros de um modelo. Evite tabelas com vários registros, comparações item a item ou listas com etiquetas de situação por linha."
     },
     "target-bullseye-area-rings": {
-      "description": "Um alvo em forma de disco espesso tem de 2 a 5 anéis concêntricos com áreas proporcionais aos valores dos níveis e um dardo no centro. Cada anel se liga a uma linha numerada com título, descrição e valor.",
-      "usageNote": "Mostre níveis medidos em que cada um está contido no anterior, como TAM, SAM e SOM, população até compradores ou chamados até os que ultrapassam o prazo. Os valores nunca aumentam rumo ao centro e o núcleo deve valer ao menos 1/30 do nível externo. Evite etapas de processo, categorias desconexas e parcelas sem relação de inclusão."
+      "description": "Um alvo em forma de disco espesso tem de 2 a 5 anéis concêntricos e um dardo no centro. A área delimitada por cada anel, incluindo todos os níveis internos, é proporcional ao valor do nível correspondente. Cada anel se liga a uma linha numerada com título, descrição e valor.",
+      "usageNote": "Mostre níveis medidos em que cada um está contido no anterior, como TAM, SAM e SOM, população até compradores ou chamados até os que ultrapassam o prazo. Os valores devem ser positivos e diminuir em direção ao centro o suficiente para que cada anel permaneça visível. O valor central deve ser de pelo menos 1/30 do valor mais externo. Evite etapas de processo, categorias desconexas e parcelas sem relação de inclusão."
     },
     "ternary-triangle-proportional-points-side-key": {
       "description": "Observações percentuais de três componentes ocupam posições baricêntricas exatas dentro de um triângulo equilátero. Uma legenda lateral numerada identifica as composições.",
@@ -4126,7 +4126,7 @@ export default {
       "usageNote": "Acompanhe de 4 a 8 pendências que dependem de terceiros, como aprovações, respostas de fornecedores, aceite do cliente, chamados escalados ou revisões de pull requests. Use um único limite para acompanhamento. Os formatos das roupas variam apenas pela ordem. Evite itens sem tempo de espera, trabalho concluído, agendas datadas e muitos itens com tempos de espera próximos."
     },
     "timeline-dated-value-stems-proportional-axis-label-cards": {
-      "description": "De 3 a 10 eventos ocupam datas exatas em um eixo proporcional com faixas anuais. Hastes verticais partem do mesmo zero e sobem até o valor na grade. Cartões sem sobreposição mostram valor, nome, data e descrição opcional no alto ou ao lado, com linhas pontilhadas quando necessário. Uma etiqueta opcional exibe o total calculado.",
+      "description": "De 3 a 10 eventos ocupam datas exatas em um eixo proporcional com faixas anuais. Hastes verticais partem do mesmo zero e sobem até o valor na grade. Cartões sem sobreposição mostram valor, nome, data e descrição opcional no alto ou ao lado, com linhas de conexão quando necessário. Uma etiqueta opcional exibe o total calculado.",
       "usageNote": "Mostre quando e quanto em rodadas de financiamento, receita de lançamentos no primeiro ano, contratos conquistados, subsídios ou doações. O espaçamento mede tempo e a altura mede valor. Evite negativos, datas conhecidas só por mês ou ano e medidas diferentes. Para eventos sem valor, use uma cronologia simples."
     },
     "timeline-dispatch-cutoff-sorts": {
@@ -4199,7 +4199,7 @@ export default {
     },
     "timeline-relay-track-baton-exchange-zones": {
       "description": "De 3 a 6 fases consecutivas formam uma pista de revezamento em perspectiva, com trechos de comprimento proporcional aos dias decorridos. Nas sobreposições, duas cores dividem a zona de troca marcada por linhas brancas e um bastão. Nas lacunas, a pista se interrompe e o bastão cai ao lado. Acima ficam número, responsável, fase e datas. Abaixo, etiquetas indicam dias de sobreposição ou lacuna calculados.",
-      "usageNote": "Mostre de 3 a 6 passagens datadas entre equipes, turnos, plantões, lideranças, fornecedores ou do desenvolvimento ao suporte. As datas determinam as durações, sobreposições e lacunas. Evite frentes paralelas, mais de dois responsáveis simultâneos, etapas sem datas ou ciclos recorrentes."
+      "usageNote": "Mostre de 3 a 6 fases com datas de início e fim e de 2 a 5 transferências de responsabilidade. Exemplos incluem trocas de equipe, turno, plantão, liderança ou fornecedor e a passagem de um produto do desenvolvimento para o suporte. As datas determinam as durações, sobreposições e lacunas. Evite frentes paralelas, mais de dois responsáveis simultâneos, etapas sem datas ou ciclos recorrentes."
     },
     "timeline-s-curve-ring-sectors": {
       "description": "Uma faixa espessa em S une dois arcos de mesmo raio e largura, tangentes na linha que liga os centros. Cada arco envolve um disco elevado de dois níveis com ícone e nome da fase. Cortes radiais separam de 2 a 4 setores numerados no topo, um por etapa. Linhas curtas ligam as bordas externas aos títulos e notas.",

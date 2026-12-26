@@ -5,7 +5,12 @@ import { parseArgs } from "node:util";
 const supported = new Map(readdirSync(new URL(".", import.meta.url))
   .filter(name => name.endsWith(".json"))
   .map(name => [name.slice(0, -5).toLowerCase(), name.slice(0, -5)]));
-const aliases = { zh: "zh-hans", "zh-cn": "zh-hans", "zh-sg": "zh-hans", "ja-jp": "ja", pt: "pt-br" };
+const aliases = {
+  zh: "zh-hans", "zh-cn": "zh-hans", "zh-sg": "zh-hans",
+  "zh-tw": "zh-hant", "zh-hk": "zh-hant", "zh-mo": "zh-hant", "zh-hant-tw": "zh-hant",
+  "ja-jp": "ja", pt: "pt-br", "id-id": "id", "vi-vn": "vi", "ko-kr": "ko",
+  "it-it": "it", "nl-nl": "nl", "nl-be": "nl", "tr-tr": "tr", "pl-pl": "pl",
+};
 const dictionaries = new Map();
 
 function languageTag(language) {

@@ -50,7 +50,7 @@ export function layoutCapexNpvCrossover({ projects, cashFlows, unit, maximum }, 
   const heading = line(localize("NPV · {0}", [unit]), styleText(options).title);
   const switchRate = line(localize("About {0}% crossover", [shown(crossover)]), TYPE_SCALE.smallStrong);
   const cashHeading = line(localize("Cash flow · {0}", [unit]), TYPE_SCALE.smallStrong);
-  const ticks = [0, maximum / 2, maximum].map((rate) => line(format(rate) + localize.percent));
+  const ticks = [0, maximum / 2, maximum].map((rate) => line(localize.percent(format(rate))));
   const years = records[0].cash.map((_, i) => line(i === 0 ? localize("Initial") : "Y" + i));
   const firstColumn = Math.max(129, cashHeading.width + 20, ...records.map(({ name }) => name.width + 34));
   const pitch = Math.max(43, ...records.flatMap(({ values }) => values.map(({ width }) => width + 16)));

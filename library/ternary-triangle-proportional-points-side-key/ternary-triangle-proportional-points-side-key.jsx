@@ -26,7 +26,7 @@ export function layoutTernary({ poles, nodes }, measureText, options, localize =
     style = styleText(options),
     { padding, gap, textScale } = treatment;
   const headings = poles.map((p) =>
-    wrapLines(`${p} (100%)`, {
+    wrapLines(`${p} (${localize.percent(100)})`, {
       style: style.title,
       maxWidth: 200 * textScale,
       wordCap: PLOT.wordCap * textScale,
@@ -57,7 +57,7 @@ export function layoutTernary({ poles, nodes }, measureText, options, localize =
       measureText,
     }),
     value: measureLines(
-      n.values.map((v, j) => `${poles[j]}: ${format(v)}${localize.percent}`),
+      n.values.map((v, j) => `${poles[j]}: ${localize.percent(format(v))}`),
       { style: style.description, measureText },
     ),
   }));

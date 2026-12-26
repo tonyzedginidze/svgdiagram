@@ -1,6 +1,7 @@
 import { createFontCss } from "./font-css.js";
 import { resolveFont } from "./font-families.js";
 import { createGlyphContours } from "./glyph-contours.js";
+import { diagramLanguage } from "../library/diagram-languages.js";
 import { createMeasureText } from "./text-measure.js";
 
 const loadedFonts = new Map();
@@ -21,10 +22,11 @@ export function loadFont(fontId = "inter", language) {
   }
   const loading = loadedFonts.get(id);
   if (!language) return loading;
+  const locale = diagramLanguage(language);
   return loading.then(font => ({
     id, cssName,
-    cssFor: markup => font.cssFor(markup, language),
-    measureText: (text, style) => font.measureText(text, style, language),
-    glyphContours: (text, style) => font.glyphContours(text, style, language),
+    cssFor: markup => font.cssFor(markup, locale),
+    measureText: Object.assign((text, style) => font.measureText(text, style, locale), { language: locale }),
+    glyphContours: (text, style) => font.glyphContours(text, style, locale),
   }));
 }

@@ -58,7 +58,7 @@ function formatValue(val, fmt, unit, localize) {
   return unit.startsWith("$") || unit.startsWith("€") || unit.startsWith("£")
     ? `${unit.slice(0, 1)}${s}${unit.slice(1)}`
     : unit === "%"
-      ? `${s}${localize.percent}`
+      ? localize.percent(s)
       : `${s} ${unit}`;
 }
 

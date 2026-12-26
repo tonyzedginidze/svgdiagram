@@ -1,6 +1,6 @@
 import React from "react";
 import {
-  Connector, LegendItem, Pill, StyleSolid, TextLines, evenCeil, extrusionFaces, measureLegendItem, measurePill, mixHex, prismFaceFills, roundCoordinate, scopedId, styleGeometry,
+  Connector, LegendItem, Pill, StyleSolid, TextLines, englishLabels, evenCeil, extrusionFaces, measureLegendItem, measurePill, mixHex, prismFaceFills, roundCoordinate, scopedId, styleGeometry,
   styleText, textOn, useTheme, wrapLines,
 } from "svgdiagram-ai/kit";
 
@@ -69,7 +69,7 @@ function wheelRadius(angles, width, height) {
 
 const pointsOf = (faces) => [faces.top, ...(faces.holes ?? []), ...faces.sides.map((side) => side.points)].flat();
 
-export function layoutFerrisWheel({ members, currentMember, duration, durationUnit, currentLabel, availableLabel, awayLabel }, measureText, options) {
+export function layoutFerrisWheel({ members, currentMember, duration, durationUnit, currentLabel, availableLabel, awayLabel }, measureText, options, localize = englishLabels) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const names = members.map((member) => wrapLines(member.name, { style: style.title, maxWidth: CABIN.text, wordCap: Infinity, measureText }));
   const width = evenCeil(Math.max(CABIN.minWidth, ...names.map((name) => name.width + CABIN.padX * 2)));
@@ -80,7 +80,7 @@ export function layoutFerrisWheel({ members, currentMember, duration, durationUn
   const radius = wheelRadius(angles, width, height);
   const deckTop = -radius - CABIN.hang - height, ground = deckTop - DECK.height, foot = radius * LEG.spread;
   const turnRadius = radius * RING.ratio - RING.width / 2 - TURN.inset;
-  const shift = measurePill(`${duration} ${durationUnit}`, { measureText });
+  const shift = measurePill(`${localize.decimal(duration)} ${durationUnit}`, { measureText });
   const status = measurePill(currentLabel, { measureText });
   const keys = [availableLabel, awayLabel].map((label) => measureLegendItem({ label }, { maxWidth: CABIN.text, wordCap: Infinity, measureText }));
 

@@ -86,8 +86,9 @@ export function layoutFilingCabinet({ drawers, unit, markValue }, measureText, o
   const solidPoints = [...Object.values(body).flat(), ...shadows.cast, ...shadows.contact, ...placed.flatMap((drawer) => [...Object.values(drawer.plate).flat(), ...(drawer.floor ? Object.values(drawer.floor).flat() : [])])];
   const solids = extentOf(solidPoints);
   const format = amountFormatter([markValue, ...drawers.map((drawer) => drawer.value)], undefined, localize.language);
+  const counted = localize.countedUnit(unit);
   const labels = placed.map((drawer) => {
-    const parts = [{ lines: wrap(drawer.label, TYPE_SCALE.bodyStrong), tone: "strong" }, { lines: wrap(`${format(drawer.value)} ${unit}`, TYPE_SCALE.small), tone: "muted" }];
+    const parts = [{ lines: wrap(drawer.label, TYPE_SCALE.bodyStrong), tone: "strong" }, { lines: wrap(counted.format(format(drawer.value)), TYPE_SCALE.small), tone: "muted" }];
     return { anchor: drawer.anchor, parts, height: parts[0].lines.height + LABEL.lineGap + parts[1].lines.height, width: Math.ceil(Math.max(...parts.map((part) => part.lines.width))) };
   });
   const columnRight = Math.floor(solids.minX - LABEL.run);

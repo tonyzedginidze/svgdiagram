@@ -1,7 +1,7 @@
 {
   "id": "cycle-revolving-door-period-inflow-outflow",
   "title": "Cycle · revolving door in three-quarter view · four glass compartments, one per period · inflow and outflow unit tokens on each floor · derived net change per period and on the canopy",
-  "description": "A revolving door seen from above at three quarters: a round plinth, two curved glass walls on curbs, four framed glass wings around a central post and a canopy disc. Each of the four compartments is one period, holding one cylinder token per unit that came in and one cube token per unit that went out, with floor arrows showing the turning order. Each period's label, net change and counts sit beside its compartment, and the canopy carries the derived net change for all four periods.",
+  "description": "A revolving door seen from above at three quarters: a round plinth, two curved glass walls on curbs, four framed glass wings around a central post and a canopy disc. Each of the four compartments represents one period. Cylinders show inflow and cubes show outflow. Both use the same value per token, stated in the key. Arrows on the floor show the turning order. Each period's label, net change and counts sit beside its compartment, and the canopy carries the derived net change for all four periods.",
   "usageNote": "Use for four periods of things coming in and going out of one population: employee hires and leavers by quarter, customers won and churned, suppliers added and dropped, members joining and leaving by term. Tokens count supplied whole numbers at one value each. Not for more or fewer than four periods, flows between named stages, money balances or counts too large for twelve tokens a group.",
   "categories": [
     "cycle",

@@ -64,16 +64,21 @@ export function layoutDetourSpliceDistance({unit,width,depth,waypoints,reference
     listY+=Math.max(site.name.height+(coordinate?.height??0),site.marker.height)+8;
     return out;
   });
-  const rulerTop=Math.max(top+floorH+51,listY+27);
+  const legend=routeKeys.map((label)=>fit(localize(label),TYPE_SCALE.smallStrong));
+  const legendX=[pad+40];
+  for(const entry of legend.slice(0,-1)) legendX.push(legendX.at(-1)+Math.max(95,Math.ceil(entry.width)+30));
+  const legendRight=legendX.at(-1)+legend.at(-1).width;
+  const legendY=Math.max(top+floorH+12,legendRight+8>siteRight?listY:0);
+  const rulerTop=Math.max(legendY+39,listY+27,...legend.map(({height})=>legendY+height+23));
   const lengths=parts.map(({total})=>total);
   const domain=valueScale([0,...lengths],{ticks:7});
   const tickLabels=domain.ticks.map((tick)=>fit(fmt(tick)));
   const rulerW=evenCeil(Math.max(472,domain.minimumLength(tickLabels.map(({width})=>width),16)));
-  const rulerLeft=pad+90;
+  const rulerLeft=pad+Math.max(90,...legend.slice(1).map(({width})=>Math.ceil(width)+12));
   const lengthX=(value)=>rulerLeft+rulerW*domain.position(value);
   const rulers=parts.map(({total,pre,part,post},i)=>({
     from:lengthX(0),pre:lengthX(pre),changed:lengthX(sumAmounts([pre,part])),to:lengthX(total),post,total,part,
-    label:fit(localize(routeKeys[i+1]),TYPE_SCALE.smallStrong),details:fit(localize("{0} replacement", [distance(part)]),TYPE_SCALE.smallStrong,204),
+    label:legend[i+1],details:fit(localize("{0} replacement", [distance(part)]),TYPE_SCALE.smallStrong,204),
     y:rulerTop+26+i*52,
   }));
   const denseNote=named.some(({dense})=>dense)?localize(" · Close points are keyed by coordinates"):"";
@@ -81,8 +86,8 @@ export function layoutDetourSpliceDistance({unit,width,depth,waypoints,reference
   const axisY=rulerTop+119;
   return {summary,top,floorW,floorH,siteRight,named,strokes,rulers,parts,change,axisY,note,
     tickLabels:domain.ticks.map((value,i)=>({at:lengthX(value),label:tickLabels[i]})),
-    axis:fit(localize("Path length ({0})", [unit]),TYPE_SCALE.smallStrong),legend:routeKeys.map((label)=>fit(localize(label),TYPE_SCALE.smallStrong)),
-    width:evenCeil(Math.max(siteRight+205,lengthX(domain.max)+tickLabels.at(-1).width/2+pad,note.width+pad*2,
+    axis:fit(localize("Path length ({0})", [unit]),TYPE_SCALE.smallStrong),legend,legendX,legendY,
+    width:evenCeil(Math.max(siteRight+205,legendRight+pad,lengthX(domain.max)+tickLabels.at(-1).width/2+pad,note.width+pad*2,
       summary.width+pad*2,...named.map(({name,coordinate})=>siteRight+20+Math.max(name.width,coordinate?.width??0)+pad),
       ...rulers.map(({pre,changed,details})=>(pre+changed)/2+details.width/2+pad))),height:evenCeil(axisY+80+note.height)};
 }
@@ -120,9 +125,9 @@ export function DetourSpliceDistanceBody({layout}) {
       {coordinate&&<TextLines x={siteRight+20} y={listY+name.height} textLines={coordinate} textColor={colors.muted}/>}
     </g>)}
     {legend.map((label,i)=><g key={i}>
-      <Connector x1={pad+22+i*95} x2={pad+36+i*95} y1={top+floorH+19} y2={top+floorH+19}
+      <Connector x1={layout.legendX[i]-18} x2={layout.legendX[i]-4} y1={layout.legendY+7} y2={layout.legendY+7}
         color={routeInks[i]} lineWidth={2} dash={i===1?"dashed":undefined}/>
-      <TextLines x={pad+40+i*95} y={top+floorH+12} textLines={label} textColor={colors.muted}/>
+      <TextLines x={layout.legendX[i]} y={layout.legendY} textLines={label} textColor={colors.muted}/>
     </g>)}
     {tickLabels.map(({at,label},i)=><g key={i}>
       <Connector x1={at} x2={at} y1={rulers[0].y-21} y2={axisY} lineWidth={0.75} lineOpacity={0.45}/>

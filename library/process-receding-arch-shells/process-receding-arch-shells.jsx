@@ -199,7 +199,7 @@ export function layoutArchPath(parameters, measureText, options, localize = engl
   const reach = markerExtent(LABEL.marker);
   const measured = stages.map((stage, index) => {
     const block = wrapTitleBlock({ title: stage.title, description: stage.description }, { maxWidth: LABEL.text, wordCap: LABEL.wordCap * capScale, measureText, style: labelStyle });
-    const pill = timing ? measurePill(`${timing.durations[index]} ${timing.unit}`, { measureText }) : null;
+    const pill = timing ? measurePill(`${localize.decimal(timing.durations[index])} ${timing.unit}`, { measureText }) : null;
     const blockTop = pill ? pill.height + LABEL.pillGap : 0;
     return { block, pill, blockTop, width: Math.max(block.width, pill ? pill.width : 0), height: blockTop + block.height, lineY: blockTop + block.title.style.lineSpacing / 2 };
   });

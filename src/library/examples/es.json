@@ -1501,7 +1501,7 @@
     "M": "M"
   },
   "chart-forecast-miss-target": {
-    "Our estimates miss in the same direction": "Nuestras estimaciones fallan siempre en la misma dirección",
+    "Our estimates miss in the same direction": "Solemos subestimar tanto el costo como el plazo",
     "Illustrative delivery review · final cost and duration against the approved estimate": "Ejemplo de revisión de entregas · costo y duración finales frente a la estimación aprobada",
     "Cost": "Costo",
     "Under budget": "Por debajo",
@@ -5427,7 +5427,7 @@
     "High spot": "Al contado alto"
   },
   "finance-margin-mix-relief": {
-    "Services offset the hardware margin loss": "Los servicios compensan la pérdida de margen del hardware",
+    "Services offset the hardware margin loss": "Los servicios compensan el margen de contribución negativo del hardware",
     "Illustrative business-line mix · contribution after variable costs": "Ejemplo de composición por línea de negocio · contribución tras costos variables",
     "USD M": "Millones USD",
     "Subscriptions": "Suscripciones",
@@ -12695,7 +12695,7 @@
   "project-critical-path-network": {
     "Which work sets the launch date?": "¿Qué tareas determinan la fecha de lanzamiento?",
     "Illustrative project plan · finish-to-start dependencies": "Ejemplo de plan de proyecto · dependencias de fin a inicio",
-    "days": "días",
+    "days": "d",
     "Define scope": "Definir alcance",
     "Configure": "Configurar",
     "Prepare copy": "Preparar textos",
@@ -14876,7 +14876,7 @@
     "Shared dashboards, roles and single sign-on for larger accounts.": "Paneles compartidos, roles e inicio de sesión único para cuentas más grandes."
   },
   "timeline-advent-calendar-doors-countdown": {
-    "Twenty working days to the mobile app launch": "Veinte días hábiles hasta el lanzamiento de la app móvil",
+    "Twenty working days to the mobile app launch": "Cuenta regresiva de 20 días hábiles para el lanzamiento de la app móvil",
     "Day 14 of the release countdown": "Día 14 de la cuenta regresiva del lanzamiento",
     "Release branch cut": "Rama de versión creada",
     "Feature freeze signed off": "Cierre de funciones aprobado",
@@ -14937,7 +14937,7 @@
   },
   "timeline-dated-value-stems-proportional-axis-label-cards": {
     "How Lumen Health was funded": "Cómo se financió Lumen Health",
-    "Fictional company, equity rounds since founding": "Empresa ficticia, rondas de capital desde su fundación",
+    "Fictional company, equity rounds since founding": "Rondas de financiación de una empresa ficticia desde su fundación",
     "Amount raised": "Capital captado",
     "Total raised": "Total captado",
     "M": "M",
@@ -15268,7 +15268,7 @@
     "Private beta": "Beta privada",
     "Fix the onboarding gaps the beta teams report": "Corrige problemas de incorporación detectados por equipos beta",
     "Launch": "Lanzamiento",
-    "Go public with a demo video, press kit and webinar": "Publica un video de muestra, kit de prensa y seminario web",
+    "Go public with a demo video, press kit and webinar": "Lanza el producto con video demo, kit de prensa y seminario web",
     "Expand": "Expandir",
     "Add the team plans and integrations partners asked for": "Añade planes de equipo e integraciones pedidos por socios",
     "Scale": "Ampliar",

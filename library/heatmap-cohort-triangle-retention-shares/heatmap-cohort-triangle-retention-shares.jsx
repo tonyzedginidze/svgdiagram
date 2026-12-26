@@ -2,7 +2,7 @@ import React from "react";
 import {
   englishLabels,
   ColorScale, LegendItem, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, layoutHeaderGrid, measureColorScale, measureLegendItem, measureLines, mixHex, roundCoordinate, styleGeometry,
-  styleText, textOn, useTheme, valuePosition, wrapLines,
+  styleText, textOn, useTheme, valuePosition, wrapLines, spaceSeparatedWords,
 } from "svgdiagram-ai/kit";
 
 // Cells share one pitch, sized from the widest share label. Period headings stay on one line when every one fits that
@@ -70,7 +70,7 @@ export function layoutCohortTriangle({ periods, countLabel, averageLabel, cohort
   const valueWidth = Math.max(CELL.minWidth, ...valueLabels.map((label) => label.width + CELL.labelInset * 2));
   const measureHead = (label) => measureLines([label], { style: text.description, measureText });
   const headRoom = Math.max(valueWidth, CELL.headWidth) - CELL.headInset * 2, headLines = periods.map(measureHead);
-  const headWrap = Math.max(...periods.flatMap((label) => label.split(/\s+/)).map((word) => measureHead(word).width));
+  const headWrap = Math.max(...periods.flatMap((label) => spaceSeparatedWords(label)).map((word) => measureHead(word).width));
   const periodHeads = headLines.every((head) => head.width <= headRoom) ? headLines : periods.map((label) => wrapLines(label, { style: text.description, maxWidth: headWrap, measureText }));
   const countHead = counted ? wrapLines(countLabel, { style: text.description, maxWidth: HEAD.countWidth, wordCap: CELL.wordCap * textScale, measureText }) : null;
   const wrapName = (name) => wrapLines(name, { style: TYPE_SCALE.bodyStrong, maxWidth: HEAD.nameWidth, wordCap: CELL.wordCap * textScale, measureText });

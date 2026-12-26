@@ -58,8 +58,8 @@ export default {
       "usageNote": "Situez un système dans son contexte selon le modèle C4 ou présentez ses intégrations. Précisez quels acteurs utilisent le système (1 à 4) et quels systèmes externes l’appellent ou sont appelés par lui (1 à 5). Décrivez chaque lien. Pour l’architecture interne, les flux à nombreuses étapes ou les liens entre systèmes externes, choisissez un autre modèle."
     },
     "architecture-dependency-graph-labeled-links-logo-nodes": {
-      "description": "Les fiches des composants se répartissent par niveaux selon le sens des liens. Les tracés à angle droit contournent les fiches et peuvent préciser le protocole ou le contenu échangé. Les cycles et les liens bidirectionnels sont possibles.",
-      "usageNote": "Cartographiez les appels entre microservices, les dépendances ou la provenance des données pour trois à douze composants sans niveaux prédéfinis. Indiquez si besoin gRPC, REST ou les événements transmis. Pour regrouper les composants par réseau, sous-réseau ou compte, préférez les panneaux groupés. Les couches empilées, pipelines par étapes, processus, organigrammes et comparaisons demandent d’autres modèles."
+      "description": "Les fiches avec logo s’adaptent au contenu et se répartissent par niveaux selon le sens des liens. De 2 à 14 tracés à angle droit contournent les fiches. Les cycles et les liens bidirectionnels sont possibles. Précisez le protocole ou le contenu échangé sur tous les liens ou laissez-les tous sans libellé.",
+      "usageNote": "Cartographiez les appels entre microservices, les dépendances ou la provenance des données pour trois à dix composants sans niveaux prédéfinis. Indiquez si besoin gRPC, REST ou les événements transmis. Pour regrouper les composants par réseau, sous-réseau ou compte, préférez les panneaux groupés. Les couches empilées, pipelines par étapes, processus, organigrammes et comparaisons demandent d’autres modèles."
     },
     "architecture-environments-parallel-lanes-aligned-rows-logo-nodes": {
       "description": "Les mêmes composants se répètent dans des couloirs parallèles, alignés ligne par ligne. Des liens relient les voisins d’une même ligne entre deux couloirs et ceux d’un même couloir entre deux lignes.",
@@ -330,7 +330,7 @@ export default {
       "usageNote": "Répartissez une capacité fixe en deux à cinq catégories, par exemple des semaines de développement, places de formation, emplacements de palettes ou lits d’hôpital. Fournissez des effectifs entiers et une capacité entière de 24 à 96 unités au moins égale au total. Évitez les fractions, les surcharges, la comparaison de plusieurs capacités et les évolutions dans le temps."
     },
     "chart-control-limit-shelves-ribbon": {
-      "description": "Sur cette carte de contrôle des valeurs individuelles, un ruban en relief suit chaque observation dans l’ordre. Sa face avant donne la valeur. Trois plans translucides marquent la ligne centrale et les deux limites de contrôle calculées. Le fond distingue les zones A, B et C à un, deux et trois écarts-types de chaque côté de la moyenne. Des billes regroupées par un crochet signalent les points qui déclenchent une règle de Western Electric, nommée en marge.",
+      "description": "Sur cette carte de contrôle des valeurs individuelles, un ruban en relief suit chaque observation dans l’ordre. Sa face avant donne la valeur. Trois plans translucides marquent la ligne centrale et les deux limites de contrôle calculées. Le fond distingue les zones C, B et A à un, deux et trois écarts-types de chaque côté de la moyenne. Des billes regroupées par un crochet signalent les points qui déclenchent une règle de Western Electric, nommée en marge.",
       "usageNote": "Évaluez la stabilité d’un temps de traitement, poids de remplissage, taux de défaut ou délai de réponse. Donnez 16 à 30 observations chronologiques d’une seule mesure. Les limites et zones utilisent l’étendue mobile et les signaux suivent les quatre règles de Western Electric. Évitez les séries multiples, les limites de spécification, les objectifs et les décomptes qui exigent des cartes p ou c."
     },
     "chart-cost-curve-variable-width-ascending-bars": {
@@ -406,7 +406,7 @@ export default {
       "usageNote": "Montrez de petits effectifs exacts de participants, de comptes sous licence ou de membres affectés à un projet. Aucune conversion en pourcentage ni identification individuelle n’est déduite. Si le total manque, aucune population fictive n’est dessinée."
     },
     "chart-filing-cabinet-drawers-folders": {
-      "description": "Un classeur métallique réserve un tiroir par catégorie, en partant du haut. Chaque dossier suspendu correspond à une unité comptée. Le tiroir s’ouvre sur la profondeur exacte occupée par ses dossiers. Les tiroirs vides restent fermés.",
+      "description": "Un classeur métallique réserve un tiroir par catégorie, en partant du haut. Chaque dossier suspendu représente la quantité indiquée dans la légende. Le tiroir s’ouvre sur la profondeur exacte occupée par ses dossiers. Les tiroirs vides restent fermés.",
       "usageNote": "Comparez les demandes sans réponse, les constats d’audit ouverts, les documents en attente ou les dossiers à classer. Fournissez trois à cinq catégories, un effectif entier par catégorie et le nombre d’unités représenté par un dossier. Évitez les mesures autres que des décomptes et les tendances temporelles."
     },
     "chart-firehose-vessel-capacity-overflow": {
@@ -466,7 +466,7 @@ export default {
       "usageNote": "Comparez quatre à six montants ou pourcentages positifs ou nuls, comme des taux d’adoption, de conversion ou d’achèvement et des volumes régionaux. Ajoutez au besoin un bref contexte par catégorie. Mesurez uniquement la longueur à droite du zéro, les demi-tours servant au raccord. Évitez les valeurs négatives, les tendances et la répartition d’un total."
     },
     "chart-haystack-needles-found-hidden-ratio": {
-      "description": "Une botte de foin porte le nombre total d’éléments examinés. Une coupe à l’avant révèle les aiguilles encore cachées. À côté, un plateau présente une aiguille par élément trouvé et une silhouette en pointillés par élément manquant. Deux taux calculés indiquent la part pertinente du total et la part trouvée des éléments pertinents.",
+      "description": "Une botte de foin porte le nombre total d’éléments examinés. Une coupe à l’avant révèle les aiguilles encore cachées. À côté, un plateau présente des aiguilles pour les éléments trouvés et des contours en pointillés pour les éléments manquants. La légende indique combien d’éléments représente une aiguille. Deux taux calculés indiquent la part pertinente du total et la part trouvée des éléments pertinents.",
       "usageNote": "Montrez la détection de cas rares parmi de nombreuses alertes, candidatures, transactions ou pièces contrôlées. Fournissez le nombre examiné, le nombre pertinent et le nombre trouvé. La taille de la botte et la position des aiguilles sont schématiques. Évitez les séries temporelles, les catégories multiples et les proportions qui ne décrivent pas des cas rares."
     },
     "chart-hemicycle-seat-rows-group-blocks-target-line": {
@@ -767,7 +767,7 @@ export default {
     },
     "chart-performance-target-actual": {
       "description": "Des barres de résultats et des traits d’objectif comparent 2 à 8 couples de valeurs sur une même échelle depuis zéro. Chaque indicateur porte un nom distinct de 28 caractères au plus. Une hausse n’implique aucune appréciation favorable.",
-      "usageNote": "Indiquez pour chaque mesure deux nombres finis positifs ou nuls dans les champs value et target. Pour personnaliser les intitulés du résultat et de la cible, utilisez beforeLabel et afterLabel, limités à 16 caractères. Omettez les deux pour conserver les libellés par défaut."
+      "usageNote": "Indiquez pour chaque mesure deux nombres finis positifs ou nuls dans les champs value et target. Indiquez le libellé du résultat dans beforeLabel et celui de la cible dans afterLabel. Les deux libellés sont obligatoires et doivent être distincts, avec au plus 16 caractères chacun."
     },
     "chart-perspective-progress-lanes": {
       "description": "Quatre à six pistes parallèles convergent en perspective à un point de fuite vers un même objectif de 100 % à l’horizon. Les lignes de distance, les rubans de progression et les balises chiffrées suivent la perspective. Au départ s’alignent titres, icônes et descriptions.",
@@ -790,7 +790,7 @@ export default {
       "usageNote": "Comparez deux à cinq catégories d’une même quantité et unité, par exemple pour des dépenses, effectifs, réceptions de stock, heures d’étude ou ventes. Les barres indiquent où le résultat s’écarte du plan sans juger la performance. Évitez les unités mixtes, les pourcentages, les cumuls et les prévisions sans données."
     },
     "chart-price-ladder-shared-scale-brand-columns": {
-      "description": "Deux à cinq vendeurs partagent une échelle verticale de prix. Six à vingt offres se placent à leur prix exact sur la colonne du vendeur. Si elles sont proches, les étiquettes de nom et prix se décalent le long d’un trait. Des plages tarifaires nommées peuvent traverser les colonnes, avec crochets à droite. Un vendeur peut ressortir en couleur.",
+      "description": "Deux à cinq vendeurs partagent une échelle verticale de prix. Quatre à vingt offres se placent à leur prix exact sur la colonne du vendeur. Si elles sont proches, les étiquettes de nom et prix se décalent le long d’un trait. Des plages tarifaires nommées peuvent traverser les colonnes, avec crochets à droite. Un vendeur peut ressortir en couleur.",
       "usageNote": "Comparez des gammes concurrentes de téléphones, d’ordinateurs, de logiciels, d’assurances ou de prestations, ou le prix d’un produit selon le canal. Fournissez les limites des zones souhaitées. Pour les formules et fonctionnalités d’un seul vendeur, préférez un modèle tarifaire. Pour les prix dans le temps, choisissez une courbe."
     },
     "chart-prism-split-proportional-beams": {
@@ -1014,7 +1014,7 @@ export default {
       "usageNote": "Comparez la forme de trois à six distributions de même unité, notamment leur asymétrie, leurs longues queues ou leurs deux pics. Donnez 12 à 60 observations brutes par groupe avec au moins deux valeurs distinctes. Pour des données déjà classées, choisissez un histogramme. Pour repérer chaque valeur atypique de deux groupes, préférez des boîtes à moustaches avec observations. Évitez les séries temporelles."
     },
     "chart-viral-invite-terraces": {
-      "description": "Des terrasses descendent vers le lecteur depuis les utilisateurs initiaux. À chaque génération, une dalle représente le nombre d’invitations fixé par markValue. Un cube se dresse par unité acceptée, colonne après colonne depuis la gauche. Les dalles nues indiquent les invitations sans suite. La terrasse initiale ne porte que des cubes. La couleur vire à l’ambre quand l’effectif baisse. Les libellés donnent génération, coefficient k, inscrits, invitations et taux d’acceptation. La légende précise total et unités.",
+      "description": "Des terrasses descendent vers le lecteur depuis les utilisateurs initiaux. À chaque génération, une dalle représente le nombre d’invitations fixé par markValue. Les cubes représentent chacun le même nombre de personnes ayant accepté l’invitation. Ils se dressent colonne après colonne depuis la gauche. Les dalles nues indiquent les invitations sans suite. La terrasse initiale ne porte que des cubes. La couleur vire à l’ambre quand l’effectif baisse. Les libellés donnent génération, coefficient k, inscrits, invitations et taux d’acceptation. La légende précise total et unités.",
       "usageNote": "Suivez les invitations ou parrainages de génération en génération à partir de décomptes. Le coefficient k divise les nouveaux inscrits par l’effectif de la génération précédente. Cubes et dalles sont à l’échelle, la hauteur des marches est schématique. Évitez les entonnoirs à une étape, les taux sans effectifs et les nombres sans diviseur entier commun adapté aux cubes."
     },
     "chart-waffle-small-multiples-grid": {
@@ -1023,7 +1023,7 @@ export default {
     },
     "chart-waterfall-running-total": {
       "description": "Une cascade part d’une valeur initiale signée et applique 1 à 8 variations dans l’ordre pour aboutir au total final. Les cumuls intermédiaires sont calculés automatiquement.",
-      "usageNote": "Fournissez des nombres finis signés et un nom distinct de 24 caractères au plus pour chaque variation. N’inventez aucun ajustement pour équilibrer le total. Les champs facultatifs beforeLabel et afterLabel, limités à 16 caractères, nomment les totaux initial et final. Omettez les deux pour conserver les libellés par défaut."
+      "usageNote": "Fournissez des nombres finis signés et un nom distinct de 24 caractères au plus pour chaque variation. N’inventez aucun ajustement pour équilibrer le total. Indiquez le libellé du total initial dans beforeLabel et celui du total final dans afterLabel. Les deux libellés sont obligatoires et doivent être distincts, avec au plus 16 caractères chacun."
     },
     "chart-weekly-demand-density": {
       "description": "Une carte lissée de la demande sur sept jours maintient les lots observés à leur heure exacte. Des bandes horaires en haut et les totaux par jour de semaine en marge détaillent la répartition des effectifs.",
@@ -1390,7 +1390,7 @@ export default {
       "usageNote": "Organisez la maintenance préventive, les rapports, les renouvellements ou les inspections récurrentes. Précisez la première échéance et l’intervalle de répétition de chaque tâche. La roue couvre une seule fenêtre temporelle fournie."
     },
     "cycle-revolving-door-period-inflow-outflow": {
-      "description": "Un tourniquet vitré vu de trois quarts en plongée réserve un compartiment à chacune de quatre périodes. Un cylindre représente chaque entrée et un cube chaque sortie. Des flèches au sol guident la rotation. Les légendes latérales donnent la période, le solde et les deux décomptes. Le toit affiche la variation nette calculée sur les quatre périodes.",
+      "description": "Un tourniquet vitré vu de trois quarts en plongée réserve un compartiment à chacune de quatre périodes. Les cylindres figurent les entrées et les cubes les sorties. Tous les jetons ont la même valeur. Des flèches au sol guident la rotation. Les légendes latérales donnent la période, le solde et les deux décomptes. Le toit affiche la variation nette calculée sur les quatre périodes.",
       "usageNote": "Suivez les arrivées et les départs d’une seule population de salariés, clients, fournisseurs ou membres sur exactement quatre périodes. Les effectifs entiers doivent tenir dans douze jetons par groupe à valeur unitaire constante. Évitez les flux entre étapes nommées, les soldes monétaires et les autres nombres de périodes."
     },
     "cycle-ring-icon-nodes-outer-labels": {
@@ -1434,7 +1434,7 @@ export default {
       "usageNote": "Alignez parcours client et prestation, planification et exécution ou réapprovisionnement du fournisseur et du magasin. Les deux pistes répètent dans le sens horaire les trois à cinq mêmes phases nommées. Les secteurs et bandes égaux n’indiquent ni durée ni volume."
     },
     "cycle-time-of-use-energy-clocks": {
-      "description": "Deux profils de charge partagent le même cadran journalier et la même échelle radiale. Les couleurs tarifaires découpent la consommation aux heures exactes de changement de prix. Le relevé inférieur détaille énergie et coût par période.",
+      "description": "Deux cadrans présentent les profils de charge avec les mêmes échelles horaire et radiale. La couleur change à chaque changement de tarif. Chaque cadran indique la consommation totale et le coût total. Le tableau en dessous donne le tarif au kWh et le coût de chaque profil par plage horaire.",
       "usageNote": "Comparez deux programmes journaliers d’équipements ou de sites. Donnez une puissance constante en kW pour chaque intervalle et une seule grille tarifaire selon les heures d’utilisation."
     },
     "cycle-triangular-synergy-loop": {
@@ -1486,7 +1486,7 @@ export default {
       "usageNote": "Comparez une même mesure avant et après, d’une année à l’autre ou entre résultat et objectif, quand l’écart par élément compte, par exemple la vitesse d’affichage par parcours après une mise à jour. Pour une seule valeur, préférez des barres. Pour des catégories ordonnées en série, choisissez des courbes. Évitez plus de deux valeurs par élément, les parts d’un tout et les données sans chiffres."
     },
     "entity-relationship-field-boxes-cardinality-links": {
-      "description": "Deux à huit cadres d’entités s’organisent de haut en bas et listent leurs champs, avec types et repères de clés primaires ou étrangères facultatifs. Des liaisons éventuellement nommées se terminent par des symboles en patte d’oie qui indiquent les cardinalités.",
+      "description": "De 2 à 8 cadres d’entités s’organisent de haut en bas. Chacun liste de 1 à 6 champs et peut signaler les clés primaires et étrangères. De 1 à 10 liens indiquent les cardinalités en notation patte d’oie. Si vous précisez les types, faites-le pour tous les champs. Si vous nommez les relations, nommez-les toutes.",
       "usageNote": "Modélisez les données d’une boutique, d’un système de réservation ou d’une école. Listez les champs de chaque entité et précisez combien d’enregistrements peuvent être liés de part et d’autre. Évitez les relations d’une entité avec elle-même, les hiérarchies, les processus et les comparaisons. Pour des appels entre services, préférez le graphe de dépendances."
     },
     "equation-terms-operators-result": {
@@ -1710,7 +1710,7 @@ export default {
       "usageNote": "Décrivez un seul sujet, comme une marque, le fonctionnement d’une équipe, les principes d’un produit ou un style de direction. Fournissez deux à quatre paires de traits et choisissez une position qualitative pour chacune. Ces catégories ordonnées ne donnent ni évaluation déduite, ni score, ni profil global de performance. Évitez les comparaisons de plusieurs sujets et les résultats d’enquête mesurés."
     },
     "framework-cooktop-burners-priority-heat": {
-      "description": "Une table de cuisson en relief comporte deux rangées d’un à quatre foyers. Chaque initiative occupe sa place dans l’ordre fourni sous forme de casserole à couvercle. De 0 à 3 anneaux de flammes matérialisent son niveau, avec la grille seule à zéro. Les légendes du fond se placent au-dessus et celles de devant en dessous, avec nom, niveau et note facultative. Les rangées sont nommées au bord et des foyers miniatures expliquent les niveaux.",
+      "description": "Une table de cuisson en relief comporte deux rangées d’un à quatre foyers. Chaque initiative occupe sa place dans l’ordre fourni sous forme de casserole à couvercle. De 0 à 3 anneaux de flammes matérialisent son niveau, le récipient restant sur la grille sans flamme au niveau zéro. Les légendes du fond se placent au-dessus et celles de devant en dessous, avec nom, niveau et note facultative. Les rangées sont nommées au bord et des foyers miniatures expliquent les niveaux.",
       "usageNote": "Distinguez les initiatives prioritaires de celles volontairement en attente pour une feuille de route, des campagnes, des partenariats, des recherches ou des objectifs personnels. Attribuez à chacune un niveau d’investissement ordinal. Limitez-vous à deux groupes et quatre éléments par rangée. Évitez les comparaisons chiffrées de budgets ou d’effectifs et les séquences temporelles."
     },
     "framework-cube-core-face-pyramids": {
@@ -1758,7 +1758,7 @@ export default {
       "usageNote": "Développez une idée centrale à travers quatre à six composantes d’une stratégie, d’une proposition de valeur, d’une marque, d’un positionnement, d’un modèle opérationnel ou de principes produit ou d’équipe. Évitez les séquences, les hiérarchies, les quantités et les composantes supplémentaires."
     },
     "framework-faceted-monolith-row": {
-      "description": "Une rangée symétrique de 3 ou 5 prismes en relief culmine au centre. Chacun se plie vers l’avant à mi-hauteur, avec une face supérieure éclairée portant un numéro rond, une face inférieure ombrée et une paroi en perspective à un point de fuite derrière le voisin plus haut. Des fiches de détail se placent sur les côtés et en dessous.",
+      "description": "Trois ou cinq prismes en relief forment une rangée symétrique. Sans valeurs, le prisme central est le plus haut. Si chaque prisme a une valeur, sa hauteur lui est proportionnelle. Une arête horizontale fait saillie à mi-hauteur. La face supérieure éclairée porte un numéro cerclé et la face inférieure reste dans l’ombre. La paroi intérieure fuit derrière le prisme voisin vers un point de fuite unique. Des fiches détaillées se trouvent à gauche, à droite et en dessous.",
       "usageNote": "Présentez 3 ou 5 piliers symétriques autour d’un pilier central et de domaines de soutien, par exemple pour la sécurité, les principes d’exploitation, les fondations d’une plateforme ou l’architecture de marque. Des valeurs numériques facultatives rendent les hauteurs proportionnelles. Sans elles, les hauteurs sont schématiques."
     },
     "framework-five-point-direction-owned-action-fields": {
@@ -1959,7 +1959,7 @@ export default {
     },
     "framework-pinwheel-cross-solid": {
       "description": "Quatre pièces identiques en L s’emboîtent en moulinet autour d’un pilier carré pour former une croix en relief. Chaque pièce présente trois faces éclairées et porte un numéro sur le dessus. Si des notes sont fournies, chaque hauteur suit la note à la même échelle et le centre atteint le maximum. Sinon, toutes les pièces ont la même hauteur schématique. Deux fiches par côté relient les branches à leurs icônes, titres, notes facultatives et descriptions.",
-      "usageNote": "Réunissez quatre composantes autour d’un noyau, par exemple des piliers stratégiques, dimensions de préparation, axes de fonctionnement ou engagements de durabilité. Lisez depuis le haut à gauche dans le sens horaire. La position et la surface au sol n’impliquent ni rang ni séquence. Seule la hauteur peut mesurer une note. Évitez les autres nombres d’éléments, séquences, cycles et échelles de notes différentes."
+      "usageNote": "Réunissez quatre composantes autour d’un noyau, par exemple des piliers stratégiques, dimensions de préparation, axes de fonctionnement ou engagements de durabilité. Lisez depuis le haut à gauche dans le sens horaire. La position et la surface au sol n’impliquent ni rang ni séquence. Seule la hauteur peut mesurer une note. Évitez les autres nombres d’éléments, séquences, cycles et échelles de notes différentes. Pour afficher les notes, fournissez les quatre valeurs et une échelle nommée dont le maximum est positif. Sans notes, omettez aussi l’échelle."
     },
     "framework-projected-3d-gear-callouts": {
       "description": "Une grande roue dentée inclinée montre en relief ses dents trapézoïdales aux flancs ombrés et son alésage central traversant. Des icônes sur la face éclairée rejoignent 4 à 6 fiches alignées à gauche et à droite par des traits colorés et des repères annulaires.",
@@ -2138,7 +2138,7 @@ export default {
       "usageNote": "Présentez trois à cinq étapes qualitatives d’inscription, de recrutement ou de vente. La forme indique l’ordre du filtrage sans donner de proportions chiffrées."
     },
     "funnel-glass-bands-stepped-panel": {
-      "description": "Un entonnoir en verre pointe en bas et superpose trois à six niveaux espacés aux bords elliptiques. Chacun se prolonge à droite en bande horizontale portant le nom et l’effectif. Une barre mesure cet effectif sur un fond de la longueur de l’effectif initial. Les extrémités des barres dessinent un escalier et une pastille chiffre la conversion depuis l’étape précédente.",
+      "description": "Un entonnoir en verre, pointe en bas, contient trois à six niveaux espacés aux bords elliptiques et à la face avant éclairée. Chaque niveau se prolonge à droite par une bande de même hauteur où l’effectif figure au-dessus du nom de l’étape. Les barres qui suivent représentent les effectifs à la même échelle, sur un fond coloré de la longueur de la première barre. Leurs extrémités dessinent un escalier. Dès la deuxième ligne, une pastille à droite affiche le taux de conversion arrondi par rapport à l’étape précédente. Si l’effectif précédent est nul, un tiret remplace le pourcentage. Une note sous l’entonnoir précise que sa forme est schématique.",
       "usageNote": "Suivez une même cohorte qui se réduit en trois à six étapes d’essai, de paiement, de vente, de recrutement, d’admission ou de sélection. Les barres sont à l’échelle et les taux de conversion calculés à partir des effectifs fournis. Le cône est schématique. Évitez les étapes sans chiffres, les embranchements et les hausses d’effectif."
     },
     "funnel-glass-cone-filtering-stages": {
@@ -2146,7 +2146,7 @@ export default {
       "usageNote": "Lisez de haut en bas trois à six étapes de filtrage ou de qualification pour le recrutement, les ventes B2B, le passage d’une idée au lancement ou le tri des demandes d’assistance. La largeur est schématique. Évitez les effectifs de conversion mesurés, les volumes proportionnels, les cycles et les listes sans ordre."
     },
     "funnel-glass-sieve-units-reject-bin": {
-      "description": "Un entonnoir vertical en verre contient trois à cinq couches de points en quinconce séparées par des tamis. Chaque point vaut une unité de décompte. Les pertes de chaque tamis rejoignent un bac latéral où elles s’empilent dans la couleur de l’étape quittée. À gauche figurent noms, effectifs et taux de conversion depuis l’étape précédente. À droite, les pertes par couche et leur total accompagnent le bac. Une note précise l’unité par point.",
+      "description": "Un entonnoir vertical en verre contient trois à cinq couches de points en quinconce séparées par des tamis. Tous les points représentent la même quantité. Les pertes de chaque tamis rejoignent un bac latéral où elles s’empilent dans la couleur de l’étape quittée. À gauche figurent noms, effectifs et taux de conversion depuis l’étape précédente. À droite, les pertes par couche et leur total accompagnent le bac. Une note précise l’unité par point.",
       "usageNote": "Suivez une cohorte de prospects, candidats, dossiers ou inscrits sur trois à cinq étapes. Donnez des effectifs entiers qui ne croissent jamais et une valeur par point divisant exactement tous les effectifs, avec 1 à 60 points par étape. Seuls les points mesurent les quantités. Évitez les étapes non chiffrées, les fractions et les volumes trop grands sans diviseur commun adapté."
     },
     "funnel-helical-ribbon-coil": {
@@ -2178,7 +2178,7 @@ export default {
       "usageNote": "Décrivez quatre étapes qualitatives d’inscription à un atelier, de recrutement ou de vente. La géométrie indique leur ordre sans mesurer de quantité."
     },
     "funnel-inclined-axis-threaded-count-rings": {
-      "description": "Un cône mince s’incline de la large ouverture en haut à gauche à la pointe en bas à droite. Un anneau épais par étape l’entoure à intervalles réguliers. Son diamètre extérieur est proportionnel à l’effectif. Un trait rejoint le nom de l’étape, l’effectif et la conversion depuis l’étape précédente.",
+      "description": "Un cône mince s’incline de la large ouverture en haut à gauche à la pointe en bas à droite. Des anneaux épais entourent le cône à intervalles réguliers, un par étape. Leur diamètre extérieur est proportionnel à l’effectif. Un trait relie chaque anneau à une étiquette à droite, où le nom de l’étape figure au-dessus de l’effectif. Dès la deuxième étape, le taux de conversion arrondi par rapport à l’étape précédente apparaît à côté de l’effectif. Une note au bas du dessin précise que le profil du cône et l’espacement sont schématiques.",
       "usageNote": "Présentez trois à six étapes de vente, recrutement, sélection de dossiers ou passage de l’inscription à l’achat. Donnez des effectifs entiers qui n’augmentent jamais. La dernière étape doit conserver au moins un cinquième de la première. Seul le diamètre mesure l’effectif. L’espacement et le profil indiquent l’ordre sans durée ni effort. Évitez les étapes non chiffrées, les embranchements et les réductions plus fortes."
     },
     "funnel-inset-question-requirement-checkpoints": {
@@ -2198,7 +2198,7 @@ export default {
       "usageNote": "Présentez quatre étapes qualitatives d’achat, de recrutement ou de sélection d’investissements. Le profil et la profondeur montrent la progression sans mesurer de quantité ou de conversion."
     },
     "funnel-isometric-stacked-slabs-proportional-widths": {
-      "description": "Trois à six dalles jointives descendent en avançant depuis la première étape, la plus large. Largeur et surface au sol sont proportionnelles à l’effectif. Chaque façade indique étape, effectif et part du groupe initial. La marche visible porte la conversion exacte depuis l’étape supérieure.",
+      "description": "Trois à six dalles jointives descendent en avançant depuis la première étape, la plus large. Largeur et surface au sol sont proportionnelles à l’effectif. Le nom de l’étape et l’effectif figurent sur la face avant. Une note sur le dessus de la première dalle explique l’échelle et la lecture des marches. Dès la deuxième dalle, la face avant indique aussi la part de l’effectif initial et la partie visible du dessus donne le taux de conversion depuis l’étape juste au-dessus. Les deux pourcentages sont arrondis.",
       "usageNote": "Suivez les conversions d’une vente, d’une inscription, d’un paiement, d’un recrutement ou d’une campagne jusqu’à l’achat. Indiquez des effectifs entiers sans hausse entre étapes. La dernière doit conserver au moins un cinquième de la première pour rester lisible. Pour une baisse plus forte, des pourcentages seuls ou des étapes qualitatives, préférez un entonnoir schématique."
     },
     "funnel-isometric-studded-bricks": {
@@ -2210,11 +2210,11 @@ export default {
       "usageNote": "Présentez quatre étapes qualitatives d’inscription à un atelier, de recrutement ou de vente. Les découpes indiquent l’ordre sans mesurer les quantités."
     },
     "funnel-mirrored-paired-cohorts-shared-scale-spine-gaps": {
-      "description": "Deux entonnoirs en miroir partagent une échelle d’effectifs et trois à six étapes nommées au centre. Les bandes de la première cohorte s’étendent à gauche et celles de la seconde à droite. Leurs extrémités donnent l’effectif exact et la part conservée depuis l’étape précédente. L’axe central chiffre la différence en points de pourcentage et les en-têtes la conversion globale de chaque côté.",
+      "description": "Deux entonnoirs en miroir partagent une échelle d’effectifs et trois à six étapes nommées au centre. Les bandes de la première cohorte s’étendent à gauche et celles de la seconde à droite. Des raccords en biseau relient les bandes. L’effectif exact figure au-delà de chaque extrémité. Dès la deuxième étape, la part conservée depuis l’étape précédente apparaît sous l’effectif. L’axe central donne l’écart en points de pourcentage, soit le taux de droite moins celui de gauche. Chaque en-tête indique la conversion globale. Une note en bas explique l’échelle et le calcul. Les taux et les écarts sont arrondis séparément. Un tiret indique qu’une valeur ne peut pas être calculée.",
       "usageNote": "Repérez les divergences entre deux variantes d’un test A/B, deux trimestres, deux appareils, deux régions ou deux canaux. Les deux cohortes doivent traverser les mêmes étapes, avec des effectifs fournis et sans hausse. Évitez les cohortes supplémentaires, les entonnoirs sans chiffres et les flux qui se séparent puis se rejoignent."
     },
     "funnel-origami-folded-bands": {
-      "description": "Des rubans de papier de largeur constante partent à plat de la gauche, se soulèvent en plis saillants puis reviennent à plat. D’une étape à la suivante, les plis descendent et s’imbriquent. Une icône occupe la face éclairée. La bande de sortie indique le titre, l’effectif fourni et la part conservée depuis l’étape précédente, expliquée en légende.",
+      "description": "Des rubans de papier de largeur constante partent à plat de la gauche, se soulèvent en plis saillants puis reviennent à plat. D’une étape à la suivante, les plis descendent et s’imbriquent. Une icône occupe la face éclairée. Sur la partie plate à droite du pli figurent le nom de l’étape à gauche et l’effectif fourni à droite. Dès la deuxième étape, le pourcentage conservé depuis l’étape précédente apparaît sous le nom, après arrondi. Si l’effectif précédent est nul, un tiret remplace le pourcentage. Une petite légende en haut à gauche explique les chiffres et précise que la forme est schématique.",
       "usageNote": "Suivez la réduction d’une cohorte en trois à six étapes ordonnées de vente, marketing, recrutement, activation, admission ou paiement. Les hauteurs des plis montrent uniquement l’ordre. Lisez les chiffres sur les bandes. Évitez les étapes sans décompte, les hausses, les flux ramifiés et les comparaisons de cohortes."
     },
     "funnel-porous-cone-wall-inflows-outflows": {
@@ -2247,7 +2247,7 @@ export default {
     },
     "funnel-tube-sections-waist-volume-diameters": {
       "description": "Quatre à sept sections cylindriques de diamètre proportionnel au volume se rejoignent par de courts raccords coniques. Le tube horizontal se resserre puis s’élargit avant de finir en pointe de flèche. Noms et volumes figurent au-dessus. Sous chaque raccord, une flèche chiffre la variation nette entre étapes voisines et pointe vers l’extérieur pour les sorties ou l’intérieur pour les entrées.",
-      "usageNote": "Montrez un volume de même unité qui baisse jusqu’à un point étroit puis remonte, comme une migration qui reprend, des flux logistiques regroupés puis redistribués ou des recrutements suivis de cooptations. La longueur égale des sections indique l’ordre. Évitez les hausses ou baisses continues, les valeurs répétées et toute étape sous un dixième du maximum. Pour une baisse continue, préférez un entonnoir simple."
+      "usageNote": "Montrez un volume de même unité qui baisse jusqu’à un point étroit puis remonte, comme une migration qui reprend, des flux logistiques regroupés puis redistribués ou des recrutements suivis de cooptations. La longueur égale des sections indique l’ordre. Évitez les hausses ou baisses continues, les valeurs identiques à deux étapes consécutives et toute étape sous un dixième du maximum. Pour une baisse continue, préférez un entonnoir simple."
     },
     "funnel-velocity-stepped-bands-count-heights-time-lengths": {
       "description": "Trois à six étapes successives forment une bande horizontale en escalier centrée sur un axe. La hauteur mesure l’effectif et la longueur le temps passé, à échelles constantes. Les libellés alternent en haut et en bas avec titre, effectif, durée et part conservée depuis l’étape précédente. Une légende explique les mesures et un crochet donne la durée totale calculée.",
@@ -2278,8 +2278,8 @@ export default {
       "usageNote": "Comparez deux à cinq appareils ou ensembles de stockage en fournissant leurs pourcentages de charge et un seuil minimal commun."
     },
     "gauge-isometric-runway-months-remaining": {
-      "description": "Une piste d’aéroport isométrique réserve un segment égal à chaque mois restant, avec un tiret axial et le nom du mois peint au sol. Un avion décolle au premier mois. Des panneaux et des bandes transversales repèrent les jalons. Au bout de la piste, un tableau affiche le nombre de mois calculé avec la légende fournie.",
-      "usageNote": "Montrez la durée restante au rythme actuel, comme l’autonomie de trésorerie, le budget d’un projet, les semaines de stock ou un préavis. Prévoyez trois à dix-huit périodes et quatre jalons datés au maximum. Pour des montants variables selon le mois, choisissez un graphique. Évitez les plannings de tâches, la progression vers un objectif et les séries plus longues."
+      "description": "Une piste d’aéroport en projection isométrique comporte autant de segments de même longueur que de périodes restantes. Entre les marques de seuil aux deux extrémités, chaque segment porte un tiret de la ligne médiane et le nom de la période peint au sol. Un avion décolle au-dessus du premier segment. Un panneau latéral et une bande transversale signalent chaque jalon sur le segment correspondant. Au bout de la piste, un tableau affiche le nombre de périodes de la liste et la légende fournie.",
+      "usageNote": "Montrez la durée restante au rythme actuel, comme l’autonomie de trésorerie d’une jeune entreprise, les mois de budget d’un projet ou les semaines de stock. La piste convient aussi à un préavis. Indiquez trois à dix-huit périodes dans l’ordre à partir de la période en cours, chacune avec un libellé distinct. Placez jusqu’à quatre jalons, chacun dans une période différente de la liste. Pour les montants qui changent d’une période à l’autre, choisissez un graphique. Évitez les plannings de tâches, la progression vers un objectif et les séries plus longues."
     },
     "gauge-thermometer-goal-level-milestone-callouts": {
       "description": "Un thermomètre de verre mesure l’avancement vers un objectif unique. La colonne monte du réservoir à la valeur fournie sur une échelle graduée au-delà de la cible. À gauche, l’objectif et jusqu’à quatre jalons se placent à leurs niveaux respectifs. À droite, le montant atteint s’affiche en grand à hauteur du liquide avec la part calculée de l’objectif.",
@@ -2295,7 +2295,7 @@ export default {
     },
     "heatmap-grid-intensity-cells": {
       "description": "Une grille de dix lignes et douze colonnes au plus affiche et colore chaque case selon la valeur fournie. La légende précise l’unité commune et la plage de valeurs ou la valeur unique si elle est constante. Les croisements sans observation se distinguent des zéros.",
-      "usageNote": "Croisez deux listes pour suivre une mesure, par exemple la rétention par semaine d’inscription, l’activité par jour et heure ou les défauts par équipe et mois. Donnez un chiffre par croisement. Évitez les textes en case, catégories sans chiffres, unités mixtes, appréciations favorables ou défavorables et comparaisons d’options nommées."
+      "usageNote": "Croisez deux listes pour suivre une mesure, par exemple la rétention par semaine d’inscription, l’activité par jour et heure ou les défauts par équipe et mois. Indiquez une seule valeur par croisement observé. Omettez les valeurs manquantes pour les distinguer de zéro. Évitez les textes en case, catégories sans chiffres, unités mixtes, appréciations favorables ou défavorables et comparaisons d’options nommées."
     },
     "heatmap-isometric-skyline": {
       "description": "Deux à six lignes et deux à sept colonnes de prismes carrés de même base se serrent sur un socle commun. La hauteur de chaque prisme est proportionnelle à sa valeur depuis zéro et la teinte fonce avec cette valeur. Le chiffre exact figure sur le dessus. Les bords avant nomment lignes et colonnes. Une échelle explique les nuances.",
@@ -2306,7 +2306,7 @@ export default {
       "usageNote": "Présentez des temps de réponse, âges, dimensions ou prix déjà répartis en classes égales avec leurs effectifs. Aucune règle d’inclusion des bornes n’est déduite. Évitez les classes inégales ou ouvertes, les échantillons bruts à regrouper, les effectifs manquants, les distributions cumulées, les séries multiples et les comparaisons de catégories."
     },
     "hospitality-group-displacement": {
-      "description": "Chaque nuit, les chambres disponibles se répartissent entre clientèle individuelle attendue et groupe envisagé. Le plan distingue les chambres du groupe prises sur les places libres de celles qui écartent des clients individuels.",
+      "description": "Pour chaque nuit, le graphique indique les chambres prévues pour le groupe, celles des clients individuels attendus et celles qui resteraient libres. Le plan distingue les chambres du groupe prises sur les places libres de celles qui écartent des clients individuels.",
       "usageNote": "Donnez une capacité de vente constante de 80 chambres au maximum, la demande individuelle prévue et le contingent du groupe par nuit. La contribution par chambre et par nuit correspond au prix diminué du coût variable. Le calcul exclut les revenus annexes et les effets de séjours couvrant plusieurs nuits."
     },
     "hub-center-disc-radial-icon-cards": {
@@ -2474,7 +2474,7 @@ export default {
       "usageNote": "Présentez 4 à 12 points de même rang. Conservez l’ordre fourni de haut en bas dans la colonne de gauche puis celle de droite. Si le nombre est impair, la gauche reçoit le point supplémentaire. L’alignement ne forme ni paires, ni classement, ni étapes de processus."
     },
     "layers-atrium-escalator-promotions": {
-      "description": "Un immeuble en coupe représente les niveaux du plus accessible en bas au plus élevé en haut. Des escalators portent une silhouette par unité promue à l’étage suivant. Les arrivées externes entrent à gauche et les départs sortent à droite, avec des flèches chiffrées. En marge de chaque étage, un tableau donne nom, effectif, part calculée des promotions internes et barre de répartition entre entrées internes et externes. Une légende précise l’unité par silhouette.",
+      "description": "Un immeuble en coupe représente les niveaux du plus accessible en bas au plus élevé en haut. Les silhouettes sur les escalators représentent les promotions internes. Les arrivées externes entrent à gauche et les départs sortent à droite, avec des flèches chiffrées. En marge de chaque étage, un tableau donne nom, effectif, part calculée des promotions internes et barre de répartition entre entrées internes et externes. Une légende précise l’unité par silhouette.",
       "usageNote": "Expliquez comment chaque niveau a été pourvu sur une période, par promotion ou recrutement, montée en gamme ou inscription directe, progression ou admission. Le nombre de silhouettes est à l’échelle et la hauteur des étages schématique. Limitez-vous à cinq niveaux ordonnés et huit silhouettes par flux. Évitez les sauts de niveau et les mouvements descendants."
     },
     "layers-building-levels-unit-tokens-glass-ceiling": {
@@ -2602,7 +2602,7 @@ export default {
       "usageNote": "Montrez des périmètres emboîtés ou un resserrement progressif du contexte vers le cœur, comme les couches de sécurité, les niveaux de marché ou une architecture allant de l’écosystème au noyau. Les intervalles schématiques ne mesurent pas les surfaces. Évitez les proportions chiffrées et les chevauchements partiels d’ensembles."
     },
     "layers-stone-cairn-balance-stack": {
-      "description": "Quatre à huit pierres plates arrondies s’empilent sur un rocher, la première en bas. La surface au sol de chacune mesure sa quantité. Chaque pierre se décale par rapport à celle du dessous selon l’inclinaison fournie en pourcentage de la demi-largeur de cette dernière. Un fil à plomb part du centre pondéré des pierres au-dessus de la base. Une jauge entre les bords de la base indique le déplacement vers l’un des côtés nommés et signale tout dépassement. Les légendes précisent nom, montant et décalage.",
+      "description": "Quatre à huit pierres plates arrondies s’empilent sur un rocher, la première en bas. La surface au sol de chacune mesure sa quantité. Chaque pierre se décale par rapport à celle du dessous selon l’inclinaison fournie en pourcentage de la demi-largeur de la pierre située juste en dessous. Un fil à plomb part du centre pondéré des pierres au-dessus de la base. Une jauge entre les bords de la base indique le déplacement vers l’un des côtés nommés et signale tout dépassement. Les légendes précisent nom, montant et décalage.",
       "usageNote": "Évaluez l’équilibre de couches interdépendantes, par exemple une plateforme entre fournisseurs et développement interne, un portefeuille entre anciens et nouveaux clients ou des engagements entre court et long terme. Donnez des montants strictement positifs de même unité et des décalages explicites, sans estimation. Évitez les séries temporelles, les listes sans dépendance, les valeurs négatives et les piles de plus de huit couches."
     },
     "layers-tiered-cake-cherry": {
@@ -2670,7 +2670,7 @@ export default {
       "usageNote": "Coordonnez deux à cinq villes du catalogue sur l’hémisphère fixe centré sur l’équateur à 40° E. Chaque ville régionale reçoit une liaison explicite du même centre. Les positions Natural Earth restent fixes. Les flèches indiquent la connexion sans trajet, distance, quantité ou flux. Aucun géocodage libre, lieu non répertorié, lien inverse ou supposé. Les repères superposés, textes trop serrés ou liens traversant une autre ville déclenchent une erreur de mise en page."
     },
     "map-dot-density-unit-points-categories": {
-      "description": "Les cinquante États et le district de Columbia apparaissent en projection Albers USA. Dans chaque État renseigné, le nombre de points égale l’effectif divisé par l’unité choisie. Les points se répartissent régulièrement et mêlent jusqu’à trois couleurs de catégories. La légende précise l’unité, les totaux par catégorie et la teinte des États sans donnée. Un tableau classe les cinq premiers États.",
+      "description": "Les cinquante États et le district de Columbia apparaissent en projection Albers USA. Dans chaque État renseigné, le nombre de points égale l’effectif divisé par l’unité choisie. Les points se répartissent régulièrement et mêlent jusqu’à trois couleurs de catégories. La légende précise l’unité, les totaux par catégorie et la teinte des États sans donnée. Un tableau présente jusqu’à cinq zones par ordre décroissant de total.",
       "usageNote": "Répartissez par État américain des clients, appareils, magasins, membres, patients ou visites, éventuellement en trois catégories. Chaque effectif doit être divisible par la valeur d’un point. Rhode Island, le Delaware et le district de Columbia ne peuvent contenir que peu de points. Pour des taux, pourcentages ou moyennes, préférez une carte choroplèthe. Évitez les emplacements précis et les autres pays."
     },
     "map-facility-reach-overlap": {
@@ -2890,7 +2890,7 @@ export default {
       "usageNote": "Répartissez des familles de produits, des rôles spécialisés ou des responsabilités entre partenaires. Chaque fournisseur peut prendre une seule tâche. Les liens indiquent uniquement les possibilités que vous avez précisées."
     },
     "matrix-tilted-plane-categorical-placements": {
-      "description": "Sur un plateau compact incliné, des repères verticaux nommés occupent exactement les intersections de catégories auxquelles ils appartiennent.",
+      "description": "Sur un plateau compact incliné, les étiquettes restent horizontales et se placent exactement à l’intersection des catégories de ligne et de colonne.",
       "usageNote": "Indiquez qui gère chaque portefeuille, quels canaux mobiliser ou quels services couvrent chaque catégorie. Utilisez uniquement des appartenances précises. Aucun score, aucune coordonnée numérique ni aire de bulle n’intervient."
     },
     "matrix-triangular-adjacency-diamonds": {
@@ -3127,7 +3127,7 @@ export default {
     },
     "process-arrow-shaft-open-c-rings-scope": {
       "description": "Des anneaux épais ouverts en C vers le haut s’enfilent à intervalles réguliers sur une flèche cylindrique à pointe conique. Leur diamètre extérieur est proportionnel à l’effectif ou au volume de l’étape. Noms, valeurs et descriptions se répartissent alternativement au-dessus et au-dessous.",
-      "usageNote": "Chiffrez trois à six étapes dans une même unité positive, par exemple les sites ou utilisateurs concernés par vague de déploiement. La plus petite valeur doit atteindre au moins le tiers de la plus grande. L’espacement indique uniquement l’ordre, sans durée ni effort. Évitez cycles et embranchements."
+      "usageNote": "Pour chacune des trois à six étapes, indiquez une valeur positive dans la même unité, par exemple le nombre de sites ou d’utilisateurs concernés par chaque vague de déploiement. La plus petite valeur doit atteindre au moins le tiers de la plus grande. L’espacement indique uniquement l’ordre, sans durée ni effort. Évitez cycles et embranchements."
     },
     "process-arrow-shaft-pennants": {
       "description": "Une flèche empennée vise une petite cible nommée à droite. Trois à six fanions numérotés à queue d’aronde ondulent sur sa hampe. Des traits relient alternativement le haut des attaches ou l’encoche du tissu aux titres et descriptions.",
@@ -3218,7 +3218,7 @@ export default {
       "usageNote": "Répartissez un flux commun entre quatre et six voies opérationnelles parallèles, par exemple pour expliquer un routage ou détailler des capacités. Évitez flux convergents, cycles et graphiques chiffrés."
     },
     "process-domino-chain-toppled-standing-steps": {
-      "description": "Quatre à huit dominos forment une chaîne. Les étapes terminées sont inclinées contre la suivante, les autres restent debout. La progression se lit à la fin de la chute. Les points indiquent le numéro, les noms figurent sous les bases et une légende distingue les deux états.",
+      "description": "Quatre à huit dominos forment une chaîne. À chaque étape terminée, sauf la dernière, le domino bascule jusqu’à toucher le suivant. Une fois toutes les étapes terminées, le dernier domino repose à plat sur le sol. Les dominos encore debout indiquent les étapes restantes et permettent de voir où en est la chaîne. Les points indiquent le numéro, les noms figurent sous les bases et une légende distingue les deux états.",
       "usageNote": "Décrivez une chaîne stricte où chaque étape déclenche la suivante, comme des validations ou des prérequis d’apprentissage. Placez les étapes terminées en premier. Pour du travail parallèle ou désordonné, des durées ou des quantités, préférez une liste à cocher, un Gantt ou un processus chiffré."
     },
     "process-double-helix-rungs": {
@@ -3278,7 +3278,7 @@ export default {
       "usageNote": "Représentez une file ordonnée devant une ressource qui traite un seul élément à la fois, par exemple des projets en attente d’examen. L’altitude indique uniquement l’ordre et la traînée mesure l’attente, limitée à 24 unités. Évitez ressources parallèles et priorités sans ordre établi."
     },
     "process-incline-conveyor-value-layer-crates": {
-      "description": "Un convoyeur monte vers la droite avec une caisse par étape. Chaque caisse reprend en clair les couches précédentes et ajoute au sommet une couche colorée. Les épaisseurs suivent une même échelle. Une fiche par caisse précise le nom de l’étape, l’ajout et le cumul.",
+      "description": "Sur un convoyeur qui monte vers la droite, les caisses gagnent une couche à chaque apport positif. Les couches précédentes sont claires et la nouvelle couche se détache en couleur au sommet. Un apport nul n’ajoute aucune couche. Les épaisseurs suivent une même échelle. Une fiche par étape précise son nom, l’ajout et le cumul.",
       "usageNote": "Décomposez un coût de revient, une valeur ajoutée ou un effort cumulé en trois à six étapes. Fournissez des apports positifs ou nuls dans une même unité, avec un total positif. Pour les baisses ou variations signées, préférez une cascade. Pour les encours, choisissez un convoyeur par unité."
     },
     "process-input-output-center-transformation": {
@@ -3338,7 +3338,7 @@ export default {
       "usageNote": "Suivez une même cohorte à travers trois à six étapes avec des effectifs entiers constants ou décroissants. Choisissez un nombre entier d’unités par bille qui divise tous les effectifs et donne de 1 à 24 billes par étape. Seules les billes représentent les volumes. Évitez fractions et étapes sans effectif."
     },
     "process-mesh-screens-unit-dots-pass-hold": {
-      "description": "Deux à quatre filtres grillagés se dressent en ligne. Un point représente chaque unité comptée. Ceux qui restent bloqués s’empilent en teinte discrète contre chaque grille. Les autres poursuivent leur chemin jusqu’à la flèche finale. Chaque filtre indique son critère, les passages et les rejets calculés par différence.",
+      "description": "Deux à quatre filtres grillagés se dressent en ligne. Chaque point représente la quantité indiquée sous le premier groupe. Ceux qui restent bloqués s’empilent en teinte discrète contre chaque grille. Les autres poursuivent leur chemin jusqu’à la flèche finale. Chaque filtre indique son critère, les passages et les rejets calculés par différence.",
       "usageNote": "Filtrez une cohorte selon deux à quatre critères nommés dans l’ordre. Indiquez les effectifs entiers constants ou décroissants et un nombre d’unités par point qui les divise tous, avec 40 points au plus au départ. Évitez fractions, branches et critères sans ordre."
     },
     "process-metro-routes-bundled-lines-interchange-capsules": {
@@ -3374,7 +3374,7 @@ export default {
       "usageNote": "Réunissez trois à cinq apports en un résultat, par exemple pour synthétiser des retours clients ou additionner des revenus. Sans valeurs chiffrées, les largeurs sont schématiques. Évitez les flux qui se ramifient et les boucles."
     },
     "process-pipeline-valve-checkpoints": {
-      "description": "Trois à six vannes à volant, brides boulonnées et face illustrée jalonnent une conduite horizontale. Des flèches indiquent le sens du flux. Après la dernière vanne, un coude laisse tomber des gouttes dans une flaque représentant le résultat. Les numéros, noms et descriptions s’alignent sous les vannes.",
+      "description": "Trois à six vannes à volant, brides boulonnées et face illustrée jalonnent une conduite horizontale. Des flèches indiquent le sens du flux. Après la dernière vanne, un coude dirige la conduite vers le bas jusqu’à une buse. Des gouttes tombent dans une flaque représentant le résultat. Sous chaque vanne figurent, de haut en bas, le numéro, le nom et la description de l’étape. Sous la flaque, le nom du résultat commence à la même hauteur que les noms des étapes.",
       "usageNote": "Décrivez les contrôles successifs que tout élément doit franchir avant livraison. Les vannes identiques et régulièrement espacées ne mesurent ni volume, ni durée, ni taux de passage. Évitez les retours en arrière. Pour des quantités, choisissez un entonnoir ou une conduite de capacités. Pour des branches, préférez un diagramme de flux."
     },
     "process-prism-input-output-rays": {
@@ -3642,8 +3642,8 @@ export default {
       "usageNote": "Montez en trois à six niveaux vers une cible unique pour une formation, une montée en compétences ou une feuille de route. Les largeurs ne portent aucune pondération. Évitez entonnoirs chiffrés, listes sans ordre et flux ramifiés."
     },
     "pyramid-span-ziggurat-person-bricks": {
-      "description": "Quatre à six étages s’élèvent depuis les équipes de terrain. Une brique en perspective représente chaque membre, sur un nombre constant de rangées. La largeur reflète l’effectif. Des jauges à échelle commune comparent le nombre moyen de personnes encadrées à la plage cible et signalent les écarts.",
-      "usageNote": "Décrivez une hiérarchie qui s’élargit vers la base, avec au plus 216 membres par niveau. La moyenne divise l’effectif du niveau inférieur par celui du niveau encadrant. Fournissez une plage cible. Les hauteurs sont schématiques. Pour les rattachements nominatifs, préférez un organigramme."
+      "description": "Quatre à six étages forment une pyramide à degrés vue de face, avec les équipes de terrain à la base. Sur la fine dalle de chaque étage, une brique en relief représente chaque membre. Tous les étages ont le même nombre maximal de rangées, mais chacun peut en occuper moins. La largeur ne donne donc qu’une idée de l’effectif. À droite figurent le nom et l’effectif de chaque étage. À gauche, des jauges à échelle commune comparent le nombre moyen de personnes encadrées par responsable à la plage cible. La moyenne s’affiche avec une décimale. Une couleur d’alerte signale les niveaux dont la moyenne non arrondie sort de la plage cible.",
+      "usageNote": "Utilisez ce diagramme pour une hiérarchie qui s’élargit vers la base et compte au plus 216 membres par niveau. Indiquez une plage cible pour le nombre moyen de personnes encadrées par responsable. Pour obtenir cette moyenne, on divise l’effectif du niveau immédiatement inférieur par celui du niveau encadrant. La largeur donne un ordre de grandeur et la hauteur est schématique. Pour connaître l’effectif exact, comptez les briques ou lisez l’étiquette. Si vous devez préciser qui relève de qui, préférez un organigramme."
     },
     "pyramid-spiral-cone-tiers": {
       "description": "Des coupes obliques dont l’orientation tourne autour d’un axe partagent un cône en trois à cinq étages. Les bandes s’enroulent vers une pointe étroite. Chaque face arrondie porte son numéro sous un rebord éclairé. Des traits mènent alternativement aux titres et descriptions de gauche et de droite.",
@@ -3867,7 +3867,7 @@ export default {
     },
     "stats-signal-housings-lamp-score-rag": {
       "description": "Trois à sept boîtiers alignés contiennent chacun cinq voyants sous visière. Ils s’allument de bas en haut jusqu’au score entier, en rouge, orange ou vert selon le statut fourni. Un repère facultatif indique la cible sur le bord. Le nom, le statut, le score et une note figurent en dessous, avec une légende.",
-      "usageNote": "Suivez sur cinq niveaux l’état de projets, les risques fournisseurs, la confiance dans les OKR ou la préparation d’un lancement. Donnez le statut de chaque élément séparément du score. La couleur n’est jamais déduite de la note. Évitez valeurs continues, échelles dépassant cinq niveaux, tendances temporelles et longues explications."
+      "usageNote": "Attribuez un score entier de 0 à 5 à chacun des trois à sept éléments pour suivre l’état de projets, les risques fournisseurs, la confiance dans les OKR ou la préparation d’un lancement. Donnez le statut de chaque élément séparément du score. La couleur n’est jamais déduite de la note. Pour afficher des objectifs, fixez une cible pour chaque élément et donnez à toutes les cibles un libellé commun. Chaque cible doit être un nombre entier compris entre 1 et 5. Si vous ne souhaitez pas afficher d’objectifs, omettez les cibles et leur libellé. Ce format convient mal aux valeurs continues, aux tendances temporelles et aux longues explications."
     },
     "stats-solar-array-rows-capacity": {
       "description": "Des rangées de panneaux solaires inclinés représentent les ressources sur une même échelle de capacité. Chaque panneau représente la quantité définie par unitValue. Les panneaux actifs à gauche sont sombres et quadrillés, les autres grisés et barrés. L’étiquette finale donne les capacités active et installée et la part active calculée.",
@@ -4094,8 +4094,8 @@ export default {
       "usageNote": "Détaillez un produit, une configuration de serveur, un véhicule, un appareil ou les paramètres d’un modèle. Évitez les tableaux de plusieurs enregistrements, les comparaisons élément par élément et les listes de statuts par ligne."
     },
     "target-bullseye-area-rings": {
-      "description": "Deux à cinq anneaux imbriqués forment une cible épaisse dont une fléchette atteint le cœur. L’aire de chacun est proportionnelle à la valeur de son niveau. Des traits mènent aux lignes numérotées avec titres, descriptions et valeurs.",
-      "usageNote": "Représentez des ensembles mesurés inclus les uns dans les autres, comme TAM, SAM et SOM ou les demandes dont certaines sont hors délai. Les valeurs ne doivent jamais augmenter vers le centre. Le cœur vaut au moins un trentième du niveau extérieur. Évitez étapes de processus, catégories indépendantes et parts sans inclusion."
+      "description": "Deux à cinq anneaux imbriqués forment une cible épaisse dont une fléchette atteint le cœur. L’aire délimitée par chaque anneau, niveaux intérieurs compris, est proportionnelle à la valeur du niveau correspondant. Des traits mènent aux lignes numérotées avec titres, descriptions et valeurs.",
+      "usageNote": "Représentez des ensembles mesurés inclus les uns dans les autres, comme TAM, SAM et SOM ou les demandes dont certaines sont hors délai. Les valeurs doivent être positives et décroître suffisamment vers le centre pour que chaque anneau reste visible. La valeur au centre doit atteindre au moins un trentième de celle du niveau le plus externe. Évitez étapes de processus, catégories indépendantes et parts sans inclusion."
     },
     "ternary-triangle-proportional-points-side-key": {
       "description": "Un triangle équilatéral place chaque composition à trois pourcentages selon ses coordonnées barycentriques exactes. Les numéros renvoient à une légende latérale qui détaille les parts.",

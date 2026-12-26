@@ -82,7 +82,7 @@ export function layoutParallelCoordinates(
         s.values
           .map(
             (v, j) =>
-              `${axes[j].label}: ${dimensions[j].format(v)}${axes[j].unit ? " " + axes[j].unit : ""}`,
+              `${axes[j].label}: ${localize.withUnit(dimensions[j].format(v), axes[j].unit)}`,
           )
           .join("; "),
         {

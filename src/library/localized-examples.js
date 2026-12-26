@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { LIBRARY_DIRECTORY } from "./design-library.js";
-import { LANGUAGE_TAGS } from "./diagram-languages.js";
+import { resolveDiagramLanguage } from "./diagram-languages.js";
 import titles from "./titles/zh-Hans.js";
 
 // All locales cover the same published IDs. The title index is small and needs no directory scan.
@@ -10,8 +10,9 @@ const published = new Set(LOCALIZED_DESIGNS);
 const dictionaries = new Map();
 const fixtures = new Map();
 
-export function localizedExample(designId, language) {
-  if (!published.has(designId) || language === "en" || !LANGUAGE_TAGS.includes(language)) return null;
+export function localizedExample(designId, requestedLanguage) {
+  const language = resolveDiagramLanguage(requestedLanguage);
+  if (!published.has(designId) || !language || language === "en") return null;
   if (!dictionaries.has(language)) {
     const file = new URL(`./examples/${language}.json`, import.meta.url);
     dictionaries.set(language, JSON.parse(readFileSync(file, "utf8")));

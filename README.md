@@ -8,7 +8,15 @@
   <a href="./docs/es.md">Español</a> ·
   <a href="./docs/fr.md">Français</a> ·
   <a href="./docs/pt-BR.md">Português (Brasil)</a> ·
-  <a href="./docs/ja.md">日本語</a>
+  <a href="./docs/ja.md">日本語</a> ·
+  <a href="./docs/id.md">Bahasa Indonesia</a> ·
+  <a href="./docs/zh-Hant.md">繁體中文</a> ·
+  <a href="./docs/vi.md">Tiếng Việt</a> ·
+  <a href="./docs/ko.md">한국어</a> ·
+  <a href="./docs/it.md">Italiano</a> ·
+  <a href="./docs/nl.md">Nederlands</a> ·
+  <a href="./docs/tr.md">Türkçe</a> ·
+  <a href="./docs/pl.md">Polski</a>
 </p>
 
 <h3 align="center">
@@ -82,24 +90,24 @@ Prefer a visual browser editor with no install? Browse, edit, and export all 1,0
 
 ## Languages and examples
 
-Search the catalog in English, Simplified Chinese, German, Spanish, French, Brazilian Portuguese or Japanese. All 1,073 designs across 27 categories have editable examples, previews and SVG downloads in every language. Try the [Simplified Chinese SWOT analysis for Brightside](https://svgdiagram.ai/zh-hans/edit/swot-quadrant-letter-badges-bullets), [download every Chinese example as a ZIP](https://svgdiagram.ai/rest/v1/designs/pack.zip?language=zh-Hans) or render one locally.
+Search the catalog in English, Simplified Chinese, German, Spanish, French, Brazilian Portuguese, Japanese, Indonesian, Traditional Chinese, Vietnamese, Korean, Italian, Dutch, Turkish or Polish. All 1,073 designs across 27 categories have editable examples, previews and SVG downloads in every language. Try the [Simplified Chinese SWOT analysis for Brightside](https://svgdiagram.ai/zh-hans/edit/swot-quadrant-letter-badges-bullets), [download every Chinese example as a ZIP](https://svgdiagram.ai/rest/v1/designs/pack.zip?language=zh-Hans) or render one locally.
 
-The `--allow-remote=root` flag lets npm fetch direct URL dependencies for this command. Review the URLs in your project first. On npm 12, use `npm ci --allow-remote=root` for a clean install from the lock file.
+Use Node.js 22 or later for installation. The `--allow-remote=root` flag lets npm fetch direct URL dependencies for this command. Review the URLs in your project first. On npm 12, use `npm ci --allow-remote=root` for a clean install from the lock file.
 
 ```bash
-npm install --allow-remote=root https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz
+npm install --allow-remote=root https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz
 npx svgdiagram-ai search "流程图" --language zh-Hans
 npx svgdiagram-ai design swot-quadrant-letter-badges-bullets --language zh-Hans --example > brightside.json
 npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --language zh-Hans --parameters brightside.json --out brightside.svg
 ```
 
 - `--example` prints just the parameters. Leave it off to see the schema, limits, and design options.
-- Use `language` in the SDK or MCP, or `--language` in the CLI. The supported tags are `en`, `zh-Hans`, `de`, `es`, `fr`, `pt-BR` and `ja`. The SDK exposes `DIAGRAM_LANGUAGES`, `LANGUAGE_TAGS` and `LOCALIZED_DESIGNS`.
+- Use `language` in the SDK or MCP, or `--language` in the CLI. The supported tags are `en`, `zh-Hans`, `de`, `es`, `fr`, `pt-BR`, `ja`, `id`, `zh-Hant`, `vi`, `ko`, `it`, `nl`, `tr` and `pl`. The SDK exposes `DIAGRAM_LANGUAGES`, `LANGUAGE_TAGS` and `LOCALIZED_DESIGNS`.
 - In `design.options`, display `option.label` and `option.choiceLabels?.[value] ?? value`. Submit the original option keys and values from `choices`.
-- The language selects catalog text, example content, built-in labels, dates, number formats and regional glyphs. Your input stays in its original language. Keep JSON keys, icon IDs and references intact. For Japanese labels written entirely in kanji, specify `ja`. Kana trigger Japanese rendering automatically when the language is omitted.
-- The engine measures and embeds the Noto Sans SC or JP glyphs used by your text. Unsupported letters produce a field name and a Unicode code point. Check `repairs` in the SDK for symbol substitutions and icon corrections.
+- The language selects catalog text, example content, built-in labels, dates, number formats and regional glyphs. Your input stays in its original language. Keep JSON keys, icon IDs and references intact. For shared Han characters, choose `zh-Hans` for Simplified Chinese, `zh-Hant` for Traditional Chinese, `ja` for Japanese or `ko` for Korean. With no language tag, kana indicate Japanese, Hangul indicates Korean and Bopomofo indicates Traditional Chinese. Han alone defaults to Simplified Chinese.
+- The engine measures and embeds the Noto Sans SC, TC, JP or KR glyphs used by your text. Unsupported letters produce a field name and a Unicode code point. Check `repairs` in the SDK for symbol substitutions and icon corrections.
 
-Thanks to [KakuSVG](https://github.com/lummmmpy/KakuSVG) for the [original CJK font work](https://github.com/tonyzedginidze/svgdiagram/issues/1). Noto Sans SC and Noto Sans JP are distributed under the [SIL Open Font License](./docs/Noto-OFL.txt).
+Thanks to [KakuSVG](https://github.com/lummmmpy/KakuSVG) for the [original CJK font work](https://github.com/tonyzedginidze/svgdiagram/issues/1). Noto Sans SC, TC, JP and KR are distributed under the [SIL Open Font License](./docs/Noto-OFL.txt).
 
 ## Template gallery
 
@@ -175,7 +183,7 @@ Use Node.js 22 or later for installation. The runtime also works with Node 20.6+
 Install the multilingual release in the directory where you run the CLI or import the SDK.
 
 ```bash
-npm install --allow-remote=root https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz
+npm install --allow-remote=root https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz
 ```
 
 ### MCP Setup
@@ -185,7 +193,7 @@ Add the local stdio MCP server to **Claude Code**, **Antigravity**, **Codex**, *
 **Claude Code:**
 
 ```bash
-claude mcp add svgdiagram -- npx -y --allow-remote=root --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz svgdiagram-ai mcp
+claude mcp add svgdiagram -- npx -y --allow-remote=root --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz svgdiagram-ai mcp
 ```
 
 **Antigravity (`~/.gemini/config/mcp_config.json`):**
@@ -195,7 +203,7 @@ claude mcp add svgdiagram -- npx -y --allow-remote=root --package=https://github
   "mcpServers": {
     "svgdiagram": {
       "command": "npx",
-      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -206,7 +214,7 @@ claude mcp add svgdiagram -- npx -y --allow-remote=root --package=https://github
 ```toml
 [mcp_servers.svgdiagram]
 command = "npx"
-args = ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
+args = ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz", "svgdiagram-ai", "mcp"]
 ```
 
 **VS Code (`.vscode/mcp.json`):**
@@ -217,7 +225,7 @@ args = ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidz
     "svgdiagram": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }

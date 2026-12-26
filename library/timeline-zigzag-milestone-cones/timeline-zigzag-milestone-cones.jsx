@@ -101,7 +101,7 @@ export function layoutZigzagMilestoneCones(parameters, measureText, options = {}
   const fmt = hasValues ? amountFormatter(milestones.map((m) => m.value), undefined, localize.language) : null;
   const amountLabels = milestones.map(milestone => {
     if (!hasValues) return null;
-    return measureAmountLabel(unit ? `${fmt(milestone.value)} ${unit}` : fmt(milestone.value), measureText);
+    return measureAmountLabel(localize.withUnit(fmt(milestone.value), unit), measureText);
   });
 
   // 1. Measure uniform caption column width and zigzag pitch.

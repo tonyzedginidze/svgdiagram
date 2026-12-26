@@ -58,8 +58,8 @@ export default {
       "usageNote": "Für ein C4-Systemkontextdiagramm oder eine Integrationsübersicht mit einem zentralen System, 1 bis 4 Akteuren und 1 bis 5 externen Systemen. Die Pfeile benennen ein- oder ausgehende Aufrufe. Für den inneren Aufbau, längere Abläufe oder Verbindungen zwischen externen Systemen ist eine andere Ansicht nötig."
     },
     "architecture-dependency-graph-labeled-links-logo-nodes": {
-      "description": "Die Richtung der Verbindungen bestimmt die Anordnung der Komponentenkarten in Ebenen. Rechtwinklige Linien umgehen die Karten und können Protokoll oder Datenart nennen. Auch Zyklen und Verbindungen in beide Richtungen sind möglich.",
-      "usageNote": "Für drei bis zwölf Komponenten ohne feste Schichten, etwa Microservice-Aufrufe, Dienstabhängigkeiten oder die Herkunft von Daten über Systemgrenzen hinweg. Beschriftungen wie gRPC, REST oder Ereignisse erklären den Austausch. Für Netze, Subnetze oder Konten gibt es gruppierte Felder. Ungeeignet für gestapelte Architekturschichten, mehrstufige Datenpipelines, Prozesse, Organigramme oder Vergleiche."
+      "description": "Die Karten mit den Komponentenlogos passen sich dem Inhalt an. Die Verbindungsrichtung bestimmt die Ebenen. Zwei bis vierzehn rechtwinklige Linien führen um die Karten herum. Zyklen und Verbindungen in beide Richtungen sind möglich. Beschriften Sie alle Linien mit Protokoll oder Datenfluss oder lassen Sie alle unbeschriftet.",
+      "usageNote": "Für drei bis zehn Komponenten ohne feste Schichten, etwa Microservice-Aufrufe, Dienstabhängigkeiten oder die Herkunft von Daten über Systemgrenzen hinweg. Beschriftungen wie gRPC, REST oder Ereignisse erklären den Austausch. Für Netze, Subnetze oder Konten gibt es gruppierte Felder. Ungeeignet für gestapelte Architekturschichten, mehrstufige Datenpipelines, Prozesse, Organigramme oder Vergleiche."
     },
     "architecture-environments-parallel-lanes-aligned-rows-logo-nodes": {
       "description": "Parallele Bahnen zeigen dieselben Komponenten jeweils auf gleicher Höhe. Verbindungen führen zwischen benachbarten Bahnen derselben Zeile oder zwischen benachbarten Zeilen derselben Bahn.",
@@ -330,7 +330,7 @@ export default {
       "usageNote": "Für die Belegung fester Kapazitäten wie Entwicklungswochen, Kursplätze, Palettenstellplätze, Werbeplätze oder Betten. Zwei bis fünf Kategorien brauchen ganzzahlige Mengen. Die ganzzahlige Kapazität von 24 bis 96 Einheiten muss mindestens ihrer Summe entsprechen. Ungeeignet für Bruchteile, Überlast, mehrere Kapazitäten oder Zeitverläufe."
     },
     "chart-control-limit-shelves-ribbon": {
-      "description": "Ein plastisches Band folgt den Messwerten in zeitlicher Folge. Drei durchscheinende Ebenen markieren Mittellinie und beide Eingriffsgrenzen. Die Rückwand zeigt die Zonen A, B und C bei einer, zwei und drei Standardabweichungen beiderseits des Mittelwerts. Kugeln und beschriftete Klammern kennzeichnen auffällige Punktfolgen nach Western Electric.",
+      "description": "Ein plastisches Band folgt den Messwerten in zeitlicher Folge. Drei durchscheinende Ebenen markieren Mittellinie und beide Eingriffsgrenzen. Die Rückwand zeigt die Zonen C, B und A bei einer, zwei und drei Standardabweichungen beiderseits des Mittelwerts. Kugeln und beschriftete Klammern kennzeichnen auffällige Punktfolgen nach Western Electric.",
       "usageNote": "Für die Stabilitätsprüfung anhand von 16 bis 30 Einzelwerten einer Prozessgröße wie Bearbeitungszeit, Füllgewicht oder Serverlatenz. Die gleitende Spannweite liefert die Schätzung für Grenzen und Zonen. Es gelten die vier Western-Electric-Regeln. Ungeeignet für mehrere Reihen, Vorgaben oder Zielwerte, Daten ohne Zeitfolge und Zähldaten für p- oder c-Karten."
     },
     "chart-cost-curve-variable-width-ascending-bars": {
@@ -406,7 +406,7 @@ export default {
       "usageNote": "Für kleine, genau bekannte Teilnehmerzahlen, Lizenzbestände oder Projektteams. Es werden weder Prozentwerte umgerechnet noch Grundgesamtheiten oder die Zugehörigkeit bestimmter Personen hergeleitet. Bei unbekannter Gesamtzahl bleibt die Symbolzahl offen."
     },
     "chart-filing-cabinet-drawers-folders": {
-      "description": "Ein Aktenschrank aus Stahl hat von oben nach unten eine Schublade je Kategorie. Jede lässt sich genau so weit herausziehen, wie ihre Hängemappen reichen. Je höher die Anzahl, desto weiter steht die Schublade vor. Leere Schubladen bleiben geschlossen.",
+      "description": "Ein Aktenschrank aus Stahl hat von oben nach unten eine Schublade je Kategorie. Für jede Hängemappe gilt die in der Legende angegebene Anzahl. Jede Schublade lässt sich genau so weit herausziehen, wie ihre Hängemappen reichen. Je höher die Anzahl, desto weiter steht die Schublade vor. Leere Schubladen bleiben geschlossen.",
       "usageNote": "Für offene Anfragen nach Team, Prüfungsfeststellungen nach Bereich, ausstehende Dokumente nach Art oder unerledigte Fälle nach Status. Erforderlich sind drei bis fünf Kategorien mit je einer ganzen Anzahl und die Zahl der Einheiten pro Mappe. Ungeeignet für andere Messgrößen und Zeitverläufe."
     },
     "chart-firehose-vessel-capacity-overflow": {
@@ -466,7 +466,7 @@ export default {
       "usageNote": "Für vier bis sechs nichtnegative Mengen oder Prozentwerte wie Nutzungsquoten, Konversionsraten, Fertigstellungsgrade oder regionale Mengen. Die Bögen verbinden lediglich Namen und Balken. Ungeeignet für negative Werte, zeitliche Trends oder die Aufteilung eines Ganzen."
     },
     "chart-haystack-needles-found-hidden-ratio": {
-      "description": "Ein aufgeschnittener Heuhaufen trägt die Zahl der geprüften Fälle und zeigt noch verborgene relevante Fälle als Nadeln. Daneben liegt je Fund eine Nadel auf einem Tablett, je fehlendem Fund ein gestrichelter Umriss. Darunter stehen der relevante Anteil aller Fälle und der gefundene Anteil der relevanten Fälle.",
+      "description": "Ein aufgeschnittener Heuhaufen trägt die Zahl der geprüften Fälle und zeigt noch verborgene relevante Fälle als Nadeln. Auf dem Tablett stehen Nadeln für gefundene Fälle und gestrichelte Umrisse für fehlende. Die Legende gibt an, wie viele Fälle eine Nadel darstellt. Darunter stehen der relevante Anteil aller Fälle und der gefundene Anteil der relevanten Fälle.",
       "usageNote": "Für seltene Treffer in großen Mengen wie echte Angriffe unter Warnmeldungen, passende Bewerbungen, betrügerische Zahlungen oder defekte Teile. Nötig sind Gesamtzahl, relevante Zahl und gefundene Zahl. Größe des Haufens und Positionen der Nadeln sind schematisch. Ungeeignet für Zeitverläufe, mehrere Kategorien und häufige Treffer."
     },
     "chart-hemicycle-seat-rows-group-blocks-target-line": {
@@ -767,7 +767,7 @@ export default {
     },
     "chart-performance-target-actual": {
       "description": "Zwei bis acht Balken zeigen die Istwerte auf einer gemeinsamen Skala ab null. Querstriche markieren die jeweiligen Zielwerte. Ein Anstieg allein wird nicht als Verbesserung gewertet.",
-      "usageNote": "Für 2 bis 8 Kennzahlen mit eindeutigen Namen bis zu 28 Zeichen und je einem endlichen, nichtnegativen Ist- und Zielwert. Die optionalen Felder beforeLabel und afterLabel benennen Ist und Ziel mit jeweils bis zu 16 Zeichen. Ohne beide Felder gelten die Standardbezeichnungen."
+      "usageNote": "Für 2 bis 8 Kennzahlen mit eindeutigen Namen bis zu 28 Zeichen und je einem endlichen, nichtnegativen Ist- und Zielwert. Das Pflichtfeld beforeLabel benennt den Istwert, das Pflichtfeld afterLabel den Zielwert. Die Bezeichnungen müssen sich unterscheiden und dürfen jeweils höchstens 16 Zeichen lang sein."
     },
     "chart-perspective-progress-lanes": {
       "description": "Vier bis sechs parallele Bahnen laufen am gemeinsamen Fluchtpunkt bei 100 Prozent zusammen. Ein Entfernungsraster, gefüllte Bänder und perspektivisch skalierte Markierungen mit Prozentzahlen zeigen den Fortschritt. Am Start stehen Titel, Symbole und Beschreibungen.",
@@ -790,7 +790,7 @@ export default {
       "usageNote": "Für zwei bis fünf Kategorien derselben Größe und Einheit, etwa Ausgaben, Personal, Wareneingang, Lernstunden oder Absatz im Verhältnis zum Plan. Ungeeignet für gemischte Einheiten, automatische Leistungsurteile, Prozentwerte, laufende Summen oder unbelegte Prognosen."
     },
     "chart-price-ladder-shared-scale-brand-columns": {
-      "description": "Zwei bis fünf Anbieterspalten teilen sich eine senkrechte Preisskala. Sechs bis zwanzig Angebote liegen auf ihrer genauen Preishöhe. Bei Platzmangel rücken nur die Namens- und Preisschilder an Linien zur Seite. Optionale Preiszonen überspannen alle Spalten. Ein Anbieter lässt sich farblich hervorheben.",
+      "description": "Zwei bis fünf Anbieterspalten teilen sich eine senkrechte Preisskala. Vier bis zwanzig Angebote liegen auf ihrer genauen Preishöhe. Bei Platzmangel rücken nur die Namens- und Preisschilder an Linien zur Seite. Optionale Preiszonen überspannen alle Spalten. Ein Anbieter lässt sich farblich hervorheben.",
       "usageNote": "Für Preisvergleiche zwischen Marken, SaaS-Anbietern, Agenturen, Versicherungen oder Vertriebskanälen. Preisbereiche müssen vorgegeben sein. Für Tarife eines einzelnen Anbieters samt Leistungen eignet sich eine Preisübersicht, für Preisverläufe ein Liniendiagramm."
     },
     "chart-prism-split-proportional-beams": {
@@ -1023,7 +1023,7 @@ export default {
     },
     "chart-waterfall-running-total": {
       "description": "Ein Wasserfalldiagramm zeigt, wie aus dem Anfangswert und 1 bis 8 geordneten Änderungen der Endwert entsteht. Die Zwischenstände ergeben sich rechnerisch aus den Eingaben.",
-      "usageNote": "Anfangswert und Änderungen müssen endlich sein und dürfen Vorzeichen tragen. Jede Änderung braucht einen eindeutigen Namen mit höchstens 24 Zeichen. Die optionalen Felder beforeLabel und afterLabel benennen Anfang und Ende mit je bis zu 16 Zeichen. Ohne beide gelten die Standardnamen Opening und Closing. Keine Ausgleichsposten ergänzen."
+      "usageNote": "Anfangswert und Änderungen müssen endlich sein und dürfen Vorzeichen tragen. Jede Änderung braucht einen eindeutigen Namen mit höchstens 24 Zeichen. Das Pflichtfeld beforeLabel benennt den Anfangswert, das Pflichtfeld afterLabel den Endwert. Die Bezeichnungen müssen sich unterscheiden und dürfen jeweils höchstens 16 Zeichen lang sein. Keine Ausgleichsposten ergänzen."
     },
     "chart-weekly-demand-density": {
       "description": "Eine geglättete Fläche zeigt die Nachfrage nach Tageszeit über sieben Wochentage. Die erfassten Gruppen bleiben ihren genauen Uhrzeiten zugeordnet. Zeitbänder oben und Tagessummen seitlich zeigen die zugrunde liegenden Häufigkeiten.",
@@ -1390,7 +1390,7 @@ export default {
       "usageNote": "Für vorbeugende Wartung, Berichte, Verlängerungen oder regelmäßige Prüfungen mit genauem Ersttermin und Wiederholungsintervall. Das Rad umfasst ein vorgegebenes Zeitfenster."
     },
     "cycle-revolving-door-period-inflow-outflow": {
-      "description": "Eine gläserne Drehtür in schräger Aufsicht zeigt vier Zeiträume in vier Kammern. Ein Zylinder zählt je eine zugegangene, ein Würfel je eine abgegangene Einheit. Bodenpfeile geben die Reihenfolge an. Neben jeder Kammer stehen Zeitraum, Zu- und Abgänge sowie die Nettoänderung. Das Dach nennt die gesamte Nettoänderung.",
+      "description": "Eine gläserne Drehtür in schräger Aufsicht zeigt vier Zeiträume in vier Kammern. Zylinder zeigen die Zugänge, Würfel die Abgänge. Für beide gilt derselbe Wert je Symbol. Bodenpfeile geben die Reihenfolge an. Neben jeder Kammer stehen Zeitraum, Zu- und Abgänge sowie die Nettoänderung. Das Dach nennt die gesamte Nettoänderung.",
       "usageNote": "Für Zu- und Abgänge derselben Gruppe über genau vier Zeiträume, etwa Einstellungen und Austritte je Quartal, Kunden, Lieferanten oder Mitglieder. Die ganzzahligen Zu- und Abgänge müssen sich mit höchstens zwölf Symbolen pro Gruppe darstellen lassen. Der Symbolwert ist einheitlich. Ungeeignet für eine andere Zahl von Zeiträumen, Flüsse zwischen benannten Stufen und Geldsalden."
     },
     "cycle-ring-icon-nodes-outer-labels": {
@@ -1434,7 +1434,7 @@ export default {
       "usageNote": "Für aufeinander abgestimmte Kunden- und Lieferabläufe, Planungs- und Ausführungsprüfungen oder Nachschub bei Lieferant und Geschäft. Beide Bahnen durchlaufen dieselben drei bis fünf Phasen im Uhrzeigersinn. Gleiche Sektoren und Bänder sind kein Zeit- oder Mengenmaß."
     },
     "cycle-time-of-use-energy-clocks": {
-      "description": "Zwei Tageslastprofile teilen dieselbe Uhrzeit- und Radialskala. Tarifwechsel teilen die Last an den exakten Zeitgrenzen farblich auf. Darunter sind Energieverbrauch und Kosten je Zeitraum aufgeschlüsselt.",
+      "description": "Zwei Zifferblätter zeigen die Lastprofile mit derselben Zeit- und Radialskala. Die Farben wechseln genau an den Tarifgrenzen. Auf jedem Zifferblatt stehen Gesamtverbrauch und Gesamtkosten. Die Tabelle darunter zeigt je Tarifzeit den Preis pro kWh und die Kosten beider Profile.",
       "usageNote": "Für zwei Tagespläne von Geräten oder Gebäuden mit konstanter Leistung in kW innerhalb jedes angegebenen Intervalls und einem gemeinsamen zeitabhängigen Tarifplan."
     },
     "cycle-triangular-synergy-loop": {
@@ -1486,7 +1486,7 @@ export default {
       "usageNote": "Für Abstände zwischen zwei Werten derselben Größe je Eintrag, etwa vorher und nachher, Vorjahr und laufendes Jahr oder Ist und Ziel. Für einen Wert eignen sich Balken, für Verläufe über geordnete Kategorien Linien. Ungeeignet für mehr als zwei Werte pro Eintrag, Anteile eines Ganzen und Angaben ohne Zahlen."
     },
     "entity-relationship-field-boxes-cardinality-links": {
-      "description": "Zwei bis acht von oben nach unten angeordnete Entitätskästen nennen ihre Felder, optional mit Datentyp und Kennzeichnung von Primär- oder Fremdschlüsseln. Verbindungslinien tragen auf Wunsch Namen. Krähenfußsymbole an den Enden zeigen die Kardinalität.",
+      "description": "Zwei bis acht von oben nach unten angeordnete Entitätskästen enthalten je ein bis sechs Felder. Primär- und Fremdschlüssel lassen sich kennzeichnen. Eine bis zehn Verbindungslinien zeigen die Kardinalität in Krähenfußnotation. Geben Sie die Datentypen für alle Felder an oder lassen Sie sie ganz weg. Dasselbe gilt für die Beschriftung der Beziehungen.",
       "usageNote": "Für Datenmodelle von Shops, Buchungssystemen oder Schulen mit Feldern je Entität und eindeutigen Kardinalitäten je Beziehung. Für Dienstaufrufe eignet sich ein Abhängigkeitsgraph. Ungeeignet für Hierarchien, Prozesse, Vergleiche und Beziehungen einer Entität zu sich selbst."
     },
     "equation-terms-operators-result": {
@@ -1710,7 +1710,7 @@ export default {
       "usageNote": "Für zwei bis vier Merkmalspaare mit ausdrücklich gewählter Einordnung einer Marke, eines Teams, Produkts, Führungsstils oder Dienstes. Die geordneten Kategorien liefern weder automatische Einschätzungen noch Punkte, Noten oder ein Gesamtprofil der Leistung. Ungeeignet für mehrere Vergleichsobjekte und gemessene Umfrageergebnisse."
     },
     "framework-cooktop-burners-priority-heat": {
-      "description": "Ein plastisches Kochfeld trägt vorn und hinten jeweils 1 bis 4 Töpfe in vorgegebener Reihenfolge. Die Zahl der Flammenringe entspricht der Einsatzstufe. Bei ausgeschaltetem Brenner bleibt nur der Rost. Linien führen hinten vom Deckel nach oben, vorn vom Rost nach unten zu Name, Stufe und optionaler Notiz. Eine Legende erklärt die Stufen.",
+      "description": "Ein plastisches Kochfeld trägt vorn und hinten jeweils 1 bis 4 Töpfe in vorgegebener Reihenfolge. Die Zahl der Flammenringe entspricht der Einsatzstufe. Bei ausgeschaltetem Brenner steht der Topf ohne Flammen auf dem Rost. Linien führen hinten vom Deckel nach oben, vorn vom Rost nach unten zu Name, Stufe und optionaler Notiz. Eine Legende erklärt die Stufen.",
       "usageNote": "Für aktuell vorangetriebene und bewusst zurückgestellte Vorhaben wie Produkte, Kampagnen, Partnerschaften, Forschung oder persönliche Ziele. Die Stufen sind geordnete Kategorien ohne Mengenwert. Ungeeignet für mehr als vier Einträge je Reihe, mehr als zwei Prioritätsgruppen, maßstäbliche Budget- oder Personalvergleiche und Zeitfolgen."
     },
     "framework-cube-core-face-pyramids": {
@@ -1758,7 +1758,7 @@ export default {
       "usageNote": "Für eine zentrale Idee mit vier bis sechs Elementen, etwa Strategie, Wertangebot, Markenpositionierung, Betriebsmodell oder Produkt- und Teamgrundsätze. Ungeeignet für Schrittfolgen, Hierarchien, Mengen und mehr als sechs Elemente."
     },
     "framework-faceted-monolith-row": {
-      "description": "Drei oder fünf hohe, plastische Prismen stehen symmetrisch mit dem höchsten in der Mitte. Jedes knickt auf halber Höhe nach vorn. Oben sitzt auf der hellen Schräge eine runde Nummer, unten liegt die Fläche im Schatten. Die perspektivischen Seiten verschwinden hinter den höheren Nachbarn. Detailkarten stehen seitlich und unten.",
+      "description": "Drei oder fünf räumliche Prismen stehen symmetrisch in einer Reihe. Ohne Zahlen ist das mittlere Prisma am höchsten. Mit Werten für alle Prismen sind die Höhen proportional dazu. Eine waagerechte Kante ragt auf halber Höhe nach vorn. Oben trägt die helle Schräge eine Nummer im Kreis, unten liegt die Fläche im Schatten. Die Innenseite läuft in Zentralperspektive hinter das Nachbarprisma. Karten links, rechts und unten zeigen Details.",
       "usageNote": "Für 3 oder 5 Strategiesäulen, Sicherheitsbereiche, Betriebsgrundsätze, Plattformbausteine oder Markenelemente mit einer zentralen Säule und unterstützenden Seiten. Optionale Zahlenwerte bestimmen die Höhen proportional. Ohne Werte sind die Höhen schematisch."
     },
     "framework-five-point-direction-owned-action-fields": {
@@ -1959,7 +1959,7 @@ export default {
     },
     "framework-pinwheel-cross-solid": {
       "description": "Vier gleich geformte L-Blöcke greifen um einen quadratischen Mittelpfosten zu einem plastischen Pluszeichen ineinander. Ihre Höhen zeigen optional die Punkte auf gemeinsamer Skala, der Pfosten das Maximum. Ohne Werte sind alle Teile gleich hoch. Nummern stehen oben, Symbol, Titel, Punkte und Erklärung seitlich an Linien.",
-      "usageNote": "Für genau vier Teile eines Modells mit gemeinsamem Kern, etwa Strategiesäulen, Bereitschaftsbereiche oder Nachhaltigkeitszusagen. Die Folge beginnt links oben im Uhrzeigersinn und gibt weder Rang noch Ablauf vor. Nur die Höhe kann einen Punktwert zeigen. Ungeeignet für eine andere Zahl von Teilen, Schrittfolgen, Kreisläufe und unterschiedliche Skalen."
+      "usageNote": "Für genau vier Teile eines Modells mit gemeinsamem Kern, etwa Strategiesäulen, Bereitschaftsbereiche oder Nachhaltigkeitszusagen. Die Folge beginnt links oben im Uhrzeigersinn und gibt weder Rang noch Ablauf vor. Nur die Höhe kann einen Punktwert zeigen. Ungeeignet für eine andere Zahl von Teilen, Schrittfolgen, Kreisläufe und unterschiedliche Skalen. Für eine Bewertung alle vier Werte sowie eine benannte Skala mit positivem Höchstwert angeben. Ohne Bewertung entfallen Werte und Skala."
     },
     "framework-projected-3d-gear-callouts": {
       "description": "Ein geneigtes 3D-Zahnrad zeigt trapezförmige Zähne mit schattierten Flanken und eine offene Bohrung. Auf der hellen Vorderseite sitzen Symbole. Farbige Ringmarken und Linien führen zu 4 bis 6 Karten links und rechts.",
@@ -2138,7 +2138,7 @@ export default {
       "usageNote": "Für drei bis fünf qualitative Auswahlstufen bei Anmeldung, Personalgewinnung oder Vertrieb. Die Form zeigt die Reihenfolge ohne Mengenverhältnisse."
     },
     "funnel-glass-bands-stepped-panel": {
-      "description": "Ein Glastrichter enthält drei bis sechs übereinanderliegende Stufen. Jede setzt sich rechts als Band mit Titel und Anzahl fort. Die anschließenden Balken zeigen die Gruppengrößen maßstäblich vor einem Hintergrundbalken in der Länge der ersten Stufe. Ein Etikett je Zeile nennt die errechnete Konversionsrate zur Vorstufe.",
+      "description": "In einem Glastrichter liegen drei bis sechs Stufen mit elliptischem Rand und beleuchteter Vorderseite übereinander. Zwischen den Stufen bleibt etwas Platz. Jede Stufe setzt sich nach rechts als gleich hohes Band fort. Darauf steht die Anzahl über dem Stufennamen. Die anschließenden Balken bilden auf einer gemeinsamen Skala eine absteigende Treppe. Der hellere Hintergrund jedes Balkens entspricht der ursprünglichen Anzahl. Ab der zweiten Zeile zeigt ein kleines Feld rechts die gerundete Konversionsrate gegenüber der Vorstufe. Ist die Anzahl auf der Vorstufe null, erscheint ein Strich. Ein Hinweis unter dem Trichter erklärt, dass seine Form schematisch ist.",
       "usageNote": "Für drei bis sechs Stufen einer kleiner werdenden Gruppe, etwa im Vertrieb, an der Kasse, bei Bewerbungen oder Förderanträgen. Die Balken zeigen die Mengen, die Kegelform ist schematisch. Ungeeignet für Stufen ohne Fallzahlen, Verzweigungen und wachsende Gruppen."
     },
     "funnel-glass-cone-filtering-stages": {
@@ -2178,7 +2178,7 @@ export default {
       "usageNote": "Für vier qualitative Stufen bei Workshopanmeldung, Personalgewinnung oder Vertrieb. Die Form zeigt nur die Reihenfolge, ohne Mengenmaß."
     },
     "funnel-inclined-axis-threaded-count-rings": {
-      "description": "Auf einem schrägen Kegel von links oben nach rechts unten sitzt je Stufe ein dicker Hohlring. Sein Außendurchmesser entspricht exakt der jeweiligen Anzahl. Die Ringe liegen in gleichen Abständen. Linien führen zu Stufenname, Anzahl und Konversionsrate gegenüber der Vorstufe.",
+      "description": "Ein schmaler Kegel verläuft von der breiten Öffnung links oben bis zur Spitze rechts unten. Für jede Stufe sitzt ein dicker Ring auf der Achse. Die Ringe folgen in gleichen Abständen aufeinander. Ihr Außendurchmesser ist proportional zur jeweiligen Anzahl. Eine Linie führt von jedem Ring nach rechts zum Stufennamen und der darunterstehenden Anzahl. Ab der zweiten Stufe steht daneben die gerundete Konversionsrate gegenüber der Vorstufe. Laut Hinweis unter der Zeichnung sind Kegelform und Abstände schematisch.",
       "usageNote": "Für drei bis sechs nicht steigende ganzzahlige Stufenwerte, etwa in Vertrieb, Bewerbung, Förderprüfung oder vom Anmelden bis zum Kauf. Am Ende muss mindestens ein Fünftel des Anfangswerts bleiben. Kegelform und Abstände zeigen nur die Reihenfolge. Ungeeignet für fehlende oder steigende Werte, Verzweigungen und stärkere Rückgänge."
     },
     "funnel-inset-question-requirement-checkpoints": {
@@ -2198,7 +2198,7 @@ export default {
       "usageNote": "Für vier qualitative Stufen bei Kauf, Einstellung oder Investitionsprüfung. Verengung und Tiefe zeigen den Verlauf ohne Mengen- oder Konversionsmaß."
     },
     "funnel-isometric-stacked-slabs-proportional-widths": {
-      "description": "Drei bis sechs aneinanderliegende Platten steigen von der breitesten ersten Stufe nach vorn ab. Breite und Grundfläche entsprechen der jeweiligen Anzahl. Vorn stehen Stufenname, Anzahl und Anteil am Anfangswert. Die freie Trittfläche zeigt die genaue Konversion von der Stufe darüber.",
+      "description": "Drei bis sechs aneinanderliegende Platten führen von der breitesten ersten Stufe nach vorn und unten. Breite und Grundfläche jeder Platte sind proportional zur jeweiligen Anzahl. Auf der Vorderseite stehen Stufenname und Anzahl. Ein Hinweis oben auf der ersten Platte erklärt den Maßstab und die Angaben auf den Stufen. Ab der zweiten Platte steht vorn zusätzlich der Anteil am Anfangswert. Die freie Fläche oben zeigt die Konversionsrate gegenüber der Stufe direkt darüber. Beide Prozentangaben sind gerundet.",
       "usageNote": "Für Vertriebs-, Anmelde-, Bezahl-, Bewerbungs- oder Kampagnentrichter mit ganzzahligen Beständen. Diese dürfen von Stufe zu Stufe nicht steigen. Am Ende muss mindestens ein Fünftel des Anfangswerts bleiben. Für stärkere Rückgänge, reine Prozentwerte oder qualitative Auswahl eignet sich ein schematischer Trichter."
     },
     "funnel-isometric-studded-bricks": {
@@ -2210,11 +2210,11 @@ export default {
       "usageNote": "Für vier qualitative Stufen bei Workshopanmeldung, Personalgewinnung oder Vertrieb. Die Form zeigt nur die Reihenfolge ohne Mengenmaß."
     },
     "funnel-mirrored-paired-cohorts-shared-scale-spine-gaps": {
-      "description": "Zwei Trichter nutzen dieselbe Zählskala und drei bis sechs gemeinsame Stufen. Von der mittleren Namensleiste reichen die Bänder der ersten Gruppe nach links, die der zweiten nach rechts. Außen stehen Anzahl und Verbleibsquote gegenüber der Vorstufe, mittig der Abstand in Prozentpunkten. Die Kopfzeilen nennen die Gesamtkonversion.",
+      "description": "Zwei spiegelbildliche Trichter zeigen drei bis sechs gemeinsame Stufen im selben Maßstab. Von der mittleren Spalte mit den Stufennamen reichen die Bänder der ersten Gruppe nach links, die der zweiten nach rechts. Schräge Übergänge verbinden die Stufen. Außen steht die genaue Anzahl, ab der zweiten Stufe darunter auch der Anteil, der aus der Vorstufe verblieben ist. In der Mitte steht die Differenz in Prozentpunkten, rechts minus links. Die Kopfzeilen zeigen die Gesamtkonversion. Ein Hinweis unten erklärt die Skala und die Berechnung. Anteile und Differenzen werden getrennt gerundet. Ein Strich kennzeichnet nicht berechenbare Werte.",
       "usageNote": "Zum Vergleich zweier Gruppen über identische Stufen, etwa A/B-Varianten, Quartale, Mobil- und Desktopzugriffe oder regionale Bewerbungen. Ungeeignet für mehr als zwei Gruppen, abweichende Stufen, steigende oder fehlende Bestände und verzweigte Wege mit späterer Zusammenführung."
     },
     "funnel-origami-folded-bands": {
-      "description": "Papierstreifen bilden ineinanderliegende, nach vorn niedriger werdende Bergfalten. Auf der hellen Vorderseite steht das Stufensymbol. Der flache Auslauf trägt Titel, Anzahl und errechneten Anteil der aus der Vorstufe verbliebenen Gruppe. Eine kleine Legende erklärt die Angaben.",
+      "description": "Papierstreifen bilden ineinanderliegende, nach vorn niedriger werdende Bergfalten. Das Symbol jeder Stufe steht auf der beleuchteten Fläche. Auf dem flachen Ende des Streifens stehen links der Stufenname und rechts die angegebene Anzahl. Ab der zweiten Stufe steht unter dem Namen auch der gerundete Prozentsatz, der aus der Vorstufe verblieben ist. Ist die Anzahl auf der Vorstufe null, erscheint ein Strich. Eine kleine Legende oben links erläutert die Angaben und die schematische Form.",
       "usageNote": "Für drei bis sechs geordnete Stufen einer schrumpfenden Gruppe, etwa in Vertrieb, Personalgewinnung, Aktivierung, Zulassung oder Bezahlung. Die Faltenhöhe zeigt nur die Reihenfolge. Zahlen und Anteile stehen auf den Streifen. Ungeeignet für fehlende Bestandszahlen, Zuwachs, Verzweigungen und mehrere Gruppen."
     },
     "funnel-porous-cone-wall-inflows-outflows": {
@@ -2247,7 +2247,7 @@ export default {
     },
     "funnel-tube-sections-waist-volume-diameters": {
       "description": "Ein waagerechtes Rohr verbindet vier bis sieben Zylinder mit kurzen konischen Übergängen. Die Durchmesser entsprechen den Mengen. Das Rohr verengt sich zunächst, weitet sich wieder und endet in einer Pfeilspitze. Oben stehen Stufenname und Menge. Unten zeigen Pfeile die errechnete Nettoänderung als Zu- oder Abgang.",
-      "usageNote": "Für eine Menge, die in derselben Einheit zunächst fällt und dann wieder steigt, etwa bei Migration, gebündelter Logistik oder Personalgewinnung durch Empfehlungen. Die Längen zeigen nur die Reihenfolge. Ungeeignet für rein fallende oder steigende Folgen, wiederholte Werte oder eine Stufe unter einem Zehntel des Maximums."
+      "usageNote": "Für eine Menge, die in derselben Einheit zunächst fällt und dann wieder steigt, etwa bei Migration, gebündelter Logistik oder Personalgewinnung durch Empfehlungen. Die Längen zeigen nur die Reihenfolge. Ungeeignet für rein fallende oder steigende Folgen, gleiche Werte in benachbarten Stufen oder eine Stufe unter einem Zehntel des Maximums."
     },
     "funnel-velocity-stepped-bands-count-heights-time-lengths": {
       "description": "Drei bis sechs Stufen bilden von links nach rechts ein abgetrepptes Band um eine gemeinsame Mittellinie. Die Höhe zeigt exakt die Anzahl, die Länge die Verweildauer. Abwechselnd oben und unten stehen Titel, Anzahl, Zeit und errechneter Anteil der aus der Vorstufe verbliebenen Gruppe. Eine Legende erklärt die Maße. Eine Klammer nennt die Gesamtdauer.",
@@ -2278,8 +2278,8 @@ export default {
       "usageNote": "Für zwei bis fünf Geräte oder Speicher mit Ladestand in Prozent und einem gemeinsamen Mindestladestand."
     },
     "gauge-isometric-runway-months-remaining": {
-      "description": "Eine isometrische Startbahn hat je verbleibendem Monat einen gleich langen Abschnitt mit Mittelstrich und aufgemaltem Monatsnamen. Über dem ersten hebt ein Flugzeug ab. Schilder und Querstreifen markieren Meilensteine im jeweiligen Monat. Am Ende steht die errechnete Restlaufzeit mit Beschriftung.",
-      "usageNote": "Für drei bis achtzehn Zeiträume mit bis zu vier datierten Meilensteinen bei aktuellem Verbrauch, etwa Finanzreichweite, Projektbudget, Vorratswochen oder Kündigungsfrist. Ungeeignet für wechselnde Monatsmengen, Aufgabenpläne, Zielfortschritt und mehr als achtzehn Zeiträume."
+      "description": "Die Startbahn ist in isometrischer Projektion gezeichnet. Zwischen den Schwellenmarkierungen an beiden Enden liegt für jeden verbleibenden Zeitraum ein gleich langer Abschnitt mit einem Strich der Mittellinie und der aufgemalten Zeitangabe. Über dem ersten Abschnitt hebt ein Flugzeug ab. Ein Schild am Rand und ein Querstreifen markieren jeden Meilenstein im zugehörigen Abschnitt. Am anderen Ende zeigt eine Tafel die Anzahl der angegebenen Zeiträume und die mitgelieferte Beschriftung.",
+      "usageNote": "Zeigen Sie, wie lange bei gleichbleibendem Verbrauch das Geld eines Start-ups, das Projektbudget oder der Lagerbestand reicht. Auch Kündigungsfristen lassen sich darstellen. Geben Sie ab dem aktuellen Zeitraum drei bis achtzehn Zeiträume in Reihenfolge an, etwa Monate oder Wochen. Jeder braucht eine eigene Bezeichnung. Ordnen Sie bis zu vier Meilensteine jeweils einem anderen Zeitraum zu. Für wechselnde Mengen je Zeitraum eignet sich ein Diagramm. Für Aufgabenpläne, Zielfortschritt und längere Zeiträume ist die Startbahn ungeeignet."
     },
     "gauge-thermometer-goal-level-milestone-callouts": {
       "description": "Die Säule eines Glasthermometers steigt auf einer über das Ziel hinausreichenden Skala bis zum aktuellen Wert. Links liegen das Ziel und bis zu vier Meilensteine auf ihrer jeweiligen Höhe. Rechts stehen auf Höhe des Füllstands die erreichte Menge und ihr errechneter Zielanteil.",
@@ -2295,7 +2295,7 @@ export default {
     },
     "heatmap-grid-intensity-cells": {
       "description": "Bis zu zehn Zeilen und zwölf Spalten bilden ein Kachelraster. Farbe und Zahl zeigen den jeweiligen Messwert. Die Legende nennt gemeinsame Einheit und Wertebereich. Für konstante Werte gibt es nur einen Legendeneintrag. Fehlende Angaben bleiben von null unterscheidbar.",
-      "usageNote": "Für eine Kennzahl nach zwei Merkmalen, etwa Aktivität nach Wochentag und Stunde oder Fehler nach Team und Monat. Die Felder sind für Zahlen vorgesehen. Ungeeignet für Text, Kategorien ohne Zahlen, unterschiedliche Einheiten, Gut-Schlecht-Urteile oder Optionsvergleiche."
+      "usageNote": "Für eine Kennzahl nach zwei Merkmalen, etwa Aktivität nach Wochentag und Stunde oder Fehler nach Team und Monat. Geben Sie pro beobachteter Kombination eine Zahl an. Lassen Sie fehlende Werte aus, damit sie von null unterscheidbar bleiben. Ungeeignet für Text, Kategorien ohne Zahlen, unterschiedliche Einheiten, Gut-Schlecht-Urteile oder Optionsvergleiche."
     },
     "heatmap-isometric-skyline": {
       "description": "Auf einem Sockel stehen dicht nebeneinander zwei bis sechs Reihen und zwei bis sieben Spalten quadratischer Säulen. Die Höhe ab null ist proportional zum Wert. Der Farbton wird mit ihm dunkler. Die Zahl steht oben, die Achsennamen an den Sockelkanten. Ein Farbbalken erklärt die Abstufungen.",
@@ -2306,7 +2306,7 @@ export default {
       "usageNote": "Für bereits klassierte Antwortzeiten, Altersangaben, Abmessungen oder Preise mit Häufigkeiten je Intervall. Ungeeignet für ungleiche oder offene Intervalle, Rohdaten ohne Klassen, fehlende Häufigkeiten, kumulierte Verteilungen, mehrere Reihen und Kategorievergleiche. Die Zuordnung von Grenzwerten wird nicht vorausgesetzt."
     },
     "hospitality-group-displacement": {
-      "description": "Die verfügbaren Zimmernächte verteilen sich auf erwartete Einzelbuchungen und eine vorgeschlagene Gruppenbuchung. Markierungen zeigen, welche Gruppenzimmer freie Kapazität nutzen und welche das Einzelgeschäft verdrängen.",
+      "description": "Für jede Nacht sind die geplante Gruppenbuchung, die erwarteten Einzelbuchungen und die verbleibenden freien Zimmer zu sehen. Markierungen zeigen, welche Gruppenzimmer freie Kapazität nutzen und welche das Einzelgeschäft verdrängen.",
       "usageNote": "Für einen gleichbleibenden verkaufbaren Bestand von bis zu 80 Zimmern mit erwarteter Einzelnachfrage und Gruppenkontingent je Nacht. Der Deckungsbeitrag je Zimmernacht ist der Preis abzüglich variabler Kosten. Nebenerlöse und Auswirkungen mehrtägiger Aufenthalte bleiben unberücksichtigt."
     },
     "hub-center-disc-radial-icon-cards": {
@@ -2474,7 +2474,7 @@ export default {
       "usageNote": "Für 4 bis 12 gleichrangige Einträge in ursprünglicher Reihenfolge, erst links, dann rechts von oben nach unten. Bei ungerader Anzahl erhält die linke Spalte einen Punkt mehr. Zeilen bilden weder Paare noch Rang- oder Schrittfolgen."
     },
     "layers-atrium-escalator-promotions": {
-      "description": "Ein aufgeschnittenes Gebäude zeigt unten die Einstiegsstufe und darüber die höheren Ebenen. Rolltreppen zählen interne Aufstiege mit je einer Figur pro Einheit. An der linken Tür sind externe Zugänge markiert, an der rechten die Abgänge. Pfeile nennen jeweils die Zahl. Neben jeder Etage stehen Name, Anzahl, interner Besetzungsanteil und ein Balken für interne und externe Besetzung. Eine Legende erklärt die Figuren.",
+      "description": "Ein aufgeschnittenes Gebäude zeigt unten die Einstiegsstufe und darüber die höheren Ebenen. Die Figuren auf den Rolltreppen zeigen interne Aufstiege. Wie viele Personen eine Figur vertritt, steht in der Legende. An der linken Tür sind externe Zugänge markiert, an der rechten die Abgänge. Pfeile nennen jeweils die Zahl. Neben jeder Etage stehen Name, Anzahl, interner Besetzungsanteil und ein Balken für interne und externe Besetzung. Eine Legende erklärt die Figuren.",
       "usageNote": "Für die Besetzung geordneter Stufen in einem Zeitraum, etwa Beförderungen und Neueinstellungen, Tarifwechsel und Neuanmeldungen oder Kursaufstiege. Figuren zählen maßstäblich, Etagenhöhen sind schematisch. Ungeeignet für ungeordnete Kategorien, Überspringen oder Abstieg, mehr als fünf Ebenen oder mehr als acht Figuren pro Strom."
     },
     "layers-building-levels-unit-tokens-glass-ceiling": {
@@ -2602,7 +2602,7 @@ export default {
       "usageNote": "Für verschachtelte Bereiche oder die Eingrenzung vom breiten Kontext zum Schwerpunkt, etwa Schutzschichten, Marktstufen oder Architektur vom Ökosystem bis zum Kern. Die gleichmäßige Abstufung ist schematisch. Ungeeignet für maßstäbliche Flächen oder teilweise Überschneidungen."
     },
     "layers-stone-cairn-balance-stack": {
-      "description": "Vier bis acht abgerundete Steine liegen übereinander. Die Grundfläche zeigt die jeweilige Menge, der seitliche Versatz die angegebene Neigung in Prozent der halben Steinbreite. Ein Lot vom errechneten Schwerpunkt aller Steine über der Basis zeigt die Verschiebung auf einer Skala am Grundstein und warnt beim Überschreiten der Kante. Linien nennen Name, Menge und Neigung.",
+      "description": "Vier bis acht abgerundete Steine liegen übereinander. Die Grundfläche zeigt die jeweilige Menge, der seitliche Versatz die angegebene Neigung in Prozent der halben Breite des unmittelbar darunterliegenden Steins. Ein Lot vom errechneten Schwerpunkt aller Steine über der Basis zeigt die Verschiebung auf einer Skala am Grundstein und warnt beim Überschreiten der Kante. Linien nennen Name, Menge und Neigung.",
       "usageNote": "Für das Gleichgewicht abhängiger Schichten, etwa Eigenentwicklung und Zukauf, Neu- und Bestandskunden oder kurz- und langfristige Zusagen. Alle Mengen müssen positiv und in einer Einheit sein. Neigungen sind vorzugeben. Ungeeignet für Zeitreihen, unabhängige Listen, negative Werte und mehr als acht Ebenen."
     },
     "layers-tiered-cake-cherry": {
@@ -2670,7 +2670,7 @@ export default {
       "usageNote": "Für zwei bis fünf erfasste Städte auf der festen, am Äquator bei 40 Grad Ost zentrierten Halbkugel. Jede Region braucht einen ausdrücklichen Pfeil vom selben Zentrum. Die Natural-Earth-Positionen bleiben fest. Pfeile zeigen nur Verbindungen, keine Routen, Entfernungen oder Mengen. Ungeeignet für freie Ortsnamen, unbekannte Orte, Rückrichtungen und vermutete Beziehungen. Überlappende Marken, zu dichte Texte und Pfeile über anderen Städten führen zu Layoutfehlern."
     },
     "map-dot-density-unit-points-categories": {
-      "description": "Die Albers-USA-Projektion zeigt die 50 Bundesstaaten und den District of Columbia. Die Punktzahl je Gebiet entspricht der Anzahl geteilt durch die angegebene Einheit. Die Punkte sind gleichmäßig verteilt und in bis zu drei Kategoriefarben gemischt. Die Legende nennt Einheit, Kategoriesummen und Flächen ohne Werte. Eine Tabelle zeigt die fünf höchsten Gesamtsummen.",
+      "description": "Die Albers-USA-Projektion zeigt die 50 Bundesstaaten und den District of Columbia. Die Punktzahl je Gebiet entspricht der Anzahl geteilt durch die angegebene Einheit. Die Punkte sind gleichmäßig verteilt und in bis zu drei Kategoriefarben gemischt. Die Legende nennt Einheit, Kategoriesummen und Flächen ohne Werte. Eine Tabelle zeigt bis zu fünf Gebiete mit den höchsten Gesamtsummen.",
       "usageNote": "Für gezählte Kunden, Geräte, Filialen, Mitglieder, Patienten oder Besuche je US-Bundesstaat. Jede Anzahl muss sich ohne Rest durch den Punktwert teilen lassen. Rhode Island, Delaware und der District of Columbia bieten nur wenigen Punkten Platz. Ungeeignet für Raten, Prozente, Mittelwerte, genaue Einzelpositionen und andere Länder."
     },
     "map-facility-reach-overlap": {
@@ -2890,7 +2890,7 @@ export default {
       "usageNote": "Für eindeutige Eins-zu-eins-Zuordnungen von Produktfamilien, Fachrollen oder Partneraufgaben. Jeder Lieferant kann genau eine Aufgabe übernehmen. Verbindungen zeigen ausschließlich die ausdrücklich angegebene Eignung."
     },
     "matrix-tilted-plane-categorical-placements": {
-      "description": "Auf einer kompakten, schräg dargestellten Tafel stehen die Beschriftungen aufrecht an den jeweiligen Schnittpunkten zweier Kategorien.",
+      "description": "Auf einer kompakten, geneigten Tafel sitzen die waagerechten Beschriftungen genau an den Schnittpunkten der jeweiligen Zeilen- und Spaltenkategorie.",
       "usageNote": "Für Zuständigkeiten im Portfolio, Kanalplanung oder Serviceabdeckung. Die Position bezeichnet allein die Kategoriezugehörigkeit. Zahlenwerte, Punktzahlen und Blasengrößen spielen keine Rolle."
     },
     "matrix-triangular-adjacency-diamonds": {
@@ -3218,7 +3218,7 @@ export default {
       "usageNote": "Zur Aufteilung eines gemeinsamen Eingangs auf vier bis sechs parallele Wege, Zuständigkeiten oder Aufgabenbereiche. Ungeeignet für zusammenlaufende Ströme, Kreisläufe und quantitative Diagramme."
     },
     "process-domino-chain-toppled-standing-steps": {
-      "description": "Vier bis acht Dominosteine stehen in einer Reihe. Abgeschlossene Schritte sind umgekippt und lehnen genau am nächsten Stein. Offene Schritte stehen aufrecht. Wo die Neigung endet, liegt der aktuelle Stand. Die Augen zählen die Schrittnummer, die Namen stehen unter den Steinen. Eine Legende erklärt beide Zustände.",
+      "description": "Vier bis acht Dominosteine bilden eine Reihe. Bis auf den letzten Stein kippt jeder Stein bei Abschluss des zugehörigen Schritts so weit, bis er den nächsten berührt. Sind alle Schritte erledigt, liegt der letzte Stein flach auf dem Boden. Steine für offene Schritte stehen aufrecht. So ist der Fortschritt auf einen Blick erkennbar. Die Augenzahl gibt die Schrittnummer an, die Namen stehen unter den Steinen. Eine Legende erklärt beide Zustände.",
       "usageNote": "Für eine Kette von vier bis acht Schritten, in der jeder den nächsten auslöst, etwa gestaffelte Einführungen, Freigaben, Lernvoraussetzungen oder eine teilweise eingetretene Wirkungskette. Alle erledigten Schritte müssen am Anfang stehen. Für parallele oder außer der Reihe erledigte Arbeit, Zeitdauern oder Mengen eignen sich Checklisten, Gantt-Diagramme oder Prozesse mit Phasenwerten."
     },
     "process-double-helix-rungs": {
@@ -3278,7 +3278,7 @@ export default {
       "usageNote": "Für eine Warteschlange vor einer einzelnen Ressource, die jeweils einen Fall bearbeitet, etwa Projektprüfungen, Veröffentlichungstermine oder OP-Plätze. Unten ist der nächste Fall. Die Höhe zeigt nur die Reihenfolge, die Felder zählen die genaue Wartezeit. Ungeeignet für parallele Ressourcen, ungeordnete Prioritäten und Wartezeiten über 24 Einheiten."
     },
     "process-incline-conveyor-value-layer-crates": {
-      "description": "Auf einem nach rechts oben ansteigenden Förderband steht je Phase eine Kiste. Frühere Beiträge bilden helle Schichten, der aktuelle Zuwachs eine kräftige Deckschicht. Die Schichtdicken haben denselben Maßstab, die Kistenhöhe zeigt die Zwischensumme. Karten über den Kisten nennen Phase, Zuwachs und Summe. Eine Legende erklärt die Schichten.",
+      "description": "Auf einem nach rechts oben ansteigenden Förderband wachsen die Kisten mit jedem positiven Beitrag um eine Schicht. Frühere Beiträge bilden helle Schichten, der aktuelle Zuwachs eine kräftige Deckschicht. Bei einem Wert von null kommt keine Schicht hinzu. Die Schichtdicken haben denselben Maßstab, die Kistenhöhe zeigt die Zwischensumme. Eine Karte über jeder Phase nennt deren Namen, den Zuwachs und die Zwischensumme. Eine Legende erklärt die Schichten.",
       "usageNote": "Für drei bis sechs Phasen mit ausschließlich additiven Beiträgen, etwa Preisaufbau, Einstandskosten, Auftragskosten, Wertschöpfung oder Projektaufwand. Jeder Wert muss mindestens null, die Gesamtsumme positiv und die Einheit einheitlich sein. Für Rückgänge oder vorzeichenbehaftete Änderungen eignet sich ein Wasserfalldiagramm, für Arbeitsbestände ein Förderband mit Stückzahlen."
     },
     "process-input-output-center-transformation": {
@@ -3374,7 +3374,7 @@ export default {
       "usageNote": "Für drei bis fünf Beiträge zu einem Ergebnis, etwa gebündelte Vertriebskanäle, ausgewertetes Kundenfeedback, addierte Erlöse oder zusammengeführte Sicherheitssignale. Ohne Zahlen bleiben die Bahnen schematisch. Ungeeignet für Aufteilungen und Kreisläufe."
     },
     "process-pipeline-valve-checkpoints": {
-      "description": "Von einem offenen Einlass führt ein Rohr durch drei bis sechs Ventile mit verschraubten Flanschen, rundem Symbol und Handrad. Pfeile zeigen die Flussrichtung. Am Ende führt ein Rohrbogen nach unten zu einer Düse, aus der Tropfen in ein Ergebnisbecken fallen. Unter den Ventilen stehen Nummer, Titel und Beschreibung, unter dem Becken das Ergebnis.",
+      "description": "Von einem offenen Einlass führt ein Rohr durch drei bis sechs Ventile mit verschraubten Flanschen, Handrad und einem Symbol auf dem runden Ventilgehäuse. Pfeile zeigen die Flussrichtung. Am Ende führt ein Rohrbogen nach unten zu einer Düse, aus der Tropfen in ein Ergebnisbecken fallen. Unter jedem Ventil stehen Nummer, Titel und Beschreibung der Phase untereinander. Die Bezeichnung des Ergebnisses unter dem Becken beginnt auf derselben Höhe wie die Phasentitel.",
       "usageNote": "Für feste Prüf- und Kontrollfolgen vor der Auslieferung, etwa bei Datenverarbeitung, Softwarefreigaben, Produktion, Redaktion oder Personalauswahl. Gleich große Ventile und Abstände geben weder Menge noch Dauer oder Erfolgsquote an. Ungeeignet für Rücksprünge. Für Mengen eignen sich Trichter oder Kapazitätsrohre, für Verzweigungen Flussdiagramme."
     },
     "process-prism-input-output-rays": {
@@ -3642,8 +3642,8 @@ export default {
       "usageNote": "Für drei bis sechs aufsteigende Kompetenz- oder Reifegrade, Ausbildungswege oder Entwicklungspläne mit einem übergeordneten Ziel. Stufenbreiten und Verjüngung sind schematisch. Ungeeignet für quantitative Trichter, ungeordnete Listen, verzweigte Abläufe und andere Ebenenzahlen."
     },
     "pyramid-span-ziggurat-person-bricks": {
-      "description": "Vier bis sechs Ebenen bilden eine plastische Stufenpyramide mit der operativen Basis unten. Je Mitglied steht ein gleicher Stein auf einer dünnen Platte. Bei gleicher Reihenzahl entspricht die Breite der Mitgliederzahl. Neben jeder Ebene stehen Name und Anzahl. Eine gemeinsame Skala zeigt die mittlere Führungsspanne als Mitgliederzahl der nächsttieferen Ebene geteilt durch die eigene. Abweichungen vom Zielbereich sind farbig markiert.",
-      "usageNote": "Für nach unten breiter werdende Hierarchien mit Zielbereich für die Führungsspanne, etwa Management, Logistik, Franchise- oder Vertriebsteams. Die Breiten geben die Mitgliederzahlen exakt wieder, die Höhen sind schematisch. Ungeeignet für nach unten schrumpfende Ebenen, mehr als 216 Mitglieder je Ebene und Organigramme mit individuellen Berichtswegen."
+      "description": "Vier bis sechs Ebenen bilden eine plastische Stufenpyramide mit der operativen Basis unten. Auf jeder dünnen Platte steht pro Mitglied ein gleich großer Baustein. Für alle Ebenen gilt dieselbe Höchstzahl an Reihen. Eine Ebene kann weniger Reihen belegen. Ihre Breite lässt die Mitgliederzahl daher nur grob erkennen. Rechts stehen Name und Mitgliederzahl jeder Ebene. Links zeigen Skalen mit gleicher Einteilung die mittlere Führungsspanne jeder Führungsebene im Vergleich zum vorgegebenen Zielbereich. Dafür wird die Mitgliederzahl der nächsttieferen Ebene durch die der Führungsebene geteilt. Die Anzeige rundet den Wert auf eine Nachkommastelle. Liegt der ungerundete Wert außerhalb des Zielbereichs, erhält die Ebene eine Warnfarbe.",
+      "usageNote": "Für Hierarchien, die sich nach unten verbreitern und einen Zielbereich für die Führungsspanne haben, etwa in Management, Logistik, Franchise oder Vertrieb. Die Breite zeigt die Größe einer Ebene nur ungefähr. Für die genaue Mitgliederzahl zählen Sie die Bausteine oder lesen Sie die Angabe rechts ab. Die Höhe ist schematisch. Ungeeignet für nach unten schrumpfende Ebenen, mehr als 216 Mitglieder auf einer Ebene oder Organigramme mit individuellen Berichtswegen."
     },
     "pyramid-spiral-cone-tiers": {
       "description": "Schräge, von Schnitt zu Schnitt weitergedrehte Ebenen teilen einen aufrechten Kegel in drei bis fünf Stufen. Die Bänder winden sich zur Spitze. Beleuchtete Rundungen und Absätze betonen die Form. Die Nummern stehen vorn, Titel und Beschreibungen abwechselnd rechts und links an Verbindungslinien.",
@@ -3867,7 +3867,7 @@ export default {
     },
     "stats-signal-housings-lamp-score-rag": {
       "description": "Drei bis sieben plastische Signalgehäuse mit je fünf abgeschirmten Glasleuchten stehen nebeneinander. Von unten leuchten so viele Lampen wie der ganzzahlige Punktwert angibt, je nach Status rot, gelb oder grün. Die übrigen bleiben dunkel. Ein optionaler Randzeiger markiert das Ziel. Darunter stehen Name, Status, Wert und Kurztext sowie eine Legende.",
-      "usageNote": "Für drei bis sieben Einträge mit Ampelstatus (RAG) und fünfstufiger Bewertung, etwa Projektlage, Lieferantenrisiko, Zuversicht bei OKRs oder Einsatzbereitschaft. Die Statusfarbe muss vorgegeben sein und folgt nicht aus der Punktzahl. Ungeeignet für kontinuierliche Werte, mehr als fünf Stufen, Zeittrends und lange Erklärungen."
+      "usageNote": "Für drei bis sieben Einträge mit Ampelstatus (RAG) und ganzzahligen Punktwerten von 0 bis 5, etwa zur Projektlage, zum Lieferantenrisiko, zur Einsatzbereitschaft oder zur Frage, wie sicher die OKRs erreicht werden. Die Statusfarbe muss vorgegeben sein und folgt nicht aus der Punktzahl. Wer Ziele anzeigen möchte, gibt für jeden Eintrag einen ganzzahligen Zielwert von 1 bis 5 und für alle Ziele eine gemeinsame Bezeichnung an. Andernfalls entfallen Zielwerte und Bezeichnung. Ungeeignet für kontinuierliche Werte, Zeittrends und lange Erklärungen."
     },
     "stats-solar-array-rows-capacity": {
       "description": "Geneigte Solarmodule stehen je Ressource linksbündig in einer Reihe. Ein Modul entspricht dem angegebenen Wert unitValue. Die Reihenlänge zeigt die installierte Kapazität. Aktive Module sind von links an dunkel verglast, inaktive grau und durchgestrichen. Am Reihenende stehen aktive und installierte Menge sowie der berechnete aktive Anteil. Eine Legende erklärt Zustände und Modulwert.",
@@ -4094,8 +4094,8 @@ export default {
       "usageNote": "Für technische Spezifikationen, Produktdaten, Serverkonfigurationen, Fahrzeugeigenschaften, Gerätefunktionen oder Modellparameter eines einzelnen Gegenstands. Ungeeignet für mehrere Datensätze, zeilenweise Vergleiche und Listen mit einem Statusfeld je Eintrag."
     },
     "target-bullseye-area-rings": {
-      "description": "Eine massive Zielscheibe besteht aus zwei bis fünf ineinanderliegenden Ringen. Die Fläche jeder Ebene ist proportional zu ihrem Wert. Ein Wurfpfeil trifft die Mitte. Linien verbinden die Ringe mit nummerierten Zeilen für Titel, Beschreibung und Wert.",
-      "usageNote": "Für gemessene Ebenen, bei denen jede in der vorherigen enthalten ist, etwa TAM, SAM und SOM, Bevölkerung bis Käufer oder alle Tickets bis zu Fristverletzungen. Nach innen dürfen die Werte nicht steigen. Der Kern muss mindestens ein Dreißigstel des äußersten Werts erreichen. Ungeeignet für Prozessphasen, unabhängige Kategorien und nicht verschachtelte Anteile."
+      "description": "Eine massive Zielscheibe besteht aus zwei bis fünf ineinanderliegenden Ringen. Die von einem Ring umschlossene Fläche einschließlich aller inneren Ebenen ist proportional zum Wert der jeweiligen Ebene. Ein Wurfpfeil trifft die Mitte. Linien verbinden die Ringe mit nummerierten Zeilen für Titel, Beschreibung und Wert.",
+      "usageNote": "Für gemessene Ebenen, bei denen jede in der vorherigen enthalten ist, etwa TAM, SAM und SOM, Bevölkerung bis Käufer oder alle Tickets bis zu Fristverletzungen. Alle Werte müssen positiv sein und zur Mitte hin so weit abnehmen, dass jeder Ring sichtbar bleibt. Der Wert im Zentrum muss mindestens ein Dreißigstel des äußersten Werts betragen. Ungeeignet für Prozessphasen, unabhängige Kategorien und nicht verschachtelte Anteile."
     },
     "ternary-triangle-proportional-points-side-key": {
       "description": "Beobachtungen aus drei Prozentanteilen liegen an ihren exakten baryzentrischen Positionen in einem gleichseitigen Dreieck. Eine nummerierte Legende daneben nennt die Anteile.",
@@ -4126,7 +4126,7 @@ export default {
       "usageNote": "Für vier bis acht offene Vorgänge mit gemeinsamer Nachfassfrist, etwa ausstehende Genehmigungen, Lieferantenantworten, Kundenfreigaben, Supporteskalationen oder Codeprüfungen. Die Kleidungsformen wechseln nur mit der Reihenfolge. Ungeeignet ohne Wartezeit, für abgeschlossene Arbeit, datierte Pläne und viele beinahe gleich alte Einträge."
     },
     "timeline-dated-value-stems-proportional-axis-label-cards": {
-      "description": "Drei bis zehn senkrechte Linien stehen am genauen Datum auf einer proportionalen Kalenderachse mit Jahresbändern. Ihre Höhe misst den Betrag ab einem gemeinsamen Nullpunkt. Dezente Rasterlinien helfen beim Ablesen. Karten über oder neben den Linien nennen Betrag, Titel, optionalen Text und Datum. Gestrichelte Verbindungen vermeiden Überlagerungen. Optional erscheint die berechnete Summe.",
+      "description": "Drei bis zehn senkrechte Linien stehen am genauen Datum auf einer proportionalen Kalenderachse mit Jahresbändern. Ihre Höhe misst den Betrag ab einem gemeinsamen Nullpunkt. Dezente Rasterlinien helfen beim Ablesen. Karten über oder neben den Linien nennen Betrag, Titel, optionalen Text und Datum. Bei Platzmangel rückt die Karte an einer kurzen Verbindungslinie nach oben. Optional erscheint die berechnete Summe.",
       "usageNote": "Wenn Datum und Betrag zählen, etwa bei Finanzierungsrunden, Produkteinführungen mit Erstjahresumsatz, Großaufträgen, Zuschüssen oder Spenden. Abstände messen Zeit, Höhen Beträge. Ungeeignet für negative Werte, bloße Monats- oder Jahresangaben und unterschiedliche Messgrößen. Für Ereignisse ohne Beträge eignet sich eine einfache Zeitachse."
     },
     "timeline-dispatch-cutoff-sorts": {
@@ -4199,7 +4199,7 @@ export default {
     },
     "timeline-relay-track-baton-exchange-zones": {
       "description": "Drei bis sechs Phasen bilden in Schrägansicht eine farbige Staffelbahn. Die Abschnittslänge misst die verstrichenen Tage. Bei Überschneidungen teilen sich beide Farben die Wechselzone mit einem Staffelstab auf der Naht. Bei Lücken ist die Bahn unterbrochen und der Stab liegt daneben. Oben stehen Nummer, Zuständigkeit, Phase und Daten, unten die berechneten Überschneidungen oder Lücken in Tagen.",
-      "usageNote": "Für drei bis sechs datierte Übergaben, etwa zwischen Projektteams, Schichten, Führungskräften oder Anbietern sowie von Entwicklung zu Support. Die Zeitabstände ergeben sich aus den Daten. Ungeeignet für parallele Stränge, mehr als zwei gleichzeitige Zuständigkeiten, undatierte Phasen und Kreisläufe."
+      "usageNote": "Für drei bis sechs Phasen mit Start- und Enddatum und zwei bis fünf Übergaben, etwa zwischen Projektteams, Schichten, Führungskräften oder Anbietern sowie von der Entwicklung an den Support. Die Zeitabstände ergeben sich aus den Daten. Ungeeignet für parallele Stränge, mehr als zwei gleichzeitige Zuständigkeiten, undatierte Phasen und Kreisläufe."
     },
     "timeline-s-curve-ring-sectors": {
       "description": "Zwei gleich breite Bögen mit gleichem Radius gehen tangential ineinander über und bilden ein plastisches S. Jeder Bogen umschließt eine erhöhte zweistufige Scheibe mit Phasensymbol und Namen. Radiale Fugen teilen ihn in zwei bis vier oben nummerierte Ringsegmente. Kurze Linien führen vom Außenrand zu Titel und Hinweis.",

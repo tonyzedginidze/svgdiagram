@@ -1,5 +1,6 @@
-import { FONT_SUBSETS, cjkRegion, fontSubsetsFor, resolveFont } from "./font-families.js";
+import { CSS_FONT_SUBSETS, FONT_SUBSETS, cjkRegion, fontSubsetsFor, resolveFont } from "./font-families.js";
 import { EMBEDDED_FONT_WEIGHTS } from "./font-registry.js";
+import { drawableText } from "../text/drawable-text.js";
 
 const [PRIMARY_SUBSET] = FONT_SUBSETS;
 const UNDRAWN_ELEMENTS = /<(title|desc|style|metadata)\b[^>]*>[\s\S]*?<\/\1>/gi;
@@ -24,18 +25,19 @@ function drawnCharacters(markup) {
       if (name) return NAMED_ENTITIES[name.toLowerCase()] ?? entity;
       return String.fromCodePoint(hex ? Number.parseInt(hex, 16) : Number(decimal));
     });
-  return [...new Set(text)].sort().join("");
+  return [...new Set(drawableText(text))].sort().join("");
 }
 
 export function fontStyles(fontId, faces, encode, additionalFaces) {
   const { cssName } = resolveFont(fontId);
+  const ordered = CSS_FONT_SUBSETS.flatMap(subset => faces.filter(face => face.subset === subset.id));
   const familyName = fontId === "inter" ? cssName : `'${cssName}'`;
   const familyRule = `svg{font-family:${familyName}, sans-serif}`;
   return async function cssFor(markup, language) {
     const characters = drawnCharacters(markup);
     const needed = fontSubsetsFor(characters);
     const weights = weightsFor(markup);
-    const selected = faces.filter(({ subset, weight }) => needed.has(subset) && weights.has(weight));
+    const selected = ordered.filter(({ subset, weight }) => needed.has(subset) && weights.has(weight));
     if (additionalFaces) selected.push(...additionalFaces(characters, cjkRegion(language, characters), new Set(selected.map(face => face.weight))));
     const rules = await Promise.all(selected.map(async (face) => {
       const source = await encode(face, face.characters ?? characters);

@@ -7,6 +7,7 @@ import {
   TextLines,
   TextFitError,
   wrapLines,
+  spaceSeparatedWords,
   measureLines,
   styleGeometry,
   styleText,
@@ -102,7 +103,7 @@ function layoutProfile({ valueLabel, start, unit, stages, position, prefix, suff
   const pitch = Math.max(
     (PLOT.minWidth * textScale) / totalDuration,
     ...stages.map((stage, index) => {
-      const widestWord = Math.max(...stage.name.split(/\s+/).map((word) => line(word, TYPE_SCALE.smallStrong).width));
+      const widestWord = Math.max(...spaceSeparatedWords(stage.name).map((word) => line(word, TYPE_SCALE.smallStrong).width));
       const previousLabel = campLabels[index - 1] ?? startLabel;
       const markerRoom = (previousLabel.width + campLabels[index].width) / 2;
       const currentRoom = stage.name === position ? currentLabel.width : 0;

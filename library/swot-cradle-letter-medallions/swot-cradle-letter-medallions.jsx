@@ -19,6 +19,7 @@ import {
   pointOnCircle,
   roundCoordinate,
   scopedId,
+  uppercaseText,
   useTheme,
   wrapLines,
 } from "svgdiagram-ai/kit";
@@ -145,7 +146,7 @@ export function layoutSwotCradle(parts, measureText, localize = englishLabels) {
     const spec = SWOT_PARTS.find((part) => part.key === quad.key);
     const data = parts[quad.key];
     const headingText = data.label ?? localize(spec.label);
-    const letter = [...headingText.trim()][0].toUpperCase();
+    const letter = uppercaseText([...headingText.trim().normalize("NFC")][0], measureText.language);
     const heading = wrapLines(headingText, {
       style: HEADER_STYLE,
       maxWidth: SWOT.textWidth - headerBadgeDim - SWOT.headerGap,

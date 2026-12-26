@@ -1,6 +1,6 @@
 import React from "react";
 import {
-  englishLabels,
+  englishLabels, localeNumberFormat,
   Connector, useTheme, TextLines, TYPE_SCALE, decimalIntegerGrid, measureLines, mixHex, readableInk,
 } from "svgdiagram-ai/kit";
 
@@ -8,7 +8,7 @@ import {
 export function measure({ unit, nodes: activities, edges }, measureText, localize = englishLabels) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([String(text)], { measureText, style });
   const { values: durations, exponent } = decimalIntegerGrid(activities.map(({ duration }) => duration));
-  const format = new Intl.NumberFormat("en-US", { maximumFractionDigits: Math.max(0, -exponent) });
+  const format = localeNumberFormat(localize.language ?? "en-US", { maximumFractionDigits: Math.max(0, -exponent) });
   const fmt = (value) => format.format(value + "e" + exponent);
   const nodes = activities.map((activity, i) => ({
     ...activity, durationTicks: durations[i], parents: [], children: [], name: line(activity.label),

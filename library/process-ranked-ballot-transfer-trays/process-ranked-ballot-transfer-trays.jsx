@@ -61,9 +61,17 @@ export function layoutRankedBallotTransferTrays({ candidates, ballots }, measure
     ? localize("{0} exhausted", [size])
     : localize("{0} total · {1} transferred", [size, moved[i]])));
   const firstLabels = first.map((size, i) => fit(localize(i === eliminated ? "{0} · eliminated" : "{0}", [localize(size === 1 ? "{0} ballot" : "{0} ballots", [size])])));
+  // Align the counts and trays across both columns, even when the replacement heading or a count wraps.
+  const captions = names.map((name, index) => {
+    const finalName = index === eliminated ? exhausted : name;
+    const headingHeight = Math.max(name.height, finalName.height);
+    const firstLabel = firstLabels[index], finalLabel = finalLabels[index];
+    const textHeight = headingHeight + Math.max(firstLabel.height, finalLabel.height);
+    return { index, name, finalName, headingHeight, firstLabel, finalLabel, textHeight };
+  });
   const maxRows = Math.max(1, Math.ceil(Math.max(...first, ...final) / TRAY.columns));
   const trayHeight = (TRAY.columns * TRAY.step + maxRows * TRAY.step + 2 * TRAY.pad) / 4 + 12;
-  const rowHeight = evenCeil(trayHeight + Math.max(...names.map(({ height }) => height)) + 44);
+  const rowHeight = evenCeil(trayHeight + Math.max(...captions.map(({ textHeight }) => textHeight)) + 28);
   const left = maxRows * TRAY.step + 32;
   const right = left + 352;
   const top = summary.height + 55;
@@ -72,12 +80,13 @@ export function layoutRankedBallotTransferTrays({ candidates, ballots }, measure
     summary, headers, key, exhausted, eliminated, left, right, top, winning,
     height: evenCeil(top + rowHeight * names.length + 41),
     width: evenCeil(right + 154 + TRAY.pad),
-    rows: names.map((name, index) => {
+    rows: captions.map((caption, index) => {
       const y = top + rowHeight * index;
+      const trayY = y + caption.textHeight + 9;
       return {
-        y, name, firstLabel: firstLabels[index], finalLabel: finalLabels[index], index,
-        before: tray(left, y + name.height + 25, first[index], maxRows, first[index]),
-        after: tray(right, y + name.height + 25, final[index], maxRows, index === eliminated ? 0 : first[index]),
+        ...caption, y, countY: y + caption.headingHeight,
+        before: tray(left, trayY, first[index], maxRows, first[index]),
+        after: tray(right, trayY, final[index], maxRows, index === eliminated ? 0 : first[index]),
       };
     }),
     transfers, keyY: top + rowHeight * names.length + 15,
@@ -87,7 +96,7 @@ export function layoutRankedBallotTransferTrays({ candidates, ballots }, measure
 export function RankedBallotTransferTraysBody({ layout }) {
   const theme = useTheme();
   const { colors } = theme;
-  const { summary, headers, key, rows, left, right, top, eliminated, winning, transfers, exhausted, keyY } = layout;
+  const { summary, headers, key, rows, left, right, top, eliminated, winning, transfers, keyY } = layout;
   const inks = seriesColors(rows.length + 1, { palette: colors.palette, theme });
   const transfer = inks.at(-1);
   const paint = styleGeometry({ ...theme.options, cardFill: "solid", borderWeight: "none", shadow: "none" });
@@ -108,12 +117,12 @@ export function RankedBallotTransferTraysBody({ layout }) {
     </defs>
     <TitleBlock titleBlock={summary} x={left - 19} y={0} />
     {headers.map((header, i) => <TextLines key={i} x={i ? right - 19 : left - 19} y={top - 24} textLines={header} textColor={colors.muted} />)}
-    {rows.map(({ before, after, name, firstLabel, finalLabel, index, y }) => <g key={index}>
-      {winning === index && <path d={roundedRectPath({ x: right - 76, y: y - 7, width: 238, height: 98, radius: 9 })} fill={inks[index]} fillOpacity={0.06} />}
+    {rows.map(({ before, after, name, finalName, firstLabel, finalLabel, index, y, countY, textHeight }) => <g key={index}>
+      {winning === index && <path d={roundedRectPath({ x: right - 76, y: y - 7, width: 238, height: textHeight + 66, radius: 9 })} fill={inks[index]} fillOpacity={0.06} />}
       <TextLines x={left - 19} y={y} textLines={name} textColor={colors.strong} />
-      <TextLines x={left - 19} y={y + name.height} textLines={firstLabel} textColor={colors.muted} />
-      <TextLines x={right - 19} y={y} textLines={index === eliminated ? exhausted : name} textColor={colors.strong} />
-      <TextLines x={right - 19} y={y + name.height} textLines={finalLabel} textColor={colors.muted} />
+      <TextLines x={left - 19} y={countY} textLines={firstLabel} textColor={colors.muted} />
+      <TextLines x={right - 19} y={y} textLines={finalName} textColor={colors.strong} />
+      <TextLines x={right - 19} y={countY} textLines={finalLabel} textColor={colors.muted} />
       {markTray(before, index, index === eliminated)}
       {markTray(after, index, false)}
       {index !== eliminated && <path d={`M${before.exit.join(" ")}C${before.exit[0] + 50} ${before.exit[1]} ${after.entry[0] - 60} ${after.entry[1]} ${after.entry.join(" ")}`}

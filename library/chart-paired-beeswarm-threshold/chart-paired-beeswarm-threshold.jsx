@@ -34,7 +34,7 @@ export function layoutPairedBeeswarm({ label, unit, groups, samples, referenceLi
   const axisLeft = evenCeil(Math.max(...table.map(({ title }) => title.width)) + AXIS.gap * 2 + tickTexts[0].width / 2);
   const axisRight = axisLeft + span;
   const x = (value) => roundCoordinate(axisLeft + scale.position(value) * span);
-  const release = line(referenceLine.label + " · " + format(referenceLine.value) + " " + unit, TYPE_SCALE.smallStrong, 222);
+  const release = line(referenceLine.label + " · " + localize.withUnit(format(referenceLine.value), unit), TYPE_SCALE.smallStrong, 222);
   const measure = line(label + " (" + unit + ")", TYPE_SCALE.bodyStrong, 242);
   const referenceX = x(referenceLine.value);
   const width = evenCeil(axisRight + Math.max(AXIS.inset, tickTexts.at(-1).width / 2 + 4));

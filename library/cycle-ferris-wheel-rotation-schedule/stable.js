@@ -1,6 +1,6 @@
 import React from "react";
 import {
-  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList,
+  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, englishLabels, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredNumber, requiredText,
 } from "svgdiagram-ai/kit";
 import { FerrisWheelBody, layoutFerrisWheel } from "./cycle-ferris-wheel-rotation-schedule.jsx";
@@ -67,8 +67,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutFerrisWheel(parameters, measureText, options);
+export function render(parameters, { measureText, options, label: localize = englishLabels }) {
+  const layout = layoutFerrisWheel(parameters, measureText, options, localize);
   return { body: React.createElement(FerrisWheelBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

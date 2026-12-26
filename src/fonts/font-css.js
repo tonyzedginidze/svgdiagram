@@ -1,11 +1,10 @@
 import { create as createFont } from "fontkit";
 import subsetFont from "subset-font";
-import { FONT_SUBSETS, resolveFont } from "./font-families.js";
+import { resolveFont } from "./font-families.js";
 import { FONT_FACE_WEIGHTS, loadFontFaces } from "./font-registry.js";
 import { fontStyles } from "./font-styles.js";
 import { cjkSubsets } from "./cjk-fonts.js";
 
-const [PRIMARY_SUBSET] = FONT_SUBSETS;
 const SUBSET_CACHE_SIZE = 256;
 
 // Returns cssFor(markup): the embedded @font-face CSS for the faces the markup's text needs, each cut down to the glyphs
@@ -15,7 +14,6 @@ const SUBSET_CACHE_SIZE = 256;
 export async function createFontCss(fontId = "inter") {
   const { cssName } = resolveFont(fontId);
   const faces = (await loadFontFaces(fontId, FONT_FACE_WEIGHTS))
-    .sort((a, b) => Number(a.subset === PRIMARY_SUBSET.id) - Number(b.subset === PRIMARY_SUBSET.id))
     .map((face) => ({ ...face, font: createFont(face.bytes) }));
   const subsets = new Map();
 

@@ -15,7 +15,7 @@ export function layoutDistributionCut({ label, unit, start, binWidth, threshold,
   const fit = (text, style = TYPE_SCALE.small) => wrapLines(text, { measureText, style, maxWidth: 210, wordCap: 266 });
   const summaries = [
     { eyebrow: localize("Below threshold"), title: countShareText(below, sample, localize.language), description: localize(sample === 1 ? "{0} of {1} observation" : "{0} of {1} observations", [format(below), format(sample)]) },
-    { eyebrow: localize("Threshold"), title: format(threshold) + " " + unit, description: localize("Exactly at threshold counts in the upper group") },
+    { eyebrow: localize("Threshold"), title: localize.withUnit(format(threshold), unit), description: localize("Exactly at threshold counts in the upper group") },
   ].map((block) => wrapTitleBlock(block, { measureText, style: styleText(options), maxWidth: 230, wordCap: 300 }));
   const summaryX = Math.max(216, summaries[0].width + 34);
   const labels = [localize("Cumulative share at interval edges"), localize("Count per interval"), `${label} (${unit})`].map((value) => fit(value, TYPE_SCALE.smallStrong));

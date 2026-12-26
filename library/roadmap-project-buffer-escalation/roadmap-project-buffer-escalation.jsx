@@ -34,7 +34,7 @@ export function layoutProjectBuffer({ unit, buffer, thresholds, checkpoints }, m
     eyebrow: localize("Latest checkpoint"), title: latest.label + " · " + bands[latest.rank],
     description: localize("{0} of {1} used · {2}", [format(latest.bufferUsed), format(buffer), unit]),
   }, { measureText, style: styleText(options), maxWidth: 267, wordCap: 325 });
-  const yTicks = yScale.ticks.map((value) => fit(format(value) + localize.percent));
+  const yTicks = yScale.ticks.map((value) => fit(localize.percent(format(value))));
   const left = evenCeil(Math.max(...yTicks.map(({ width }) => width)) + PLOT.margin + 7);
   const top = summary.height + PLOT.topGap;
   const right = left + PLOT.width;
@@ -65,7 +65,7 @@ export function layoutProjectBuffer({ unit, buffer, thresholds, checkpoints }, m
   }));
   const rows = labelMatches.map(({ code, label, progressPercent, bufferUsed, rank }) => ({
     rank,
-    texts: [fit(code + "  " + label, TYPE_SCALE.smallStrong), fit(format(progressPercent) + localize.percent), fit(format(bufferUsed)), fit(bands[rank], TYPE_SCALE.smallStrong)],
+    texts: [fit(code + "  " + label, TYPE_SCALE.smallStrong), fit(localize.percent(format(progressPercent))), fit(format(bufferUsed)), fit(bands[rank], TYPE_SCALE.smallStrong)],
   }));
   const sizes = header.map(({ width }, i) => Math.max(width, ...rows.map(({ texts }) => texts[i].width)));
   const columns = sizes.map((width, i) => right + PLOT.columnGap + sizes.slice(0, i).reduce((sum, width) => sum + width + 14, 0) + (i ? width : 0) + (i === 3 ? 12 : 0));

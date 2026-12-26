@@ -1,4 +1,5 @@
 import { roundCoordinate } from "../layout/coordinates.js";
+import { uppercaseText } from "./drawable-text.js";
 import { wrappingWords } from "./line-breaks.js";
 import { FONT_WEIGHTS, TYPE_SCALE } from "./type-scale.js";
 import { wrapText } from "./wrap-text.js";
@@ -67,7 +68,7 @@ export function wrapLines(text, { style, maxWidth, wordCap, measureText, maxLine
 // Uppercases and wraps an eyebrow, the small bold header over a title, a column, or a group, to maxWidth (widened up to
 // wordCap for one long word).
 export function wrapEyebrow(text, { maxWidth, wordCap, measureText }) {
-  return wrapLines(text.toUpperCase(), { style: TYPE_SCALE.eyebrow, maxWidth, wordCap, measureText });
+  return wrapLines(uppercaseText(text, measureText.language), { style: TYPE_SCALE.eyebrow, maxWidth, wordCap, measureText });
 }
 
 // A bold title with an optional muted description under it, the text of most callouts and cards, and an optional small
@@ -90,7 +91,7 @@ export function wrapTitleBlock({ eyebrow, title, description }, { maxWidth, word
   if (unknown) throw new RangeError(`wrapTitleBlock maxLines takes title and description, not ${unknown}`);
   const parts = { ...TITLE_BLOCK_STYLE, ...style };
   const wrap = (text, partStyle, lines) => wrapLines(text, { style: partStyle, maxWidth, wordCap, measureText, maxLines: lines });
-  const eyebrowLines = eyebrow ? wrap(eyebrow.toUpperCase(), parts.eyebrow) : null;
+  const eyebrowLines = eyebrow ? wrap(uppercaseText(eyebrow, measureText.language), parts.eyebrow) : null;
   const titleLines = wrap(title, parts.title, maxLines.title);
   if (maxLines.description !== undefined && !description) throw new TypeError("wrapTitleBlock maxLines.description needs a description");
   const descriptionLines = description ? wrap(description, parts.description, maxLines.description) : null;

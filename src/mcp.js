@@ -23,13 +23,13 @@ const MCP_INSTRUCTIONS = [
   "Search by the shape of the content (steps, hierarchy, comparison, timeline, architecture), not only its topic, and choose by each layout's usageNote.",
   "Then call get_diagram_design to get its exact parameterSchema, design options, and example content, and call render_diagram with the user's real facts (do not invent numbers, names, or extra items to fill slots).",
   "Use find_diagram_icons for icon fields; never invent icon IDs.",
-  `Use the same language tag in search, design and render for localized examples, fixed labels and regional glyphs. Preserve Latin, Simplified Chinese and Japanese labels and punctuation, respect maxLength and keep schema keys and IDs unchanged. Search supports ${searchLanguages}. For Japanese labels without kana, pass language ja.`,
+  `Use the same language tag in search, design and render for localized examples, fixed labels and regional glyphs. Preserve Latin, Chinese, Japanese and Korean labels and punctuation, respect maxLength and keep schema keys and IDs unchanged. Search supports ${searchLanguages}. For shared Han characters, use zh-Hans, zh-Hant, ja or ko.`,
   "Use appearance \"dark\" or background \"transparent\" when the diagram targets dark docs or slides.",
   "Pass outPath (a descriptive kebab-case .svg path, such as docs/architecture.svg) to render_diagram whenever saving a file so the SVG is written directly to disk instead of filling context.",
   "If render_diagram returns an error, fix only what the error names and call render_diagram again with the same design (up to two retries). Everything renders 100% locally with no network access or API key.",
 ].join(" ");
 
-const language = z.enum(LANGUAGE_TAGS).optional().describe("Language for examples or regional glyphs. Use ja for Japanese text without kana. Never translates supplied text.");
+const language = z.enum(LANGUAGE_TAGS).optional().describe("Language for examples or regional glyphs. For shared Han characters, use zh-Hans, zh-Hant, ja or ko. Never translates supplied text.");
 
 const renderInputSchema = z.object({
   language,
@@ -53,7 +53,7 @@ const resultOf = (data, text = JSON.stringify(data)) => ({
 
 export function createLocalMcpServer({ libraryDirectory } = {}) {
   const server = new McpServer(
-    { name: "svgdiagram", version: "0.3.1" },
+    { name: "svgdiagram", version: "0.4.0" },
     { instructions: MCP_INSTRUCTIONS },
   );
   const readOnly = { readOnlyHint: true, destructiveHint: false, openWorldHint: false };

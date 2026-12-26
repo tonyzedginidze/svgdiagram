@@ -10,10 +10,10 @@ export const id = "framework-isometric-crossword-keyword-tiles";
 const LIMITS = Object.freeze({ satellites: { min: 3, max: 6 }, hub: { min: 4, max: 10 }, word: { min: 3, max: 8 }, description: 80 });
 // One character must make one tile even after uppercasing. The supported scripts use single BMP
 // code points here. In particular, spelling ß as SS preserves explicit intersections.
-const WORD = /^[A-Za-zÀ-ÖØ-Þà-öø-ÿĀ-ňŊ-ž々ぁ-ゖァ-ヺー㐀-䶿一-鿿]+$/;
+const WORD = /^[A-Za-zÀ-ÖØ-Þà-öø-ÿĀ-ıĴ-ňŊ-žƠơƯưẠ-ỹ々ぁ-ゖァ-ヺーㄅ-ㄩㄱ-ㅎ㐀-䶿一-鿿가-힣]+$/;
 
 export const systemInstruction = `Show one theme word and ${LIMITS.satellites.min} to ${LIMITS.satellites.max} related words as a crossword of solid letter tiles: the theme word across, each related word down through a letter it shares with it, with numbered clues beside the grid. Use for company values, campaign keywords, strategy themes or a program's pillars gathered around one word.
-Give hub.label as the theme word, ${LIMITS.hub.min} to ${LIMITS.hub.max} characters (Latin letters, hanzi, kanji or kana) with no spaces or digits, using SS for ß, and hub.description saying what the theme means for the request's subject. Give each satellite a label of ${LIMITS.word.min} to ${LIMITS.word.max} characters in those scripts sharing at least one character with the hub label, and a description of 1 to ${LIMITS.description} characters saying specifically what that word stands for here. Prefer satellites that share different letters of the hub, so every word finds its own crossing; two satellites crossing neighboring hub letters must run to opposite sides of it. The grid shows how the words cross only, never rank, weight or order.
+Give hub.label as the theme word, ${LIMITS.hub.min} to ${LIMITS.hub.max} characters (Latin letters, Han characters, kana, Bopomofo or Hangul) with no spaces or digits, using SS for ß and IJ for Ĳ, and hub.description saying what the theme means for the request's subject. Give each satellite a label of ${LIMITS.word.min} to ${LIMITS.word.max} characters in those scripts sharing at least one character with the hub label, and a description of 1 to ${LIMITS.description} characters saying specifically what that word stands for here. Prefer satellites that share different letters of the hub, so every word finds its own crossing; two satellites crossing neighboring hub letters must run to opposite sides of it. The grid shows how the words cross only, never rank, weight or order.
 ${presentationInstruction("that names the theme and its subject")}`;
 
 const wordProperties = {
@@ -38,16 +38,16 @@ export const options = Object.fromEntries(["typography", "spacing"].map((key) =>
 function validWord(value, path, { min, max }) {
   requireKnownFields(value, path, wordProperties);
   const label = requiredText(value.label, `${path}.label`, { min, max });
-  if (!WORD.test(label)) throw new TypeError(`${path}.label must use only Latin letters, hanzi, kanji or kana without spaces (use SS for ß)`);
+  if (!WORD.test(label)) throw new TypeError(`${path}.label must use only Latin letters, Han characters, kana, Bopomofo or Hangul without spaces (use SS for ß and IJ for Ĳ)`);
   return { label, description: requiredText(value.description, `${path}.description`, { max: LIMITS.description }) };
 }
 
-export function validate(value) {
+export function validate(value, { language } = {}) {
   requireKnownFields(value, "parameters", responseSchema.properties);
   const hub = validWord(value.hub, "hub", LIMITS.hub);
   const satellites = requireList(value.satellites, "satellites", { ...LIMITS.satellites, noun: "satellites" }).map((satellite, index) => validWord(satellite, `satellites[${index}]`, LIMITS.word));
-  requireDistinctText([hub, ...satellites].map((word) => word.label), "hub and satellite labels");
-  crosswordGrid(hub.label, satellites.map((satellite) => satellite.label));
+  const grid = crosswordGrid(hub.label, satellites.map((satellite) => satellite.label), language);
+  requireDistinctText([grid.hub, ...grid.downs.map(down => down.word)], "hub and satellite labels");
   return { ...presentationText(value), hub, satellites };
 }
 

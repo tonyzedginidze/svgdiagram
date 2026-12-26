@@ -52,7 +52,7 @@ const PANEL = Object.freeze({
 function formatValue(val, fmt, unit, localize) {
   const num = fmt(val);
   if (!unit) return num;
-  return unit === "%" ? `${num}${localize.percent}` : `${num} ${unit}`;
+  return unit === "%" ? localize.percent(num) : `${num} ${unit}`;
 }
 
 function buildConduitPath(zeroX, cy, r, barH) {

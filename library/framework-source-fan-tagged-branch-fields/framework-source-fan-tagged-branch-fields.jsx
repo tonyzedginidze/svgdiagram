@@ -11,7 +11,7 @@ export function layoutSourceFan({ subject, branches, subjectLabel, branchLabel, 
   const { padding, gap, textScale } = treatment;
   const shadow = cardShadowReach(options);
   // A heading's one long word widens its column rather than overflowing it.
-  const heading = (label, maxWidth) => wrapEyebrow(label, { maxWidth: Math.max(maxWidth, wrapLines(label.toUpperCase(), { style: TYPE_SCALE.eyebrow, maxWidth, wordCap: FAN.wordCap, measureText }).width), measureText });
+  const heading = (label, maxWidth) => wrapEyebrow(label, { maxWidth, wordCap: FAN.wordCap, measureText });
   const subjectHeading = heading(subjectLabel, SOURCE.inner);
   const wrapSource = maxWidth => wrapTitleBlock(subject, { maxWidth, wordCap: FAN.wordCap * textScale, measureText, style: textStyle });
   // A long word widens the whole source column, so the description rewraps to the same width as its title.

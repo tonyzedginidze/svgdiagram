@@ -1,8 +1,8 @@
 {
   "id": "chart-performance-target-actual",
   "title": "Performance · actual bars and target ticks",
-  "description": "Compare 2–8 supplied actual amounts with corresponding targets on one common zero scale. Metrics have distinct labels up to 28 characters and finite nonnegative value and target. Optional beforeLabel and afterLabel up to 16 characters name actual and target; omit both for Actual and Target. Do not infer favorable outcomes from an increase.",
-  "usageNote": "Compare 2–8 supplied actual amounts with corresponding targets on one common zero scale. Metrics have distinct labels up to 28 characters and finite nonnegative value and target. Optional beforeLabel and afterLabel up to 16 characters name actual and target; omit both for Actual and Target. Do not infer favorable outcomes from an increase.",
+  "description": "Compare actual values with targets for 2–8 metrics on a shared scale starting at zero. Each metric needs a distinct label of up to 28 characters. Both value and target must be finite, nonnegative numbers. Use beforeLabel for the actual values and afterLabel for the targets. Both labels are required, must differ and can contain up to 16 characters each. Do not infer favorable outcomes from an increase.",
+  "usageNote": "Compare actual values with targets for 2–8 metrics on a shared scale starting at zero. Each metric needs a distinct label of up to 28 characters. Both value and target must be finite, nonnegative numbers. Use beforeLabel for the actual values and afterLabel for the targets. Both labels are required, must differ and can contain up to 16 characters each. Do not infer favorable outcomes from an increase.",
   "categories": [
     "chart",
     "stats"

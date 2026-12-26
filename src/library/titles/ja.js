@@ -593,7 +593,7 @@ export default {
   "hub-side-columns-elbow-cards": "左右のカードを直角の線で結ぶハブ図",
   "hub-spiral-hexagon-arms": "六角形から伸びるらせん状の腕",
   "hub-starburst-cones": "円すいが星の光のように広がる放射図",
-  "hub-tapered-stem-branches": "先細りの枝を伸ばした樹形図",
+  "hub-tapered-stem-branches": "先端に向かって太くなる枝とアイコンの樹形図",
   "hub-umbrella-canopy-panels": "傘の面を区切って示すテーマ",
   "hub-winged-compass-facets": "翼を広げた方位磁針の構成図",
   "infrastructure-rack-elevation": "サーバーラックの立面図",

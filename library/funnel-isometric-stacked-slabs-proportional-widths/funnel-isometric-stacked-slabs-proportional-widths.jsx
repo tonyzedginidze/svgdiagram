@@ -18,6 +18,7 @@ import {
   uprightFaceTransform,
   useTheme,
   wrapLines,
+  spaceSeparatedWords,
 } from "svgdiagram-ai/kit";
 
 // Every slab has the same depth and thickness, so its front width and its footprint are both exactly proportional to
@@ -47,7 +48,7 @@ const FRONT_GAP = 2;
 const NOTE = "Widths to scale · each step: kept from the stage above";
 
 
-const widestWord = (text, style, measureText) => Math.max(...text.split(/\s+/).map((word) => measureText(word, { size: style.size, weight: style.weight })));
+const widestWord = (text, style, measureText) => Math.max(...spaceSeparatedWords(text).map((word) => measureText(word, { size: style.size, weight: style.weight })));
 
 // The page offset of one floor step along a direction.
 function pageStep(project, [du, dv]) {

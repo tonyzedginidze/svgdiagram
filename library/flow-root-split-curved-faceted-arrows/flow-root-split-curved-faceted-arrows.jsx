@@ -129,7 +129,7 @@ export function layoutRootSplitArrows({ sourceLabel, total, unit, parts }, measu
 
   const source = {
     title: wrapLines(sourceLabel, { style: style.title, maxWidth: PLINTH.noteWidth, wordCap: Infinity, measureText }),
-    figure: wrapLines(`${format(total)} · 100${localize.percent}`, { style: TYPE_SCALE.smallStrong, maxWidth: PLINTH.noteWidth, wordCap: Infinity, measureText }),
+    figure: wrapLines(`${format(total)} · ${localize.percent(100)}`, { style: TYPE_SCALE.smallStrong, maxWidth: PLINTH.noteWidth, wordCap: Infinity, measureText }),
   };
   const sourceText = Math.ceil(Math.max(source.title.width, source.figure.width));
   const plinthWidth = evenCeil(Math.max(bundle + PLINTH.margin * 2, sourceText + PLINTH.padX * 2));

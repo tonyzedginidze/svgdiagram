@@ -593,7 +593,7 @@ export default {
   "hub-side-columns-elbow-cards": "Schéma en étoile à liens coudés et fiches latérales illustrées",
   "hub-spiral-hexagon-arms": "Six bras hexagonaux en spirale autour d’un cœur sombre",
   "hub-starburst-cones": "Étoile en cônes effilés avec disques à icônes en bout de rayon",
-  "hub-tapered-stem-branches": "Disque source à branches effilées terminées par des icônes",
+  "hub-tapered-stem-branches": "Disque à branches en forme de goutte avec icônes",
   "hub-umbrella-canopy-panels": "Parapluie ouvert à panneaux illustrés et légendes en dessous",
   "hub-winged-compass-facets": "Rose des vents ailée en rubans pliés et légendes arquées",
   "infrastructure-rack-elevation": "Capacité d’une baie informatique en vue de face",

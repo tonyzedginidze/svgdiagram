@@ -22,7 +22,7 @@ export function layoutSitePlanVarianceDiscs({ sites, unit }, measureText, option
   const signed = (value) => (value > 0 ? "+" : "") + format(value);
   const fit = (label, style = TYPE_SCALE.small, maxWidth = 164) => wrapLines(label, { measureText, style, maxWidth, wordCap: Math.max(maxWidth + 30, Math.ceil(measureText(label, style))) });
   const summary = wrapTitleBlock({
-    eyebrow: localize("All supplied sites · actual minus plan"), title: signed(delta) + " " + unit,
+    eyebrow: localize("All supplied sites · actual minus plan"), title: localize.countedUnit(unit).format(signed(delta)),
     description: localize("{0} actual · {1} planned", [format(actual), format(planned)]),
   }, { measureText, style: styleText(options), maxWidth: 421, wordCap: 452 });
   const maximum = Math.max(...sites.flatMap(({ actualCount, plannedCount }) => [actualCount, plannedCount]));
@@ -67,16 +67,17 @@ export function layoutSitePlanVarianceDiscs({ sites, unit }, measureText, option
     rowY = barY + 22;
     return { delta, index, text, y, barY };
   });
-  const labelWidth = Math.max(...rows.map(({ text }) => text[0].width)) + 17;
+  const labelWidth = Math.max(headers[0].width, ...rows.map(({ text }) => text[0].width + 17));
   const widths = headers.slice(1).map((header, i) => Math.max(header.width, ...rows.map(({ text }) => text[i + 1].width)) + 15);
   const ledger = VIEW.mapWidth + VIEW.gap + VIEW.pad;
   const positions = [ledger, ...widths.map((_, i) => ledger + labelWidth + widths.slice(0, i + 1).reduce((sum, value) => sum + value, 0))];
   const graphRight = positions.at(-1) + 4;
   const maximumChange = Math.max(1, ...prepared.map(({ delta }) => Math.abs(delta)));
   const footer = Math.max(top + VIEW.mapHeight + VIEW.radius + 6, rowY);
+  const noteY = footer + Math.max(...key.map(({ height }) => height)) + 8;
   return {
-    width: evenCeil(Math.max(graphRight + 16, keyWidth + VIEW.pad + 4)), height: evenCeil(footer + 40 + note.height),
-    places, rows, headers, summary, top, ledger, positions, graphRight, footer, maximumChange, key, note, overlapping,
+    width: evenCeil(Math.max(graphRight + 16, keyWidth + VIEW.pad + 4)), height: evenCeil(noteY + note.height + 16),
+    places, rows, headers, summary, top, ledger, positions, graphRight, footer, maximumChange, key, note, noteY, overlapping,
     features: map.features.map(({ path }) => path).join(" "), borders: map.borders,
   };
 }
@@ -84,7 +85,7 @@ export function layoutSitePlanVarianceDiscs({ sites, unit }, measureText, option
 export function SitePlanVarianceDiscsBody({ layout }) {
   const theme = useTheme();
   const { colors } = theme;
-  const { places, rows, headers, summary, top, ledger, positions, graphRight, footer, maximumChange, key, note, features, borders, overlapping } = layout;
+  const { places, rows, headers, summary, top, ledger, positions, graphRight, footer, maximumChange, key, note, noteY, features, borders, overlapping } = layout;
   const [more, less] = seriesColors(2, { palette: colors.palette, theme });
   const ink = (change) => change > 0 ? more : change < 0 ? less : colors.muted;
   const ground = theme.grounds[0].background;
@@ -143,6 +144,6 @@ export function SitePlanVarianceDiscsBody({ layout }) {
         <TextLines x={x + 16} y={footer} textLines={entry} textColor={colors.muted} />
       </g>;
     })}
-    <TextLines x={VIEW.pad} y={footer + 24} textLines={note} textColor={colors.muted} />
+    <TextLines x={VIEW.pad} y={noteY} textLines={note} textColor={colors.muted} />
   </g>;
 }

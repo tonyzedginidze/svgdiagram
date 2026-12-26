@@ -22,16 +22,17 @@ export function assertCommonFixtures(fixtureIds, owner) {
 // A fixture's parameters must validate, and validation must accept its own output unchanged, because generation renders
 // the validated parameters and rendering validates them again. Returns the validation.
 export function validateFixture(definition, fixture) {
+  const context = { language: fixture.language };
   let validation;
   try {
-    validation = definition.validate(fixture.parameters);
+    validation = definition.validate(fixture.parameters, context);
   } catch (error) {
     throw new Error(`Fixture ${fixture.id} is invalid: ${error.message}`);
   }
   if (!validation || typeof validation !== "object" || Array.isArray(validation)) throw new Error(`Fixture ${fixture.id} validation must return an object`);
   let revalidated;
   try {
-    revalidated = definition.validate(structuredClone(validation));
+    revalidated = definition.validate(structuredClone(validation), context);
   } catch (error) {
     throw new Error(`Fixture ${fixture.id} validation output is not valid input: ${error.message}`);
   }

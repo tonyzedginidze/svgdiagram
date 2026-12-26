@@ -22,6 +22,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
+  spaceSeparatedWords,
 } from "svgdiagram-ai/kit";
 
 // Serpentine ribbon dimensions, corner rounding, cradle padding, and numbered clasp geometry.
@@ -106,8 +107,8 @@ export function layoutAlternatingUProcess(parameters, measureText, options = {})
 
   // 1. Choose uniform column pitch from spacing option and widest single-word title.
   const basePitch = COLUMN.minPitch + geom.spacing * 10;
-  const maxTitleWord = Math.max(...steps.flatMap((step) => step.title.split(/\s+/).map((word) => measureText(word, titleStyle))));
-  const maxDescWord = Math.max(...steps.flatMap((step) => step.description.split(/\s+/).map((word) => measureText(word, descStyle))));
+  const maxTitleWord = Math.max(...steps.flatMap((step) => spaceSeparatedWords(step.title).map((word) => measureText(word, titleStyle))));
+  const maxDescWord = Math.max(...steps.flatMap((step) => spaceSeparatedWords(step.description).map((word) => measureText(word, descStyle))));
   const requiredPitch = Math.ceil(Math.max(maxTitleWord, maxDescWord) + RIBBON.textSideInset * 2 + 8);
   const pitch = evenCeil(Math.max(basePitch, requiredPitch));
   const textWidth = pitch - RIBBON.textSideInset * 2;

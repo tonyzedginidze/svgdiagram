@@ -22,7 +22,7 @@ export function layoutPropertyLeasingStack({ floors: sourceFloors, leases: sourc
   const occupied = sumAmounts([0, ...leases.map(({ area }) => area)]);
   const vacancy = sumAmounts([...sourceFloors.map(({ area }) => area), ...leases.map(({ area }) => -area)]);
   const rounded = Number((occupied / total * 100).toFixed(1));
-  const shareText = rounded === 0 && occupied > 0 ? localize("Under 0.1%") : rounded === 100 && vacancy > 0 ? localize("Over 99.9%") : format(rounded) + localize.percent;
+  const shareText = rounded === 0 && occupied > 0 ? localize("Under 0.1%") : rounded === 100 && vacancy > 0 ? localize("Over 99.9%") : localize.percent(format(rounded));
   const occupancy = line(localize("{0} leased", [shareText]), styleText(options).title);
   const vacant = line(localize("{0} m² vacant", [format(vacancy)]));
   const floors = sourceFloors.map(({ label, area }) => {

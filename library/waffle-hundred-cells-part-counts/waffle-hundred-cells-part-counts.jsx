@@ -36,7 +36,7 @@ export function layoutWaffle({ segments, unit }, measureText, options, localize 
       wordCap: PLOT.wordCap * textScale,
       measureText,
     }),
-    value: measureLines([`${format(s.count)} / 100 (${format(s.count)}${localize.percent})`], {
+    value: measureLines([`${format(s.count)} / 100 (${localize.percent(format(s.count))})`], {
       style: style.description,
       measureText,
     }),

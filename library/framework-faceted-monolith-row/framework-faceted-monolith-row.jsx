@@ -91,7 +91,7 @@ export function layoutFacetedMonolithRow(parameters, measureText, options = {}, 
   const maxPillW = Math.max(...pills.map((p) => p.width));
 
   const valuePills = pillars.map(pillar => hasValues
-    ? measureAmountLabel(unit ? `${fmt(pillar.value)} ${unit}` : fmt(pillar.value), measureText)
+    ? measureAmountLabel(localize.withUnit(fmt(pillar.value), unit), measureText)
     : null);
   const minimumWidths = pillars.map((pillar, index) => {
     const titleWidth = wordFitWidth(pillar.title, titleStyle, { maxWidth: 0, wordCap: Infinity, measureText });

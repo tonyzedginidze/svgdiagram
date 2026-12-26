@@ -2,7 +2,7 @@
 
 [Guide en anglais](../README.md) · [Documentation de l’API](https://docs.svgdiagram.ai/fr/templates/) · [Licence](../LICENSE)
 
-[简体中文](./zh-Hans.md) · [Deutsch](./de.md) · [Español](./es.md) · **Français** · [Português do Brasil](./pt-BR.md) · [日本語](./ja.md)
+[English](../README.md) · [简体中文](./zh-Hans.md) · [Deutsch](./de.md) · [Español](./es.md) · **Français** · [Português (Brasil)](./pt-BR.md) · [日本語](./ja.md) · [Bahasa Indonesia](./id.md) · [繁體中文](./zh-Hant.md) · [Tiếng Việt](./vi.md) · [한국어](./ko.md) · [Italiano](./it.md) · [Nederlands](./nl.md) · [Türkçe](./tr.md) · [Polski](./pl.md)
 
 **1 073 modèles de diagrammes SVG dans 27 catégories.** Votre agent IA choisit une mise en page et rédige le contenu en JSON. Le moteur produit sur votre ordinateur un SVG prêt à publier, avec les polices intégrées.
 
@@ -34,7 +34,7 @@ Installez la version multilingue dans le dossier où vous exécuterez la CLI ou 
 Pour cette commande, `--allow-remote=root` autorise npm à télécharger les dépendances directes depuis leurs URL. Vérifiez d’abord les URL du projet. Avec npm 12, exécutez `npm ci --allow-remote=root` pour réinstaller les dépendances à partir du fichier de verrouillage.
 
 ```bash
-npm install --allow-remote=root https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz
+npm install --allow-remote=root https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz
 npx svgdiagram-ai search "logigramme" --language fr
 npx svgdiagram-ai design swot-quadrant-letter-badges-bullets --language fr --example > brightside.json
 npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --language fr --parameters brightside.json --out brightside.svg
@@ -44,15 +44,15 @@ Ouvrez `brightside.svg` dans votre navigateur. Modifiez `strengths.points[0]` da
 
 ## Langues et exemples
 
-Les 1 073 modèles disposent d’un titre, d’un aperçu, d’un exemple modifiable et d’un SVG téléchargeable dans chacune des sept langues. La recherche fonctionne en anglais (`en`), chinois simplifié (`zh-Hans`), allemand (`de`), espagnol (`es`), français (`fr`), portugais du Brésil (`pt-BR`) et japonais (`ja`).
+Les 1 073 modèles disposent d’un titre, d’un aperçu, d’un exemple modifiable et d’un SVG téléchargeable dans chacune des 15 langues. La recherche fonctionne en anglais (`en`), chinois simplifié (`zh-Hans`), allemand (`de`), espagnol (`es`), français (`fr`), portugais du Brésil (`pt-BR`), japonais (`ja`), indonésien (`id`), chinois traditionnel (`zh-Hant`), vietnamien (`vi`), coréen (`ko`), italien (`it`), néerlandais (`nl`), turc (`tr`) et polonais (`pl`).
 
 - Utilisez `--language fr` avec la CLI et `language: "fr"` avec le SDK ou MCP. Gardez la même langue pour la recherche, la consultation du modèle et le rendu. Le SDK expose `DIAGRAM_LANGUAGES`, `LANGUAGE_TAGS` et `LOCALIZED_DESIGNS`.
 - Dans `design.options`, affichez le nom de chaque option avec `option.label` et ses valeurs avec `option.choiceLabels?.[value] ?? value`. Lors du rendu, envoyez les clés d’origine et les valeurs de `choices`.
 - La langue détermine les textes du catalogue, les exemples, les libellés intégrés, le format des dates et des nombres ainsi que les variantes régionales des glyphes. Votre contenu reste dans sa langue d’origine. Conservez les clés JSON, les identifiants des modèles et des icônes et les références entre nœuds.
-- Pour le japonais écrit uniquement en kanji, précisez `ja`. Si vous omettez la langue, la présence de kana déclenche automatiquement le rendu japonais.
-- Le moteur mesure et incorpore les glyphes de Noto Sans SC ou Noto Sans JP nécessaires à votre texte. Pour une lettre non prise en charge, le message d’erreur indique le nom du champ et le point de code Unicode. Avec le SDK, consultez `repairs` pour repérer les substitutions de symboles et les corrections d’icônes.
+- Pour les caractères han communs à plusieurs langues, choisissez `zh-Hans` pour le chinois simplifié, `zh-Hant` pour le chinois traditionnel, `ja` pour le japonais ou `ko` pour le coréen. Sans indication de langue, le moteur reconnaît le japonais aux kana, le coréen au hangeul et le chinois traditionnel au bopomofo. Si le texte ne contient que des caractères han, il utilise les formes du chinois simplifié.
+- Le moteur mesure et incorpore les glyphes de Noto Sans SC, TC, JP ou KR nécessaires à votre texte. Pour une lettre non prise en charge, le message d’erreur indique le nom du champ et le point de code Unicode. Avec le SDK, consultez `repairs` pour repérer les substitutions de symboles et les corrections d’icônes.
 
-Merci à [KakuSVG](https://github.com/lummmmpy/KakuSVG) pour [le travail initial sur les polices CJK](https://github.com/tonyzedginidze/svgdiagram/issues/1). Noto Sans SC et Noto Sans JP sont distribuées sous [licence SIL Open Font License](./Noto-OFL.txt).
+Merci à [KakuSVG](https://github.com/lummmmpy/KakuSVG) pour [le travail initial sur les polices CJK](https://github.com/tonyzedginidze/svgdiagram/issues/1). Noto Sans SC, TC, JP et KR sont distribuées sous [licence SIL Open Font License](./Noto-OFL.txt).
 
 ## Galerie de modèles
 
@@ -123,12 +123,12 @@ Voici douze des modèles fournis dans `library/`. Sélectionnez une image pour o
 
 Le serveur MCP local communique par l’entrée et la sortie standard (`stdio`). Si le paquet est installé, lancez `npx svgdiagram-ai mcp` dans le dossier du projet ou indiquez cette commande dans votre client MCP.
 
-Les configurations suivantes téléchargent la version 0.3.1 au premier lancement. Le rendu s’effectue ensuite en local, sans compte ni clé API. Utilisez la configuration qui correspond à votre client.
+Les configurations suivantes téléchargent la version 0.4.0 au premier lancement. Le rendu s’effectue ensuite en local, sans compte ni clé API. Utilisez la configuration qui correspond à votre client.
 
 ### Claude Code
 
 ```bash
-claude mcp add svgdiagram -- npx -y --allow-remote=root --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz svgdiagram-ai mcp
+claude mcp add svgdiagram -- npx -y --allow-remote=root --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz svgdiagram-ai mcp
 ```
 
 ### Antigravity
@@ -140,7 +140,7 @@ Ajoutez le serveur dans `~/.gemini/config/mcp_config.json`.
   "mcpServers": {
     "svgdiagram": {
       "command": "npx",
-      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -153,7 +153,7 @@ Ajoutez cette section à `~/.codex/config.toml`.
 ```toml
 [mcp_servers.svgdiagram]
 command = "npx"
-args = ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
+args = ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz", "svgdiagram-ai", "mcp"]
 ```
 
 ### VS Code
@@ -166,7 +166,7 @@ Déclarez le serveur dans `.vscode/mcp.json`.
     "svgdiagram": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -227,7 +227,7 @@ npx svgdiagram-ai design architecture-layered-bands-logo-service-cards --languag
 npx svgdiagram-ai design architecture-layered-bands-logo-service-cards --language fr --example > content.json
 
 # 3. Trouver les identifiants des icônes et des logos
-npx svgdiagram-ai icons postgresql
+npx svgdiagram-ai icons postgresql --language fr
 
 # 4. Enregistrer un SVG en mode sombre
 npx svgdiagram-ai render architecture-layered-bands-logo-service-cards \
@@ -245,7 +245,7 @@ npx svgdiagram-ai render architecture-layered-bands-logo-service-cards \
 
 ## SDK JavaScript
 
-Utilisez `svgdiagram-ai` dans vos projets de documentation VitePress, Docusaurus, Astro ou Next.js et dans vos tâches d’intégration continue. Vous pouvez suivre les modifications du JSON dans Git et recréer les SVG à chaque compilation. Enregistrez chaque exemple dans son propre fichier `.mjs` et exécutez-le avec Node.js.
+Utilisez `svgdiagram-ai` dans vos projets de documentation VitePress, Docusaurus, Astro ou Next.js et dans vos tâches d’intégration continue (CI). Vous pouvez suivre les modifications du JSON dans Git et recréer les SVG à chaque compilation. Enregistrez chaque exemple dans son propre fichier `.mjs` et exécutez-le avec Node.js.
 
 ### Modifier le contenu en JavaScript
 

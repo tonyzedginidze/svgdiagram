@@ -2,7 +2,7 @@ import React from "react";
 import {
   englishLabels,
   Badge, Connector, STATUS_TONES, TextLines, TYPE_SCALE, amountFormatter, badgeDimensions, evenCeil,
-  measureBadgeLabel, measureLines, mixHex, readableInk, seriesColors, styleText, sumAmounts, useTheme, valuePosition,
+  measureBadgeLabel, measureLines, mixHex, readableInk, seriesColors, styleText, sumAmounts, useTheme, valuePosition, wrapLines,
 } from "svgdiagram-ai/kit";
 
 const RACK_WIDTH = 161;
@@ -48,7 +48,6 @@ export function layoutRackElevation({ capacity, powerBudget, devices }, measureT
   const headroom = line(overBudget ? localize("{0} over budget", [formatWatts(-headroomWatts)]) : localize("{0} headroom", [formatWatts(headroomWatts)]));
   const power = line(localize("{0} planned · {1} budget", [formatWatts(loadWatts), formatWatts(powerBudget)]), TYPE_SCALE.small);
   const empty = line(localize("No installed devices"), TYPE_SCALE.small);
-  const note = line(localize("Equipment faces are schematic · the power tick marks the budget"), TYPE_SCALE.small);
   const upperSlot = line(`U${capacity}`, TYPE_SCALE.small);
   const lowerSlot = line("U1", TYPE_SCALE.small);
   const rackX = evenCeil(Math.max(upperSlot.width, lowerSlot.width) + 12);
@@ -59,8 +58,13 @@ export function layoutRackElevation({ capacity, powerBudget, devices }, measureT
   const spanX = nameX + Math.max(0, ...rows.map(({ name }) => name.width)) + LEGEND_GAP;
   const loadX = spanX + Math.max(0, ...rows.map(({ span }) => span.width)) + LEGEND_GAP;
   const legendWidth = evenCeil(Math.max(
-    220, space.width, largest.width, headroom.width, power.width, loadX - legendX + Math.max(0, ...rows.map(({ load }) => load.width)),
+    220, space.width, largest.width, headroom.width, power.width, rows.length ? 0 : empty.width,
+    loadX - legendX + Math.max(0, ...rows.map(({ load }) => load.width)),
   ));
+  const noteX = rackX - BORDER;
+  const note = wrapLines(localize("Equipment faces are schematic · the power tick marks the budget"), {
+    measureText, style: TYPE_SCALE.small, maxWidth: legendX + legendWidth - noteX,
+  });
   const listY = 10 + space.height + largest.height + 12;
   const powerY = listY + Math.max(1, rows.length) * ROW_HEIGHT + 12;
   const noteY = Math.max(RACK_TOP + rackHeight + BORDER + 10, powerY + headroom.height + power.height + 32);
@@ -69,7 +73,7 @@ export function layoutRackElevation({ capacity, powerBudget, devices }, measureT
     space, largest, headroom, power, powerY, overBudget,
     loadFraction: valuePosition(loadWatts, 0, maxWatts),
     budgetFraction: valuePosition(powerBudget, 0, maxWatts),
-    note, noteY, empty,
+    note, noteX, noteY, empty,
     width: evenCeil(legendX + legendWidth + 4),
     height: evenCeil(noteY + note.height + 2),
   };
@@ -80,7 +84,7 @@ export function RackElevationBody({ layout }) {
   const { colors } = theme;
   const {
     rows, slots, unit, rackX, rackHeight, upperSlot, lowerSlot, legendX, nameX, spanX, loadX, legendWidth, listY,
-    space, largest, headroom, power, powerY, overBudget, loadFraction, budgetFraction, note, noteY, empty,
+    space, largest, headroom, power, powerY, overBudget, loadFraction, budgetFraction, note, noteX, noteY, empty,
   } = layout;
   const inks = seriesColors(rows.length, { palette: colors.palette, theme });
   const rackBottom = RACK_TOP + rackHeight;
@@ -142,6 +146,6 @@ export function RackElevationBody({ layout }) {
     <rect x={legendX} y={barY} width={loadFraction * legendWidth} height={4} fill={powerColor} />
     <Connector x1={budgetX} x2={budgetX} y1={barY - 3} y2={barY + 7} color={colors.strong} lineWidth={1} />
     <TextLines x={legendX} y={barY + 9} textLines={power} textColor={colors.muted} />
-    <TextLines x={rackX - BORDER} y={noteY} textLines={note} textColor={colors.muted} />
+    <TextLines x={noteX} y={noteY} textLines={note} textColor={colors.muted} />
   </g>;
 }

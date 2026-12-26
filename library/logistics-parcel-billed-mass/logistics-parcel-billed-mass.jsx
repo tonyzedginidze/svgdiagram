@@ -58,7 +58,11 @@ export function layoutParcelBilledMass({ dimensionUnit, massUnit, volumeDivisor,
   const left = evenCeil(Math.max(307, PAD + 151 + Math.max(...labels.flatMap(({ label, dimensions, reading }) =>
     [label.width, dimensions.width, reading.width]))));
   const x = (value) => roundCoordinate(left + span * scale.position(value));
-  const top = title.height + 68;
+  const actualLabel = fit(localize("Actual"), TYPE_SCALE.smallStrong);
+  const dimLabel = fit(localize("Dimensional"), TYPE_SCALE.smallStrong);
+  const dimLabelX = left + Math.max(70, actualLabel.width + 12);
+  const labelY = title.height + 44;
+  const top = labelY + Math.max(24, actualLabel.height + 8, dimLabel.height + 8);
   const actualOffset = Math.max(47, ...labels.map(({ a }) => a.height + 15));
   const dimOffset = actualOffset + 32;
   const rowHeight = evenCeil(Math.max(
@@ -84,10 +88,10 @@ export function layoutParcelBilledMass({ dimensionUnit, massUnit, volumeDivisor,
   const rightPadding = Math.max(82, tickLabels.at(-1).width / 2 + PAD, ...rows.flatMap(({ a, d }) => [a.width + 14, d.width + 14]));
   return {
     title, left, right, rows, top, bottom, note, noteY, axis, axisY, actualOffset, dimOffset,
-    width: evenCeil(Math.max(right + rightPadding, PAD + title.width, PAD + note.width + 2)),
+    width: evenCeil(Math.max(right + rightPadding, dimLabelX + dimLabel.width + PAD, PAD + title.width, PAD + note.width + 2)),
     height: evenCeil(noteY + note.height + 8),
     ticks: scale.ticks.map((value, i) => ({ x: x(value), label: tickLabels[i] })),
-    actualLabel: fit(localize("Actual"), TYPE_SCALE.smallStrong), dimLabel: fit(localize("Dimensional"), TYPE_SCALE.smallStrong),
+    actualLabel, dimLabel, dimLabelX, labelY,
   };
 }
 
@@ -131,8 +135,8 @@ export function ParcelBilledMassBody({layout}) {
         <TextLines x={dimensional+8} y={dx+5} textLines={d} textColor={dimText}/>
       </g>;
     })}
-    <TextLines x={left} y={top-24} textLines={actualLabel} textColor={actualText}/>
-    <TextLines x={left+70} y={top-24} textLines={dimLabel} textColor={dimText}/>
+    <TextLines x={left} y={layout.labelY} textLines={actualLabel} textColor={actualText}/>
+    <TextLines x={layout.dimLabelX} y={layout.labelY} textLines={dimLabel} textColor={dimText}/>
     <Connector x1={left} x2={right} y1={bottom} y2={bottom} lineWidth={1.1}/>
     {ticks.map(({x,label},i)=><TextLines key={i} x={x} y={bottom+9} textLines={label} anchor="middle" textColor={colors.muted}/>)}
     <TextLines x={(left+right)/2} y={axisY} textLines={axis} anchor="middle" textColor={colors.strong}/>

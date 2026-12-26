@@ -108,7 +108,7 @@ function averageText(ages, localize) {
   if (!ages.length) return localize("No work in progress");
   const total = sumAmounts(ages), tenths = (total * 10) / ages.length;
   const shown = Math.round(tenths) / 10;
-  return localize(Number.isInteger(tenths) ? "Average age {0} days" : "Average age about {0} days", [shown]);
+  return localize(Number.isInteger(tenths) ? "Average age {0} days" : "Average age about {0} days", [localize.decimal(shown)]);
 }
 
 export function layoutSushiBelt({ capacity, threshold, ages, completed }, measureText, options, localize = englishLabels) {

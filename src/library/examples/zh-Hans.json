@@ -680,7 +680,7 @@
   "chart-abacus-bead-rows-done-remaining": {
     "Platform is nearly done, Search has barely started": "平台组接近完成，搜索组才刚起步",
     "Illustrative stories completed against each team's Q3 commitment": "示例 · 各团队第三季度承诺完成的用户故事及完成情况",
-    "stories": "个用户故事",
+    "stories": "用户故事",
     "Done": "已完成",
     "Remaining": "待完成",
     "Platform": "平台",
@@ -1501,7 +1501,7 @@
     "M": "百万"
   },
   "chart-forecast-miss-target": {
-    "Our estimates miss in the same direction": "我们的估算总是偏向同一侧",
+    "Our estimates miss in the same direction": "我们对成本和工期的估算大多偏低",
     "Illustrative delivery review · final cost and duration against the approved estimate": "交付复盘示例 · 最终成本和工期与获批估算的对比",
     "Cost": "成本",
     "Under budget": "低于预算",
@@ -1566,7 +1566,7 @@
     "SSO for enterprise": "企业单点登录",
     "Search relevance": "搜索相关性",
     "Admin audit log": "管理员审计日志",
-    "sprints": "次迭代"
+    "sprints": "迭代"
   },
   "chart-graduated-pricing-crossover": {
     "The cheapest processing plan changes twice as volume rises": "随着处理量增加，最便宜的套餐先后变换两次",
@@ -1735,7 +1735,7 @@
   "chart-inbox-trays": {
     "Where print proofs are waiting": "印刷校样在哪个环节待处理？",
     "One sheet represents one open proof.": "每张纸代表一份尚未定稿的校样。",
-    "proofs": "份校样",
+    "proofs": "校样份数",
     "Copy desk": "文字编辑部",
     "Art desk": "美术编辑部",
     "Production": "制作部"
@@ -2098,7 +2098,7 @@
   "chart-isometric-twin-donuts-aligned-category-ledger": {
     "See how the acquisition mix changed": "获客渠道构成的变化",
     "Illustrative customers · angles show each period’s own share": "客户示例 · 角度表示渠道在对应时期的占比",
-    "customers": "位客户",
+    "customers": "客户数",
     "Acquisition source": "获客来源",
     "Total": "合计",
     "Direct": "直接获客",
@@ -2149,7 +2149,7 @@
   "chart-juggling-arcs-dropped-balls": {
     "Too many balls in the air": "同时在做的工作太多",
     "Illustrative sprint snapshot: work in progress per team against its WIP limit": "迭代快照示例 · 各团队进行中的工作量与上限对比",
-    "work item": "项工作",
+    "work item": "工作项",
     "points": "点",
     "Platform": "平台",
     "Mobile": "移动端",
@@ -2382,7 +2382,7 @@
     "See where service demand differs": "不同地区的服务需求差异",
     "City region": "市区",
     "Coastal region": "沿海地区",
-    "requests": "项请求",
+    "requests": "请求数",
     "Account setup": "账号设置",
     "Billing help": "账单咨询",
     "Product advice": "产品咨询",
@@ -5427,7 +5427,7 @@
     "High spot": "即期汇率高"
   },
   "finance-margin-mix-relief": {
-    "Services offset the hardware margin loss": "服务业务弥补了硬件业务的利润损失",
+    "Services offset the hardware margin loss": "服务业务的边际贡献弥补了硬件业务的负边际贡献",
     "Illustrative business-line mix · contribution after variable costs": "业务组合示例 · 扣除变动成本后的贡献利润",
     "USD M": "百万美元",
     "Subscriptions": "订阅",
@@ -7593,7 +7593,7 @@
   "funnel-helical-ribbon-coil": {
     "Self-serve trial funnel": "自助试用漏斗",
     "Illustrative accounts in one quarter": "一个季度内的账号示例",
-    "accounts": "个账号",
+    "accounts": "账号",
     "Trial sign-ups": "注册试用",
     "Activated workspace": "激活工作区",
     "Invited a teammate": "邀请队友",
@@ -7638,7 +7638,7 @@
   "funnel-horizontal-solid-taper-count-section-datums": {
     "Follow one cohort through the conversion stages": "跟踪同一批用户在各阶段的转化情况",
     "Illustrative checkout cohort · front section heights share one count scale": "结账用户群示例 · 各段正面高度共用同一计数刻度",
-    "visitors": "位访客",
+    "visitors": "访客数",
     "Product page": "商品页",
     "Add to cart": "加入购物车",
     "Checkout": "结账",
@@ -9478,7 +9478,7 @@
     "Compare one metric across selected European markets": "对比欧洲部分市场的同一指标",
     "Illustrative country values · fixed geographic areas": "各国数据示例 · 地理面积固定",
     "Client base": "客户群",
-    "customers": "家客户",
+    "customers": "客户数",
     "Not supplied": "未提供"
   },
   "map-country-context": {
@@ -9616,7 +9616,7 @@
   "map-shipment-hub-consolidation": {
     "One outbound shipment leg carries all 320 parcels": "一个出库运输区段承运全部 320 件包裹",
     "Illustrative planning scenario · route distances supplied for comparison": "规划场景示例 · 使用给定的路线距离进行比较",
-    "parcels": "件包裹",
+    "parcels": "包裹",
     "mi": "英里",
     "Seattle": "西雅图",
     "Las Vegas": "拉斯维加斯",
@@ -9627,7 +9627,7 @@
   "map-site-plan-variance-discs": {
     "The two Pacific sites posted the largest gains over plan": "太平洋沿岸两处站点的发货量超出计划最多",
     "Illustrative fulfillment review · orders shipped versus the site plan": "履约复盘示例 · 各站点订单实际发货量与计划对比",
-    "orders": "笔订单",
+    "orders": "笔",
     "Seattle": "西雅图",
     "San Jose": "圣何塞",
     "Denver": "丹佛",
@@ -10913,7 +10913,7 @@
     "Duration": "时长",
     "minutes": "分钟",
     "Handled enquiries": "已处理的咨询",
-    "per week": "每周",
+    "per week": "次/周",
     "Cost": "成本",
     "EUR": "欧元",
     "Current service": "当前服务",
@@ -11429,7 +11429,7 @@
   "process-capacity-pipe-constraint-core": {
     "Packing sets the pace of fulfilment": "包装环节决定履约速度",
     "Illustrative weekly capacity of each stage": "各环节每周处理能力示例",
-    "orders per week": "每周订单数",
+    "orders per week": "笔订单/周",
     "Order intake": "接单",
     "Picking": "拣货",
     "Packing": "包装",
@@ -11555,7 +11555,7 @@
   "process-conveyor-belt-stage-signs-unit-boxes": {
     "Orders are piling up at packing": "订单正积压在包装环节",
     "Illustrative open orders by fulfilment stage, Monday 9:00": "周一 9:00 各履约环节的未完成订单示例",
-    "orders": "笔订单",
+    "orders": "订单数",
     "Received": "已接收",
     "Picking": "拣货",
     "Packing": "包装",
@@ -13622,7 +13622,7 @@
     "Average service duration": "平均服务时长",
     "minutes": "分钟",
     "Weekly enquiry volume": "每周咨询量",
-    "enquiries": "次咨询",
+    "enquiries": "次",
     "Riverside": "河畔",
     "Central": "中心区",
     "Hilltop": "山顶",
@@ -14876,7 +14876,7 @@
     "Shared dashboards, roles and single sign-on for larger accounts.": "为大型客户提供共享仪表板、角色和单点登录。"
   },
   "timeline-advent-calendar-doors-countdown": {
-    "Twenty working days to the mobile app launch": "移动应用上线前的二十个工作日",
+    "Twenty working days to the mobile app launch": "移动应用上线前 20 个工作日的倒计时日历",
     "Day 14 of the release countdown": "发布倒计时第 14 天",
     "Release branch cut": "已创建发布分支",
     "Feature freeze signed off": "功能冻结已获批准",
@@ -14937,7 +14937,7 @@
   },
   "timeline-dated-value-stems-proportional-axis-label-cards": {
     "How Lumen Health was funded": "Lumen Health 的融资历程",
-    "Fictional company, equity rounds since founding": "虚构公司成立以来的股权融资轮次",
+    "Fictional company, equity rounds since founding": "虚构公司成立以来的融资历程",
     "Amount raised": "融资额",
     "Total raised": "累计融资额",
     "M": "百万",

@@ -23,7 +23,7 @@ import {
   styleText,
   textOn,
   useTheme,
-  wordFitWidth, wrapLines,
+  wordFitWidth, wrapLines, spaceSeparatedWords,
 } from "svgdiagram-ai/kit";
 
 // Header chevron banner, step number badge, and column geometry.
@@ -114,7 +114,7 @@ export function layoutJourneyChevronWave(parameters, measureText, options = {}, 
     ...stages.map((stage) => {
       const stageTps = tpByStage.get(stage.title);
       const maxWord = Math.max(
-        ...stageTps.flatMap((tp) => tp.label.split(/\s+/).map((word) => measureText(word, tpLabelStyle))),
+        ...stageTps.flatMap((tp) => spaceSeparatedWords(tp.label).map((word) => measureText(word, tpLabelStyle))),
       );
       return Math.ceil(stageTps.length * (maxWord + 6) + MATRIX.colPadX * 2);
     }),

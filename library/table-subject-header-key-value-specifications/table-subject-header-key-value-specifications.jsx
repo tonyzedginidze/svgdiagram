@@ -1,7 +1,7 @@
 import React from "react";
 import {
   BADGE_SIZES, Badge, Divider, KEY_VALUE, KEY_VALUE_STYLE, KeyValue, StyleCard, TextLines, TitleBlock,
-  cardShadowReach, evenCeil, measureKeyValue, styleGeometry, styleText, wrapEyebrow, wrapTitleBlock,
+  cardShadowReach, evenCeil, measureKeyValue, styleGeometry, styleText, wrapEyebrow, wrapTitleBlock, spaceSeparatedWords,
 } from "svgdiagram-ai/kit";
 
 const HEADER = Object.freeze({ maxWidth: 460, wordCap: 620 });
@@ -15,7 +15,7 @@ export function layoutSpecificationTable({ subject, rows }, measureText, options
   const header = wrapTitleBlock({ title: subject.name, description: subject.description }, { maxWidth: HEADER.maxWidth, wordCap: HEADER.wordCap * textScale, measureText, style });
   const rowWidths = rows.map(row => {
     const label = measureText(row.label, KEY_VALUE_STYLE.label), value = measureText(row.value, KEY_VALUE_STYLE.value);
-    const word = Math.max(...row.label.split(/\s+/).map(text => measureText(text, KEY_VALUE_STYLE.label)));
+    const word = Math.max(...spaceSeparatedWords(row.label).map(text => measureText(text, KEY_VALUE_STYLE.label)));
     return { natural: label + value + KEY_VALUE.gap, required: Math.max(KEY_VALUE.minLabel, word + 1) + value + KEY_VALUE.gap };
   });
   const innerWidth = evenCeil(Math.max(TABLE.minWidth, iconRoom + header.width,

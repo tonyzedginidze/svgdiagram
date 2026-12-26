@@ -45,7 +45,7 @@ export function layoutHorizontalTankFill({unit,radius,length,before,after},measu
     if(fraction<0.0001)return localize("under 0.01%");
     if(fraction>0.9999)return localize("over 99.99%");
     const rounded=Number((100*fraction).toFixed(2));
-    return (rounded===100*fraction?"":localize("about "))+fmt(rounded)+localize.percent;
+    return (rounded===100*fraction?"":localize("about "))+localize.percent(fmt(rounded));
   };
   const title=wrapTitleBlock({
     eyebrow:localize("Cylinder volume"),title:localize("{0} total capacity", [volumeText(volume)]),

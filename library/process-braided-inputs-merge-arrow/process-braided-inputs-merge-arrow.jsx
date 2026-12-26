@@ -117,7 +117,7 @@ export function layoutBraidedInputs({ inputs, outcome, unit }, measureText, opti
 
   const outcomeTitle = wrapLines(outcome.title, { style: style.title, maxWidth: ARROW.textMax, wordCap: Infinity, measureText });
   const outcomeDescription = wrapLines(outcome.description, { style: TYPE_SCALE.small, maxWidth: ARROW.textMax, wordCap: Infinity, measureText });
-  const totalText = valued && measureLines([format(total) + (unit ? ` ${unit}` : "")], { style: TYPE_SCALE.smallStrong, measureText });
+  const totalText = valued && measureLines([localize.withUnit(format(total), unit)], { style: TYPE_SCALE.smallStrong, measureText });
   const outcomeTextHeight = outcomeTitle.height + HEAD.textGap + outcomeDescription.height + (totalText ? HEAD.textGap + totalText.height : 0);
   const outcomeTextWidth = Math.max(outcomeTitle.width, outcomeDescription.width, totalText ? totalText.width : 0);
   const cable = evenCeil(Math.max(STRAND.unit * count, STRAND.minTotal, Math.max(badge, outcomeTextHeight) + ARROW.padY * 2));

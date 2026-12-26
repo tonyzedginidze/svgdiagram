@@ -20,8 +20,6 @@ const FLAG_OUTLINE = roundedPolygonPath([
 ], FLAG.radius);
 const FLAG_ICON_WIDTH = FLAG.end - FLAG.tip;
 
-const scoreText = (score) => String(score);
-
 export function layoutMixer({ rows, valueLabel, targetLabel }, measureText, localize = englishLabels) {
   const wrap = (text, style, maxWidth = CHANNEL.textWidth, wordCap = Infinity) => wrapLines(text, { style, maxWidth, wordCap, measureText });
   const names = rows.map((row) => wrap(row.label, TYPE_SCALE.title));
@@ -48,8 +46,8 @@ export function layoutMixer({ rows, valueLabel, targetLabel }, measureText, loca
   const firstLeft = panel.x + PANEL.pad + gutter;
   const channels = rows.map((row, index) => {
     const left = firstLeft + index * channelWidth;
-    const value = wrap(scoreText(row.value), TYPE_SCALE.bodyStrong);
-    const target = wrap(scoreText(row.target), TYPE_SCALE.bodyStrong);
+    const value = wrap(localize.decimal(row.value), TYPE_SCALE.bodyStrong);
+    const target = wrap(localize.decimal(row.target), TYPE_SCALE.bodyStrong);
     const capWidth = CAP.width * READOUT.capScale, flagWidth = FLAG_ICON_WIDTH * READOUT.flagScale;
     const readoutWidth = capWidth + READOUT.iconGap + value.width + READOUT.pairGap + flagWidth + READOUT.iconGap + target.width;
     const center = left + channelWidth / 2;

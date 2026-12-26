@@ -40,6 +40,7 @@ export function layoutCellBlades({ effect, unit, categories, causes }, measureTe
   const { padding } = styleGeometry(options), style = styleText(options);
   const total = sumAmounts(causes.map((cause) => cause.count));
   const format = amountFormatter(causes.map((cause) => cause.count), undefined, localize.language);
+  const counted = localize.countedUnit(unit);
   const groups = categories.map((name) => {
     const members = causes.filter((cause) => cause.category === name).map((cause) => {
       const label = wrapLines(cause.label, { style: TYPE_SCALE.body, maxWidth: TEXT.label, wordCap: TEXT.wordCap, measureText });
@@ -50,7 +51,7 @@ export function layoutCellBlades({ effect, unit, categories, causes }, measureTe
     return {
       members, sum,
       name: wrapLines(name, { style: style.title, maxWidth: TEXT.name, wordCap: TEXT.wordCap, measureText }),
-      sumBlock: measureLines([`${format(sum)} ${unit}`], { style: TYPE_SCALE.small, measureText }),
+      sumBlock: measureLines([counted.format(format(sum))], { style: TYPE_SCALE.small, measureText }),
     };
   });
   const largest = Math.max(...groups.map((group) => group.sum));
@@ -79,7 +80,7 @@ export function layoutCellBlades({ effect, unit, categories, causes }, measureTe
   });
 
   const effectBlock = wrapTitleBlock({ title: effect.label, description: effect.description }, { maxWidth: TEXT.effect, wordCap: TEXT.wordCap, measureText, style });
-  const totalBlock = measureLines([`${format(total)} ${unit}`], { style: TYPE_SCALE.bodyStrong, measureText });
+  const totalBlock = measureLines([counted.format(format(total))], { style: TYPE_SCALE.bodyStrong, measureText });
   const headHalf = Math.ceil(Math.max(SPINE.half + HEAD.rim, (totalBlock.height + HEAD.lineGap + effectBlock.height) / 2 + HEAD.padY));
   const headBackX = rootXs.at(-1) + HEAD.neck;
   const headLength = Math.ceil(HEAD.padX * 2 + Math.max(effectBlock.width, totalBlock.width) + headHalf * HEAD.nose);
